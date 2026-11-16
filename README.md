@@ -80,11 +80,36 @@ docs/DATASET.md            the company, products, contracts, policies, data dict
 * **68 problems are planted** across every balance sheet area. The answers are in `answer_key/`; don't look until
   you've done your reconciliations.
 
+## Reconciliations (built)
+
+Every balance sheet account has a `recon_<account>` model in `dbt/models/recon/`, all with the same shape
+(macro `recon_output`): **SOURCE** rows = the independent support (bank, subledger, vendor statement, schedule ...),
+**ITEM** rows = reconciling items (effect on GL − source), **NOTE** rows = findings that don't change the balance.
+For each account: GL balance − source − items = unexplained difference (investigate over $1,000).
+
+| Model | What it shows |
+|---|---|
+| `recon_status` | Close board: every balance sheet account - GL, source, difference, reconciling items, unexplained, status |
+| `recon_<account>` (26 models) | Support detail and reconciling items per account (cash, AR aging, unbilled, contract waterfall, inventory count, prepaids, prepayments, investments, loan, fixed assets, lease, AP, Ramp, every accrual, deposits, taxes, equity, retained earnings) |
+| `pl_flux` | Every P&L account: month vs prior month, same month last year, 3-month average, YTD; flags moves > 25% and > $25K |
+| `pl_tieout` | Close-month GL activity vs the independent source (revenue schedule, usage dashboards, Carta, lease, register ...) |
+
+`python ci/build_close_workbook.py` (or `make workbook`) turns them into a formula-driven workbook: Close Summary linked
+to one tab per reconciliation, Trial Balance, P&L Flux, P&L Tie-out and Control Checks.
+
+**By account, one click:** Actions → **reconcile** → *Run workflow* → enter the month-end and pick an account
+(e.g. `1100 AR`, `2130 Accrued Compute`, `P&L`) or **All accounts**. One account runs that reconciliation and saves its
+workbook; *All accounts* runs every account as its own job (own status on the run page, own Google Sheet) plus the full
+close workbook. Files go to Google Drive under **Account Reconciliation / YYYY-MM** (needs the `GDRIVE_CLIENT_ID`,
+`GDRIVE_CLIENT_SECRET`, `GDRIVE_REFRESH_TOKEN` secrets; without them each workbook is a run artifact).
+`python ci/build_close_workbook.py --only "1100 AR"` does the same locally.
+
 ## GitHub Actions
 
 | Workflow | When | What |
 |---|---|---|
 | `close.yml` | every push / PR, or manually with a close date | load DuckDB → `verify_ties.py` (data integrity) → `dbt build` → close report on the run page → artifact with every check's exceptions as CSV plus the warehouse file |
+| `reconcile.yml` | manual (Actions → reconcile → Run workflow: month-end + account, or All accounts) | load → dbt build → one job per account → its reconciliation workbook → Google Drive (Account Reconciliation / YYYY-MM) |
 | `deploy.yml` | manual (Actions → deploy → Run workflow) | load **MotherDuck** or **Snowflake** and run `dbt build` there |
 
 Secrets for `deploy.yml` (Settings → Secrets and variables → Actions):

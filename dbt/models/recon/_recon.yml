@@ -3,4 +3,62 @@ models:
   - name: recon_1000_cash
     description: Worked example. GL vs bank for 1000 Cash at the close date, plus reconciling items.
   - name: recon_status
-    description: One row per balance sheet account - GL balance, balance per source, difference, status.
+    description: >
+      Close board - one row per balance sheet account: GL balance (trial balance), balance per source (SOURCE rows of the
+      account's recon model), reconciling items (ITEM rows), unexplained difference and status. Investigate over $1,000.
+  - name: pl_flux
+    description: P&L accounts for the close month vs prior month, same month last year, 3-month average and YTD; flags moves over 25% and $25K.
+  - name: pl_tieout
+    description: Close-month GL activity vs the independent source per P&L account (revenue schedule, usage dashboards, Carta, lease, register ...).
+  - name: recon_1000_cash_operating
+    description: "1000 Cash - Operating: bank statement balance, reconciling items from the worked example (recon_1000_cash)."
+  - name: recon_1010_cash_customer_deposits
+    description: "1010 Cash - Customer Deposit Account: deposit-account bank statement; deposits should come in and sweep out."
+  - name: recon_1100_accounts_receivable
+    description: "1100 Accounts Receivable: open invoices and credit memos (AR subledger) by customer, with aging."
+  - name: recon_1200_unbilled_receivables
+    description: "1200 Unbilled Receivables: usage overage consumed but not yet invoiced at the close date."
+  - name: recon_1250_2200_contract_balances
+    description: "1250 Contract Assets / 2200 Deferred Revenue: contract waterfall, billed (invoice lines) vs recognized (revenue schedule)."
+  - name: recon_1300_inventory
+    description: "1300 Inventory - Hardware: physical count at the close (support), perpetual records, and GL."
+  - name: recon_1400_prepaid_expenses
+    description: "1400 Prepaid Expenses: prepaid schedule (cost less amortization through the close) by vendor."
+  - name: recon_1450_prepayments_deposits
+    description: "1450 Prepayments & Vendor Deposits: vendor-reported balances (usage drawdown, not straight-line) and deposits."
+  - name: recon_1500_1800_investments
+    description: "1500 Short-term / 1800 Long-term Investments: custodian statement at the close, classified by maturity"
+  - name: recon_1600_loan_receivable
+    description: "1600 Loan Receivable: amortization schedule principal after the last payment due on or before the close."
+  - name: recon_1700_1750_fixed_assets
+    description: "1700 / 1710 Fixed Assets and 1750 Accumulated Depreciation: fixed asset register at the close."
+  - name: recon_1850_2400_2700_lease
+    description: "1850 ROU Asset, 2400 Lease Liability - Current, 2700 Lease Liability - Noncurrent: ASC 842 schedule at the close."
+  - name: recon_2000_accounts_payable
+    description: "2000 Accounts Payable: open bills (posted on or before the close, unpaid at the close) by vendor."
+  - name: recon_2010_ramp_card_payable
+    description: "2010 Ramp Card Payable: Ramp statement balance for the close month (autopays after the close)."
+  - name: recon_2100_accrued_legal
+    description: "2100 Accrued Legal: law firm month-end estimate less fees already billed for the month."
+  - name: recon_2110_accrued_wages
+    description: "2110 Accrued Salaries & Wages: days worked but unpaid at the close (gross + employer taxes + benefits),"
+  - name: recon_2115_accrued_benefits
+    description: "2115 Accrued Benefits (Cigna / Principal): benefits charged through payroll less carrier invoices for coverage to date."
+  - name: recon_2120_accrued_consulting
+    description: "2120 Accrued Consulting: approved timesheets for the month not yet billed."
+  - name: recon_2130_accrued_compute
+    description: "2130 Accrued Compute / Cloud: vendor usage dashboards at month end (GCP: usage above the commitment) less bills posted for the month."
+  - name: recon_2150_accrued_partner_fees
+    description: "2150 Accrued Partner Fees: revenue-share fees per the partner fee calculation, less partner statements billed."
+  - name: recon_2250_customer_deposits
+    description: "2250 Customer Deposits: deposits received and not yet applied to an invoice at the close."
+  - name: recon_2300_income_tax_payable
+    description: "2300 Income Tax Payable: current tax per the provision workpaper less tax payments made."
+  - name: recon_2350_sales_tax_payable
+    description: "2350 Sales Tax Payable: per sales tax returns, tax collected per billing less tax paid with returns filed by the close;"
+  - name: recon_2600_deferred_tax
+    description: "2600 Deferred Income Tax Liability: cumulative deferred tax expense per the provision workpaper."
+  - name: recon_3000_common_stock_apic
+    description: "3000 Common Stock & APIC: equity issued per Carta + option exercise proceeds + cumulative stock-based compensation."
+  - name: recon_3100_retained_earnings
+    description: "3100 Retained Earnings: FY2024 closing retained earnings (opening balance entry) plus prior fiscal years' net income."

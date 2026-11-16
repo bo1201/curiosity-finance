@@ -1,0 +1,137 @@
+# Account reconciliations, one click: Actions -> reconcile -> Run workflow -> pick the month-end and an account.
+#   - one account  -> that account's reconciliation workbook
+#   - "All accounts" -> every account as its own job (own pass / fail and own Google Sheet) + the full close workbook
+# Saved to Google Drive: Account Reconciliation / <YYYY-MM> / <account> - Reconciliation <YYYY-MM>.
+name: reconcile
+
+on:
+  workflow_dispatch:
+    inputs:
+      close_date:
+        description: "Month-end being closed (YYYY-MM-DD)"
+        required: true
+        default: "2026-10-31"
+      account:
+        description: "Account to reconcile"
+        type: choice
+        default: "All accounts"
+        options:
+          - "All accounts"
+          - "1000 Cash"
+          - "1010 Deposit Cash"
+          - "1100 AR"
+          - "1200 Unbilled AR"
+          - "1250-2200 Deferred Rev"
+          - "1300 Inventory"
+          - "1400 Prepaid"
+          - "1450 Prepayments"
+          - "1500-1800 Investments"
+          - "1600 Loan Receivable"
+          - "1700-1750 Fixed Assets"
+          - "1850-2700 Lease"
+          - "2000 AP"
+          - "2010 Ramp"
+          - "2100 Accrued Legal"
+          - "2110 Accrued Wages"
+          - "2115 Accrued Benefits"
+          - "2120 Accrued Consulting"
+          - "2130 Accrued Compute"
+          - "2150 Partner Fees"
+          - "2250 Customer Deposits"
+          - "2300 Income Tax"
+          - "2350 Sales Tax"
+          - "2600 Deferred Tax"
+          - "3000 APIC"
+          - "3100 Retained Earnings"
+          - "P&L"
+
+env:
+  CLOSE_DATE: ${{ inputs.close_date }}
+
+jobs:
+  build:
+    name: Build warehouse + dbt
+    runs-on: ubuntu-latest
+    outputs:
+      accounts: ${{ steps.matrix.outputs.accounts }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: pip install -r requirements.txt google-api-python-client google-auth
+      - name: Load warehouse (DuckDB)
+        run: python load/load.py
+      - name: dbt build (reconciliations, P&L flux / tie-out, control checks)
+        working-directory: dbt
+        run: |
+          dbt build --profiles-dir . --vars "{close_date: '${CLOSE_DATE}'}"
+      - name: Close report
+        if: always()
+        run: python ci/control_check_report.py
+      - name: Accounts to run
+        id: matrix
+        env:
+          ACCOUNT: ${{ inputs.account }}
+        run: |
+          if [ "$ACCOUNT" = "All accounts" ]; then
+            echo "accounts=$(python ci/build_close_workbook.py --list | python -c 'import json,sys; print(json.dumps(json.load(sys.stdin) + [\"All accounts\"]))')" >> "$GITHUB_OUTPUT"
+          else
+            echo "accounts=$(python -c 'import json,os; print(json.dumps([os.environ[\"ACCOUNT\"]]))')" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Create the Drive folder for the month
+        env:
+          GDRIVE_CLIENT_ID: ${{ secrets.GDRIVE_CLIENT_ID }}
+          GDRIVE_CLIENT_SECRET: ${{ secrets.GDRIVE_CLIENT_SECRET }}
+          GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN }}
+        run: |
+          if [ -n "$GDRIVE_REFRESH_TOKEN" ]; then
+            python -c "import sys; sys.path.insert(0, 'ci'); from drive import ensure_folders; ensure_folders('Account Reconciliation', '${CLOSE_DATE:0:7}')"
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: warehouse
+          path: warehouse/curiosity.duckdb
+          retention-days: 1
+
+  reconcile:
+    name: ${{ matrix.account }}
+    needs: build
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        account: ${{ fromJSON(needs.build.outputs.accounts) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: pip install "duckdb>=1.1" pandas openpyxl google-api-python-client google-auth
+      - uses: actions/download-artifact@v4
+        with:
+          name: warehouse
+          path: warehouse
+      - name: Reconciliation workbook -> Google Drive
+        env:
+          ACCOUNT: ${{ matrix.account }}
+          GDRIVE_CLIENT_ID: ${{ secrets.GDRIVE_CLIENT_ID }}
+          GDRIVE_CLIENT_SECRET: ${{ secrets.GDRIVE_CLIENT_SECRET }}
+          GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN }}
+        run: |
+          if [ -n "$GDRIVE_REFRESH_TOKEN" ]; then UPLOAD=--upload; else echo "::warning::GDRIVE_* secrets not set - run artifact only"; fi
+          python ci/build_close_workbook.py --close "$CLOSE_DATE" --only "$ACCOUNT" $UPLOAD
+      - name: Account status
+        env:
+          ACCOUNT: ${{ matrix.account }}
+        run: python ci/account_status.py --only "$ACCOUNT" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: recon-${{ strategy.job-index }}
+          path: ci/out/*.xlsx
+          retention-days: 30
