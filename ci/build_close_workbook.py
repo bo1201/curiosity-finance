@@ -129,8 +129,8 @@ def status_colors(ws, rng, first_cell):
     ws.conditional_formatting.add(rng, FormulaRule(formula=[f'LEFT({first_cell},11)="Unexplained"'], fill=PatternFill("solid", fgColor=RED), font=Font(color=RED_FONT, bold=True)))
 
 
-def status_formula(diff, unexpl):
-    return (f'=IF(ABS({diff})<=1,"Reconciled",IF(ABS({unexpl})<={THRESH},'
+def status_formula(diff, unexpl, thresh=THRESH):
+    return (f'=IF(ABS({diff})<=1,"Reconciled",IF(ABS({unexpl})<={thresh},'
             f'"Reconciling items - review / adjust","Unexplained difference - investigate"))')
 
 
@@ -160,6 +160,63 @@ def build_tb(wb, con, period):
     return tot
 
 
+AGING = [("Current", "Current"), ("1-30 days past due", "1-30 Days"), ("31-60 days past due", "31-60 Days"),
+         ("61-90 days past due", "61-90 Days"), ("91-120 days past due", "91-120 Days"), ("Over 120 days past due", "Over 120 Days")]
+
+
+def write_ar_aging(ws, r, src, sched_row, val):
+    """AR aging schedule: customer subtotal row (bold) with its invoices below; columns Total + aging buckets."""
+    import re
+    ws.cell(row=r, column=1, value="AR aging schedule by customer (days past due at the close)").font = Font(bold=True, color=NAVY)
+    r += 1
+    header(ws, r, ["Customer / Invoice", "Invoice Date", "Due Date", "Type", "Total"] + [lab for _, lab in AGING])
+    cols = "FGHIJK"
+    bucket_col = {b: c for (b, _), c in zip(AGING, cols)}
+    s1 = r + 1
+    cust_rows = []
+    for cust, grp in src.groupby("key", sort=True, dropna=False):
+        r += 1
+        cr = r
+        ws.cell(row=cr, column=1, value=val(cust) or "(no customer)").font = Font(bold=True)
+        for c in range(1, 12):
+            ws.cell(row=cr, column=c).fill = PatternFill("solid", fgColor=LIGHT)
+        for _, d in grp.iterrows():
+            r += 1
+            ws.cell(row=r, column=1, value=val(d.reference)).alignment = Alignment(indent=2)
+            ws.cell(row=r, column=2, value=val(d.item_date)).number_format = DATE
+            m = re.search(r"due (\d{4}-\d{2}-\d{2})", d.description or "")
+            if m:
+                ws.cell(row=r, column=3, value=date.fromisoformat(m.group(1))).number_format = DATE
+            ws.cell(row=r, column=4, value=(d.description or "").split(" ")[0].replace("_", " ").title())
+            col = bucket_col.get(d.detail, "K")
+            ws[f"{col}{r}"] = val(d.amount)
+            ws[f"E{r}"] = f"=SUM(F{r}:K{r})"
+            ws.row_dimensions[r].outline_level = 1
+        for col in "EFGHIJK":
+            c = ws[f"{col}{cr}"]
+            c.value, c.font = f"=SUM({col}{cr + 1}:{col}{r})", Font(bold=True)
+        cust_rows.append(cr)
+    s2 = r
+    fmt(ws, s1, s2, range(5, 12), MONEY)
+    if s2 >= s1:
+        box(ws, s1, s2, 11)
+    r += 1
+    ws.cell(row=r, column=1, value="Total AR per aging").font = Font(bold=True)
+    for col in "EFGHIJK":
+        c = ws[f"{col}{r}"]
+        c.value = ("=" + "+".join(f"{col}{x}" for x in cust_rows)) if cust_rows else 0
+        c.number_format, c.font = MONEY, Font(bold=True)
+        c.border = Border(top=Side(style="thin"), bottom=Side(style="double"))
+    tot = r
+    r += 1
+    ws.cell(row=r, column=1, value="% of total").font = Font(italic=True)
+    for col in "FGHIJK":
+        ws[f"{col}{r}"] = f'=IF($E${tot}=0,"",{col}{tot}/$E${tot})'
+        ws[f"{col}{r}"].number_format = PCT
+    ws.cell(row=sched_row, column=6, value=f"=E{tot}")
+    return r
+
+
 def build_recon_tab(wb, con, model, tab, accounts):
     """Reconciliation-template layout, one block per account on the tab:
 
@@ -178,6 +235,17 @@ def build_recon_tab(wb, con, model, tab, accounts):
     title(ws, f"{tab} - Account Reconciliation", 7, head)
     for c, w in zip("ABCDEFG", [34, 30, 20, 56, 30, 18, 34]):
         ws.column_dimensions[c].width = w
+    ar = model == "recon_1100_accounts_receivable"
+    if ar:
+        for c, w in zip("ABCDEFGHIJK", [40, 14, 13, 40, 16, 16, 16, 16, 16, 16, 16]):
+            ws.column_dimensions[c].width = w
+    # the GL balance comes straight from the trial balance at the close (no Trial Balance tab needed)
+    gl = dict(con.sql("select account, gl_balance from recon.recon_status").fetchall())
+    TH = "$H$3"                                                 # unexplained-difference threshold (input)
+    ws["G3"] = "Unexplained threshold"
+    ws["G3"].font = Font(bold=True)
+    ws["H3"] = 1000
+    ws["H3"].number_format, ws["H3"].fill = MONEY, PatternFill("solid", fgColor=INPUT)
 
     accts = sorted(set(rows.account) | set(accounts))
     header(ws, 4, ["Account", "Account Name", "GL Balance", "Balance per Schedule", "Difference", "Reconciling Items", "Unexplained", "Status"])
@@ -247,7 +315,7 @@ def build_recon_tab(wb, con, model, tab, accounts):
         label_row(items_row, "Total reconciling items", f"=SUM(F{i1}:F{i2})" if i2 >= i1 else "=0", bold=True, top=True)
         unexpl_row = r + 1
         label_row(unexpl_row, "Unexplained difference (should be 0)", f"=F{diff_row}-F{items_row}", bold=True)
-        ws.cell(row=unexpl_row, column=7, value=status_formula(f"F{diff_row}", f"F{unexpl_row}")).font = Font(bold=True)
+        ws.cell(row=unexpl_row, column=7, value=status_formula(f"F{diff_row}", f"F{unexpl_row}", TH)).font = Font(bold=True)
         status_colors(ws, f"G{unexpl_row}", f"G{unexpl_row}")
         r = unexpl_row + 2
 
@@ -265,43 +333,47 @@ def build_recon_tab(wb, con, model, tab, accounts):
             box(ws, n1, r, 7)
             r += 2
 
+        # ---- supporting schedule: AR aging by customer
+        if ar:
+            r = write_ar_aging(ws, r, src, sched_row, val)
         # ---- supporting schedule by vendor
-        ws.cell(row=r, column=1, value="Supporting schedule by vendor / party").font = Font(bold=True, color=NAVY)
-        r += 1
-        header(ws, r, ["Vendor / Party", "Reference", "Date", "Description", "Detail", "Amount", ""])
-        s1 = r + 1
-        vendor_cells = []
-        for vendor, grp in src.groupby("key", sort=True, dropna=False):
-            r += 1
-            vr = r
-            ws.cell(row=vr, column=1, value=val(vendor) or "(no vendor)").font = Font(bold=True)
-            ws.cell(row=vr, column=5, value=f"{len(grp)} line{'s' if len(grp) != 1 else ''}").font = Font(italic=True, color="595959")
-            for c in range(1, 8):
-                ws.cell(row=vr, column=c).fill = PatternFill("solid", fgColor=LIGHT)
-            for _, d in grp.iterrows():
-                r += 1
-                for col, v in zip((2, 3, 4, 5, 6), (d.reference, d.item_date, d.description, d.detail, d.amount)):
-                    ws.cell(row=r, column=col, value=val(v))
-                ws.cell(row=r, column=3).number_format = DATE
-                ws.cell(row=r, column=6).number_format = MONEY
-                ws.row_dimensions[r].outline_level = 1
-            sc = ws.cell(row=vr, column=6, value=f"=SUM(F{vr + 1}:F{r})")
-            vendor_cells.append(f"F{vr}")
-            sc.number_format, sc.font = MONEY, Font(bold=True)
-        s2 = r
-        r += 1
-        label_row(r, "Total per supporting schedule", ("=" + "+".join(vendor_cells)) if vendor_cells else "=0", bold=True, top=True)
-        ws.cell(row=sched_row, column=6, value=f"=F{r}")
-        if s2 >= s1:
-            box(ws, s1, s2, 7)
+        else:
+          ws.cell(row=r, column=1, value="Supporting schedule by vendor / party").font = Font(bold=True, color=NAVY)
+          r += 1
+          header(ws, r, ["Vendor / Party", "Reference", "Date", "Description", "Detail", "Amount", ""])
+          s1 = r + 1
+          vendor_cells = []
+          for vendor, grp in src.groupby("key", sort=True, dropna=False):
+              r += 1
+              vr = r
+              ws.cell(row=vr, column=1, value=val(vendor) or "(no vendor)").font = Font(bold=True)
+              ws.cell(row=vr, column=5, value=f"{len(grp)} line{'s' if len(grp) != 1 else ''}").font = Font(italic=True, color="595959")
+              for c in range(1, 8):
+                  ws.cell(row=vr, column=c).fill = PatternFill("solid", fgColor=LIGHT)
+              for _, d in grp.iterrows():
+                  r += 1
+                  for col, v in zip((2, 3, 4, 5, 6), (d.reference, d.item_date, d.description, d.detail, d.amount)):
+                      ws.cell(row=r, column=col, value=val(v))
+                  ws.cell(row=r, column=3).number_format = DATE
+                  ws.cell(row=r, column=6).number_format = MONEY
+                  ws.row_dimensions[r].outline_level = 1
+              sc = ws.cell(row=vr, column=6, value=f"=SUM(F{vr + 1}:F{r})")
+              vendor_cells.append(f"F{vr}")
+              sc.number_format, sc.font = MONEY, Font(bold=True)
+          s2 = r
+          r += 1
+          label_row(r, "Total per supporting schedule", ("=" + "+".join(vendor_cells)) if vendor_cells else "=0", bold=True, top=True)
+          ws.cell(row=sched_row, column=6, value=f"=F{r}")
+          if s2 >= s1:
+              box(ws, s1, s2, 7)
 
         # ---- top summary block (feeds the Close Summary)
-        ws[f"C{sr}"] = f"=SUMIFS('{TB}'!$I:$I,'{TB}'!$A:$A,A{sr})"
+        ws[f"C{sr}"] = float(gl.get(a) or 0)
         ws[f"D{sr}"] = f"=F{sched_row}"
         ws[f"E{sr}"] = f"=C{sr}-D{sr}"
         ws[f"F{sr}"] = f"=F{items_row}"
         ws[f"G{sr}"] = f"=E{sr}-F{sr}"
-        ws[f"H{sr}"] = status_formula(f"E{sr}", f"G{sr}")
+        ws[f"H{sr}"] = status_formula(f"E{sr}", f"G{sr}", TH)
         r += 3
 
     ws.sheet_properties.outlinePr.summaryBelow = False
@@ -972,6 +1044,13 @@ def main():
         build_balance_sheet(wb.active, a.close, faces, round(ni, 2))
         wb.active.title = "Balance Sheet"
         name = f"Balance Sheet - Consolidated {period}"
+    elif a.only in dict((t, m) for m, t in RECONS):
+        # one account: just its reconciliation tab (GL balance straight from the trial balance)
+        wb = Workbook()
+        wb.remove(wb.active)
+        model = dict((t, m) for m, t in RECONS)[a.only]
+        build_recon_tab(wb, con, model, a.only, [])
+        name = f"{a.only} - Reconciliation {period}"
     else:
         wb = Workbook()
         summary = wb.active

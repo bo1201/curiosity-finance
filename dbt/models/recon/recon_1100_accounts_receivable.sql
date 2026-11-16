@@ -7,8 +7,8 @@ paid as (
 src_k as (
     select '1100' as account, i.customer_name as key, i.customer_name as party, i.invoice_date as item_date,
            i.invoice_id as reference, i.doc_type || ' ' || coalesce(i.contract_id, '') || ' due ' || cast(i.due_date as varchar) as description,
-           case when i.amount - coalesce(p.paid, 0) < 0 then 'Credit balance'
-                when date_diff('day', i.due_date, date '{{ close_date() }}') <= 0 then 'Current'
+           -- aging bucket by days past due (credit memos aged too; credit balances are called out in the notes)
+           case when date_diff('day', i.due_date, date '{{ close_date() }}') <= 0 then 'Current'
                 when date_diff('day', i.due_date, date '{{ close_date() }}') <= 30 then '1-30 days past due'
                 when date_diff('day', i.due_date, date '{{ close_date() }}') <= 60 then '31-60 days past due'
                 when date_diff('day', i.due_date, date '{{ close_date() }}') <= 90 then '61-90 days past due'
@@ -25,7 +25,10 @@ gl_k as (select account, coalesce(party, '(no party)') as key, amount from ({{ r
 note_k as (
     select account, detail as item_type, detail as key, cast(count(*) as varchar) || ' items' as reference,
            'Escalate for collection / reserve review' as description, sum(amount) as amount
-    from src_k where detail in ('91-120 days past due', 'Over 120 days past due', 'Credit balance')
+    from src_k where detail in ('91-120 days past due', 'Over 120 days past due') and amount > 0
     group by account, detail
+    union all
+    select account, 'Credit balance', key, reference, 'Customer credit balance (research grant / overpayment) - reclass or refund', amount
+    from src_k where amount < 0
 )
 {{ recon_output(notes=true) }}
