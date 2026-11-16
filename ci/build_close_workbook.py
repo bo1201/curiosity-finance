@@ -243,16 +243,24 @@ def build_recon_tab(wb, con, model, tab, accounts):
 
     face = wb.create_sheet(tab)
     F = q(tab)
-    sched_name = f"{code} AR Aging" if ar else f"{code} Schedule"
+    sched_name = (f"{code} AR Aging" if ar else f"{code} AP Aging" if model == "recon_2000_accounts_payable"
+                  else f"{code} Aging Schedule")
     sched = wb.create_sheet(sched_name)
     SCH = q(sched_name)
     chk_name = f"{code} Control Checks"
     chk = wb.create_sheet(chk_name)
     CHK = q(chk_name)
 
-    # ================= supporting schedule tab (one block per account)
-    title(sched, f"{sched_name} - {CLOSE_DATE_SQL}", 14 if ar else 8,
-          "Subtotal per customer / vendor (bold) with its lines below; subtotals, totals and differences are formulas.")
+    # ================= supporting schedule tab - same aging format for every account (one block per account)
+    #   AR / AP age by due date (days past due); every other account by days since the transaction date.
+    import re
+    by_due = model in ("recon_1100_accounts_receivable", "recon_2000_accounts_payable")
+    days_label = "Days Past Due" if by_due else "Days Outstanding"
+    title(sched, f"{sched_name} - {CLOSE_DATE_SQL}", 14,
+          "Subtotal per customer / vendor (bold) with its lines below. Days, aging buckets, subtotals, totals and "
+          "differences are formulas" + (" (age = days past due)." if by_due else " (age = days since the transaction date)."))
+    widths = [44, 13, 13, 40, 12, 16, 15, 15, 15, 15, 15, 15, 16, 16]
+    bounds = [(None, 0), (0, 30), (30, 60), (60, 90), (90, 120), (120, None)]
     sched_tot, vendor_diff = {}, {}
     r = 3
     for a in accts:
@@ -263,14 +271,10 @@ def build_recon_tab(wb, con, model, tab, accounts):
         r += 1
         sched.cell(row=r, column=1, value=f"Account {a} - {names.get(a, '')}").font = Font(bold=True, size=12, color=NAVY)
         r += 1
-        if ar:
-            labels = ["Customer / Invoice", "Invoice Date", "Due Date", "Type", "Days Past Due", "Total"] + [l for _, l in AGING] + ["Per GL", "Difference"]
-            header(sched, r, labels, [42, 13, 13, 14, 11, 16, 15, 15, 15, 15, 15, 15, 16, 16])
-            amt_col, ncol = "F", 14
-        else:
-            labels = ["Vendor / Party", "Reference", "Date", "Description", "Detail", "Amount"] + (["Per GL", "Difference"] if matched else [])
-            header(sched, r, labels, [38, 24, 12, 56, 34, 17, 17, 17])
-            amt_col, ncol = "F", len(labels)
+        labels = (["Customer / Invoice" if ar else "Vendor / Party / Reference", "Date", "Due Date", "Type" if ar else "Description",
+                   days_label, "Total"] + [l for _, l in AGING] + (["Per GL", "Difference"] if matched else []))
+        header(sched, r, labels, widths)
+        ncol = len(labels)
         first = r + 1
         group_rows = []
         for k in keys:
@@ -283,56 +287,46 @@ def build_recon_tab(wb, con, model, tab, accounts):
             for _, d in lines.iterrows():
                 r += 1
                 sched.row_dimensions[r].outline_level = 1
-                if ar:
-                    import re
-                    sched.cell(row=r, column=1, value=_val(d.reference)).alignment = Alignment(indent=2)
-                    sched.cell(row=r, column=2, value=_val(d.item_date)).number_format = DATE
-                    m = re.search(r"due (\d{4}-\d{2}-\d{2})", d.description or "")
-                    if m:
-                        sched.cell(row=r, column=3, value=date.fromisoformat(m.group(1))).number_format = DATE
-                    sched.cell(row=r, column=4, value=(d.description or "").split(" ")[0].replace("_", " ").title())
-                    sched[f"E{r}"] = f"={F}!$H$2-C{r}"
-                    sched[f"F{r}"] = _val(d.amount)
-                    bounds = [("Current", None, 0), ("1-30", 0, 30), ("31-60", 30, 60), ("61-90", 60, 90), ("91-120", 90, 120), ("Over 120", 120, None)]
-                    for col, (_, lo, hi) in zip("GHIJKL", bounds):
-                        cond = (f"E{r}<={hi}" if lo is None else f"E{r}>{lo}" if hi is None else f"AND(E{r}>{lo},E{r}<={hi})")
-                        sched[f"{col}{r}"] = f"=IF({cond},F{r},0)"
-                else:
-                    sched.cell(row=r, column=2, value=_val(d.reference)).alignment = Alignment(indent=1)
-                    sched.cell(row=r, column=3, value=_val(d.item_date)).number_format = DATE
-                    sched.cell(row=r, column=4, value=_val(d.description))
-                    sched.cell(row=r, column=5, value=_val(d.detail))
-                    sched[f"F{r}"] = _val(d.amount)
-            sum_cols = "FGHIJKL" if ar else "F"
-            for col in sum_cols:
+                sched.cell(row=r, column=1, value=_val(d.reference)).alignment = Alignment(indent=2)
+                sched.cell(row=r, column=2, value=_val(d.item_date)).number_format = DATE
+                text = f"{d.description or ''} {d.detail or ''}"
+                m = re.search(r"[Dd]ue (\d{4}-\d{2}-\d{2})", text)
+                if m:
+                    sched.cell(row=r, column=3, value=date.fromisoformat(m.group(1))).number_format = DATE
+                desc = (d.description or "").split(" ")[0].replace("_", " ").title() if ar else _val(d.description)
+                sched.cell(row=r, column=4, value=desc)
+                basis = "C" if by_due else "B"
+                sched[f"E{r}"] = f'=IF({basis}{r}="",0,{F}!$H$2-{basis}{r})'
+                sched[f"F{r}"] = _val(d.amount)
+                for col, (lo, hi) in zip("GHIJKL", bounds):
+                    cond = (f"E{r}<={hi}" if lo is None else f"E{r}>{lo}" if hi is None else f"AND(E{r}>{lo},E{r}<={hi})")
+                    sched[f"{col}{r}"] = f"=IF({cond},F{r},0)"
+            for col in "FGHIJKL":
                 c = sched[f"{col}{gr}"]
                 c.value, c.font = (f"=SUM({col}{gr + 1}:{col}{r})" if r > gr else 0), Font(bold=True)
             if matched:
-                gcol, dcol = ("M", "N") if ar else ("G", "H")
-                sched[f"{gcol}{gr}"] = gl_by.get(k, 0.0)
-                sched[f"{dcol}{gr}"] = f"={gcol}{gr}-{amt_col}{gr}"
-                sched[f"{dcol}{gr}"].font = Font(bold=True)
-                vendor_diff[(a, k)] = f"{SCH}!{dcol}{gr}"
+                sched[f"M{gr}"] = gl_by.get(k, 0.0)
+                sched[f"N{gr}"] = f"=M{gr}-F{gr}"
+                sched[f"N{gr}"].font = Font(bold=True)
+                vendor_diff[(a, k)] = f"{SCH}!N{gr}"
             group_rows.append(gr)
         last = r
         r += 1
         tot = r
         sched.cell(row=tot, column=1, value="Total AR per aging" if ar else "Total per supporting schedule").font = Font(bold=True)
-        tcols = ("FGHIJKL" + ("MN" if matched else "")) if ar else ("F" + ("GH" if matched else ""))
-        for col in tcols:
+        for col in "FGHIJKL" + ("MN" if matched else ""):
             c = sched[f"{col}{tot}"]
             c.value = ("=" + "+".join(f"{col}{x}" for x in group_rows)) if group_rows else 0
             c.font, c.border = Font(bold=True), Border(top=Side(style="thin"), bottom=Side(style="double"))
-        if ar:
-            r += 1
-            sched.cell(row=r, column=1, value="% of total").font = Font(italic=True)
-            for col in "GHIJKL":
-                sched[f"{col}{r}"] = f'=IF($F${tot}=0,"",{col}{tot}/$F${tot})'
-                sched[f"{col}{r}"].number_format = PCT
+        r += 1
+        sched.cell(row=r, column=1, value="% of total").font = Font(italic=True)
+        for col in "GHIJKL":
+            sched[f"{col}{r}"] = f'=IF($F${tot}=0,"",{col}{tot}/$F${tot})'
+            sched[f"{col}{r}"].number_format = PCT
         fmt(sched, first, tot, range(6, ncol + 1), MONEY)
         if last >= first:
             box(sched, first, last, ncol)
-        sched_tot[a] = f"{SCH}!{amt_col}{tot}"
+        sched_tot[a] = f"{SCH}!F{tot}"
         r += 2
     sched.sheet_properties.outlinePr.summaryBelow = False
     sched.freeze_panes = "B4"
