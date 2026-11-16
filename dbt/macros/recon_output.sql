@@ -12,7 +12,8 @@
     note_k(account, item_type, key, reference, description, amount)    -- only when notes=true
         findings for the reviewer that do not change the balance (aging, overbilling ...); section NOTE
 
-  Output: one row per support item (section SOURCE), reconciling item (ITEM) and reviewer note (NOTE).
+  Output: one row per support item (section SOURCE), reconciling item (ITEM), reviewer note (NOTE) and, for matched
+  recons, the GL balance per key it was matched against (GL).
   For each account:  GL balance - SOURCE total - ITEM total = unexplained difference (should be 0).
   ITEM amounts are the effect on (GL - source).
 #}
@@ -46,6 +47,12 @@ select account, 'ITEM',
        'GL ' || cast(round(gl_amount, 2) as varchar) || ' vs support ' || cast(round(src_amount, 2) as varchar),
        cast(null as varchar), round(gl_amount - src_amount, 2)
 from recon_breaks
+union all
+-- the GL side of the match (section GL), so the workbook can rebuild every break with formulas
+select account, 'GL', 'GL balance by key', key, key, cast(null as date), cast(null as varchar), 'GL balance',
+       cast(null as varchar), round(amount, 2)
+from recon_gl_tot
+where abs(amount) > 0.005
 {% endif %}
 {% if extra %}
 union all
