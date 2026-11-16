@@ -1167,8 +1167,50 @@ BS = "Balance Sheet"
 FULL = "All accounts"
 
 
+# Accounts reconciled together in one workbook (each account keeps its own face, schedule and check tabs)
+GROUPS = {
+    "2100-2150 Accruals": ["2100 Accrued Legal", "2110 Accrued Wages", "2115 Accrued Benefits",
+                           "2120 Accrued Consulting", "2130 Accrued Compute", "2150 Partner Fees"],
+}
+IN_GROUP = {t: g for g, members in GROUPS.items() for t in members}
+
+
 def choices() -> list[str]:
-    return [tab for _, tab in RECONS] + [PL]
+    """Workbooks / actions: one per account, except grouped accounts (one per group), then the P&L."""
+    out = []
+    for _, tab in RECONS:
+        name = IN_GROUP.get(tab, tab)
+        if name not in out:
+            out.append(name)
+    return out + [PL]
+
+
+def build_group_summary(ws, con, group, links, period):
+    """First tab of a group workbook: each account's reconciliation, linked to the face of its tab."""
+    title(ws, f"{group} - Reconciliation Summary {period}", 9,
+          "Each line links to the account's own reconciliation tab (roll-forward, control checks, reconciliation).")
+    header(ws, 4, ["Account", "Account Name", "GL Balance", "Balance per Schedule", "Difference", "Reconciling Items",
+                   "Unexplained", "Status", "Reconciliation Tab"], [10, 40, 18, 18, 18, 18, 16, 34, 26])
+    names = dict(con.sql("select account, account_name from netsuite_reports.chart_of_accounts").fetchall())
+    r = 4
+    for acct, (tab, row) in sorted(links.items()):
+        r += 1
+        ws.cell(row=r, column=1, value=acct)
+        ws.cell(row=r, column=2, value=names.get(acct, ""))
+        for col in "CDEFGH":
+            ws[f"{col}{r}"] = f"={q(tab)}!{col}{row}"
+        ws.cell(row=r, column=9, value=tab)
+    last = r
+    r += 1
+    ws.cell(row=r, column=1, value="Total").font = Font(bold=True)
+    for col in "CDEFG":
+        c = ws[f"{col}{r}"]
+        c.value, c.font = f"=SUM({col}5:{col}{last})", Font(bold=True)
+        c.border = Border(top=Side(style="thin"), bottom=Side(style="double"))
+    fmt(ws, 5, r, range(3, 8), MONEY)
+    box(ws, 5, last, 9)
+    status_colors(ws, f"H5:H{last}", "H5")
+    ws.freeze_panes = "C5"
 
 
 def last_month_end() -> str:
@@ -1182,7 +1224,7 @@ def main():
     ap.add_argument("--close", default=os.environ.get("CLOSE_DATE") or None, help="month-end YYYY-MM-DD (default: last month-end)")
     ap.add_argument("--db", default=os.path.join(ROOT, "warehouse", "curiosity.duckdb"))
     ap.add_argument("--out", default=os.path.join(ROOT, "ci", "out"))
-    ap.add_argument("--only", default=FULL, help="one account tab (e.g. '1100 AR'), 'Balance Sheet', 'P&L', or 'All accounts'")
+    ap.add_argument("--only", default=FULL, help="an account or group (e.g. '1100 AR', '2100-2150 Accruals'), 'Balance Sheet', 'P&L', or 'All accounts'")
     ap.add_argument("--list", action="store_true", help="print the account choices as JSON and exit")
     ap.add_argument("--matrix", help="print the GitHub Actions job list (JSON) for an account choice and exit")
     ap.add_argument("--upload", action="store_true")
@@ -1230,6 +1272,24 @@ def main():
         build_balance_sheet(wb.active, a.close, faces, round(ni, 2))
         wb.active.title = "Balance Sheet"
         name = f"Balance Sheet - Consolidated {period}"
+    elif a.only in GROUPS:
+        # several accounts in one workbook: summary tab + each account's face, schedule and control-check tabs
+        wb = Workbook()
+        summary = wb.active
+        summary.title = "Accruals Summary" if "Accrual" in a.only else "Summary"
+        links = {}
+        for model, tab in RECONS:
+            if tab in GROUPS[a.only]:
+                for acct, row in build_recon_tab(wb, con, model, tab, [])[0].items():
+                    links[acct] = (tab, row)
+        build_group_summary(summary, con, a.only, links, period)
+        # tab order: summary, then per account: face, supporting schedule, control checks
+        order = [summary.title]
+        for tab in GROUPS[a.only]:
+            code = tab.split(" ")[0]
+            order += [tab] + [n for n in wb.sheetnames if n.startswith(code + " ") and n != tab and not n.endswith("Control Checks")] + [f"{code} Control Checks"]
+        wb._sheets = [wb[n] for n in order]
+        name = f"{a.only} - Reconciliation {period}"
     elif a.only in dict((t, m) for m, t in RECONS):
         # one account: just its reconciliation tab (GL balance straight from the trial balance)
         wb = Workbook()
@@ -1274,9 +1334,9 @@ def main():
         if os.environ.get("GITHUB_STEP_SUMMARY"):
             with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
                 f.write(f"\n### {name}\n\n[Open in Google Sheets]({link})\n")
-    model = dict((t, m) for m, t in RECONS).get(a.only)
-    if model:
-        write_face(con, a.out, a.only, model, a.close, link)      # handed to the Balance Sheet consolidation
+    for model, tab in RECONS:                                       # handed to the Balance Sheet consolidation
+        if tab == a.only or tab in GROUPS.get(a.only, []):
+            write_face(con, a.out, tab, model, a.close, link)
 
 
 if __name__ == "__main__":

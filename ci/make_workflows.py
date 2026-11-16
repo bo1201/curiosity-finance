@@ -18,7 +18,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from build_close_workbook import BS, PL, RECONS  # noqa: E402
+from build_close_workbook import BS, PL, RECONS, choices  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WF = os.path.join(ROOT, ".github", "workflows")
@@ -103,8 +103,8 @@ jobs:
           retention-days: 30
 """)
 
-    # ---- one workflow per account
-    for _, tab in RECONS:
+    # ---- one workflow per account (grouped accounts, e.g. the accruals, share one workflow)
+    for tab in choices()[:-1]:
         write(f"recon-{slug(tab)}.yml", f"""name: "Recon {tab}"
 on:
 {INPUT}
@@ -118,7 +118,7 @@ jobs:
 """)
 
     # ---- Close - Balance Sheet: all accounts in parallel, then the B/S workbook
-    tabs = [tab for _, tab in RECONS]
+    tabs = choices()[:-1]
     matrix = "\n".join(f'          - "{t}"' for t in tabs)
     write("close-balance-sheet.yml", f"""name: "Close - Balance Sheet"
 on:
@@ -256,7 +256,7 @@ jobs:
         env:
 {DRIVE_ENV}        run: python ci/publish_reference.py --close "$CLOSE_DATE"
 """)
-    print(f"wrote {len(RECONS)} account workflows + Close - Balance Sheet + Close - P&L + _recon_account.yml")
+    print(f"wrote {len(choices()) - 1} account workflows + Close - Balance Sheet + Close - P&L + _recon_account.yml")
 
 
 if __name__ == "__main__":
