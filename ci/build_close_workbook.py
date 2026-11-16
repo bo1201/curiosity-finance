@@ -162,6 +162,12 @@ def build_tb(wb, con, period):
 
 AGING = [("Current", "Current"), ("1-30", "1-30 Days"), ("31-60", "31-60 Days"),
          ("61-90", "61-90 Days"), ("91-120", "91-120 Days"), ("Over 120", "Over 120 Days")]
+ROLL_LABELS = {
+    "Billing": "Invoices billed", "CashReceipts": "Cash receipts", "AP": "Vendor bills", "AP Payment": "Vendor payments",
+    "Accrual": "Accruals and reversals", "RevRec": "Revenue recognition", "Recurring": "Recurring entries (amortization / depreciation)",
+    "Manual": "Manual journal entries", "Payroll": "Payroll", "Bank": "Bank entries", "Investments": "Investment activity",
+    "Inventory": "Inventory relief (shipments)", "Ramp": "Ramp card sync", "Opening Balance": "Opening balance entry",
+}
 BREAKS = ("In GL, not in support", "In support, not in GL", "GL and support differ")
 
 
@@ -244,6 +250,14 @@ def build_recon_tab(wb, con, model, tab, accounts):
         AMT, KEYC = "G", "B"
     glr = rows[rows.section == "GL"]
     gl_rows = [[a, "Trial balance", "", float(gl_tb.get(a) or 0)] for a in accts]
+    # roll-forward: beginning balance (prior month-end) + this month's GL activity by source
+    acct_list = ",".join(f"'{x}'" for x in accts)
+    period = CLOSE_DATE_SQL[:7]
+    gl_rows += [[x, "Beginning balance", "", float(b)] for x, b in con.sql(
+        f"select account, beginning_balance from netsuite_reports.trial_balance_monthly where period = '{period}' and account in ({acct_list})").fetchall()]
+    activity = con.sql(f"""select account, source, round(sum(debit - credit), 2) from netsuite_reports.journal_entries
+                           where period = '{period}' and account in ({acct_list}) group by 1, 2 order by 1, 2""").fetchall()
+    gl_rows += [[x, "Activity", src_name, float(amt)] for x, src_name, amt in activity]
     gl_rows += [[r.account, "By vendor", _val(r.key), _val(r.amount)] for r in glr.itertuples(index=False)]
     G = q(f"{code} GL Data")
     _data_tab(wb, f"{code} GL Data", f"GL Data - {tab} (NetSuite trial balance and GL balance by vendor / customer)",
@@ -289,8 +303,31 @@ def build_recon_tab(wb, con, model, tab, accounts):
         c = ws.cell(row=r, column=1, value=f"Account {a} - {names.get(a, '')}")
         c.fill, c.font = PatternFill("solid", fgColor=NAVY), Font(bold=True, color="FFFFFF", size=12)
         r += 2
+        # ---- roll-forward (all formulas on the GL Data tab)
+        from datetime import timedelta
+        prior_end = date.fromisoformat(CLOSE_DATE_SQL).replace(day=1) - timedelta(days=1)
+        ws.cell(row=r, column=1, value="Roll-forward").font = Font(bold=True, color=NAVY)
+        r += 1
+        rf_begin = r
+        label_row(r, f"Beginning balance {prior_end:%m/%d/%Y}", f'=SUMIFS({G}!$D:$D,{G}!$A:$A,"{a}",{G}!$B:$B,"Beginning balance")', bold=True)
+        srcs = [x[1] for x in activity if x[0] == a]
+        for src_name in srcs:
+            r += 1
+            ws.cell(row=r, column=1, value=f"Add / (less): {ROLL_LABELS.get(src_name, src_name)}").alignment = Alignment(indent=2)
+            c = ws.cell(row=r, column=6, value=f'=SUMIFS({G}!$D:$D,{G}!$A:$A,"{a}",{G}!$B:$B,"Activity",{G}!$C:$C,"{src_name}")')
+            c.number_format = MONEY
+        if not srcs:
+            r += 1
+            ws.cell(row=r, column=1, value="No activity this month").alignment = Alignment(indent=2)
+            ws.cell(row=r, column=1).font = Font(italic=True, color="595959")
+        r += 1
+        rf_end = r
+        label_row(r, f"Ending balance {date.fromisoformat(CLOSE_DATE_SQL):%m/%d/%Y} per roll-forward", f"=SUM(F{rf_begin}:F{r - 1})", bold=True, top=True)
+        r += 2
         gl_row, sched_row, diff_row = r, r + 1, r + 2
-        label_row(gl_row, "Balance per general ledger", f'=SUMIFS({G}!$D:$D,{G}!$A:$A,"{a}",{G}!$B:$B,"Trial balance")')
+        label_row(gl_row, "Balance per general ledger (trial balance)", f'=SUMIFS({G}!$D:$D,{G}!$A:$A,"{a}",{G}!$B:$B,"Trial balance")')
+        chk = ws.cell(row=rf_end, column=7, value=f'=IF(ABS(F{rf_end}-F{gl_row})<0.01,"Ties to GL","Does not tie to GL")')
+        chk.font = Font(italic=True, color="595959")
         label_row(sched_row, "Balance per supporting schedule (below)", "=0")
         label_row(diff_row, "Difference (GL - schedule)", f"=F{gl_row}-F{sched_row}", bold=True, top=True)
         r = diff_row + 2
