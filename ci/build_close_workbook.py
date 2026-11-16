@@ -505,7 +505,7 @@ def build_summary(ws, close, links, tb_total_row, flux_last, tie_last, cc_last, 
             group_totals = []
             for group, accts in groups:
                 r += 1
-                ws.cell(row=r, column=1, value=group).font = Font(bold=True, italic=True)
+                label(r, group, indent=1, bold=True)
                 lines = []
                 for a in accts:
                     r += 1
@@ -513,7 +513,7 @@ def build_summary(ws, close, links, tb_total_row, flux_last, tie_last, cc_last, 
                     lines.append(r)
                 if heading_text == "EQUITY":
                     r += 1
-                    ws.cell(row=r, column=2, value="Current-year net income (P&L year to date)").alignment = Alignment(indent=2)
+                    label(r, "Current-year net income (P&L year to date)", indent=2)
                     ws[f"C{r}"] = f"=-SUMIFS('{TB}'!$I:$I,'{TB}'!$D:$D,\"PL\")"
                     ws[f"D{r}"] = f"=C{r}"
                     for col in "EFG":
@@ -531,7 +531,7 @@ def build_summary(ws, close, links, tb_total_row, flux_last, tie_last, cc_last, 
         total_line(r, "TOTAL LIABILITIES & EQUITY", [totals["LIABILITIES"], totals["EQUITY"]], 0)
         tle = r
         r += 1
-        ws.cell(row=r, column=1, value="Check: total assets - total liabilities & equity (must be 0)").font = Font(italic=True)
+        label(r, "Check: total assets - total liabilities & equity (must be 0)", italic=True)
         ws[f"C{r}"] = f"=C{totals['ASSETS']}-C{tle}"
         ws[f"C{r}"].font = Font(bold=True)
         last = r
@@ -615,7 +615,7 @@ def build_balance_sheet(ws, close, faces, net_income):
         for acct in face["accounts"]:
             lines[acct["account"]] = (acct, face["tab"], face.get("url"))
     hdr = 9
-    header(ws, hdr, ["Account", "Account Name", "GL Balance", "Per Account Recon", "Difference", "Reconciling Items",
+    header(ws, hdr, ["Account", "Description", "GL Balance", "Per Account Recon", "Difference", "Reconciling Items",
                      "Unexplained", "Status", "Account Recon", "Preparer", "Reviewer", "Comments"],
            [10, 44, 18, 18, 18, 18, 16, 34, 26, 14, 14, 40])
     by_type = lambda t: sorted(a for a, (x, _, _) in lines.items() if x["type"] in t)  # noqa: E731
@@ -629,8 +629,15 @@ def build_balance_sheet(ws, close, faces, net_income):
     ]
     account_rows, totals, r = [], {}, hdr
 
-    def total(r, label, rows, level):
-        ws.cell(row=r, column=1, value=label).font = Font(bold=True)
+    # Statement style: every label in the Description column, hierarchy shown by indent and bold.
+    #   ASSETS (bold)  >  Current assets (bold, indent 1)  >  account lines (indent 2)
+    #   Total current assets (bold, indent 1)  >  TOTAL ASSETS (bold, double underline)
+    def label(r, text, indent=0, bold=False, italic=False):
+        c = ws.cell(row=r, column=2, value=text)
+        c.font, c.alignment = Font(bold=bold, italic=italic), Alignment(indent=indent)
+
+    def total(r, text, rows, level):
+        label(r, text, indent=1 if level == 1 else 0, bold=True)
         for col in "CDEFG":
             c = ws[f"{col}{r}"]
             c.value = ("=" + "+".join(f"{col}{x}" for x in rows)) if rows else 0
@@ -639,19 +646,19 @@ def build_balance_sheet(ws, close, faces, net_income):
 
     for heading_text, sign, groups, total_label in layout:
         r += 1
-        ws.cell(row=r, column=1, value=heading_text).font = Font(bold=True, color="FFFFFF")
+        label(r, heading_text, bold=True)
         for col in range(1, 13):
-            ws.cell(row=r, column=col).fill = PatternFill("solid", fgColor=NAVY)
+            ws.cell(row=r, column=col).border = Border(bottom=Side(style="medium", color=NAVY))
         group_totals = []
         for group, accts in groups:
             r += 1
-            ws.cell(row=r, column=1, value=group).font = Font(bold=True, italic=True)
+            label(r, group, indent=1, bold=True)
             rows = []
             for a in accts:
                 r += 1
                 x, tab, url = lines[a]
                 ws.cell(row=r, column=1, value=a)
-                ws.cell(row=r, column=2, value=x["name"]).alignment = Alignment(indent=2)
+                label(r, x["name"], indent=2)
                 for col, k in zip("CDEFG", ["gl", "per_recon", "difference", "items", "unexplained"]):
                     ws[f"{col}{r}"] = sign * float(x[k])
                 ws[f"H{r}"] = x["status"]
@@ -668,7 +675,7 @@ def build_balance_sheet(ws, close, faces, net_income):
                 account_rows.append(r)
             if heading_text == "EQUITY":
                 r += 1
-                ws.cell(row=r, column=2, value="Current-year net income (P&L year to date)").alignment = Alignment(indent=2)
+                label(r, "Current-year net income (P&L year to date)", indent=2)
                 ws[f"C{r}"] = net_income
                 ws[f"D{r}"] = f"=C{r}"
                 ws[f"E{r}"], ws[f"F{r}"], ws[f"G{r}"] = 0, 0, 0
@@ -685,7 +692,7 @@ def build_balance_sheet(ws, close, faces, net_income):
     total(r, "TOTAL LIABILITIES & EQUITY", [totals["LIABILITIES"], totals["EQUITY"]], 0)
     tle = r
     r += 1
-    ws.cell(row=r, column=1, value="Check: total assets - total liabilities & equity (must be 0)").font = Font(italic=True)
+    label(r, "Check: total assets - total liabilities & equity (must be 0)", italic=True)
     ws[f"C{r}"] = f"=C{totals['ASSETS']}-C{tle}"
     ws[f"C{r}"].font = Font(bold=True)
     last = r
