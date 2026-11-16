@@ -61,7 +61,7 @@ dbt/                       dbt project: sources, marts, recon models, control-ch
 sql/                       starter queries 01-09 (schema-qualified, run on DuckDB or Snowflake)
 ci/control_check_report.py close report (also posted to the GitHub Actions run summary)
 .github/workflows/         close.yml (every push) and deploy.yml (manual: MotherDuck or Snowflake)
-generate/                  the deterministic data generator + Google Drive package builder
+generate/                  the deterministic data generator, Google Drive package builder, close-folder builder
 answer_key/                SPOILERS - planted problems, reference reconciliations, verify_ties.py
 docs/DATASET.md            the company, products, contracts, policies, data dictionary
 ```

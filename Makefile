@@ -23,5 +23,6 @@ regenerate:          ## rebuild every CSV from the generator (deterministic, ~2 
 
 drive:
 	python generate/build_drive_package.py
+	python generate/build_close_folder.py --close $(CLOSE_DATE)
 
 .PHONY: install load verify dbt report all regenerate drive
