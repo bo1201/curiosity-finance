@@ -9,6 +9,7 @@ Tabs
   Trial Balance     NetSuite trial balance at the close
   P&L Flux          close month vs prior month / prior year / 3-month average, flagged at the policy thresholds
   P&L Tie-out       close-month GL activity vs the independent source per account
+  Proposed AJEs     each reconciling item as a draft adjusting entry (linked to the recon tab)
   <acct> ...        one tab per reconciliation: summary, reconciling items, reviewer notes, support detail
   Control Checks    the 56 close control checks with their exception counts
 
@@ -41,7 +42,7 @@ DATE = "mm/dd/yyyy"
 THIN = Side(style="thin", color="B7B7B7")
 BOX = Border(left=THIN, right=THIN, top=THIN, bottom=THIN)
 
-SUM, TB, FLUX, TIE, CC = "Close Summary", "Trial Balance", "P&L Flux", "P&L Tie-out", "Control Checks"
+SUM, TB, FLUX, TIE, CC, AJE = "Close Summary", "Trial Balance", "P&L Flux", "P&L Tie-out", "Control Checks", "Proposed AJEs"
 THRESH = f"'{SUM}'!$C$5"          # unexplained-difference threshold
 FLUX_PCT = f"'{SUM}'!$C$6"
 FLUX_AMT = f"'{SUM}'!$C$7"
@@ -231,7 +232,8 @@ def build_recon_tab(wb, con, model, tab, accounts):
     box(ws, 5, last_sum, 8)
     status_colors(ws, f"H5:H{last_sum}", "H5")
     ws.freeze_panes = "A5"
-    return summary_rows
+    item_rows = [(rr, ws.cell(row=rr, column=1).value) for rr in range(i1, i2 + 1)] if i2 >= i1 else []
+    return summary_rows, item_rows
 
 
 def build_flux(wb, con):
@@ -283,6 +285,37 @@ def build_tieout(wb, con):
     ws.conditional_formatting.add(f"G4:G{last}", FormulaRule(formula=['G4="Ties"'], fill=PatternFill("solid", fgColor=GREEN), font=Font(color=GREEN_FONT)))
     ws.freeze_panes = "C4"
     return last
+
+
+def build_ajes(wb, item_refs):
+    """One draft adjusting entry line per reconciling item; amounts are formulas linked to the recon tabs."""
+    ws = wb.create_sheet(AJE)
+    title(ws, "Proposed adjusting journal entries (draft - for review)", 10,
+          "Each reconciling item corrected in the GL: GL higher than support -> credit the account; lower -> debit it. "
+          "Fill in the offsetting account and approve or reject.")
+    header(ws, 3, ["AJE #", "Recon Tab", "Account", "Item Type", "Key", "Description", "Debit", "Credit", "Offset Account", "Approve? (Y/N)"],
+           [9, 24, 10, 34, 26, 60, 16, 16, 16, 14])
+    r = 3
+    for n, (tab, row, acct) in enumerate(item_refs, start=1):
+        r += 1
+        ws.cell(row=r, column=1, value=f"AJE-{n:03d}")
+        ws.cell(row=r, column=2, value=tab)
+        ws[f"C{r}"] = f"={q(tab)}!A{row}"
+        ws[f"D{r}"] = f"={q(tab)}!B{row}"
+        ws[f"E{r}"] = f"={q(tab)}!C{row}"
+        ws[f"F{r}"] = f"={q(tab)}!E{row}"
+        ws[f"G{r}"] = f"=IF({q(tab)}!F{row}<0,-{q(tab)}!F{row},0)"
+        ws[f"H{r}"] = f"=IF({q(tab)}!F{row}>0,{q(tab)}!F{row},0)"
+        for c in (9, 10):
+            ws.cell(row=r, column=c).fill = PatternFill("solid", fgColor=INPUT)
+    last = max(r, 4)
+    tot = last + 1
+    ws.cell(row=tot, column=6, value="Total").font = Font(bold=True)
+    ws[f"G{tot}"] = f"=SUM(G4:G{last})"
+    ws[f"H{tot}"] = f"=SUM(H4:H{last})"
+    fmt(ws, 4, tot, [7, 8], MONEY)
+    box(ws, 4, last, 10)
+    ws.freeze_panes = "A4"
 
 
 def build_checks(wb, con):
@@ -386,6 +419,7 @@ def build_summary(ws, close, links, tb_total_row, flux_last, tie_last, cc_last, 
 
 
 PL = "P&L"
+BS = "Balance Sheet"
 FULL = "All accounts"
 
 
@@ -393,12 +427,18 @@ def choices() -> list[str]:
     return [tab for _, tab in RECONS] + [PL]
 
 
+def last_month_end() -> str:
+    first = date.today().replace(day=1)
+    from datetime import timedelta
+    return (first - timedelta(days=1)).isoformat()
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--close", default=os.environ.get("CLOSE_DATE", "2026-10-31"))
+    ap.add_argument("--close", default=os.environ.get("CLOSE_DATE") or None, help="month-end YYYY-MM-DD (default: last month-end)")
     ap.add_argument("--db", default=os.path.join(ROOT, "warehouse", "curiosity.duckdb"))
     ap.add_argument("--out", default=os.path.join(ROOT, "ci", "out"))
-    ap.add_argument("--only", default=FULL, help="one account tab (e.g. '1100 AR'), 'P&L', or 'All accounts'")
+    ap.add_argument("--only", default=FULL, help="one account tab (e.g. '1100 AR'), 'Balance Sheet', 'P&L', or 'All accounts'")
     ap.add_argument("--list", action="store_true", help="print the account choices as JSON and exit")
     ap.add_argument("--matrix", help="print the GitHub Actions job list (JSON) for an account choice and exit")
     ap.add_argument("--upload", action="store_true")
@@ -411,31 +451,40 @@ def main():
         import json
         print(json.dumps(choices() + [FULL] if a.matrix == FULL else [a.matrix]))
         return
-    if a.only not in choices() + [FULL]:
-        sys.exit(f"--only must be one of: {', '.join(choices() + [FULL])}")
+    if a.only not in choices() + [FULL, BS]:
+        sys.exit(f"--only must be one of: {', '.join(choices() + [BS, FULL])}")
+    a.close = a.close or last_month_end()
     period = a.close[:7]
     con = duckdb.connect(a.db, read_only=True)
 
-    full, pl = a.only == FULL, a.only == PL
+    full, pl, bs = a.only == FULL, a.only == PL, a.only == BS
     wb = Workbook()
     summary = wb.active
     summary.title = SUM
     tb_total = build_tb(wb, con, period)
     flux_last = build_flux(wb, con) if full or pl else None
     tie_last = build_tieout(wb, con) if full or pl else None
-    links = {}
+    links, item_refs = {}, []
     for model, tab in RECONS:
-        if full or a.only == tab:
-            for acct, row in build_recon_tab(wb, con, model, tab, []).items():
+        if full or bs or a.only == tab:
+            rows, items = build_recon_tab(wb, con, model, tab, [])
+            for acct, row in rows.items():
                 links[acct] = (tab, row)
-    cc_last = build_checks(wb, con) if full else None
-    heading = None if full else f"Curiosity AI, Inc. - {a.only} - {period}"
-    build_summary(summary, a.close, links, tb_total, flux_last, tie_last, cc_last, con, heading=heading, only_linked=not full)
+            item_refs += [(tab, rr, acct) for rr, acct in items]
+    if full or bs:
+        build_ajes(wb, item_refs)
+    cc_last = build_checks(wb, con) if full or bs else None
+    heading = (None if full else f"Curiosity AI, Inc. - Balance Sheet Reconciliation {period}" if bs
+               else f"Curiosity AI, Inc. - {a.only} - {period}")
+    build_summary(summary, a.close, links, tb_total, flux_last, tie_last, cc_last, con, heading=heading,
+                  only_linked=not (full or bs))
 
     os.makedirs(a.out, exist_ok=True)
     name = f"Curiosity AI - Month-End Close {period}" if full else f"{a.only} - Reconciliation {period}"
     if pl:
         name = f"P&L Flux and Tie-out {period}"
+    if bs:
+        name = f"Balance Sheet Reconciliation {period}"
     path = os.path.join(a.out, name + ".xlsx")
     wb.save(path)
     print(f"Workbook: {path}")
@@ -447,7 +496,7 @@ def main():
         print(f"Google Drive: {link}")
         if os.environ.get("GITHUB_STEP_SUMMARY"):
             with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
-                f.write(f"\n### Month-end close workbook - {period}\n\n[Open in Google Sheets]({link})\n")
+                f.write(f"\n### {name}\n\n[Open in Google Sheets]({link})\n")
 
 
 if __name__ == "__main__":

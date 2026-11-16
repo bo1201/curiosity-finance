@@ -10,7 +10,7 @@ import sys
 import duckdb
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from build_close_workbook import FULL, PL, RECONS, ROOT  # noqa: E402
+from build_close_workbook import BS, FULL, PL, RECONS, ROOT  # noqa: E402
 
 
 def money(x):
@@ -31,13 +31,13 @@ if a.only == PL:
             "| Tie-out | GL | Source | Difference |", "|---|---:|---:|---:|"]
     out += [f"| {r[0]} {r[1]} | {money(r[2])} | {money(r[3])} | {money(r[4])} |" for r in tie]
 else:
-    models = [m for m, tab in RECONS if a.only in (FULL, tab)]
+    models = [m for m, tab in RECONS if a.only in (FULL, BS, tab)]
     accts = sorted({r[0] for m in models for r in con.sql(f"select distinct account from recon.{m}").fetchall()})
     rows = con.sql(f"""select account, account_name, gl_balance, balance_per_source, reconciling_items, unexplained, status
                        from recon.recon_status where account in ({','.join("'" + x + "'" for x in accts)}) order by account""").fetchall()
     out += ["| Account | GL | Source | Reconciling items | Unexplained | Status |", "|---|---:|---:|---:|---:|---|"]
     out += [f"| {r[0]} {r[1]} | {money(r[2])} | {money(r[3])} | {money(r[4])} | {money(r[5])} | {r[6]} |" for r in rows]
-    if a.only != FULL:
+    if a.only not in (FULL, BS):
         items = []
         for m in models:
             items += con.sql(f"select account, item_type, key, amount from recon.{m} where section = 'ITEM' order by abs(amount) desc limit 15").fetchall()
