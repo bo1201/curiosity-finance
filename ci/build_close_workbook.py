@@ -400,11 +400,16 @@ def main():
     ap.add_argument("--out", default=os.path.join(ROOT, "ci", "out"))
     ap.add_argument("--only", default=FULL, help="one account tab (e.g. '1100 AR'), 'P&L', or 'All accounts'")
     ap.add_argument("--list", action="store_true", help="print the account choices as JSON and exit")
+    ap.add_argument("--matrix", help="print the GitHub Actions job list (JSON) for an account choice and exit")
     ap.add_argument("--upload", action="store_true")
     a = ap.parse_args()
     if a.list:
         import json
         print(json.dumps(choices()))
+        return
+    if a.matrix:
+        import json
+        print(json.dumps(choices() + [FULL] if a.matrix == FULL else [a.matrix]))
         return
     if a.only not in choices() + [FULL]:
         sys.exit(f"--only must be one of: {', '.join(choices() + [FULL])}")

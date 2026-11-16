@@ -75,12 +75,7 @@ jobs:
         id: matrix
         env:
           ACCOUNT: ${{ inputs.account }}
-        run: |
-          if [ "$ACCOUNT" = "All accounts" ]; then
-            echo "accounts=$(python ci/build_close_workbook.py --list | python -c 'import json,sys; print(json.dumps(json.load(sys.stdin) + [\"All accounts\"]))')" >> "$GITHUB_OUTPUT"
-          else
-            echo "accounts=$(python -c 'import json,os; print(json.dumps([os.environ[\"ACCOUNT\"]]))')" >> "$GITHUB_OUTPUT"
-          fi
+        run: echo "accounts=$(python ci/build_close_workbook.py --matrix "$ACCOUNT")" >> "$GITHUB_OUTPUT"
       - name: Create the Drive folder for the month
         env:
           GDRIVE_CLIENT_ID: ${{ secrets.GDRIVE_CLIENT_ID }}
