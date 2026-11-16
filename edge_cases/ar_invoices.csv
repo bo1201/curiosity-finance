@@ -1,0 +1,2 @@
+invoice_id,customer_id,customer_name,doc_type,invoice_date,payment_terms,due_date,amount,contract_id,service_start,service_end
+INV-EC-0001,C0047,Glenwood Women's Health Center,HARDWARE,2026-10-15,Net 30,2026-11-14,10900.0,CT-0047-01,2026-10-15,2026-10-15

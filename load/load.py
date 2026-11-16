@@ -43,6 +43,41 @@ def read(path):
     return df
 
 
+EDGE = os.path.join(ROOT, "edge_cases")
+
+
+def adjust_tb(tb, je):
+    """Roll edge-case journal lines into the trial balance: the line's period (debits / credits / ending) and later
+    periods (beginning / ending) - balance sheet accounts for every later period, P&L accounts within the fiscal year."""
+    tb = tb.copy()
+    for _, l in je.iterrows():
+        d, c = float(l.debit or 0), float(l.credit or 0)
+        acct, per = str(l.account), str(l.period)
+        rows = tb.account == acct
+        if not rows.any():
+            continue
+        tb.loc[rows & (tb.period == per), "debits"] += d
+        tb.loc[rows & (tb.period == per), "credits"] += c
+        tb.loc[rows & (tb.period == per), "ending_balance"] += d - c
+        later = rows & (tb.period > per)
+        if tb.loc[rows, "statement"].iloc[0] == "PL":
+            later &= tb.period.str[:4] == per[:4]
+        tb.loc[later, "beginning_balance"] += d - c
+        tb.loc[later, "ending_balance"] += d - c
+    return tb
+
+
+def with_edge_cases(t, df):
+    """Append edge_cases/<table>.csv (the edge-case layer) and keep the trial balance in step with the GL."""
+    path = os.path.join(EDGE, t + ".csv")
+    if os.path.exists(path):
+        df = pd.concat([df, read(path).reindex(columns=df.columns)], ignore_index=True)
+    je_path = os.path.join(EDGE, "journal_entries.csv")
+    if t == "trial_balance_monthly" and os.path.exists(je_path):
+        df = adjust_tb(df, read(je_path))
+    return df
+
+
 def load_duckdb(target):
     import duckdb
     import pyarrow as pa
@@ -59,7 +94,7 @@ def load_duckdb(target):
         con = duckdb.connect(os.environ.get("DUCKDB_PATH", os.path.join(ROOT, "warehouse", "curiosity.duckdb")))
     for schema, t, path in tables():
         con.execute(f"CREATE SCHEMA IF NOT EXISTS {schema}")
-        df = read(path)
+        df = with_edge_cases(t, read(path))
         arrow_tbl = pa.Table.from_pandas(df, preserve_index=False)   # python dates -> DATE, timestamps -> TIMESTAMP
         con.register("df_view", arrow_tbl)
         con.execute(f"CREATE OR REPLACE TABLE {schema}.{t} AS SELECT * FROM df_view")
@@ -84,7 +119,7 @@ def load_snowflake():
     cur.execute(f"USE DATABASE {db}")
     for schema, t, path in tables():
         cur.execute(f"CREATE SCHEMA IF NOT EXISTS {schema.upper()}")
-        df = read(path)
+        df = with_edge_cases(t, read(path))
         df.columns = [c.upper() for c in df.columns]
         cur.execute(f"DROP TABLE IF EXISTS {schema.upper()}.{t.upper()}")
         ok, _, n, _ = write_pandas(con, df, t.upper(), database=db, schema=schema.upper(), auto_create_table=True,

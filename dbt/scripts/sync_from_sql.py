@@ -35,12 +35,29 @@ DATE_SUBS = [  # literal in sql/09 (written for the Oct-2026 close) -> close-dat
     (r"'2026-07'", "'{{ period_minus(3) }}'"),
     (r"LIKE '2026%'", "LIKE '{{ fy_year() }}%'"),
 ]
-src = open(os.path.join(ROOT, "sql", "09_control_checks.sql")).read()
+# extra literals used by sql/10_added_controls.sql (prior month, prior fiscal year, 12 months back)
+DATE_SUBS_10 = [
+    (r"DATE '2026-10-01'", "DATE '{{ close_period() }}-01'"),
+    (r"DATE '2026-09-30'", "DATE '{{ date_plus_months(-1) }}'"),
+    (r"DATE '2025-10-31'", "DATE '{{ date_plus_months(-12) }}'"),
+    (r"DATE '2025-12-31'", "DATE '{{ prior_fy_end() }}'"),
+    (r"DATE '2025-01-01'", "DATE '{{ prior_fy_start() }}'"),
+    (r"'2025-12'", "'{{ prior_fy_end_period() }}'"),
+    (r"'2025-01'", "'{{ prior_fy_start_period() }}'"),
+    (r"TIMESTAMP '2026-01-15 00:00:00'", "TIMESTAMP '{{ fy_year() }}-01-15 00:00:00'"),
+    (r"-2026-09'", "-{{ period_minus(1) }}'"),
+    (r"'2026-09'", "'{{ period_minus(1) }}'"),
+]
 out_dir = os.path.join(DBT, "tests", "control_checks")
 shutil.rmtree(out_dir, ignore_errors=True)
 os.makedirs(out_dir)
 last_id, seen, n = None, {}, 0
-for stmt in src.split(";"):
+statements = []
+for sql_file, extra in (("09_control_checks.sql", []), ("10_added_controls.sql", DATE_SUBS_10)):
+    path = os.path.join(ROOT, "sql", sql_file)
+    if os.path.exists(path):
+        statements += [(stmt, sql_file, extra) for stmt in open(path).read().split(";")]
+for stmt, sql_file, extra in statements:
     lines_ = stmt.splitlines()
     head = next((l for l in lines_ if re.match(r"--\s*[A-Z]{1,2}-\d\d", l)), None)
     code = "\n".join(l for l in lines_ if not l.strip().startswith("--")).strip()
@@ -54,14 +71,14 @@ for stmt in src.split(";"):
         cid, title = last_id, "(continued)"
     seen[cid] = seen.get(cid, 0) + 1
     suffix = "" if seen[cid] == 1 else f"_{seen[cid]}"
-    for a, b in DATE_SUBS:
+    for a, b in extra + DATE_SUBS:
         code = code.replace(a, b)
     code = re.sub(r"\b(raw_netsuite|netsuite_reports|raw_\w+|close_support)\.(\w+)\b",
                   lambda m: "{{ source('%s', '%s') }}" % (m.group(1), m.group(2)), code)
     area = cid.split("-")[0].lower()
     fname = f"cc_{cid.lower().replace('-', '_')}{suffix}.sql"
     body = (f"-- {cid}{suffix.replace('_', ' part ')}  {title}\n"
-            f"-- Returns one row per exception. Generated from sql/09_control_checks.sql by dbt/scripts/sync_from_sql.py\n"
+            f"-- Returns one row per exception. Generated from sql/{sql_file} by dbt/scripts/sync_from_sql.py\n"
             f"{{{{ config(tags=['control_check', '{area}']) }}}}\n\n{code}\n")
     open(os.path.join(out_dir, fname), "w").write(body)
     n += 1

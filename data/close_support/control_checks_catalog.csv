@@ -55,3 +55,39 @@ TX-02,2600 Deferred Tax,DTL vs provision,GL deferred tax equals the provision wo
 AP-09,5xxx COGS coding,Vendor coding consistency,Cost-of-revenue vendors coded to COGS (or prepaid/prepayment),ap_bills,Monthly,sql/09_control_checks.sql
 FX-01,P&L,Flux review,Month-over-month moves > 25% and > $25K explained (legitimate vs error),trial_balance_monthly,Monthly,sql/09_control_checks.sql
 C-05,1000 Cash - Operating,Timing items,Deposits in transit / outstanding payments at period-end clear in early November,"bank_statement, journal_entries",Monthly,sql/09_control_checks.sql
+C-06,1010 / 2250 Customer deposits,Deposit sweep,Customer deposits are swept from the deposit account to operating by the first of the following month,bank_statement_customer_deposits,Monthly,sql/10_added_controls.sql
+C-07,1010 Cash - Customer Deposit Account,Deposit account bank-to-GL match,GL 1010 activity agrees to the deposit-account bank statement by reference,"bank_statement_customer_deposits, journal_entries",Monthly,sql/10_added_controls.sql
+U-03,1200 Unbilled Receivables,Usage billing lag,Usage overage is invoiced promptly after the usage month (no unbilled usage left more than 40 days),unbilled_schedule,Monthly,sql/10_added_controls.sql
+R-03,1250 Contract Assets,Aged contract assets,Contract assets (recognized ahead of billing) on contracts more than 12 months old - confirm billing schedule / collectability,"revenue_schedule, ar_invoice_lines, contracts",Monthly,sql/10_added_controls.sql
+R-04,1250 / 2200 Contract balances,Balances on ended contracts,No contract asset or deferred revenue left on contracts that ended before the close,"revenue_schedule, ar_invoice_lines, contracts",Monthly,sql/10_added_controls.sql
+R-05,1250 / 2200 Contract balances,Debit balances in deferred revenue,Customers with a debit deferred revenue balance (should be a contract asset or a billing / recognition error),journal_entries,Monthly,sql/10_added_controls.sql
+I-02,1300 Inventory,Physical count variance,Perpetual quantity agrees to the month-end physical count by SKU,inventory_count_2026_10_31,Monthly,sql/10_added_controls.sql
+I-03,1300 Inventory,GL vs perpetual,Inventory GL balance agrees to the perpetual inventory records,"journal_entries, inventory_movements",Monthly,sql/10_added_controls.sql
+P-05,1400 Prepaid Expenses,GL vs amortization schedule,Prepaid GL balance by vendor agrees to the remaining balance per the amortization schedule,"prepaid_schedule, journal_entries",Monthly,sql/10_added_controls.sql
+P-06,1400 Prepaid Expenses,Monthly amortization booked,Amortization booked in the month agrees to the schedule by expense account,"prepaid_schedule, journal_entries",Monthly,sql/10_added_controls.sql
+IV-02,1500 / 1800 Investments,Impairment indicators,Fair value below carrying amount flagged for impairment assessment,investment_statements,Monthly,sql/10_added_controls.sql
+IV-03,1500 / 1800 Investments,Classification by maturity,Holdings maturing within 12 months are in short-term investments,"investment_statements, journal_entries",Monthly,sql/10_added_controls.sql
+IV-04,1500 / 1800 Investments,GL vs custodian,GL investments agree to the custodian statement at amortized cost,"investment_statements, journal_entries",Monthly,sql/10_added_controls.sql
+LN-01,1600 Loan Receivable,GL vs amortization schedule,Loan GL balance agrees to principal outstanding per the schedule,"loan_amortization_schedule, journal_entries",Monthly,sql/10_added_controls.sql
+LN-02,1600 Loan Receivable,Payments applied to the loan,Every scheduled payment due is applied to the loan principal in the GL,"loan_amortization_schedule, journal_entries",Monthly,sql/10_added_controls.sql
+LN-03,1600 Loan Receivable,Misposted loan payments,Loan payments posted to accounts other than cash / loan / interest income (e.g. AR),journal_entries,Monthly,sql/10_added_controls.sql
+F-04,1700 / 1710 / 1750 Fixed assets,Disposals booked,Assets disposed per the register are removed from the GL (cost and accumulated depreciation),"fixed_asset_register, journal_entries",Monthly,sql/10_added_controls.sql
+F-05,1700 / 1710 / 1750 Fixed assets,Monthly depreciation,Depreciation expense in the month agrees to the register (active assets within useful life),"fixed_asset_register, journal_entries",Monthly,sql/10_added_controls.sql
+F-06,1750 Accumulated Depreciation,Accumulated depreciation vs register,GL accumulated depreciation agrees to the register,"fixed_asset_register, journal_entries",Monthly,sql/10_added_controls.sql
+F-07,1700 / 1710 Fixed assets,Cost vs register,GL asset cost by account agrees to the register,"fixed_asset_register, journal_entries",Monthly,sql/10_added_controls.sql
+L-02,1850 / 2400 / 2700 Lease,ROU and liability vs schedule,ROU asset and total lease liability agree to the ASC 842 schedule,"lease_schedule, journal_entries",Monthly,sql/10_added_controls.sql
+L-03,1850 / 2400 / 2700 Lease,Current portion,GL current lease liability agrees to the current portion per the schedule,"lease_schedule, journal_entries",Monthly,sql/10_added_controls.sql
+L-04,1850 / 2400 / 2700 Lease,Straight-line lease cost,Rent expense in the month agrees to the straight-line lease cost per the schedule,"lease_schedule, journal_entries",Monthly,sql/10_added_controls.sql
+AC-06,2100 / 2120 / 2130 Accruals,Unsupported accruals,Accrual balances by vendor with no month-end support (estimate / timesheets / usage),"journal_entries, legal_fee_estimates, consulting_timesheets, compute_usage",Monthly,sql/10_added_controls.sql
+AC-07,2100 / 2120 / 2130 Accruals,Accrual vs support,Accrual by vendor within $10K of month-end support less amounts billed,"journal_entries, ap_bills, legal_fee_estimates, consulting_timesheets, compute_usage",Monthly,sql/10_added_controls.sql
+AC-08,2100 / 2110 / 2120 / 2130 Accruals,Accrual reversals,Prior-month accruals reverse on day 1 of the close month,journal_entries,Monthly,sql/10_added_controls.sql
+X-02,2300 Income Tax Payable,Tax payments recorded,Every income tax payment is recorded against income tax payable,"tax_payments, journal_entries",Quarterly,sql/10_added_controls.sql
+X-03,2300 Income Tax Payable,Current tax expense vs provision,Current tax expense YTD agrees to the provision workpaper,"tax_provision_workpaper, journal_entries",Quarterly,sql/10_added_controls.sql
+T-03,2350 Sales Tax Payable,Tax billed vs GL,Sales tax billed on invoices agrees to 2350 credits by quarter,"ar_invoice_lines, journal_entries",Monthly,sql/10_added_controls.sql
+TX-03,2600 Deferred Tax,Deferred tax entries booked,Every quarter's deferred tax provision is booked to 2600,"tax_provision_workpaper, journal_entries",Quarterly,sql/10_added_controls.sql
+TX-04,2600 Deferred Tax,Book depreciation in the provision,Book depreciation in the tax workpaper agrees to GL depreciation by quarter,"tax_provision_workpaper, journal_entries",Quarterly,sql/10_added_controls.sql
+E-02,3000 Common Stock & APIC,SBC vs Carta,Stock compensation booked to APIC agrees to the Carta ASC 718 report by month,"equity_sbc_expense, journal_entries",Monthly,sql/10_added_controls.sql
+E-03,3000 Common Stock & APIC,Option exercises,Option exercise proceeds per Carta are recorded in APIC,"equity_exercises, journal_entries",Monthly,sql/10_added_controls.sql
+RE-01,3100 Retained Earnings,Retained earnings roll-forward,Opening retained earnings plus prior-year net income agrees to the trial balance,"journal_entries, trial_balance_monthly",Annually,sql/10_added_controls.sql
+RE-02,3100 Retained Earnings,Direct postings to retained earnings,No current-year entries posted directly to retained earnings,journal_entries,Monthly,sql/10_added_controls.sql
+RE-03,3100 Retained Earnings,Post-close entries to a closed year,No entries dated in the closed fiscal year created after the year-end close,journal_entries,Annually,sql/10_added_controls.sql

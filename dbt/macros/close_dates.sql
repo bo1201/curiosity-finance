@@ -4,6 +4,10 @@
 {% macro fy_start() -%}{{ var('close_date')[:4] }}-01-01{%- endmacro %}
 {% macro fy_start_period() -%}{{ var('close_date')[:4] }}-01{%- endmacro %}
 {% macro fy_year() -%}{{ var('close_date')[:4] }}{%- endmacro %}
+{% macro prior_fy_start() -%}{{ (var('close_date')[:4] | int) - 1 }}-01-01{%- endmacro %}
+{% macro prior_fy_end() -%}{{ (var('close_date')[:4] | int) - 1 }}-12-31{%- endmacro %}
+{% macro prior_fy_start_period() -%}{{ (var('close_date')[:4] | int) - 1 }}-01{%- endmacro %}
+{% macro prior_fy_end_period() -%}{{ (var('close_date')[:4] | int) - 1 }}-12{%- endmacro %}
 
 {% macro period_minus(n) -%}
     {%- set y = var('close_date')[:4] | int -%}{%- set m = var('close_date')[5:7] | int -%}

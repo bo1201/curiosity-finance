@@ -1,0 +1,2 @@
+exercise_date,grant_id,employee_id,employee_name,shares_exercised,exercise_price,cash_received,reason
+2026-10-28,ES-109,E111,Mateo Lopez,5000,0.55,2750.0,Exercise recorded in Carta - not yet booked

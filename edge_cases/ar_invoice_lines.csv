@@ -1,0 +1,3 @@
+invoice_id,line_no,contract_id,customer_id,element,product_id,revenue_account,amount,service_start,service_end
+INV-EC-0001,1,CT-0047-01,C0047,Hardware,P4,4020,10000.0,2026-10-15,2026-10-15
+INV-EC-0001,2,CT-0047-01,C0047,Sales Tax,P4,2350,900.0,2026-10-15,2026-10-15

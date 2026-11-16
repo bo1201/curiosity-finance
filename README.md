@@ -113,6 +113,16 @@ The workflow files are generated: edit `RECONS` in `ci/build_close_workbook.py`,
 Drive upload needs the `GDRIVE_CLIENT_ID`, `GDRIVE_CLIENT_SECRET`, `GDRIVE_REFRESH_TOKEN` secrets; without them each
 workbook is a run artifact. Locally: `python ci/build_close_workbook.py --only "Balance Sheet"` (or `"P&L"`, `"1100 AR"`).
 
+## Added controls and edge cases
+
+* `sql/10_added_controls.sql` adds 31 control checks (catalog: `close_support.control_checks_catalog`) so every balance
+  sheet account has **at least 3 account-specific checks** on its reconciliation face; `dbt/scripts/sync_from_sql.py`
+  turns `sql/09` and `sql/10` into dbt tests (close-date driven).
+* `edge_cases/` is an extra layer of Oct-2026 close issues applied at load time (duplicate vendor invoice, direct
+  posting to retained earnings, post-close entry to a closed year, unreversed accrual, sales tax misposted, unrecorded
+  option exercise). The base data, the answer key and `verify_ties.py` are untouched; the loader keeps the trial
+  balance in step with the GL. See `edge_cases/README.md`.
+
 ## GitHub Actions
 
 | Workflow | When | What |
