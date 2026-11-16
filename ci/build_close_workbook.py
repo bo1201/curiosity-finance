@@ -796,9 +796,10 @@ def main():
 
     link = None
     if a.upload:
-        from drive import RECON, upload
+        from drive import RECON, arrange, upload
         link = upload(path, RECON + [period], name)
         print(f"Google Drive: {link}")
+        arrange(RECON + [period])            # 1000 ... 3100, then Balance Sheet, then P&L
         if os.environ.get("GITHUB_STEP_SUMMARY"):
             with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
                 f.write(f"\n### {name}\n\n[Open in Google Sheets]({link})\n")

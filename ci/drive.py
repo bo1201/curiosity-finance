@@ -87,3 +87,29 @@ def upload(path: str | Path, folder: list[str], name: str | None = None, service
 
 def folder_link(parts: list[str]) -> str:
     return f"https://drive.google.com/drive/folders/{ensure_path(parts)}"
+
+
+def arrange(parts: list[str], service=None) -> None:
+    """Keep a close folder in the order reviewers read it: account sheets by account number (1000 ... 3100), then the
+    Balance Sheet consolidation, then the P&L, then anything else. Names already sort that way; modified times are
+    re-stamped (first = newest) so Drive's default 'Last modified' view shows the same order."""
+    import re
+    from datetime import datetime, timedelta, timezone
+    service = service or _service()
+    fid = ensure_path(parts, service)
+    files = service.files().list(q=f"'{fid}' in parents and trashed = false", fields="files(id, name)", pageSize=1000).execute()["files"]
+
+    def key(f):
+        m = re.match(r"(\d{4})", f["name"])
+        if m:
+            return (0, int(m.group(1)), f["name"])
+        if f["name"].startswith("Balance Sheet"):
+            return (1, 0, f["name"])
+        if f["name"].startswith("P&L"):
+            return (2, 0, f["name"])
+        return (3, 0, f["name"])
+
+    now = datetime.now(timezone.utc)
+    for i, f in enumerate(sorted(files, key=key)):
+        stamp = (now - timedelta(seconds=i)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+        service.files().update(fileId=f["id"], body={"modifiedTime": stamp}).execute()
