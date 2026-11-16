@@ -1,0 +1,501 @@
+customer_id,customer_name,segment,primary_product,acquisition_channel,initial_plan,payment_terms,first_contract_start,ship_to_state,tax_exempt,exemption_certificate_on_file,exemption_certificate_expiry,ehr_system
+C0001,Kensington Realty Group,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 15,2026-01-01,CA,False,False,,n/a
+C0002,Westlake Community Hospital,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 60,2026-02-01,WA,False,False,,Other EHR
+C0003,Juniper Eye Care Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 60,2026-09-01,WA,False,False,,Meridian EHR
+C0004,Lakeview Mortgage Company,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 30,2026-05-01,WA,False,False,,n/a
+C0005,Maplewood Dermatology,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 15,2025-11-01,CA,False,False,,Other EHR
+C0006,Berkeley Cardiology Associates,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 45,2026-06-01,CA,True,False,,Meridian EHR
+C0007,Orchard Immigration Law Office,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Pay-per-Hour,Net 90,2025-07-01,CA,False,False,,n/a
+C0008,Hampton Help Desk Outsourcing,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 45,2025-06-01,CA,False,False,,n/a
+C0009,Maplewood Employment Law Firm,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Enterprise Unlimited,Net 30,2025-09-01,TX,False,False,,n/a
+C0010,Kensington Orthopedics,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 30,2025-10-01,CA,False,False,,Meridian EHR
+C0011,Cedar Law Group,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Enterprise Unlimited,Net 60,2025-12-01,CA,False,False,,n/a
+C0012,Hillcrest Physical Therapy,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 30,2025-06-01,OR,False,False,,Other EHR
+C0013,Hampton Employment Law Firm,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Pay-per-Hour,Net 60,2026-07-01,CA,False,False,,n/a
+C0014,Glenwood Immigration Law Office,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Pay-per-Hour,Net 45,2025-04-01,WA,False,False,,n/a
+C0015,Silver Lake Legal Associates,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Pay-per-Hour,Net 15,2025-04-01,WA,False,False,,n/a
+C0016,Summit Orthopedics,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 45,2025-11-01,WA,False,False,,Summit Health Records
+C0017,Marina Realty Group,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 30,2024-09-01,CA,False,False,,n/a
+C0018,Juniper Family Clinic,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 90,2026-09-01,CA,True,True,2027-12-31,Meridian EHR
+C0019,Union Square Realty Group,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 60,2024-05-01,CA,False,False,,n/a
+C0020,San Mateo Community Hospital,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 30,2025-12-01,CA,False,False,,Meridian EHR
+C0021,Sacramento Court Reporting Services,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Pay-per-Hour,Net 60,2024-10-01,OR,False,False,,n/a
+C0022,Sunset Estate Planning Attorneys,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Pay-per-Hour,Net 90,2025-01-01,TX,False,False,,n/a
+C0023,Coastal Physical Therapy,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 30,2025-12-01,CA,True,True,2027-12-31,Other EHR
+C0024,Rosewood Court Reporting Services,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Enterprise Unlimited,Net 60,2026-07-01,WA,False,False,,n/a
+C0025,Tahoe Dental Group,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 30,2026-03-01,OR,False,False,,Meridian EHR
+C0026,Union Square Medical Group,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 30,2024-08-01,AZ,False,False,,Other EHR
+C0027,Sierra Orthopedics,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 45,2025-10-01,WA,False,False,,Other EHR
+C0028,Canyon Mortgage Company,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 90,2024-01-01,CA,False,False,,n/a
+C0029,Mesa Appointment Scheduling Service,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 15,2025-11-01,CA,False,False,,n/a
+C0030,Glenwood Estate Planning Attorneys,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Pay-per-Hour,Net 30,2025-10-01,CA,False,False,,n/a
+C0031,San Mateo Realty Group,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 30,2026-01-01,AZ,False,False,,n/a
+C0032,Pinecrest Dermatology,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 30,2024-10-01,CA,False,False,,Other EHR
+C0033,Jefferson Pediatrics,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 30,2026-04-01,OR,True,True,2027-12-31,Meridian EHR
+C0034,San Mateo Customer Support Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 60,2024-06-01,CA,False,False,,n/a
+C0035,Riverside Auto Group,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 15,2026-04-01,WA,False,False,,n/a
+C0036,Summit Telesales Group,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 90,2024-01-01,CA,False,False,,n/a
+C0037,Kensington Eye Care Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 60,2024-11-01,CA,True,True,2027-12-31,Other EHR
+C0038,Rosewood Customer Care Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 90,2026-08-01,CA,False,False,,n/a
+C0039,Northgate Legal Associates,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Pay-per-Hour,Net 60,2025-11-01,CA,False,False,,n/a
+C0040,Del Mar Community Hospital,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 15,2026-07-01,CA,False,False,,Other EHR
+C0041,Sunset Legal Associates,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Enterprise Unlimited,Net 30,2025-02-01,OR,False,False,,n/a
+C0042,Fremont Telesales Group,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 60,2024-12-01,WA,False,False,,n/a
+C0043,Mission Family Law Firm,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Pay-per-Hour,Net 30,2024-12-01,CA,False,False,,n/a
+C0044,Redwood Dermatology,Healthcare (Clinical Documentation),Edge Recorder Kit,Direct (hardware),Hardware only,Net 45,2026-06-01,WA,False,False,,Meridian EHR
+C0045,Fremont Community Hospital,Healthcare (Clinical Documentation),Edge Recorder Kit,Direct (hardware),Hardware only,Net 30,2026-01-01,CA,False,False,,Meridian EHR
+C0046,Del Mar Immigration Law Office,Legal (Legal Transcription),Edge Recorder Kit,Direct (hardware),Hardware only,Net 30,2025-03-01,AZ,False,False,,n/a
+C0047,Glenwood Women's Health Center,Healthcare (Clinical Documentation),Mic Array Add-on,Direct (hardware),Hardware only,Net 15,2026-09-01,CA,False,False,,Summit Health Records
+C0048,Birchwood Medical Group,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 45,2026-04-01,NV,False,False,,Other EHR
+C0049,Ocean Pediatrics,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 60,2025-08-01,TX,True,True,2027-12-31,Meridian EHR
+C0050,Cedar Telesales Group,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 60,2024-01-01,CA,False,False,,n/a
+C0051,Harbor Physical Therapy,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 30,2026-06-01,CA,False,False,,Other EHR
+C0052,Vista Answering Service,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 15,2026-08-01,WA,False,False,,n/a
+C0053,Northgate Estate Planning Attorneys,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Pay-per-Hour,Net 45,2026-04-01,CA,False,False,,n/a
+C0054,Ocean Physical Therapy,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 15,2025-05-01,CA,True,True,2027-12-31,Summit Health Records
+C0055,Foothill Home Security Sales,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 30,2024-10-01,CA,False,False,,n/a
+C0056,Canyon Primary Care,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 45,2025-11-01,CA,False,False,,Meridian EHR
+C0057,Orchard Women's Health Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 60,2024-12-01,CA,True,True,2027-12-31,Other EHR
+C0058,Tahoe Realty Group,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - in progress at year-end,Sales Call Intelligence Pro,Net 60,2026-09-01,CA,False,False,,n/a
+C0059,Liberty Dental Group,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 30,2025-01-01,OR,True,True,2027-12-31,Other EHR
+C0060,San Mateo Solar Installers,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 15,2024-04-01,TX,False,False,,n/a
+C0061,Sierra Realty Group,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - not converted,Sales Call Intelligence Pro,Net 90,2025-02-01,CA,False,False,,n/a
+C0062,Ocean Medical Group,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - in progress at year-end,Clinical Notes Professional (EHR integrated),Net 60,2025-11-01,TX,False,False,,Summit Health Records
+C0063,Mesa Urgent Care,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 30,2026-04-01,CA,False,False,,Meridian EHR
+C0064,Liberty Appointment Scheduling Service,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - not converted,Sales Call Intelligence Pro,Net 90,2026-01-01,WA,False,False,,n/a
+C0065,Hillcrest Dermatology,Healthcare (Clinical Documentation),Mic Array Add-on,Direct (hardware),Hardware only,Net 15,2026-07-01,CA,False,False,,Summit Health Records
+C0066,Sierra Collections Agency,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - in progress at year-end,Sales Call Intelligence Pro,Net 30,2026-04-01,CA,False,False,,n/a
+C0067,Pacific Appointment Scheduling Service,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - not converted,Sales Call Intelligence Pro,Net 30,2025-07-01,CA,False,False,,n/a
+C0068,Noe Valley Employment Law Firm,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - converted,Legal Transcribe Firm,Net 15,2025-04-01,WA,False,False,,n/a
+C0069,Orchard Solar Installers,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 45,2025-05-01,TX,False,False,,n/a
+C0070,Sacramento Community Hospital,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 30,2026-03-01,CA,True,True,2027-12-31,Meridian EHR
+C0071,Alder Community Hospital,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 30,2025-05-01,CA,False,False,,Summit Health Records
+C0072,Coastal Cardiology Associates,Healthcare (Clinical Documentation),Edge Recorder Kit,Direct (hardware),Hardware only,Net 30,2026-06-01,NV,False,False,,Meridian EHR
+C0073,Meadowbrook Employment Law Firm,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - not converted,Legal Transcribe Firm,Net 30,2025-08-01,AZ,False,False,,n/a
+C0074,Foothill Eye Care Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 60,2025-02-01,CA,True,True,2027-12-31,Other EHR
+C0075,Eastside Staffing Agency,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - in progress at year-end,Sales Call Intelligence Pro,Net 15,2026-07-01,NV,False,False,,n/a
+C0076,Presidio Employment Law Firm,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Pay-per-Hour,Net 60,2026-07-01,AZ,False,False,,n/a
+C0077,Seaside Medical Group,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 30,2025-11-01,AZ,False,False,,Meridian EHR
+C0078,Golden State Family Clinic,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 15,2024-09-01,CA,True,True,2027-12-31,Other EHR
+C0079,Parkside Insurance Agency,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - in progress at year-end,Sales Call Intelligence Pro,Net 90,2026-08-01,CA,False,False,,n/a
+C0080,Ocean Family Law Firm,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - converted,Legal Transcribe Firm,Net 60,2024-09-01,WA,False,False,,n/a
+C0081,Highland Estate Planning Attorneys,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Enterprise Unlimited,Net 15,2025-03-01,NV,False,False,,n/a
+C0082,Lakeview Primary Care,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 45,2025-02-01,CA,False,False,,Summit Health Records
+C0083,Coastal Estate Planning Attorneys,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Pay-per-Hour,Net 60,2024-05-01,AZ,False,False,,n/a
+C0084,Summit Legal Associates,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Enterprise Unlimited,Net 60,2026-08-01,CA,False,False,,n/a
+C0085,Vista Medical Group,Healthcare (Clinical Documentation),Edge Recorder Kit,Direct (hardware),Hardware only,Net 30,2026-08-01,AZ,False,False,,Other EHR
+C0086,Willow Creek Wealth Advisors,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 90,2026-01-01,CA,False,False,,n/a
+C0087,Kensington Insurance Agency,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 30,2025-05-01,CA,False,False,,n/a
+C0088,Willow Creek Help Desk Outsourcing,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 45,2024-12-01,OR,False,False,,n/a
+C0089,Noe Valley Appointment Scheduling Service,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 15,2025-09-01,CA,False,False,,n/a
+C0090,Westlake Call Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 15,2024-05-01,TX,False,False,,n/a
+C0091,Glenwood Family Clinic,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 30,2024-05-01,WA,True,True,2027-12-31,Other EHR
+C0092,Alder Dermatology,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 30,2025-02-01,TX,True,True,2027-12-31,Other EHR
+C0093,Fremont Physical Therapy,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - in progress at year-end,Clinical Notes Professional (EHR integrated),Net 30,2025-11-01,CA,True,True,2027-12-31,Meridian EHR
+C0094,Eastside Dental Group,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 45,2026-08-01,AZ,False,False,,Meridian EHR
+C0095,Cedar Behavioral Health,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 30,2026-08-01,CA,True,True,2027-12-31,Meridian EHR
+C0096,Highland Urgent Care,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 90,2026-03-01,NV,False,False,,Summit Health Records
+C0097,Glenwood Staffing Agency,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 30,2026-07-01,NV,False,False,,n/a
+C0098,Coastal Legal Associates,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - converted,Legal Transcribe Firm,Net 15,2025-08-01,CA,False,False,,n/a
+C0099,Silver Lake Law Group,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - not converted,Legal Transcribe Firm,Net 30,2025-07-01,NV,False,False,,n/a
+C0100,Ironwood Home Security Sales,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 45,2025-11-01,CA,False,False,,n/a
+C0101,Riverside Call Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - not converted,Sales Call Intelligence Pro,Net 15,2025-04-01,CA,False,False,,n/a
+C0102,Kensington Urgent Care,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 90,2025-05-01,CA,True,True,2027-12-31,Other EHR
+C0103,Eastside Auto Group,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - not converted,Sales Call Intelligence Pro,Net 90,2025-02-01,OR,False,False,,n/a
+C0104,Glenwood Help Desk Outsourcing,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 60,2026-06-01,NV,False,False,,n/a
+C0105,Jefferson Women's Health Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 15,2025-03-01,CA,False,False,,Meridian EHR
+C0106,Juniper Customer Support Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 90,2026-01-01,WA,False,False,,n/a
+C0107,Mesa Estate Planning Attorneys,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Pay-per-Hour,Net 30,2025-07-01,OR,False,False,,n/a
+C0108,Foothill Law Group,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Pay-per-Hour,Net 30,2026-09-01,NV,False,False,,n/a
+C0109,Mission Estate Planning Attorneys,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Pay-per-Hour,Net 90,2025-07-01,CA,False,False,,n/a
+C0110,Summit Women's Health Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 90,2025-12-01,CA,False,False,,Summit Health Records
+C0111,Highland Customer Care Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 90,2026-07-01,NV,False,False,,n/a
+C0112,Maplewood Family Clinic,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 15,2026-02-01,CA,False,False,,Meridian EHR
+C0113,Union Square Legal Associates,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Pay-per-Hour,Net 60,2024-02-01,OR,False,False,,n/a
+C0114,Seaside Employment Law Firm,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - converted,Legal Transcribe Firm,Net 60,2025-02-01,OR,False,False,,n/a
+C0115,Pacific Dermatology,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - in progress at year-end,Clinical Notes Professional (EHR integrated),Net 45,2026-09-01,WA,True,True,2027-12-31,Summit Health Records
+C0116,Berkeley Estate Planning Attorneys,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - in progress at year-end,Legal Transcribe Firm,Net 30,2026-09-01,CA,False,False,,n/a
+C0117,Parkside Medical Group,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 30,2024-12-01,CA,False,False,,Meridian EHR
+C0118,Bayview Behavioral Health,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 30,2026-01-01,CA,False,False,,Meridian EHR
+C0119,Laurel Mortgage Company,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 60,2025-06-01,WA,False,False,,n/a
+C0120,Union Square Physical Therapy,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 30,2026-07-01,CA,True,True,2027-12-31,Meridian EHR
+C0121,Liberty Cardiology Associates,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - in progress at year-end,Clinical Notes Professional (EHR integrated),Net 60,2026-05-01,CA,False,False,,Other EHR
+C0122,Maplewood Women's Health Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 30,2025-02-01,TX,False,False,,Other EHR
+C0123,Marina Injury Lawyers,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - converted,Legal Transcribe Firm,Net 60,2024-09-01,CA,False,False,,n/a
+C0124,Bayview Women's Health Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 30,2026-05-01,CA,True,True,2027-12-31,Meridian EHR
+C0125,Kingston Pediatrics,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 30,2024-03-01,CA,False,False,,Meridian EHR
+C0126,Tahoe Pediatrics,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 30,2026-02-01,WA,False,False,,Meridian EHR
+C0127,Birchwood Answering Service,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 45,2026-02-01,CA,False,False,,n/a
+C0128,Del Mar Eye Care Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 30,2026-03-01,WA,False,False,,Summit Health Records
+C0129,Liberty Legal Associates,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - not converted,Legal Transcribe Firm,Net 60,2025-09-01,CA,False,False,,n/a
+C0130,Golden State Community Hospital,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 45,2026-04-01,CA,True,True,2027-12-31,Other EHR
+C0131,Eastside Behavioral Health,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - in progress at year-end,Clinical Notes Professional (EHR integrated),Net 45,2026-01-01,AZ,True,True,2027-12-31,Meridian EHR
+C0132,Union Square Women's Health Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 45,2026-05-01,TX,True,True,2027-12-31,Other EHR
+C0133,Meadowbrook Wealth Advisors,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - in progress at year-end,Sales Call Intelligence Pro,Net 45,2026-09-01,TX,False,False,,n/a
+C0134,Maplewood Auto Group,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 60,2025-04-01,OR,False,False,,n/a
+C0135,Sierra Physical Therapy,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 45,2024-04-01,CA,False,False,,Summit Health Records
+C0136,Hampton Realty Group,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 60,2024-09-01,OR,False,False,,n/a
+C0137,Clearwater Physical Therapy,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 60,2024-05-01,CA,True,True,2027-12-31,Other EHR
+C0138,Tahoe Home Security Sales,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 15,2024-09-01,WA,False,False,,n/a
+C0139,Noe Valley Orthopedics,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 45,2024-10-01,CA,True,True,2027-12-31,Other EHR
+C0140,Highland Staffing Agency,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 30,2025-02-01,CA,False,False,,n/a
+C0141,Canyon Home Security Sales,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 60,2026-09-01,WA,False,False,,n/a
+C0142,Foothill Help Desk Outsourcing,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - not converted,Sales Call Intelligence Pro,Net 90,2026-04-01,CA,False,False,,n/a
+C0143,Rosewood Mortgage Company,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - not converted,Sales Call Intelligence Pro,Net 15,2025-09-01,TX,False,False,,n/a
+C0144,Bayview Legal Associates,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - converted,Legal Transcribe Firm,Net 45,2025-08-01,NV,False,False,,n/a
+C0145,Parkside Wealth Advisors,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 90,2024-10-01,CA,False,False,,n/a
+C0146,Redwood Mortgage Company,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 30,2026-08-01,CA,False,False,,n/a
+C0147,Maplewood Medical Group,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 30,2026-03-01,TX,False,False,,Meridian EHR
+C0148,Maplewood Eye Care Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 30,2026-01-01,OR,False,False,,Other EHR
+C0149,Cedar Family Law Firm,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Pay-per-Hour,Net 30,2025-09-01,NV,False,False,,n/a
+C0150,Oakland Estate Planning Attorneys,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Pay-per-Hour,Net 45,2026-03-01,TX,False,False,,n/a
+C0151,Oakland Eye Care Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - in progress at year-end,Clinical Notes Professional (EHR integrated),Net 30,2025-12-01,TX,True,True,2027-12-31,Other EHR
+C0152,Pinecrest Collections Agency,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 15,2024-08-01,CA,False,False,,n/a
+C0153,Oakland Women's Health Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 45,2026-04-01,WA,False,False,,Meridian EHR
+C0154,Lakeview Customer Support Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - not converted,Sales Call Intelligence Pro,Net 60,2026-06-01,AZ,False,False,,n/a
+C0155,Ocean Wealth Advisors,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 15,2025-11-01,WA,False,False,,n/a
+C0156,Valley Call Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 15,2024-12-01,WA,False,False,,n/a
+C0157,Vista Primary Care,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 30,2025-10-01,WA,True,True,2027-12-31,Other EHR
+C0158,Golden State Orthopedics,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 45,2026-09-01,WA,False,False,,Meridian EHR
+C0159,San Mateo Family Law Firm,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - converted,Legal Transcribe Firm,Net 30,2024-02-01,CA,False,False,,n/a
+C0160,Liberty Realty Group,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 15,2024-03-01,WA,False,False,,n/a
+C0161,Del Mar Customer Support Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 90,2026-01-01,CA,False,False,,n/a
+C0162,Hillcrest Insurance Agency,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 60,2025-12-01,OR,False,False,,n/a
+C0163,Pacific Law Group,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Pay-per-Hour,Net 30,2025-09-01,WA,False,False,,n/a
+C0164,Coastal Mortgage Company,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 30,2025-11-01,AZ,False,False,,n/a
+C0165,Sacramento Primary Care,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 30,2026-06-01,AZ,True,True,2027-12-31,Meridian EHR
+C0166,Valley Customer Care Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 30,2025-11-01,CA,False,False,,n/a
+C0167,Mission Medical Group,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 30,2025-06-01,CA,True,True,2027-12-31,Summit Health Records
+C0168,Berkeley Physical Therapy,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 15,2026-05-01,CA,True,True,2027-12-31,Other EHR
+C0169,Rosewood Collections Agency,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 30,2025-01-01,OR,False,False,,n/a
+C0170,Pacific Behavioral Health,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 30,2025-04-01,WA,True,True,2027-12-31,Summit Health Records
+C0171,Valley Physical Therapy,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - in progress at year-end,Clinical Notes Professional (EHR integrated),Net 15,2026-09-01,WA,True,True,2027-12-31,Other EHR
+C0172,Jefferson Physical Therapy,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 30,2025-09-01,CA,True,True,2027-12-31,Meridian EHR
+C0173,Ironwood Immigration Law Office,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - in progress at year-end,Legal Transcribe Firm,Net 15,2026-05-01,AZ,False,False,,n/a
+C0174,Sacramento Eye Care Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 45,2024-08-01,CA,True,True,2027-12-31,Summit Health Records
+C0175,Silver Lake Customer Support Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - not converted,Sales Call Intelligence Pro,Net 15,2026-03-01,WA,False,False,,n/a
+C0176,Maplewood Pediatrics,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 15,2024-05-01,CA,False,False,,Meridian EHR
+C0177,San Mateo Customer Care Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 90,2024-05-01,CA,False,False,,n/a
+C0178,Del Mar Urgent Care,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 90,2025-05-01,WA,False,False,,Meridian EHR
+C0179,Berkeley Law Group,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - converted,Legal Transcribe Firm,Net 45,2025-10-01,CA,False,False,,n/a
+C0180,Ocean Cardiology Associates,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 45,2026-02-01,CA,False,False,,Other EHR
+C0181,Cedar Help Desk Outsourcing,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 60,2026-04-01,TX,False,False,,n/a
+C0182,Berkeley Wealth Advisors,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - not converted,Sales Call Intelligence Pro,Net 60,2026-07-01,TX,False,False,,n/a
+C0183,Westlake Wealth Advisors,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - in progress at year-end,Sales Call Intelligence Pro,Net 30,2026-09-01,TX,False,False,,n/a
+C0184,Fremont Staffing Agency,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 60,2026-01-01,CA,False,False,,n/a
+C0185,Brookside Orthopedics,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - in progress at year-end,Clinical Notes Professional (EHR integrated),Net 45,2026-08-01,CA,False,False,,Meridian EHR
+C0186,Foothill Realty Group,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 15,2026-02-01,CA,False,False,,n/a
+C0187,Kensington Appointment Scheduling Service,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 30,2024-03-01,WA,False,False,,n/a
+C0188,Kensington Primary Care,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 30,2024-12-01,OR,False,False,,Meridian EHR
+C0189,Westlake Physical Therapy,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 15,2026-04-01,TX,True,True,2027-12-31,Other EHR
+C0190,Golden State Primary Care,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 30,2024-10-01,CA,True,True,2027-12-31,Other EHR
+C0191,Glenwood Court Reporting Services,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - converted,Legal Transcribe Firm,Net 30,2026-01-01,CA,False,False,,n/a
+C0192,Parkside Eye Care Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 30,2025-04-01,CA,True,True,2027-12-31,Other EHR
+C0193,Hampton Staffing Agency,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 15,2025-12-01,CA,False,False,,n/a
+C0194,Riverside Behavioral Health,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 30,2025-09-01,CA,False,False,,Summit Health Records
+C0195,Birchwood Auto Group,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 60,2024-08-01,CA,False,False,,n/a
+C0196,Fairview Legal Associates,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Enterprise Unlimited,Net 30,2025-09-01,OR,False,False,,n/a
+C0197,Laurel Court Reporting Services,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - converted,Legal Transcribe Firm,Net 30,2025-12-01,WA,False,False,,n/a
+C0198,Clearwater Women's Health Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 30,2025-10-01,AZ,False,False,,Meridian EHR
+C0199,Union Square Primary Care,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 90,2025-02-01,CA,True,True,2027-12-31,Other EHR
+C0200,Ironwood Family Law Firm,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - not converted,Legal Transcribe Firm,Net 60,2025-03-01,CA,False,False,,n/a
+C0201,Meadowbrook Solar Installers,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - in progress at year-end,Sales Call Intelligence Pro,Net 90,2026-07-01,CA,False,False,,n/a
+C0202,San Mateo Insurance Agency,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - in progress at year-end,Sales Call Intelligence Pro,Net 45,2026-09-01,TX,False,False,,n/a
+C0203,Canyon Immigration Law Office,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - not converted,Legal Transcribe Firm,Net 60,2025-11-01,OR,False,False,,n/a
+C0204,Seaside Call Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 90,2026-02-01,CA,False,False,,n/a
+C0205,Lakeview Estate Planning Attorneys,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - converted,Legal Transcribe Firm,Net 90,2026-01-01,TX,False,False,,n/a
+C0206,Del Mar Law Group,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - not converted,Legal Transcribe Firm,Net 90,2024-12-01,CA,False,False,,n/a
+C0207,Brookside Legal Associates,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - in progress at year-end,Legal Transcribe Firm,Net 30,2026-02-01,OR,False,False,,n/a
+C0208,Clearwater Cardiology Associates,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 30,2026-02-01,CA,False,False,,Summit Health Records
+C0209,Presidio Staffing Agency,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 30,2026-04-01,CA,False,False,,n/a
+C0210,Fairview Court Reporting Services,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - in progress at year-end,Legal Transcribe Firm,Net 30,2026-01-01,CA,False,False,,n/a
+C0211,Jefferson Immigration Law Office,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Pay-per-Hour,Net 60,2026-08-01,CA,False,False,,n/a
+C0212,Silver Lake Staffing Agency,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 45,2024-07-01,TX,False,False,,n/a
+C0213,Fairview Family Law Firm,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Enterprise Unlimited,Net 60,2026-04-01,CA,False,False,,n/a
+C0214,Westlake Family Law Firm,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Pay-per-Hour,Net 30,2026-06-01,AZ,False,False,,n/a
+C0215,Presidio Mortgage Company,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 15,2025-12-01,CA,False,False,,n/a
+C0216,Harbor Court Reporting Services,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - in progress at year-end,Legal Transcribe Firm,Net 60,2026-08-01,CA,False,False,,n/a
+C0217,Mission Injury Lawyers,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - in progress at year-end,Legal Transcribe Firm,Net 60,2026-08-01,AZ,False,False,,n/a
+C0218,Hampton Mortgage Company,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - in progress at year-end,Sales Call Intelligence Pro,Net 90,2026-09-01,AZ,False,False,,n/a
+C0219,Summit Wealth Advisors,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 60,2024-08-01,CA,False,False,,n/a
+C0220,Del Mar Behavioral Health,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 30,2024-08-01,CA,False,False,,Other EHR
+C0221,Alder Medical Group,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 30,2026-06-01,CA,False,False,,Meridian EHR
+C0222,Westlake Appointment Scheduling Service,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 45,2024-04-01,WA,False,False,,n/a
+C0223,Jefferson Estate Planning Attorneys,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - not converted,Legal Transcribe Firm,Net 60,2025-10-01,OR,False,False,,n/a
+C0224,Valley Solar Installers,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - not converted,Sales Call Intelligence Pro,Net 90,2026-07-01,CA,False,False,,n/a
+C0225,Cedar Orthopedics,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 90,2025-08-01,AZ,True,True,2027-12-31,Meridian EHR
+C0226,Tahoe Urgent Care,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 30,2025-11-01,CA,False,False,,Summit Health Records
+C0227,Orchard Primary Care,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 30,2026-05-01,NV,False,False,,Other EHR
+C0228,Brookside Cardiology Associates,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 15,2025-01-01,NV,True,True,2027-12-31,Meridian EHR
+C0229,Coastal Dental Group,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 30,2025-06-01,NV,True,True,2027-12-31,Meridian EHR
+C0230,Northgate Customer Care Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 30,2025-02-01,OR,False,False,,n/a
+C0231,Eastside Collections Agency,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 15,2025-11-01,CA,False,False,,n/a
+C0232,Lakeview Insurance Agency,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 90,2026-06-01,NV,False,False,,n/a
+C0233,Sierra Answering Service,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 15,2026-07-01,TX,False,False,,n/a
+C0234,Harbor Legal Associates,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - not converted,Legal Transcribe Firm,Net 30,2024-10-01,CA,False,False,,n/a
+C0235,Northgate Eye Care Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 45,2026-02-01,CA,True,True,2027-12-31,Meridian EHR
+C0236,Pacific Mortgage Company,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 60,2024-03-01,CA,False,False,,n/a
+C0237,Vista Mortgage Company,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 90,2024-06-01,CA,False,False,,n/a
+C0238,Laurel Urgent Care,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 30,2025-11-01,WA,False,False,,Summit Health Records
+C0239,Hampton Wealth Advisors,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - in progress at year-end,Sales Call Intelligence Pro,Net 60,2026-05-01,WA,False,False,,n/a
+C0240,Golden State Women's Health Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 90,2024-08-01,NV,True,True,2027-12-31,Summit Health Records
+C0241,Juniper Mortgage Company,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - not converted,Sales Call Intelligence Pro,Net 15,2026-02-01,AZ,False,False,,n/a
+C0242,Hillcrest Behavioral Health,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - in progress at year-end,Clinical Notes Professional (EHR integrated),Net 30,2026-08-01,CA,False,False,,Summit Health Records
+C0243,Pinecrest Behavioral Health,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 15,2026-03-01,CA,False,False,,Meridian EHR
+C0244,Northgate Dental Group,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 30,2026-03-01,OR,True,True,2027-12-31,Meridian EHR
+C0245,Westlake Cardiology Associates,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 45,2026-06-01,CA,False,False,,Other EHR
+C0246,Noe Valley Estate Planning Attorneys,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - converted,Legal Transcribe Firm,Net 60,2024-12-01,CA,False,False,,n/a
+C0247,Harbor Primary Care,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 60,2026-05-01,CA,True,True,2027-12-31,Meridian EHR
+C0248,Liberty Urgent Care,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 15,2026-06-01,CA,True,True,2027-12-31,Other EHR
+C0249,Mesa Family Clinic,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 30,2026-09-01,CA,False,False,,Meridian EHR
+C0250,Fremont Women's Health Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 90,2026-09-01,CA,False,False,,Meridian EHR
+C0251,Sunset Urgent Care,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 30,2025-08-01,CA,False,False,,Other EHR
+C0252,Silver Lake Mortgage Company,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 30,2026-07-01,CA,False,False,,n/a
+C0253,Northgate Telesales Group,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 30,2025-03-01,CA,False,False,,n/a
+C0254,Hampton Court Reporting Services,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - in progress at year-end,Legal Transcribe Firm,Net 60,2026-09-01,CA,False,False,,n/a
+C0255,Mission Auto Group,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - not converted,Sales Call Intelligence Pro,Net 45,2026-04-01,WA,False,False,,n/a
+C0256,Sierra Dental Group,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 60,2024-03-01,TX,True,True,2027-12-31,Meridian EHR
+C0257,Sacramento Dermatology,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 60,2024-10-01,CA,False,False,,Meridian EHR
+C0258,Sierra Call Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 90,2026-03-01,TX,False,False,,n/a
+C0259,Canyon Orthopedics,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 60,2024-07-01,AZ,True,True,2027-12-31,Other EHR
+C0260,Kensington Law Group,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - converted,Legal Transcribe Firm,Net 60,2025-07-01,AZ,False,False,,n/a
+C0261,Pacific Legal Associates,Legal (Legal Transcription),Mic Array Add-on,Direct (hardware),Hardware only,Net 15,2024-06-01,CA,False,False,,n/a
+C0262,Glenwood Dental Group,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 15,2026-04-01,WA,False,False,,Summit Health Records
+C0263,Jefferson Medical Group,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 30,2025-12-01,CA,False,False,,Meridian EHR
+C0264,Vista Realty Group,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 30,2024-12-01,AZ,False,False,,n/a
+C0265,Redwood Customer Care Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 90,2025-05-01,CA,False,False,,n/a
+C0266,Brookside Law Group,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - not converted,Legal Transcribe Firm,Net 60,2026-04-01,OR,False,False,,n/a
+C0267,Fremont Immigration Law Office,Legal (Legal Transcription),Edge Recorder Kit,Direct (hardware),Hardware only,Net 45,2026-05-01,AZ,False,False,,n/a
+C0268,Sacramento Realty Group,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 90,2024-04-01,AZ,False,False,,n/a
+C0269,Sunset Customer Care Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 90,2025-02-01,WA,False,False,,n/a
+C0270,Northgate Urgent Care,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 30,2025-05-01,CA,False,False,,Meridian EHR
+C0271,Liberty Eye Care Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 30,2025-05-01,TX,True,True,2027-12-31,Summit Health Records
+C0272,Sacramento Customer Care Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 60,2024-07-01,CA,False,False,,n/a
+C0273,Del Mar Estate Planning Attorneys,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - not converted,Legal Transcribe Firm,Net 60,2025-10-01,CA,False,False,,n/a
+C0274,Mesa Solar Installers,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 90,2026-01-01,CA,False,False,,n/a
+C0275,Silver Lake Physical Therapy,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 30,2024-07-01,CA,False,False,,Summit Health Records
+C0276,Mesa Women's Health Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 30,2025-06-01,CA,False,False,,Meridian EHR
+C0277,Parkside Mortgage Company,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 15,2025-11-01,WA,False,False,,n/a
+C0278,San Mateo Help Desk Outsourcing,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 30,2024-05-01,WA,False,False,,n/a
+C0279,Laurel Pediatrics,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 45,2024-06-01,CA,False,False,,Meridian EHR
+C0280,Newport Orthopedics,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 60,2024-11-01,CA,True,True,2027-12-31,Summit Health Records
+C0281,Fremont Cardiology Associates,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 90,2025-02-01,OR,True,True,2027-12-31,Meridian EHR
+C0282,Riverside Answering Service,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 15,2025-08-01,OR,False,False,,n/a
+C0283,Birchwood Telesales Group,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 30,2024-04-01,OR,False,False,,n/a
+C0284,Bayview Collections Agency,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 90,2024-12-01,CA,False,False,,n/a
+C0285,Summit Eye Care Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 60,2025-02-01,CA,False,False,,Meridian EHR
+C0286,Harbor Pediatrics,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 30,2024-12-01,CA,True,True,2027-12-31,Other EHR
+C0287,Sunset Staffing Agency,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 60,2026-03-01,CA,False,False,,n/a
+C0288,Sierra Dermatology,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 45,2025-01-01,CA,True,True,2027-12-31,Other EHR
+C0289,Del Mar Answering Service,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 30,2026-02-01,CA,False,False,,n/a
+C0290,Fairview Realty Group,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 60,2026-07-01,AZ,False,False,,n/a
+C0291,Kingston Insurance Agency,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 45,2024-06-01,OR,False,False,,n/a
+C0292,Maplewood Law Group,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - not converted,Legal Transcribe Firm,Net 45,2025-06-01,CA,False,False,,n/a
+C0293,Pacific Court Reporting Services,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - not converted,Legal Transcribe Firm,Net 30,2025-12-01,OR,False,False,,n/a
+C0294,Bayview Dermatology,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 30,2024-08-01,NV,False,False,,Summit Health Records
+C0295,Jefferson Solar Installers,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 60,2026-02-01,NV,False,False,,n/a
+C0296,Orchard Dental Group,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 30,2024-05-01,WA,True,True,2027-12-31,Other EHR
+C0297,Alder Court Reporting Services,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Pay-per-Hour,Net 60,2026-06-01,CA,False,False,,n/a
+C0298,Birchwood Women's Health Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 60,2024-04-01,CA,False,False,,Summit Health Records
+C0299,Redwood Estate Planning Attorneys,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Pay-per-Hour,Net 30,2026-02-01,CA,False,False,,n/a
+C0300,Juniper Women's Health Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 30,2024-05-01,AZ,True,True,2027-12-31,Meridian EHR
+C0301,Hillcrest Mortgage Company,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - not converted,Sales Call Intelligence Pro,Net 15,2024-11-01,TX,False,False,,n/a
+C0302,Brookside Primary Care,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 15,2025-12-01,CA,True,True,2027-12-31,Meridian EHR
+C0303,Juniper Auto Group,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 60,2024-05-01,AZ,False,False,,n/a
+C0304,Mission Court Reporting Services,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - converted,Legal Transcribe Firm,Net 30,2026-05-01,OR,False,False,,n/a
+C0305,Silver Lake Urgent Care,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 15,2026-06-01,AZ,True,True,2027-12-31,Other EHR
+C0306,Rosewood Dermatology,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 60,2025-12-01,CA,True,True,2027-12-31,Meridian EHR
+C0307,Alder Family Clinic,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 30,2025-10-01,TX,False,False,,Meridian EHR
+C0308,Highland Legal Associates,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Enterprise Unlimited,Net 60,2024-04-01,CA,False,False,,n/a
+C0309,Noe Valley Home Security Sales,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - not converted,Sales Call Intelligence Pro,Net 90,2024-12-01,OR,False,False,,n/a
+C0310,Harbor Dental Group,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - in progress at year-end,Clinical Notes Professional (EHR integrated),Net 30,2026-08-01,CA,False,False,,Summit Health Records
+C0311,Laurel Law Group,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - converted,Legal Transcribe Firm,Net 30,2026-07-01,TX,False,False,,n/a
+C0312,Liberty Community Hospital,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 60,2025-07-01,AZ,False,False,,Summit Health Records
+C0313,Kensington Dental Group,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - in progress at year-end,Clinical Notes Professional (EHR integrated),Net 30,2026-07-01,WA,True,True,2027-12-31,Other EHR
+C0314,Juniper Physical Therapy,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 30,2025-09-01,AZ,True,True,2027-12-31,Other EHR
+C0315,Newport Women's Health Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 30,2026-03-01,WA,False,False,,Other EHR
+C0316,Silver Lake Dermatology,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 45,2025-06-01,CA,True,True,2027-12-31,Summit Health Records
+C0317,Fairview Mortgage Company,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 60,2025-08-01,OR,False,False,,n/a
+C0318,Del Mar Employment Law Firm,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - not converted,Legal Transcribe Firm,Net 60,2025-01-01,CA,False,False,,n/a
+C0319,Canyon Family Clinic,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 45,2026-03-01,NV,True,True,2027-12-31,Other EHR
+C0320,Riverside Orthopedics,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 30,2025-10-01,CA,True,True,2027-12-31,Summit Health Records
+C0321,Orchard Appointment Scheduling Service,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 30,2024-04-01,NV,False,False,,n/a
+C0322,Elmwood Injury Lawyers,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - not converted,Legal Transcribe Firm,Net 15,2025-11-01,OR,False,False,,n/a
+C0323,Willow Creek Court Reporting Services,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - converted,Legal Transcribe Firm,Net 60,2026-04-01,CA,False,False,,n/a
+C0324,Glenwood Legal Associates,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - not converted,Legal Transcribe Firm,Net 15,2024-10-01,WA,False,False,,n/a
+C0325,Elmwood Family Law Firm,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - converted,Legal Transcribe Firm,Net 60,2025-05-01,CA,False,False,,n/a
+C0326,Meadowbrook Dental Group,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 60,2025-07-01,NV,False,False,,Other EHR
+C0327,Orchard Realty Group,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - in progress at year-end,Sales Call Intelligence Pro,Net 15,2026-08-01,AZ,False,False,,n/a
+C0328,Kensington Estate Planning Attorneys,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Pay-per-Hour,Net 30,2024-02-01,CA,False,False,,n/a
+C0329,Canyon Dermatology,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 30,2024-10-01,CA,False,False,,Other EHR
+C0330,Willow Creek Physical Therapy,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 90,2026-07-01,TX,False,False,,Meridian EHR
+C0331,Golden State Solar Installers,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - not converted,Sales Call Intelligence Pro,Net 90,2025-05-01,TX,False,False,,n/a
+C0332,Jefferson Eye Care Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 45,2026-07-01,CA,False,False,,Other EHR
+C0333,Rosewood Call Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - in progress at year-end,Sales Call Intelligence Pro,Net 90,2025-12-01,CA,False,False,,n/a
+C0334,Birchwood Orthopedics,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 60,2025-08-01,TX,True,True,2027-12-31,Meridian EHR
+C0335,Golden State Home Security Sales,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - not converted,Sales Call Intelligence Pro,Net 15,2026-06-01,CA,False,False,,n/a
+C0336,Meadowbrook Urgent Care,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 30,2026-08-01,CA,True,True,2027-12-31,Other EHR
+C0337,Juniper Cardiology Associates,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 60,2026-02-01,TX,True,True,2027-12-31,Other EHR
+C0338,Sacramento Call Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 60,2026-03-01,WA,False,False,,n/a
+C0339,Pacific Cardiology Associates,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 30,2025-01-01,WA,True,True,2027-12-31,Other EHR
+C0340,Parkside Estate Planning Attorneys,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - in progress at year-end,Legal Transcribe Firm,Net 60,2026-09-01,CA,False,False,,n/a
+C0341,Willow Creek Pediatrics,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 30,2025-07-01,CA,True,True,2027-12-31,Meridian EHR
+C0342,Parkside Primary Care,Healthcare (Clinical Documentation),Edge Recorder Kit,Direct (hardware),Hardware only,Net 30,2025-05-01,CA,True,True,2027-12-31,Meridian EHR
+C0343,Hampton Insurance Agency,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 45,2026-04-01,CA,False,False,,n/a
+C0344,Valley Auto Group,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 60,2024-09-01,CA,False,False,,n/a
+C0345,Valley Insurance Agency,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 90,2025-01-01,WA,False,False,,n/a
+C0346,Meadowbrook Customer Support Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - not converted,Sales Call Intelligence Pro,Net 60,2025-12-01,NV,False,False,,n/a
+C0347,Rosewood Estate Planning Attorneys,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Enterprise Unlimited,Net 60,2026-03-01,CA,False,False,,n/a
+C0348,Juniper Legal Associates,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - not converted,Legal Transcribe Firm,Net 30,2026-02-01,AZ,False,False,,n/a
+C0349,Liberty Dermatology,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 30,2026-05-01,CA,False,False,,Meridian EHR
+C0350,Rosewood Cardiology Associates,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 30,2024-10-01,WA,True,True,2027-12-31,Other EHR
+C0351,Canyon Dental Group,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 60,2026-04-01,CA,True,True,2027-12-31,Meridian EHR
+C0352,Silver Lake Family Clinic,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 30,2025-05-01,WA,False,False,,Other EHR
+C0353,Hampton Women's Health Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 30,2024-06-01,WA,False,False,,Other EHR
+C0354,Redwood Medical Group,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 30,2024-10-01,WA,True,True,2027-12-31,Other EHR
+C0355,Liberty Mortgage Company,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 30,2024-08-01,CA,False,False,,n/a
+C0356,Meadowbrook Customer Care Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 45,2024-07-01,CA,False,False,,n/a
+C0357,Mission Women's Health Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 30,2024-09-01,NV,True,True,2027-12-31,Other EHR
+C0358,Glenwood Pediatrics,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 45,2024-05-01,WA,False,False,,Other EHR
+C0359,Vista Customer Support Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 60,2026-01-01,WA,False,False,,n/a
+C0360,Jefferson Mortgage Company,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 15,2026-01-01,NV,False,False,,n/a
+C0361,Maplewood Primary Care,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 30,2024-04-01,AZ,False,False,,Other EHR
+C0362,Redwood Realty Group,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 15,2024-10-01,CA,False,False,,n/a
+C0363,Fremont Call Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - in progress at year-end,Sales Call Intelligence Pro,Net 30,2026-05-01,CA,False,False,,n/a
+C0364,Jefferson Urgent Care,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 45,2024-08-01,CA,True,True,2027-12-31,Other EHR
+C0365,Presidio Call Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 60,2025-07-01,CA,False,False,,n/a
+C0366,Pinecrest Appointment Scheduling Service,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 60,2026-06-01,WA,False,False,,n/a
+C0367,Kensington Immigration Law Office,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - converted,Legal Transcribe Firm,Net 30,2026-02-01,AZ,False,False,,n/a
+C0368,Kensington Staffing Agency,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 15,2024-11-01,WA,False,False,,n/a
+C0369,Rosewood Customer Support Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - not converted,Sales Call Intelligence Pro,Net 15,2025-03-01,OR,False,False,,n/a
+C0370,Alder Home Security Sales,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 60,2026-09-01,CA,False,False,,n/a
+C0371,Juniper Answering Service,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 15,2026-02-01,CA,False,False,,n/a
+C0372,Eastside Employment Law Firm,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - converted,Legal Transcribe Firm,Net 60,2025-01-01,OR,False,False,,n/a
+C0373,Union Square Collections Agency,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - not converted,Sales Call Intelligence Pro,Net 90,2026-02-01,NV,False,False,,n/a
+C0374,Sierra Women's Health Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 30,2024-08-01,AZ,False,False,,Meridian EHR
+C0375,Canyon Family Law Firm,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Pay-per-Hour,Net 30,2026-02-01,AZ,False,False,,n/a
+C0376,Lakeview Cardiology Associates,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 60,2025-10-01,AZ,True,True,2027-12-31,Other EHR
+C0377,Pacific Family Clinic,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 60,2026-04-01,CA,False,False,,Meridian EHR
+C0378,Sunset Solar Installers,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - not converted,Sales Call Intelligence Pro,Net 60,2024-08-01,CA,False,False,,n/a
+C0379,Silver Lake Wealth Advisors,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 15,2024-02-01,CA,False,False,,n/a
+C0380,Kingston Dermatology,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 30,2024-11-01,WA,False,False,,Other EHR
+C0381,Fairview Urgent Care,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 60,2025-03-01,CA,False,False,,Other EHR
+C0382,Willow Creek Auto Group,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 60,2025-12-01,AZ,False,False,,n/a
+C0383,Valley Pediatrics,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 30,2024-02-01,CA,True,True,2027-12-31,Meridian EHR
+C0384,Pacific Wealth Advisors,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 30,2025-11-01,CA,False,False,,n/a
+C0385,Juniper Dental Group,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 30,2026-02-01,CA,False,False,,Other EHR
+C0386,Clearwater Medical Group,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 45,2025-11-01,CA,False,False,,Other EHR
+C0387,Sacramento Injury Lawyers,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - not converted,Legal Transcribe Firm,Net 90,2024-05-01,NV,False,False,,n/a
+C0388,Del Mar Legal Associates,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - converted,Legal Transcribe Firm,Net 30,2025-04-01,CA,False,False,,n/a
+C0389,Bayview Insurance Agency,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 15,2026-02-01,AZ,False,False,,n/a
+C0390,Eastside Customer Support Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 15,2024-10-01,OR,False,False,,n/a
+C0391,Elmwood Orthopedics,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 90,2024-03-01,CA,False,False,,Other EHR
+C0392,Parkside Answering Service,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 90,2026-01-01,OR,False,False,,n/a
+C0393,Sunset Employment Law Firm,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - in progress at year-end,Legal Transcribe Firm,Net 30,2026-09-01,CA,False,False,,n/a
+C0394,Foothill Call Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 90,2026-09-01,TX,False,False,,n/a
+C0395,Marina Immigration Law Office,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Pay-per-Hour,Net 30,2025-05-01,CA,False,False,,n/a
+C0396,Westlake Auto Group,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - not converted,Sales Call Intelligence Pro,Net 30,2024-07-01,WA,False,False,,n/a
+C0397,Sacramento Family Clinic,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 15,2025-05-01,TX,True,True,2027-12-31,Other EHR
+C0398,Birchwood Physical Therapy,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 30,2025-12-01,CA,False,False,,Other EHR
+C0399,Clearwater Orthopedics,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 45,2026-04-01,WA,False,False,,Meridian EHR
+C0400,Meadowbrook Family Clinic,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 45,2025-04-01,CA,False,False,,Other EHR
+C0401,Sierra Community Hospital,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 30,2024-04-01,CA,False,False,,Meridian EHR
+C0402,Ocean Orthopedics,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 30,2026-04-01,WA,True,True,2027-12-31,Meridian EHR
+C0403,Noe Valley Insurance Agency,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 90,2026-05-01,CA,False,False,,n/a
+C0404,Mesa Primary Care,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 45,2026-03-01,AZ,True,True,2027-12-31,Meridian EHR
+C0405,Bayview Telesales Group,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - not converted,Sales Call Intelligence Pro,Net 15,2025-12-01,CA,False,False,,n/a
+C0406,Marina Urgent Care,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 30,2025-07-01,OR,True,True,2027-12-31,Other EHR
+C0407,Kensington Dermatology,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 30,2024-10-01,CA,True,True,2027-12-31,Other EHR
+C0408,Cedar Pediatrics,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 15,2025-01-01,CA,True,True,2027-12-31,Meridian EHR
+C0409,Redwood Law Group,Legal (Legal Transcription),Edge Recorder Kit,Direct (hardware),Hardware only,Net 30,2026-08-01,AZ,False,False,,n/a
+C0410,Union Square Eye Care Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 30,2025-06-01,CA,True,True,2027-12-31,Meridian EHR
+C0411,Cedar Solar Installers,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - not converted,Sales Call Intelligence Pro,Net 60,2025-08-01,TX,False,False,,n/a
+C0412,Oakland Law Group,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - not converted,Legal Transcribe Firm,Net 30,2024-08-01,WA,False,False,,n/a
+C0413,Clearwater Help Desk Outsourcing,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 30,2025-12-01,CA,False,False,,n/a
+C0414,Rosewood Immigration Law Office,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - converted,Legal Transcribe Firm,Net 90,2026-04-01,NV,False,False,,n/a
+C0415,Lakeview Community Hospital,Healthcare (Clinical Documentation),Mic Array Add-on,Direct (hardware),Hardware only,Net 15,2026-07-01,TX,False,False,,Meridian EHR
+C0416,Hillcrest Pediatrics,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 45,2026-02-01,NV,False,False,,Meridian EHR
+C0417,Valley Mortgage Company,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 60,2024-09-01,OR,False,False,,n/a
+C0418,Willow Creek Family Clinic,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 90,2025-02-01,WA,False,False,,Other EHR
+C0419,Brookside Customer Care Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - not converted,Sales Call Intelligence Pro,Net 15,2025-04-01,OR,False,False,,n/a
+C0420,Presidio Community Hospital,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 30,2025-05-01,CA,False,False,,Meridian EHR
+C0421,Ocean Urgent Care,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 15,2025-09-01,CA,False,False,,Other EHR
+C0422,Pinecrest Law Group,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - converted,Legal Transcribe Firm,Net 60,2025-09-01,CA,False,False,,n/a
+C0423,Jefferson Orthopedics,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 30,2026-05-01,CA,False,False,,Meridian EHR
+C0424,Willow Creek Solar Installers,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 90,2025-09-01,OR,False,False,,n/a
+C0425,Marina Customer Care Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - in progress at year-end,Sales Call Intelligence Pro,Net 90,2026-05-01,CA,False,False,,n/a
+C0426,Foothill Dermatology,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - in progress at year-end,Clinical Notes Professional (EHR integrated),Net 45,2026-09-01,WA,False,False,,Summit Health Records
+C0427,Glenwood Appointment Scheduling Service,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 15,2025-06-01,AZ,False,False,,n/a
+C0428,Bayview Family Clinic,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 60,2025-11-01,CA,True,True,2027-12-31,Meridian EHR
+C0429,Alder Appointment Scheduling Service,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 15,2025-05-01,CA,False,False,,n/a
+C0430,Union Square Family Law Firm,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - not converted,Legal Transcribe Firm,Net 90,2025-12-01,WA,False,False,,n/a
+C0431,Pinecrest Customer Care Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 90,2024-01-01,CA,False,False,,n/a
+C0432,Tahoe Orthopedics,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 90,2025-09-01,NV,True,True,2027-12-31,Meridian EHR
+C0433,Willow Creek Eye Care Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 45,2025-04-01,CA,True,True,2027-12-31,Summit Health Records
+C0434,San Mateo Estate Planning Attorneys,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - converted,Legal Transcribe Firm,Net 60,2025-08-01,WA,False,False,,n/a
+C0435,Lakeview Legal Associates,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Enterprise Unlimited,Net 45,2026-09-01,TX,False,False,,n/a
+C0436,Canyon Insurance Agency,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 90,2026-07-01,CA,False,False,,n/a
+C0437,Berkeley Realty Group,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - in progress at year-end,Sales Call Intelligence Pro,Net 90,2026-05-01,AZ,False,False,,n/a
+C0438,Juniper Employment Law Firm,Legal (Legal Transcription),Edge Recorder Kit,Direct (hardware),Hardware only,Net 30,2024-04-01,WA,False,False,,n/a
+C0439,Valley Law Group,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Pay-per-Hour,Net 60,2026-07-01,CA,False,False,,n/a
+C0440,Golden State Behavioral Health,Healthcare (Clinical Documentation),Edge Recorder Kit,Direct (hardware),Hardware only,Net 45,2024-08-01,WA,False,False,,Summit Health Records
+C0441,Meadowbrook Dermatology,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 30,2024-10-01,CA,True,True,2027-12-31,Summit Health Records
+C0442,Elmwood Physical Therapy,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 30,2026-01-01,NV,False,False,,Meridian EHR
+C0443,Marina Physical Therapy,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 90,2026-08-01,TX,True,True,2027-12-31,Meridian EHR
+C0444,Liberty Behavioral Health,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 60,2025-04-01,CA,True,True,2027-12-31,Summit Health Records
+C0445,Kingston Community Hospital,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 30,2025-01-01,AZ,True,True,2027-12-31,Other EHR
+C0446,Fremont Collections Agency,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 45,2026-03-01,WA,False,False,,n/a
+C0447,Union Square Court Reporting Services,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Pay-per-Hour,Net 60,2024-05-01,CA,False,False,,n/a
+C0448,Orchard Eye Care Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 45,2026-05-01,CA,False,False,,Other EHR
+C0449,Del Mar Women's Health Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 30,2025-05-01,AZ,False,False,,Other EHR
+C0450,Newport Dental Group,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 30,2026-04-01,CA,True,True,2027-12-31,Meridian EHR
+C0451,Parkside Call Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - not converted,Sales Call Intelligence Pro,Net 90,2026-04-01,NV,False,False,,n/a
+C0452,Sacramento Urgent Care,Healthcare (Clinical Documentation),Edge Recorder Kit,Direct (hardware),Hardware only,Net 30,2026-03-01,CA,False,False,,Meridian EHR
+C0453,Harbor Law Group,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - converted,Legal Transcribe Firm,Net 30,2024-10-01,CA,False,False,,n/a
+C0454,Mission Employment Law Firm,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Pay-per-Hour,Net 60,2026-01-01,AZ,False,False,,n/a
+C0455,Hillcrest Customer Care Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - not converted,Sales Call Intelligence Pro,Net 60,2024-10-01,CA,False,False,,n/a
+C0456,Fairview Customer Support Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - not converted,Sales Call Intelligence Pro,Net 90,2025-10-01,OR,False,False,,n/a
+C0457,Silver Lake Immigration Law Office,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - converted,Legal Transcribe Firm,Net 60,2025-07-01,CA,False,False,,n/a
+C0458,Sunset Physical Therapy,Healthcare (Clinical Documentation),Mic Array Add-on,Direct (hardware),Hardware only,Net 15,2025-02-01,CA,False,False,,Other EHR
+C0459,Newport Pediatrics,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - in progress at year-end,Clinical Notes Professional (EHR integrated),Net 30,2026-08-01,CA,True,True,2027-12-31,Meridian EHR
+C0460,Cedar Eye Care Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 30,2025-06-01,AZ,True,True,2027-12-31,Summit Health Records
+C0461,Birchwood Customer Support Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Enterprise Unlimited,Net 60,2024-04-01,CA,False,False,,n/a
+C0462,Northgate Dermatology,Healthcare (Clinical Documentation),Edge Recorder Kit,Direct (hardware),Hardware only,Net 45,2025-11-01,TX,False,False,,Other EHR
+C0463,Fremont Orthopedics,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 60,2025-03-01,CA,False,False,,Other EHR
+C0464,Valley Family Law Firm,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - not converted,Legal Transcribe Firm,Net 60,2025-08-01,CA,False,False,,n/a
+C0465,Willow Creek Orthopedics,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 15,2024-05-01,TX,True,True,2027-12-31,Meridian EHR
+C0466,Silver Lake Injury Lawyers,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - converted,Legal Transcribe Firm,Net 30,2025-08-01,OR,False,False,,n/a
+C0467,Sacramento Cardiology Associates,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 30,2025-02-01,CA,False,False,,Meridian EHR
+C0468,Canyon Auto Group,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 60,2025-08-01,CA,False,False,,n/a
+C0469,Highland Collections Agency,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 60,2025-06-01,WA,False,False,,n/a
+C0470,Riverside Primary Care,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 45,2025-04-01,CA,True,True,2027-12-31,Meridian EHR
+C0471,Alder Urgent Care,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 30,2024-10-01,WA,True,True,2027-12-31,Summit Health Records
+C0472,Orchard Call Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 30,2026-03-01,CA,False,False,,n/a
+C0473,Meadowbrook Cardiology Associates,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 30,2026-03-01,WA,True,True,2027-12-31,Meridian EHR
+C0474,Cedar Injury Lawyers,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Pay-per-Hour,Net 90,2025-09-01,WA,False,False,,n/a
+C0475,Hampton Eye Care Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 30,2024-03-01,CA,True,True,2027-12-31,Summit Health Records
+C0476,Fairview Solar Installers,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - in progress at year-end,Sales Call Intelligence Pro,Net 90,2026-08-01,WA,False,False,,n/a
+C0477,Golden State Physical Therapy,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 45,2026-05-01,CA,False,False,,Meridian EHR
+C0478,Brookside Family Law Firm,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Pay-per-Hour,Net 15,2025-02-01,CA,False,False,,n/a
+C0479,Ironwood Collections Agency,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - in progress at year-end,Sales Call Intelligence Pro,Net 30,2026-02-01,OR,False,False,,n/a
+C0480,Clearwater Law Group,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - converted,Legal Transcribe Firm,Net 15,2026-04-01,CA,False,False,,n/a
+C0481,Redwood Court Reporting Services,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Pay-per-Hour,Net 90,2025-10-01,CA,False,False,,n/a
+C0482,Jefferson Auto Group,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - not converted,Sales Call Intelligence Pro,Net 60,2024-01-01,AZ,False,False,,n/a
+C0483,Laurel Telesales Group,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 60,2025-08-01,WA,False,False,,n/a
+C0484,Hampton Medical Group,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 30,2025-12-01,CA,True,True,2027-12-31,Meridian EHR
+C0485,Meadowbrook Realty Group,Sales Teams (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 15,2026-06-01,CA,False,False,,n/a
+C0486,Orchard Estate Planning Attorneys,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - not converted,Legal Transcribe Firm,Net 30,2025-07-01,CA,False,False,,n/a
+C0487,Mesa Court Reporting Services,Legal (Legal Transcription),Curiosity Legal Transcribe,Pilot - not converted,Legal Transcribe Firm,Net 90,2025-08-01,OR,False,False,,n/a
+C0488,Golden State Family Law Firm,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Enterprise Unlimited,Net 60,2024-02-01,AZ,False,False,,n/a
+C0489,Foothill Behavioral Health,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - converted,Clinical Notes Professional (EHR integrated),Net 45,2024-07-01,WA,False,False,,Summit Health Records
+C0490,Seaside Primary Care,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Pay-per-Encounter,Net 45,2025-03-01,CA,False,False,,Meridian EHR
+C0491,Cedar Call Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - not converted,Sales Call Intelligence Pro,Net 90,2026-08-01,CA,False,False,,n/a
+C0492,Canyon Appointment Scheduling Service,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 90,2025-01-01,CA,False,False,,n/a
+C0493,Cedar Physical Therapy,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 90,2026-02-01,CA,False,False,,Meridian EHR
+C0494,Laurel Medical Group,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Pilot - not converted,Clinical Notes Professional (EHR integrated),Net 30,2025-07-01,CA,False,False,,Meridian EHR
+C0495,Noe Valley Dental Group,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 30,2026-08-01,OR,True,True,2027-12-31,Other EHR
+C0496,Canyon Call Center,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Direct,Sales Call Intelligence Pay-per-Minute,Net 15,2026-07-01,CA,False,False,,n/a
+C0497,Clearwater Telesales Group,Contact Centers (Sales Call Intelligence),Curiosity Sales Call Intelligence,Pilot - converted,Sales Call Intelligence Pro,Net 30,2025-07-01,WA,False,False,,n/a
+C0498,Valley Women's Health Center,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 30,2026-02-01,AZ,False,False,,Summit Health Records
+C0499,Eastside Community Hospital,Healthcare (Clinical Documentation),Curiosity Clinical Notes,Direct,Clinical Notes Enterprise Unlimited,Net 45,2025-02-01,NV,False,False,,Summit Health Records
+C0500,Granite Legal Group,Legal (Legal Transcription),Curiosity Legal Transcribe,Direct,Legal Transcribe Firm,Net 30,2026-02-01,CA,False,False,,n/a

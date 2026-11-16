@@ -1,0 +1,18 @@
+source,vendor,date,description,amount,proposed_class,capitalized
+AP,Apple Business Store,2026-01-13,MacBook Pro laptops x2,5600.0,Computer Equipment,Yes
+AP,Apple Business Store,2026-02-06,MacBook Pro laptops x3,8400.0,Computer Equipment,Yes
+AP,Dell Technologies Servers,2026-02-13,GPU Server - Dell PowerEdge,45000.0,Computer Equipment,Yes
+AP,Apple Business Store,2026-03-20,MacBook Pro laptops x1,2800.0,Computer Equipment,Yes
+AP,Apple Business Store,2026-04-09,MacBook Pro laptops x1,2800.0,Computer Equipment,Yes
+AP,Apple Business Store,2026-05-11,MacBook Pro laptops x2,5600.0,Computer Equipment,Yes
+AP,Apple Business Store,2026-06-11,MacBook Pro laptops x2,5600.0,Computer Equipment,Yes
+AP,Dell Technologies Servers,2026-06-13,GPU Server - Dell PowerEdge,45000.0,Computer Equipment,Yes
+AP,Apple Business Store,2026-07-11,MacBook Pro laptops x6,16800.0,Computer Equipment,Yes
+AP,Apple Business Store,2026-08-10,MacBook Pro laptops x3,8400.0,Computer Equipment,Yes
+AP,Apple Business Store,2026-09-09,MacBook Pro laptops x4,11200.0,Computer Equipment,Yes
+AP,Dell Technologies Servers,2026-10-13,GPU Server - Dell PowerEdge,45000.0,Computer Equipment,Yes
+AP,Steelcase Office Furniture,2026-03-20,Conference room furniture,25000.0,Furniture & Fixtures,Yes
+AP,Apple Business Store,2026-02-09,USB-C docking stations x5,1150.0,Computer Equipment,Yes
+AP,Dell Technologies Servers,2026-01-18,Dell rebate - GPU servers (vendor credit memo),-4500.0,Computer Equipment,Yes
+AP,Apple Business Store (Ramp card),2026-02-10,MacBook Pro 16 (Ramp card purchase),2950.0,Computer Equipment,Yes
+Ramp,Apple Business Store,2026-03-06,Refund - MacBook Pro 16 returned,-2950.0,Computer Equipment,No - refund not synced

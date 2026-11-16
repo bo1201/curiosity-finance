@@ -1,0 +1,441 @@
+period,quarter,partner_id,customer_id,customer_name,revenue_elements,revenue_recognized,cum_revenue_recognized,cum_cash_received,fee_base,fee_rate,partner_fee
+2026-09,2026-Q3,PTR-01,C0003,Juniper Eye Care Center,Subscription,30751.84,,,30751.84,0.04,1230.07
+2026-10,2026-Q4,PTR-01,C0003,Juniper Eye Care Center,Subscription,30751.84,,,30751.84,0.02,615.04
+2026-08,2026-Q3,PTR-05,C0027,Sierra Orthopedics,Subscription,137409.74,,,137409.74,0.03,4122.29
+2026-09,2026-Q3,PTR-05,C0027,Sierra Orthopedics,Subscription,137409.74,,,137409.74,0.03,4122.29
+2026-10,2026-Q4,PTR-05,C0027,Sierra Orthopedics,Subscription,137409.74,,,137409.74,0.03,4122.29
+2026-01,2026-Q1,PTR-03,C0031,San Mateo Realty Group,Subscription,14269.46,,,14269.46,0.05,713.47
+2026-02,2026-Q1,PTR-03,C0031,San Mateo Realty Group,Subscription,14269.46,,,14269.46,0.05,713.47
+2026-03,2026-Q1,PTR-03,C0031,San Mateo Realty Group,Subscription,14269.46,,,14269.46,0.05,713.47
+2026-04,2026-Q2,PTR-03,C0031,San Mateo Realty Group,Subscription,14269.46,,,14269.46,0.05,713.47
+2026-05,2026-Q2,PTR-03,C0031,San Mateo Realty Group,Subscription,14269.46,,,14269.46,0.05,713.47
+2026-06,2026-Q2,PTR-03,C0031,San Mateo Realty Group,Subscription,14269.46,,,14269.46,0.05,713.47
+2026-07,2026-Q3,PTR-03,C0031,San Mateo Realty Group,Subscription,14269.46,,,14269.46,0.05,713.47
+2026-08,2026-Q3,PTR-03,C0031,San Mateo Realty Group,Subscription,14269.46,,,14269.46,0.05,713.47
+2026-09,2026-Q3,PTR-03,C0031,San Mateo Realty Group,Subscription,14269.46,,,14269.46,0.05,713.47
+2026-10,2026-Q4,PTR-03,C0031,San Mateo Realty Group,Subscription,14269.46,,,14269.46,0.05,713.47
+2026-04,2026-Q2,PTR-01,C0033,Jefferson Pediatrics,Subscription,58065.0,,,58065.0,0.08,4645.2
+2026-05,2026-Q2,PTR-01,C0033,Jefferson Pediatrics,Subscription,58065.0,,,58065.0,0.08,4645.2
+2026-06,2026-Q2,PTR-01,C0033,Jefferson Pediatrics,Subscription,58065.0,,,58065.0,0.08,4645.2
+2026-07,2026-Q3,PTR-01,C0033,Jefferson Pediatrics,Subscription,58065.0,,,58065.0,0.04,2322.6
+2026-08,2026-Q3,PTR-01,C0033,Jefferson Pediatrics,Subscription,58065.0,,,58065.0,0.04,2322.6
+2026-09,2026-Q3,PTR-01,C0033,Jefferson Pediatrics,Subscription,58065.0,,,58065.0,0.04,2322.6
+2026-10,2026-Q4,PTR-01,C0033,Jefferson Pediatrics,Subscription,58065.0,,,58065.0,0.02,1161.3
+2026-08,2026-Q3,PTR-05,C0040,Del Mar Community Hospital,Subscription,87617.9,,,87617.9,0.03,2628.54
+2026-09,2026-Q3,PTR-05,C0040,Del Mar Community Hospital,Subscription,87617.9,,,87617.9,0.03,2628.54
+2026-10,2026-Q4,PTR-05,C0040,Del Mar Community Hospital,Subscription,87617.9,,,87617.9,0.03,2628.54
+2026-08,2026-Q3,PTR-05,C0048,Birchwood Medical Group,Pilot Subscription,39816.67,,,39816.67,0.03,1194.5
+2026-09,2026-Q3,PTR-05,C0048,Birchwood Medical Group,Pilot Subscription,39816.65,,,39816.65,0.03,1194.5
+2025-08,2025-Q3,PTR-01,C0049,Ocean Pediatrics,Pilot Subscription,10925.0,,,10925.0,0.1,1092.5
+2025-09,2025-Q3,PTR-01,C0049,Ocean Pediatrics,Pilot Subscription,10925.0,,,10925.0,0.1,1092.5
+2025-10,2025-Q4,PTR-01,C0049,Ocean Pediatrics,Pilot Subscription,10925.0,,,10925.0,0.1,1092.5
+2025-11,2025-Q4,PTR-01,C0049,Ocean Pediatrics,Pilot Subscription,10925.0,,,10925.0,0.1,1092.5
+2025-12,2025-Q4,PTR-01,C0049,Ocean Pediatrics,Pilot Subscription,10925.0,,,10925.0,0.1,1092.5
+2026-01,2026-Q1,PTR-01,C0049,Ocean Pediatrics,Pilot Subscription,10925.0,,,10925.0,0.08,874.0
+2026-02,2026-Q1,PTR-01,C0049,Ocean Pediatrics,Pilot Subscription,10925.0,,,10925.0,0.08,874.0
+2026-03,2026-Q1,PTR-01,C0049,Ocean Pediatrics,Pilot Subscription,10925.0,,,10925.0,0.08,874.0
+2026-04,2026-Q2,PTR-01,C0049,Ocean Pediatrics,Pilot Subscription,10925.0,,,10925.0,0.08,874.0
+2026-05,2026-Q2,PTR-01,C0049,Ocean Pediatrics,Pilot Subscription,10925.0,,,10925.0,0.08,874.0
+2026-06,2026-Q2,PTR-01,C0049,Ocean Pediatrics,Pilot Subscription,10925.0,,,10925.0,0.08,874.0
+2026-07,2026-Q3,PTR-01,C0049,Ocean Pediatrics,Pilot Subscription,10925.0,,,10925.0,0.04,437.0
+2026-08,2026-Q3,PTR-05,C0057,Orchard Women's Health Center,Subscription,15129.44,,,15129.44,0.03,453.88
+2026-09,2026-Q3,PTR-05,C0057,Orchard Women's Health Center,Subscription,15129.44,,,15129.44,0.03,453.88
+2026-10,2026-Q4,PTR-05,C0057,Orchard Women's Health Center,Subscription,15129.44,,,15129.44,0.03,453.88
+2025-02,2025-Q1,PTR-04,C0082,Lakeview Primary Care,Subscription,15600.82,,,15600.82,0.04,624.03
+2025-03,2025-Q1,PTR-04,C0082,Lakeview Primary Care,Subscription,15600.82,,,15600.82,0.04,624.03
+2025-04,2025-Q2,PTR-04,C0082,Lakeview Primary Care,Subscription,15600.82,,,15600.82,0.04,624.03
+2025-05,2025-Q2,PTR-04,C0082,Lakeview Primary Care,Subscription,15600.82,,,15600.82,0.04,624.03
+2025-06,2025-Q2,PTR-04,C0082,Lakeview Primary Care,Subscription,15600.82,,,15600.82,0.04,624.03
+2025-07,2025-Q3,PTR-04,C0082,Lakeview Primary Care,Subscription,15600.82,,,15600.82,0.04,624.03
+2025-08,2025-Q3,PTR-04,C0082,Lakeview Primary Care,Subscription,15600.82,,,15600.82,0.04,624.03
+2025-09,2025-Q3,PTR-04,C0082,Lakeview Primary Care,Subscription,15600.82,,,15600.82,0.04,624.03
+2025-10,2025-Q4,PTR-04,C0082,Lakeview Primary Care,Subscription,15600.82,,,15600.82,0.04,624.03
+2025-11,2025-Q4,PTR-04,C0082,Lakeview Primary Care,Subscription,15600.82,,,15600.82,0.04,624.03
+2025-12,2025-Q4,PTR-04,C0082,Lakeview Primary Care,Subscription,15600.82,,,15600.82,0.04,624.03
+2026-01,2026-Q1,PTR-04,C0082,Lakeview Primary Care,Subscription,15600.82,,,15600.82,0.04,624.03
+2026-02,2026-Q1,PTR-04,C0082,Lakeview Primary Care,Subscription,15600.82,,,15600.82,0.04,624.03
+2026-03,2026-Q1,PTR-04,C0082,Lakeview Primary Care,Subscription,15600.82,,,15600.82,0.04,624.03
+2025-03,2025-Q1,PTR-02,C0105,Jefferson Women's Health Center,Pilot Subscription,416.67,416.67,2500.0,416.67,0.03,12.5
+2025-04,2025-Q2,PTR-02,C0105,Jefferson Women's Health Center,Pilot Subscription,416.67,833.34,2500.0,416.67,0.03,12.5
+2025-05,2025-Q2,PTR-02,C0105,Jefferson Women's Health Center,Pilot Subscription,416.67,1250.01,2500.0,416.67,0.03,12.5
+2025-06,2025-Q2,PTR-02,C0105,Jefferson Women's Health Center,Pilot Subscription,416.67,1666.68,2500.0,416.67,0.03,12.5
+2025-07,2025-Q3,PTR-02,C0105,Jefferson Women's Health Center,Pilot Subscription,416.67,2083.35,2500.0,416.67,0.03,12.5
+2025-08,2025-Q3,PTR-02,C0105,Jefferson Women's Health Center,Pilot Subscription,416.65,2500.0,2500.0,416.65,0.03,12.5
+2025-09,2025-Q3,PTR-02,C0105,Jefferson Women's Health Center,Subscription,3169.79,5669.79,10725.0,3169.79,0.03,95.09
+2025-10,2025-Q4,PTR-02,C0105,Jefferson Women's Health Center,Subscription,3169.79,8839.58,15200.0,3169.79,0.03,95.09
+2025-11,2025-Q4,PTR-02,C0105,Jefferson Women's Health Center,Subscription,3169.79,12009.37,23425.0,3169.79,0.03,95.09
+2025-12,2025-Q4,PTR-02,C0105,Jefferson Women's Health Center,Subscription,3169.79,15179.16,23425.0,3169.79,0.03,95.09
+2026-01,2026-Q1,PTR-02,C0105,Jefferson Women's Health Center,Subscription,3169.79,18348.95,32375.0,3169.79,0.03,95.09
+2026-02,2026-Q1,PTR-02,C0105,Jefferson Women's Health Center,Subscription,3169.79,21518.74,36850.0,3169.79,0.03,95.09
+2026-03,2026-Q1,PTR-02,C0105,Jefferson Women's Health Center,Subscription,3169.79,24688.53,36850.0,3169.79,0.03,95.09
+2026-04,2026-Q2,PTR-02,C0105,Jefferson Women's Health Center,Subscription,3169.79,27858.32,41325.0,3169.79,0.03,95.09
+2026-05,2026-Q2,PTR-02,C0105,Jefferson Women's Health Center,Subscription,3169.79,31028.11,50275.0,3169.79,0.03,95.09
+2026-06,2026-Q2,PTR-02,C0105,Jefferson Women's Health Center,Subscription,3169.79,34197.9,54750.0,3169.79,0.03,95.09
+2026-07,2026-Q3,PTR-02,C0105,Jefferson Women's Health Center,Subscription,3169.79,37367.69,59225.0,3169.79,0.03,95.09
+2026-08,2026-Q3,PTR-02,C0105,Jefferson Women's Health Center,Subscription,3169.81,40537.5,63700.0,3169.81,0.03,95.09
+2026-09,2026-Q3,PTR-02,C0105,Jefferson Women's Health Center,Subscription,5262.6,45800.1,68962.6,5262.6,0.03,157.88
+2026-10,2026-Q4,PTR-02,C0105,Jefferson Women's Health Center,Subscription,5262.6,51062.7,74225.2,5262.6,0.03,157.88
+2026-09,2026-Q3,PTR-04,C0110,Summit Women's Health Center,Subscription,18060.75,,,18060.75,0.04,722.43
+2026-10,2026-Q4,PTR-04,C0110,Summit Women's Health Center,Subscription,18060.75,,,18060.75,0.04,722.43
+2026-03,2026-Q1,PTR-01,C0125,Kingston Pediatrics,Subscription,66254.74,,,66254.74,0.08,5300.38
+2026-04,2026-Q2,PTR-01,C0125,Kingston Pediatrics,Subscription,66254.74,,,66254.74,0.08,5300.38
+2026-05,2026-Q2,PTR-01,C0125,Kingston Pediatrics,Subscription,66254.74,,,66254.74,0.08,5300.38
+2026-06,2026-Q2,PTR-01,C0125,Kingston Pediatrics,Subscription,66254.74,,,66254.74,0.08,5300.38
+2026-07,2026-Q3,PTR-01,C0125,Kingston Pediatrics,Subscription,66254.74,,,66254.74,0.04,2650.19
+2026-08,2026-Q3,PTR-01,C0125,Kingston Pediatrics,Subscription,66254.74,,,66254.74,0.04,2650.19
+2026-09,2026-Q3,PTR-01,C0125,Kingston Pediatrics,Subscription,66254.74,,,66254.74,0.04,2650.19
+2026-10,2026-Q4,PTR-01,C0125,Kingston Pediatrics,Subscription,66254.74,,,66254.74,0.02,1325.09
+2026-03,2026-Q1,PTR-04,C0128,Del Mar Eye Care Center,Pilot Subscription,14533.33,,,14533.33,0.04,581.33
+2026-04,2026-Q2,PTR-04,C0128,Del Mar Eye Care Center,Pilot Subscription,14533.33,,,14533.33,0.04,581.33
+2026-05,2026-Q2,PTR-04,C0128,Del Mar Eye Care Center,Pilot Subscription,14533.33,,,14533.33,0.04,581.33
+2026-06,2026-Q2,PTR-04,C0128,Del Mar Eye Care Center,Pilot Subscription,14533.33,,,14533.33,0.04,581.33
+2026-07,2026-Q3,PTR-04,C0128,Del Mar Eye Care Center,Pilot Subscription,14533.33,,,14533.33,0.04,581.33
+2026-08,2026-Q3,PTR-04,C0128,Del Mar Eye Care Center,Pilot Subscription,14533.35,,,14533.35,0.04,581.33
+2024-04,2024-Q2,PTR-04,C0135,Sierra Physical Therapy,Pilot Subscription,9450.0,,,9450.0,0.04,378.0
+2024-05,2024-Q2,PTR-04,C0135,Sierra Physical Therapy,Pilot Subscription,9450.0,,,9450.0,0.04,378.0
+2024-06,2024-Q2,PTR-04,C0135,Sierra Physical Therapy,Subscription,57436.48,,,57436.48,0.04,2297.46
+2024-07,2024-Q3,PTR-04,C0135,Sierra Physical Therapy,Subscription,57436.48,,,57436.48,0.04,2297.46
+2024-08,2024-Q3,PTR-04,C0135,Sierra Physical Therapy,Subscription,57436.48,,,57436.48,0.04,2297.46
+2024-09,2024-Q3,PTR-04,C0135,Sierra Physical Therapy,Subscription,57436.48,,,57436.48,0.04,2297.46
+2024-10,2024-Q4,PTR-04,C0135,Sierra Physical Therapy,Subscription,57436.48,,,57436.48,0.04,2297.46
+2024-11,2024-Q4,PTR-04,C0135,Sierra Physical Therapy,Subscription,57436.48,,,57436.48,0.04,2297.46
+2024-12,2024-Q4,PTR-04,C0135,Sierra Physical Therapy,Subscription,57436.48,,,57436.48,0.04,2297.46
+2025-01,2025-Q1,PTR-04,C0135,Sierra Physical Therapy,Subscription,57436.48,,,57436.48,0.04,2297.46
+2025-01,2025-Q1,PTR-04,C0135,Sierra Physical Therapy,Subscription,13392.53,,,13392.53,0.04,535.7
+2025-02,2025-Q1,PTR-04,C0135,Sierra Physical Therapy,Subscription,57436.48,,,57436.48,0.04,2297.46
+2025-02,2025-Q1,PTR-04,C0135,Sierra Physical Therapy,Subscription,13392.53,,,13392.53,0.04,535.7
+2025-03,2025-Q1,PTR-04,C0135,Sierra Physical Therapy,Subscription,57436.48,,,57436.48,0.04,2297.46
+2025-03,2025-Q1,PTR-04,C0135,Sierra Physical Therapy,Subscription,13392.53,,,13392.53,0.04,535.7
+2025-04,2025-Q2,PTR-04,C0135,Sierra Physical Therapy,Subscription,57436.48,,,57436.48,0.04,2297.46
+2025-04,2025-Q2,PTR-04,C0135,Sierra Physical Therapy,Subscription,13392.53,,,13392.53,0.04,535.7
+2025-05,2025-Q2,PTR-04,C0135,Sierra Physical Therapy,Subscription,57436.43,,,57436.43,0.04,2297.46
+2025-05,2025-Q2,PTR-04,C0135,Sierra Physical Therapy,Subscription,13392.55,,,13392.55,0.04,535.7
+2025-06,2025-Q2,PTR-04,C0135,Sierra Physical Therapy,Subscription,45294.38,,,45294.38,0.04,1811.78
+2025-07,2025-Q3,PTR-04,C0135,Sierra Physical Therapy,Subscription,45294.38,,,45294.38,0.04,1811.78
+2025-08,2025-Q3,PTR-04,C0135,Sierra Physical Therapy,Subscription,45294.38,,,45294.38,0.04,1811.78
+2025-09,2025-Q3,PTR-04,C0135,Sierra Physical Therapy,Subscription,45294.38,,,45294.38,0.04,1811.78
+2025-10,2025-Q4,PTR-04,C0135,Sierra Physical Therapy,Subscription,45294.38,,,45294.38,0.04,1811.78
+2025-11,2025-Q4,PTR-04,C0135,Sierra Physical Therapy,Subscription,45294.38,,,45294.38,0.04,1811.78
+2025-12,2025-Q4,PTR-04,C0135,Sierra Physical Therapy,Subscription,45294.38,,,45294.38,0.04,1811.78
+2026-01,2026-Q1,PTR-04,C0135,Sierra Physical Therapy,Subscription,45294.38,,,45294.38,0.04,1811.78
+2026-02,2026-Q1,PTR-04,C0135,Sierra Physical Therapy,Subscription,45294.38,,,45294.38,0.04,1811.78
+2026-03,2026-Q1,PTR-04,C0135,Sierra Physical Therapy,Subscription,45294.38,,,45294.38,0.04,1811.78
+2026-04,2026-Q2,PTR-04,C0135,Sierra Physical Therapy,Subscription,45294.38,,,45294.38,0.04,1811.78
+2026-05,2026-Q2,PTR-04,C0135,Sierra Physical Therapy,Subscription,45294.42,,,45294.42,0.04,1811.78
+2026-06,2026-Q2,PTR-04,C0135,Sierra Physical Therapy,Subscription,56196.26,,,56196.26,0.04,2247.85
+2026-07,2026-Q3,PTR-04,C0135,Sierra Physical Therapy,Subscription,56196.26,,,56196.26,0.04,2247.85
+2026-08,2026-Q3,PTR-04,C0135,Sierra Physical Therapy,Subscription,56196.26,,,56196.26,0.04,2247.85
+2026-09,2026-Q3,PTR-04,C0135,Sierra Physical Therapy,Subscription,56196.26,,,56196.26,0.04,2247.85
+2026-10,2026-Q4,PTR-04,C0135,Sierra Physical Therapy,Subscription,56196.26,,,56196.26,0.04,2247.85
+2026-09,2026-Q3,PTR-02,C0158,Golden State Orthopedics,Subscription,91162.49,91162.49,0.0,0.0,0.03,0.0
+2026-10,2026-Q4,PTR-02,C0158,Golden State Orthopedics,Subscription,91162.49,182324.98,1107666.4,182324.98,0.03,5469.75
+2025-04,2025-Q2,PTR-04,C0170,Pacific Behavioral Health,Pilot Subscription,2800.0,,,2800.0,0.04,112.0
+2025-05,2025-Q2,PTR-04,C0170,Pacific Behavioral Health,Pilot Subscription,2800.0,,,2800.0,0.04,112.0
+2025-04,2025-Q2,PTR-02,C0192,Parkside Eye Care Center,Pilot Subscription,3266.67,3266.67,0.0,0.0,0.03,0.0
+2025-05,2025-Q2,PTR-02,C0192,Parkside Eye Care Center,Pilot Subscription,3266.67,6533.34,19600.0,6533.34,0.03,196.0
+2025-06,2025-Q2,PTR-02,C0192,Parkside Eye Care Center,Pilot Subscription,3266.67,9800.01,19600.0,3266.67,0.03,98.0
+2025-07,2025-Q3,PTR-02,C0192,Parkside Eye Care Center,Pilot Subscription,3266.67,13066.68,19600.0,3266.67,0.03,98.0
+2025-08,2025-Q3,PTR-02,C0192,Parkside Eye Care Center,Pilot Subscription,3266.67,16333.35,19600.0,3266.67,0.03,98.0
+2025-09,2025-Q3,PTR-02,C0192,Parkside Eye Care Center,Pilot Subscription,3266.65,19600.0,19600.0,3266.65,0.03,98.0
+2026-01,2026-Q1,PTR-02,C0192,Parkside Eye Care Center,Subscription,10269.07,29869.07,45700.0,10269.07,0.03,308.07
+2026-02,2026-Q1,PTR-02,C0192,Parkside Eye Care Center,Subscription,10269.07,40138.14,204544.6,10269.07,0.03,308.07
+2026-03,2026-Q1,PTR-02,C0192,Parkside Eye Care Center,Subscription,10269.07,50407.21,204544.6,10269.07,0.03,308.07
+2026-04,2026-Q2,PTR-02,C0192,Parkside Eye Care Center,Subscription,10269.07,60676.28,204544.6,10269.07,0.03,308.07
+2026-05,2026-Q2,PTR-02,C0192,Parkside Eye Care Center,Subscription,10269.07,70945.35,204544.6,10269.07,0.03,308.07
+2026-06,2026-Q2,PTR-02,C0192,Parkside Eye Care Center,Subscription,10269.07,81214.42,204544.6,10269.07,0.03,308.07
+2026-07,2026-Q3,PTR-02,C0192,Parkside Eye Care Center,Subscription,10269.07,91483.49,204544.6,10269.07,0.03,308.07
+2026-08,2026-Q3,PTR-02,C0192,Parkside Eye Care Center,Subscription,10269.07,101752.56,204544.6,10269.07,0.03,308.07
+2026-09,2026-Q3,PTR-02,C0192,Parkside Eye Care Center,Subscription,10269.07,112021.63,204544.6,10269.07,0.03,308.07
+2026-10,2026-Q4,PTR-02,C0192,Parkside Eye Care Center,Subscription,10269.07,122290.7,204544.6,10269.07,0.03,308.07
+2026-02,2026-Q1,PTR-04,C0208,Clearwater Cardiology Associates,Pilot Subscription,3933.33,,,3933.33,0.04,157.33
+2026-03,2026-Q1,PTR-04,C0208,Clearwater Cardiology Associates,Pilot Subscription,3933.33,,,3933.33,0.04,157.33
+2026-04,2026-Q2,PTR-04,C0208,Clearwater Cardiology Associates,Pilot Subscription,3933.34,,,3933.34,0.04,157.33
+2026-06,2026-Q2,PTR-02,C0221,Alder Medical Group,Subscription,19215.0,19215.0,0.0,0.0,0.03,0.0
+2026-07,2026-Q3,PTR-02,C0221,Alder Medical Group,Subscription,19215.0,38430.0,66291.75,38430.0,0.03,1152.9
+2026-08,2026-Q3,PTR-02,C0221,Alder Medical Group,Subscription,19215.0,57645.0,66291.75,19215.0,0.03,576.45
+2026-09,2026-Q3,PTR-02,C0221,Alder Medical Group,Subscription,19215.0,76860.0,66291.75,8646.75,0.03,259.4
+2026-10,2026-Q4,PTR-02,C0221,Alder Medical Group,Subscription,19215.0,96075.0,132583.5,29783.25,0.03,893.5
+2026-02,2026-Q1,PTR-02,C0235,Northgate Eye Care Center,Pilot Subscription,4150.0,4150.0,8300.0,4150.0,0.03,124.5
+2026-03,2026-Q1,PTR-02,C0235,Northgate Eye Care Center,Pilot Subscription,4150.0,8300.0,8300.0,4150.0,0.03,124.5
+2026-03,2026-Q1,PTR-02,C0243,Pinecrest Behavioral Health,Subscription,12052.74,12052.74,0.0,12052.74,0.03,361.58
+2026-04,2026-Q2,PTR-02,C0243,Pinecrest Behavioral Health,Subscription,12052.74,24105.48,0.0,12052.74,0.03,361.58
+2026-05,2026-Q2,PTR-02,C0243,Pinecrest Behavioral Health,Subscription,12052.74,36158.22,0.0,12052.74,0.03,361.58
+2026-06,2026-Q2,PTR-02,C0243,Pinecrest Behavioral Health,Subscription,12052.74,48210.96,0.0,12052.74,0.03,361.58
+2026-07,2026-Q3,PTR-02,C0243,Pinecrest Behavioral Health,Subscription,12052.74,60263.7,0.0,12052.74,0.03,361.58
+2026-08,2026-Q3,PTR-02,C0243,Pinecrest Behavioral Health,Subscription,12052.74,72316.44,0.0,12052.74,0.03,361.58
+2026-09,2026-Q3,PTR-02,C0243,Pinecrest Behavioral Health,Subscription,12052.74,84369.18,82500.0,12052.74,0.03,361.58
+2026-10,2026-Q4,PTR-02,C0243,Pinecrest Behavioral Health,Subscription,12052.74,96421.92,103500.0,12052.74,0.03,361.58
+2024-07,2024-Q3,PTR-01,C0256,Sierra Dental Group,Subscription,22547.49,,,22547.49,0.1,2254.75
+2024-08,2024-Q3,PTR-01,C0256,Sierra Dental Group,Subscription,22547.49,,,22547.49,0.1,2254.75
+2024-09,2024-Q3,PTR-01,C0256,Sierra Dental Group,Subscription,22547.49,,,22547.49,0.1,2254.75
+2024-10,2024-Q4,PTR-01,C0256,Sierra Dental Group,Subscription,22547.49,,,22547.49,0.1,2254.75
+2024-11,2024-Q4,PTR-01,C0256,Sierra Dental Group,Subscription,22547.49,,,22547.49,0.1,2254.75
+2024-12,2024-Q4,PTR-01,C0256,Sierra Dental Group,Subscription,22547.49,,,22547.49,0.1,2254.75
+2025-01,2025-Q1,PTR-01,C0256,Sierra Dental Group,Subscription,22547.49,,,22547.49,0.1,2254.75
+2025-02,2025-Q1,PTR-01,C0256,Sierra Dental Group,Subscription,22547.49,,,22547.49,0.1,2254.75
+2025-03,2025-Q1,PTR-01,C0256,Sierra Dental Group,Subscription,22547.49,,,22547.49,0.1,2254.75
+2025-04,2025-Q2,PTR-01,C0256,Sierra Dental Group,Subscription,22547.49,,,22547.49,0.1,2254.75
+2025-05,2025-Q2,PTR-01,C0256,Sierra Dental Group,Subscription,22547.49,,,22547.49,0.1,2254.75
+2025-06,2025-Q2,PTR-01,C0256,Sierra Dental Group,Subscription,22547.49,,,22547.49,0.1,2254.75
+2025-07,2025-Q3,PTR-01,C0256,Sierra Dental Group,Subscription,22547.49,,,22547.49,0.1,2254.75
+2025-08,2025-Q3,PTR-01,C0256,Sierra Dental Group,Subscription,22547.49,,,22547.49,0.1,2254.75
+2025-09,2025-Q3,PTR-01,C0256,Sierra Dental Group,Subscription,22547.49,,,22547.49,0.1,2254.75
+2025-10,2025-Q4,PTR-01,C0256,Sierra Dental Group,Subscription,22547.49,,,22547.49,0.1,2254.75
+2025-11,2025-Q4,PTR-01,C0256,Sierra Dental Group,Subscription,25769.91,,,25769.91,0.1,2576.99
+2025-12,2025-Q4,PTR-01,C0256,Sierra Dental Group,Subscription,25769.91,,,25769.91,0.1,2576.99
+2026-01,2026-Q1,PTR-01,C0256,Sierra Dental Group,Subscription,26401.03,,,26401.03,0.08,2112.08
+2026-02,2026-Q1,PTR-01,C0256,Sierra Dental Group,Subscription,26401.03,,,26401.03,0.08,2112.08
+2026-03,2026-Q1,PTR-01,C0256,Sierra Dental Group,Subscription,26401.03,,,26401.03,0.08,2112.08
+2026-04,2026-Q2,PTR-01,C0256,Sierra Dental Group,Subscription,26401.03,,,26401.03,0.08,2112.08
+2026-05,2026-Q2,PTR-01,C0256,Sierra Dental Group,Subscription,26401.03,,,26401.03,0.08,2112.08
+2026-06,2026-Q2,PTR-01,C0256,Sierra Dental Group,Subscription,26401.03,,,26401.03,0.08,2112.08
+2026-07,2026-Q3,PTR-01,C0256,Sierra Dental Group,Subscription,26401.03,,,26401.03,0.04,1056.04
+2026-08,2026-Q3,PTR-01,C0256,Sierra Dental Group,Subscription,26401.03,,,26401.03,0.04,1056.04
+2026-09,2026-Q3,PTR-01,C0256,Sierra Dental Group,Subscription,26401.03,,,26401.03,0.04,1056.04
+2026-10,2026-Q4,PTR-01,C0256,Sierra Dental Group,Subscription,25152.7,,,25152.7,0.02,503.05
+2026-04,2026-Q2,PTR-04,C0262,Glenwood Dental Group,Pilot Subscription,1800.0,,,1800.0,0.04,72.0
+2026-05,2026-Q2,PTR-04,C0262,Glenwood Dental Group,Pilot Subscription,1800.0,,,1800.0,0.04,72.0
+2026-06,2026-Q2,PTR-04,C0262,Glenwood Dental Group,Subscription,15858.64,,,15858.64,0.04,634.35
+2026-07,2026-Q3,PTR-04,C0262,Glenwood Dental Group,Subscription,15858.64,,,15858.64,0.04,634.35
+2026-08,2026-Q3,PTR-04,C0262,Glenwood Dental Group,Subscription,15858.64,,,15858.64,0.04,634.35
+2026-09,2026-Q3,PTR-04,C0262,Glenwood Dental Group,Subscription,15858.64,,,15858.64,0.04,634.35
+2026-10,2026-Q4,PTR-04,C0262,Glenwood Dental Group,Subscription,15858.64,,,15858.64,0.04,634.35
+2024-07,2024-Q3,PTR-04,C0275,Silver Lake Physical Therapy,Pilot Subscription,7200.0,,,7200.0,0.04,288.0
+2024-08,2024-Q3,PTR-04,C0275,Silver Lake Physical Therapy,Pilot Subscription,7200.0,,,7200.0,0.04,288.0
+2024-09,2024-Q3,PTR-04,C0275,Silver Lake Physical Therapy,Pilot Subscription,7200.0,,,7200.0,0.04,288.0
+2025-01,2025-Q1,PTR-04,C0275,Silver Lake Physical Therapy,Subscription,20653.24,,,20653.24,0.04,826.13
+2025-02,2025-Q1,PTR-04,C0275,Silver Lake Physical Therapy,Subscription,20653.24,,,20653.24,0.04,826.13
+2025-03,2025-Q1,PTR-04,C0275,Silver Lake Physical Therapy,Subscription,20653.24,,,20653.24,0.04,826.13
+2025-04,2025-Q2,PTR-04,C0275,Silver Lake Physical Therapy,Subscription,32444.87,,,32444.87,0.04,1297.79
+2025-05,2025-Q2,PTR-04,C0275,Silver Lake Physical Therapy,Subscription,32444.87,,,32444.87,0.04,1297.79
+2025-06,2025-Q2,PTR-04,C0275,Silver Lake Physical Therapy,Subscription,32444.87,,,32444.87,0.04,1297.79
+2025-07,2025-Q3,PTR-04,C0275,Silver Lake Physical Therapy,Subscription,32444.87,,,32444.87,0.04,1297.79
+2025-08,2025-Q3,PTR-04,C0275,Silver Lake Physical Therapy,Subscription,32444.87,,,32444.87,0.04,1297.79
+2025-09,2025-Q3,PTR-04,C0275,Silver Lake Physical Therapy,Subscription,32444.87,,,32444.87,0.04,1297.79
+2025-10,2025-Q4,PTR-04,C0275,Silver Lake Physical Therapy,Subscription,32444.87,,,32444.87,0.04,1297.79
+2025-11,2025-Q4,PTR-04,C0275,Silver Lake Physical Therapy,Subscription,32444.87,,,32444.87,0.04,1297.79
+2025-12,2025-Q4,PTR-04,C0275,Silver Lake Physical Therapy,Subscription,32444.87,,,32444.87,0.04,1297.79
+2026-01,2026-Q1,PTR-04,C0275,Silver Lake Physical Therapy,Subscription,32444.87,,,32444.87,0.04,1297.79
+2026-02,2026-Q1,PTR-04,C0275,Silver Lake Physical Therapy,Subscription,32444.87,,,32444.87,0.04,1297.79
+2026-03,2026-Q1,PTR-04,C0275,Silver Lake Physical Therapy,Subscription,32444.87,,,32444.87,0.04,1297.79
+2026-04,2026-Q2,PTR-04,C0275,Silver Lake Physical Therapy,Subscription,32444.87,,,32444.87,0.04,1297.79
+2026-05,2026-Q2,PTR-04,C0275,Silver Lake Physical Therapy,Subscription,32444.87,,,32444.87,0.04,1297.79
+2026-06,2026-Q2,PTR-04,C0275,Silver Lake Physical Therapy,Subscription,32444.87,,,32444.87,0.04,1297.79
+2026-07,2026-Q3,PTR-04,C0275,Silver Lake Physical Therapy,Subscription,32444.87,,,32444.87,0.04,1297.79
+2026-08,2026-Q3,PTR-04,C0275,Silver Lake Physical Therapy,Subscription,32444.87,,,32444.87,0.04,1297.79
+2026-09,2026-Q3,PTR-04,C0275,Silver Lake Physical Therapy,Subscription,32444.85,,,32444.85,0.04,1297.79
+2026-10,2026-Q4,PTR-04,C0275,Silver Lake Physical Therapy,Subscription,26040.47,,,26040.47,0.04,1041.62
+2025-11,2025-Q4,PTR-04,C0280,Newport Orthopedics,Subscription,25357.5,,,25357.5,0.04,1014.3
+2025-12,2025-Q4,PTR-04,C0280,Newport Orthopedics,Subscription,25357.5,,,25357.5,0.04,1014.3
+2026-01,2026-Q1,PTR-04,C0280,Newport Orthopedics,Subscription,25357.5,,,25357.5,0.04,1014.3
+2026-02,2026-Q1,PTR-04,C0280,Newport Orthopedics,Subscription,25357.5,,,25357.5,0.04,1014.3
+2026-03,2026-Q1,PTR-04,C0280,Newport Orthopedics,Subscription,25357.5,,,25357.5,0.04,1014.3
+2026-04,2026-Q2,PTR-04,C0280,Newport Orthopedics,Subscription,25357.5,,,25357.5,0.04,1014.3
+2026-05,2026-Q2,PTR-04,C0280,Newport Orthopedics,Subscription,25357.5,,,25357.5,0.04,1014.3
+2026-06,2026-Q2,PTR-04,C0280,Newport Orthopedics,Subscription,25357.5,,,25357.5,0.04,1014.3
+2026-07,2026-Q3,PTR-04,C0280,Newport Orthopedics,Subscription,25357.5,,,25357.5,0.04,1014.3
+2026-08,2026-Q3,PTR-04,C0280,Newport Orthopedics,Subscription,25357.5,,,25357.5,0.04,1014.3
+2026-09,2026-Q3,PTR-04,C0280,Newport Orthopedics,Subscription,25357.5,,,25357.5,0.04,1014.3
+2026-10,2026-Q4,PTR-04,C0280,Newport Orthopedics,Subscription,25357.5,,,25357.5,0.04,1014.3
+2026-05,2026-Q2,PTR-02,C0281,Fremont Cardiology Associates,Subscription,5660.92,5660.92,17100.0,5660.92,0.03,169.83
+2026-06,2026-Q2,PTR-02,C0281,Fremont Cardiology Associates,Subscription,5660.92,11321.84,34200.0,5660.92,0.03,169.83
+2026-07,2026-Q3,PTR-02,C0281,Fremont Cardiology Associates,Subscription,5660.92,16982.76,143899.92,5660.92,0.03,169.83
+2026-08,2026-Q3,PTR-02,C0281,Fremont Cardiology Associates,Subscription,9094.38,26077.14,143899.92,9094.38,0.03,272.83
+2026-09,2026-Q3,PTR-02,C0281,Fremont Cardiology Associates,Subscription,9094.38,35171.52,143899.92,9094.38,0.03,272.83
+2026-10,2026-Q4,PTR-02,C0281,Fremont Cardiology Associates,Subscription,9094.38,44265.9,143899.92,9094.38,0.03,272.83
+2024-07,2024-Q3,PTR-04,C0298,Birchwood Women's Health Center,Subscription,8574.62,,,8574.62,0.04,342.98
+2024-08,2024-Q3,PTR-04,C0298,Birchwood Women's Health Center,Subscription,8574.62,,,8574.62,0.04,342.98
+2024-09,2024-Q3,PTR-04,C0298,Birchwood Women's Health Center,Subscription,8574.62,,,8574.62,0.04,342.98
+2024-10,2024-Q4,PTR-04,C0298,Birchwood Women's Health Center,Subscription,8574.62,,,8574.62,0.04,342.98
+2024-11,2024-Q4,PTR-04,C0298,Birchwood Women's Health Center,Subscription,8574.62,,,8574.62,0.04,342.98
+2024-12,2024-Q4,PTR-04,C0298,Birchwood Women's Health Center,Subscription,8574.62,,,8574.62,0.04,342.98
+2025-01,2025-Q1,PTR-04,C0298,Birchwood Women's Health Center,Subscription,8574.62,,,8574.62,0.04,342.98
+2025-02,2025-Q1,PTR-04,C0298,Birchwood Women's Health Center,Subscription,8574.62,,,8574.62,0.04,342.98
+2025-03,2025-Q1,PTR-04,C0298,Birchwood Women's Health Center,Subscription,8574.62,,,8574.62,0.04,342.98
+2025-04,2025-Q2,PTR-04,C0298,Birchwood Women's Health Center,Subscription,8574.62,,,8574.62,0.04,342.98
+2025-05,2025-Q2,PTR-04,C0298,Birchwood Women's Health Center,Subscription,8574.62,,,8574.62,0.04,342.98
+2025-06,2025-Q2,PTR-04,C0298,Birchwood Women's Health Center,Subscription,8574.59,,,8574.59,0.04,342.98
+2025-07,2025-Q3,PTR-04,C0298,Birchwood Women's Health Center,Subscription,15904.35,,,15904.35,0.04,636.17
+2025-08,2025-Q3,PTR-04,C0298,Birchwood Women's Health Center,Subscription,15904.35,,,15904.35,0.04,636.17
+2025-09,2025-Q3,PTR-04,C0298,Birchwood Women's Health Center,Subscription,15904.35,,,15904.35,0.04,636.17
+2025-10,2025-Q4,PTR-04,C0298,Birchwood Women's Health Center,Subscription,15904.35,,,15904.35,0.04,636.17
+2025-11,2025-Q4,PTR-04,C0298,Birchwood Women's Health Center,Subscription,15904.35,,,15904.35,0.04,636.17
+2025-12,2025-Q4,PTR-04,C0298,Birchwood Women's Health Center,Subscription,15904.35,,,15904.35,0.04,636.17
+2026-01,2026-Q1,PTR-04,C0298,Birchwood Women's Health Center,Subscription,15904.35,,,15904.35,0.04,636.17
+2026-02,2026-Q1,PTR-04,C0298,Birchwood Women's Health Center,Subscription,15904.35,,,15904.35,0.04,636.17
+2026-03,2026-Q1,PTR-04,C0298,Birchwood Women's Health Center,Subscription,15904.35,,,15904.35,0.04,636.17
+2026-04,2026-Q2,PTR-04,C0298,Birchwood Women's Health Center,Subscription,15904.35,,,15904.35,0.04,636.17
+2026-05,2026-Q2,PTR-04,C0298,Birchwood Women's Health Center,Subscription,15904.35,,,15904.35,0.04,636.17
+2026-06,2026-Q2,PTR-04,C0298,Birchwood Women's Health Center,Subscription,15904.35,,,15904.35,0.04,636.17
+2026-07,2026-Q3,PTR-04,C0298,Birchwood Women's Health Center,Subscription,17387.2,,,17387.2,0.04,695.49
+2026-08,2026-Q3,PTR-04,C0298,Birchwood Women's Health Center,Subscription,17387.2,,,17387.2,0.04,695.49
+2026-09,2026-Q3,PTR-04,C0298,Birchwood Women's Health Center,Subscription,17387.2,,,17387.2,0.04,695.49
+2026-09,2026-Q3,PTR-04,C0298,Birchwood Women's Health Center,Subscription,6813.66,,,6813.66,0.04,272.55
+2026-10,2026-Q4,PTR-04,C0298,Birchwood Women's Health Center,Subscription,17387.2,,,17387.2,0.04,695.49
+2026-10,2026-Q4,PTR-04,C0298,Birchwood Women's Health Center,Subscription,6813.66,,,6813.66,0.04,272.55
+2025-12,2025-Q4,PTR-02,C0306,Rosewood Dermatology,Subscription,38218.03,38218.03,0.0,0.0,0.03,0.0
+2026-01,2026-Q1,PTR-02,C0306,Rosewood Dermatology,Subscription,38218.03,76436.06,0.0,0.0,0.03,0.0
+2026-02,2026-Q1,PTR-02,C0306,Rosewood Dermatology,Subscription,38218.03,114654.09,339300.0,114654.09,0.03,3439.62
+2026-03,2026-Q1,PTR-02,C0306,Rosewood Dermatology,Subscription,38218.03,152872.12,339300.0,38218.03,0.03,1146.54
+2026-04,2026-Q2,PTR-02,C0306,Rosewood Dermatology,Subscription,38218.03,191090.15,339300.0,38218.03,0.03,1146.54
+2026-05,2026-Q2,PTR-02,C0306,Rosewood Dermatology,Subscription,38218.03,229308.18,503100.0,38218.03,0.03,1146.54
+2026-06,2026-Q2,PTR-02,C0306,Rosewood Dermatology,Subscription,38218.03,267526.21,503100.0,38218.03,0.03,1146.54
+2026-07,2026-Q3,PTR-02,C0306,Rosewood Dermatology,Subscription,38218.03,305744.24,503100.0,38218.03,0.03,1146.54
+2026-08,2026-Q3,PTR-02,C0306,Rosewood Dermatology,Subscription,38218.03,343962.27,666900.0,38218.03,0.03,1146.54
+2026-09,2026-Q3,PTR-02,C0306,Rosewood Dermatology,Subscription,38218.03,382180.3,666900.0,38218.03,0.03,1146.54
+2026-10,2026-Q4,PTR-02,C0306,Rosewood Dermatology,Subscription,38218.03,420398.33,666900.0,38218.03,0.03,1146.54
+2026-08,2026-Q3,PTR-04,C0310,Harbor Dental Group,Pilot Subscription,3066.67,,,3066.67,0.04,122.67
+2026-09,2026-Q3,PTR-04,C0310,Harbor Dental Group,Pilot Subscription,3066.67,,,3066.67,0.04,122.67
+2026-10,2026-Q4,PTR-04,C0310,Harbor Dental Group,Pilot Subscription,3066.66,,,3066.66,0.04,122.67
+2025-07,2025-Q3,PTR-04,C0312,Liberty Community Hospital,Subscription,33856.5,,,33856.5,0.04,1354.26
+2025-08,2025-Q3,PTR-04,C0312,Liberty Community Hospital,Subscription,33856.5,,,33856.5,0.04,1354.26
+2025-09,2025-Q3,PTR-04,C0312,Liberty Community Hospital,Subscription,33856.5,,,33856.5,0.04,1354.26
+2025-10,2025-Q4,PTR-04,C0312,Liberty Community Hospital,Subscription,33856.5,,,33856.5,0.04,1354.26
+2025-11,2025-Q4,PTR-04,C0312,Liberty Community Hospital,Subscription,33856.5,,,33856.5,0.04,1354.26
+2025-12,2025-Q4,PTR-04,C0312,Liberty Community Hospital,Subscription,33856.5,,,33856.5,0.04,1354.26
+2026-01,2026-Q1,PTR-04,C0312,Liberty Community Hospital,Subscription,33856.5,,,33856.5,0.04,1354.26
+2026-02,2026-Q1,PTR-04,C0312,Liberty Community Hospital,Subscription,33856.5,,,33856.5,0.04,1354.26
+2026-03,2026-Q1,PTR-04,C0312,Liberty Community Hospital,Subscription,33856.5,,,33856.5,0.04,1354.26
+2026-04,2026-Q2,PTR-04,C0312,Liberty Community Hospital,Subscription,33856.5,,,33856.5,0.04,1354.26
+2026-05,2026-Q2,PTR-04,C0312,Liberty Community Hospital,Subscription,33856.5,,,33856.5,0.04,1354.26
+2026-06,2026-Q2,PTR-04,C0312,Liberty Community Hospital,Subscription,33856.49,,,33856.49,0.04,1354.26
+2026-07,2026-Q3,PTR-04,C0312,Liberty Community Hospital,Subscription,35843.5,,,35843.5,0.04,1433.74
+2026-08,2026-Q3,PTR-04,C0312,Liberty Community Hospital,Subscription,35843.5,,,35843.5,0.04,1433.74
+2026-09,2026-Q3,PTR-04,C0312,Liberty Community Hospital,Subscription,35843.5,,,35843.5,0.04,1433.74
+2026-10,2026-Q4,PTR-04,C0312,Liberty Community Hospital,Subscription,35843.5,,,35843.5,0.04,1433.74
+2026-10,2026-Q4,PTR-02,C0332,Jefferson Eye Care Center,Subscription,58897.99,58897.99,245200.0,58897.99,0.03,1766.94
+2026-04,2026-Q2,PTR-02,C0351,Canyon Dental Group,Pilot Subscription,4033.33,4033.33,12100.0,4033.33,0.03,121.0
+2026-05,2026-Q2,PTR-02,C0351,Canyon Dental Group,Pilot Subscription,4033.33,8066.66,12100.0,4033.33,0.03,121.0
+2026-06,2026-Q2,PTR-02,C0351,Canyon Dental Group,Pilot Subscription,4033.34,12100.0,12100.0,4033.34,0.03,121.0
+2024-07,2024-Q3,PTR-01,C0383,Valley Pediatrics,Subscription,19939.84,,,19939.84,0.1,1993.98
+2024-08,2024-Q3,PTR-01,C0383,Valley Pediatrics,Subscription,19939.84,,,19939.84,0.1,1993.98
+2024-09,2024-Q3,PTR-01,C0383,Valley Pediatrics,Subscription,19939.84,,,19939.84,0.1,1993.98
+2024-10,2024-Q4,PTR-01,C0383,Valley Pediatrics,Subscription,19939.84,,,19939.84,0.1,1993.98
+2024-11,2024-Q4,PTR-01,C0383,Valley Pediatrics,Subscription,19939.84,,,19939.84,0.1,1993.98
+2024-12,2024-Q4,PTR-01,C0383,Valley Pediatrics,Subscription,19939.84,,,19939.84,0.1,1993.98
+2025-01,2025-Q1,PTR-01,C0383,Valley Pediatrics,Subscription,19939.84,,,19939.84,0.1,1993.98
+2025-02,2025-Q1,PTR-01,C0383,Valley Pediatrics,Subscription,19939.84,,,19939.84,0.1,1993.98
+2025-03,2025-Q1,PTR-01,C0383,Valley Pediatrics,Subscription,19939.84,,,19939.84,0.1,1993.98
+2025-04,2025-Q2,PTR-01,C0383,Valley Pediatrics,Subscription,19939.84,,,19939.84,0.1,1993.98
+2025-05,2025-Q2,PTR-01,C0383,Valley Pediatrics,Subscription,19939.84,,,19939.84,0.1,1993.98
+2025-06,2025-Q2,PTR-01,C0383,Valley Pediatrics,Subscription,19939.84,,,19939.84,0.1,1993.98
+2025-07,2025-Q3,PTR-01,C0383,Valley Pediatrics,Subscription,50612.35,,,50612.35,0.1,5061.24
+2025-08,2025-Q3,PTR-01,C0383,Valley Pediatrics,Subscription,50612.35,,,50612.35,0.1,5061.24
+2025-09,2025-Q3,PTR-01,C0383,Valley Pediatrics,Subscription,50612.35,,,50612.35,0.1,5061.24
+2025-10,2025-Q4,PTR-01,C0383,Valley Pediatrics,Subscription,50612.35,,,50612.35,0.1,5061.24
+2025-11,2025-Q4,PTR-01,C0383,Valley Pediatrics,Subscription,50612.35,,,50612.35,0.1,5061.24
+2025-12,2025-Q4,PTR-01,C0383,Valley Pediatrics,Subscription,50612.35,,,50612.35,0.1,5061.24
+2026-01,2026-Q1,PTR-01,C0383,Valley Pediatrics,Subscription,50612.36,,,50612.36,0.08,4048.99
+2026-02,2026-Q1,PTR-01,C0383,Valley Pediatrics,Subscription,33840.63,,,33840.63,0.08,2707.25
+2026-03,2026-Q1,PTR-01,C0383,Valley Pediatrics,Subscription,33840.63,,,33840.63,0.08,2707.25
+2026-04,2026-Q2,PTR-01,C0383,Valley Pediatrics,Subscription,33840.63,,,33840.63,0.08,2707.25
+2026-05,2026-Q2,PTR-01,C0383,Valley Pediatrics,Subscription,33840.63,,,33840.63,0.08,2707.25
+2026-06,2026-Q2,PTR-01,C0383,Valley Pediatrics,Subscription,33840.63,,,33840.63,0.08,2707.25
+2026-07,2026-Q3,PTR-01,C0383,Valley Pediatrics,Subscription,44696.77,,,44696.77,0.04,1787.87
+2026-08,2026-Q3,PTR-01,C0383,Valley Pediatrics,Subscription,44696.77,,,44696.77,0.04,1787.87
+2026-09,2026-Q3,PTR-01,C0383,Valley Pediatrics,Subscription,44696.77,,,44696.77,0.04,1787.87
+2026-10,2026-Q4,PTR-01,C0383,Valley Pediatrics,Subscription,44696.77,,,44696.77,0.02,893.94
+2025-10,2025-Q4,PTR-03,C0388,Del Mar Legal Associates,Subscription,21267.0,,,21267.0,0.05,1063.35
+2025-11,2025-Q4,PTR-03,C0388,Del Mar Legal Associates,Subscription,21267.0,,,21267.0,0.05,1063.35
+2025-12,2025-Q4,PTR-03,C0388,Del Mar Legal Associates,Subscription,21267.0,,,21267.0,0.05,1063.35
+2026-01,2026-Q1,PTR-03,C0388,Del Mar Legal Associates,Subscription,21267.0,,,21267.0,0.05,1063.35
+2026-02,2026-Q1,PTR-03,C0388,Del Mar Legal Associates,Subscription,21267.0,,,21267.0,0.05,1063.35
+2026-03,2026-Q1,PTR-03,C0388,Del Mar Legal Associates,Subscription,21267.0,,,21267.0,0.05,1063.35
+2026-04,2026-Q2,PTR-03,C0388,Del Mar Legal Associates,Subscription,21267.0,,,21267.0,0.05,1063.35
+2026-05,2026-Q2,PTR-03,C0388,Del Mar Legal Associates,Subscription,21267.0,,,21267.0,0.05,1063.35
+2026-06,2026-Q2,PTR-03,C0388,Del Mar Legal Associates,Subscription,21267.0,,,21267.0,0.05,1063.35
+2026-07,2026-Q3,PTR-03,C0388,Del Mar Legal Associates,Subscription,21267.0,,,21267.0,0.05,1063.35
+2026-08,2026-Q3,PTR-03,C0388,Del Mar Legal Associates,Subscription,21267.0,,,21267.0,0.05,1063.35
+2026-09,2026-Q3,PTR-03,C0388,Del Mar Legal Associates,Subscription,21267.0,,,21267.0,0.05,1063.35
+2026-10,2026-Q4,PTR-03,C0388,Del Mar Legal Associates,Subscription,22914.15,,,22914.15,0.05,1145.71
+2024-07,2024-Q3,PTR-01,C0401,Sierra Community Hospital,Subscription,5827.33,,,5827.33,0.1,582.73
+2024-08,2024-Q3,PTR-01,C0401,Sierra Community Hospital,Subscription,5827.33,,,5827.33,0.1,582.73
+2024-09,2024-Q3,PTR-01,C0401,Sierra Community Hospital,Subscription,5827.33,,,5827.33,0.1,582.73
+2024-10,2024-Q4,PTR-01,C0401,Sierra Community Hospital,Subscription,5827.33,,,5827.33,0.1,582.73
+2024-11,2024-Q4,PTR-01,C0401,Sierra Community Hospital,Subscription,5827.33,,,5827.33,0.1,582.73
+2024-12,2024-Q4,PTR-01,C0401,Sierra Community Hospital,Subscription,5827.33,,,5827.33,0.1,582.73
+2025-01,2025-Q1,PTR-01,C0401,Sierra Community Hospital,Subscription,5827.33,,,5827.33,0.1,582.73
+2025-02,2025-Q1,PTR-01,C0401,Sierra Community Hospital,Subscription,5827.33,,,5827.33,0.1,582.73
+2025-03,2025-Q1,PTR-01,C0401,Sierra Community Hospital,Subscription,5827.33,,,5827.33,0.1,582.73
+2025-04,2025-Q2,PTR-01,C0401,Sierra Community Hospital,Subscription,5827.33,,,5827.33,0.1,582.73
+2025-05,2025-Q2,PTR-01,C0401,Sierra Community Hospital,Subscription,5827.33,,,5827.33,0.1,582.73
+2025-06,2025-Q2,PTR-01,C0401,Sierra Community Hospital,Subscription,5827.33,,,5827.33,0.1,582.73
+2025-07,2025-Q3,PTR-01,C0401,Sierra Community Hospital,Subscription,5827.33,,,5827.33,0.1,582.73
+2025-08,2025-Q3,PTR-01,C0401,Sierra Community Hospital,Subscription,5827.33,,,5827.33,0.1,582.73
+2025-09,2025-Q3,PTR-01,C0401,Sierra Community Hospital,Subscription,5827.33,,,5827.33,0.1,582.73
+2025-10,2025-Q4,PTR-01,C0401,Sierra Community Hospital,Subscription,5827.33,,,5827.33,0.1,582.73
+2025-11,2025-Q4,PTR-01,C0401,Sierra Community Hospital,Subscription,5827.33,,,5827.33,0.1,582.73
+2025-12,2025-Q4,PTR-01,C0401,Sierra Community Hospital,Subscription,5827.33,,,5827.33,0.1,582.73
+2026-01,2026-Q1,PTR-01,C0401,Sierra Community Hospital,Subscription,5827.33,,,5827.33,0.08,466.19
+2026-02,2026-Q1,PTR-01,C0401,Sierra Community Hospital,Subscription,5827.33,,,5827.33,0.08,466.19
+2026-03,2026-Q1,PTR-01,C0401,Sierra Community Hospital,Subscription,5827.33,,,5827.33,0.08,466.19
+2026-04,2026-Q2,PTR-01,C0401,Sierra Community Hospital,Subscription,5827.33,,,5827.33,0.08,466.19
+2026-05,2026-Q2,PTR-01,C0401,Sierra Community Hospital,Subscription,5827.33,,,5827.33,0.08,466.19
+2026-06,2026-Q2,PTR-01,C0401,Sierra Community Hospital,Subscription,5827.33,,,5827.33,0.08,466.19
+2026-07,2026-Q3,PTR-01,C0401,Sierra Community Hospital,Subscription,5827.33,,,5827.33,0.04,233.09
+2026-07,2026-Q3,PTR-01,C0401,Sierra Community Hospital,Subscription,1336.5,,,1336.5,0.04,53.46
+2026-08,2026-Q3,PTR-01,C0401,Sierra Community Hospital,Subscription,5827.33,,,5827.33,0.04,233.09
+2026-08,2026-Q3,PTR-01,C0401,Sierra Community Hospital,Subscription,1336.5,,,1336.5,0.04,53.46
+2026-09,2026-Q3,PTR-01,C0401,Sierra Community Hospital,Subscription,5827.33,,,5827.33,0.04,233.09
+2026-09,2026-Q3,PTR-01,C0401,Sierra Community Hospital,Subscription,1336.5,,,1336.5,0.04,53.46
+2026-10,2026-Q4,PTR-01,C0401,Sierra Community Hospital,Subscription,5827.33,,,5827.33,0.02,116.55
+2026-10,2026-Q4,PTR-01,C0401,Sierra Community Hospital,Subscription,1336.5,,,1336.5,0.02,26.73
+2026-07,2026-Q3,PTR-02,C0402,Ocean Orthopedics,Subscription,55196.86,55196.86,1574729.96,55196.86,0.03,1655.91
+2026-08,2026-Q3,PTR-02,C0402,Ocean Orthopedics,Subscription,55196.86,110393.72,1574729.96,55196.86,0.03,1655.91
+2026-09,2026-Q3,PTR-02,C0402,Ocean Orthopedics,Subscription,55196.86,165590.58,1574729.96,55196.86,0.03,1655.91
+2026-10,2026-Q4,PTR-02,C0402,Ocean Orthopedics,Subscription,55196.86,220787.44,1574729.96,55196.86,0.03,1655.91
+2026-02,2026-Q1,PTR-02,C0416,Hillcrest Pediatrics,Pilot Subscription,4550.0,4550.0,0.0,0.0,0.03,0.0
+2026-03,2026-Q1,PTR-02,C0416,Hillcrest Pediatrics,Pilot Subscription,4550.0,9100.0,27300.0,9100.0,0.03,273.0
+2026-04,2026-Q2,PTR-02,C0416,Hillcrest Pediatrics,Pilot Subscription,4550.0,13650.0,27300.0,4550.0,0.03,136.5
+2026-05,2026-Q2,PTR-02,C0416,Hillcrest Pediatrics,Pilot Subscription,4550.0,18200.0,27300.0,4550.0,0.03,136.5
+2026-06,2026-Q2,PTR-02,C0416,Hillcrest Pediatrics,Pilot Subscription,4550.0,22750.0,27300.0,4550.0,0.03,136.5
+2026-07,2026-Q3,PTR-02,C0416,Hillcrest Pediatrics,Pilot Subscription,4550.0,27300.0,27300.0,4550.0,0.03,136.5
+2025-04,2025-Q2,PTR-04,C0433,Willow Creek Eye Care Center,Pilot Subscription,3866.67,,,3866.67,0.04,154.67
+2025-05,2025-Q2,PTR-04,C0433,Willow Creek Eye Care Center,Pilot Subscription,3866.67,,,3866.67,0.04,154.67
+2025-06,2025-Q2,PTR-04,C0433,Willow Creek Eye Care Center,Pilot Subscription,3866.67,,,3866.67,0.04,154.67
+2025-07,2025-Q3,PTR-04,C0433,Willow Creek Eye Care Center,Pilot Subscription,3866.67,,,3866.67,0.04,154.67
+2025-08,2025-Q3,PTR-04,C0433,Willow Creek Eye Care Center,Pilot Subscription,3866.67,,,3866.67,0.04,154.67
+2025-09,2025-Q3,PTR-04,C0433,Willow Creek Eye Care Center,Pilot Subscription,3866.65,,,3866.65,0.04,154.67
+2026-01,2026-Q1,PTR-04,C0441,Meadowbrook Dermatology,Subscription,13570.65,,,13570.65,0.04,542.83
+2026-02,2026-Q1,PTR-04,C0441,Meadowbrook Dermatology,Subscription,13570.65,,,13570.65,0.04,542.83
+2026-03,2026-Q1,PTR-04,C0441,Meadowbrook Dermatology,Subscription,13570.65,,,13570.65,0.04,542.83
+2026-04,2026-Q2,PTR-04,C0441,Meadowbrook Dermatology,Subscription,13570.65,,,13570.65,0.04,542.83
+2026-05,2026-Q2,PTR-04,C0441,Meadowbrook Dermatology,Subscription,13570.65,,,13570.65,0.04,542.83
+2026-06,2026-Q2,PTR-04,C0441,Meadowbrook Dermatology,Subscription,13570.65,,,13570.65,0.04,542.83
+2026-07,2026-Q3,PTR-04,C0441,Meadowbrook Dermatology,Subscription,23295.19,,,23295.19,0.04,931.81
+2026-08,2026-Q3,PTR-04,C0441,Meadowbrook Dermatology,Subscription,23295.19,,,23295.19,0.04,931.81
+2026-09,2026-Q3,PTR-04,C0441,Meadowbrook Dermatology,Subscription,23295.19,,,23295.19,0.04,931.81
+2026-10,2026-Q4,PTR-04,C0441,Meadowbrook Dermatology,Subscription,23295.19,,,23295.19,0.04,931.81
+2025-10,2025-Q4,PTR-04,C0444,Liberty Behavioral Health,Subscription,13576.6,,,13576.6,0.04,543.06
+2025-11,2025-Q4,PTR-04,C0444,Liberty Behavioral Health,Subscription,13576.6,,,13576.6,0.04,543.06
+2025-12,2025-Q4,PTR-04,C0444,Liberty Behavioral Health,Subscription,13576.6,,,13576.6,0.04,543.06
+2026-01,2026-Q1,PTR-04,C0444,Liberty Behavioral Health,Subscription,13576.6,,,13576.6,0.04,543.06
+2026-02,2026-Q1,PTR-04,C0444,Liberty Behavioral Health,Subscription,13576.6,,,13576.6,0.04,543.06
+2026-03,2026-Q1,PTR-04,C0444,Liberty Behavioral Health,Subscription,13576.6,,,13576.6,0.04,543.06
+2026-04,2026-Q2,PTR-04,C0444,Liberty Behavioral Health,Subscription,13576.6,,,13576.6,0.04,543.06
+2026-05,2026-Q2,PTR-04,C0444,Liberty Behavioral Health,Subscription,13576.6,,,13576.6,0.04,543.06
+2026-06,2026-Q2,PTR-04,C0444,Liberty Behavioral Health,Subscription,13576.6,,,13576.6,0.04,543.06
+2026-07,2026-Q3,PTR-04,C0444,Liberty Behavioral Health,Subscription,13576.6,,,13576.6,0.04,543.06
+2026-08,2026-Q3,PTR-04,C0444,Liberty Behavioral Health,Subscription,13576.6,,,13576.6,0.04,543.06
+2026-09,2026-Q3,PTR-04,C0444,Liberty Behavioral Health,Subscription,13576.56,,,13576.56,0.04,543.06
+2026-10,2026-Q4,PTR-04,C0444,Liberty Behavioral Health,Subscription,14911.63,,,14911.63,0.04,596.47
+2025-09,2025-Q3,PTR-04,C0460,Cedar Eye Care Center,Subscription,33105.49,,,33105.49,0.04,1324.22
+2025-10,2025-Q4,PTR-04,C0460,Cedar Eye Care Center,Subscription,33105.49,,,33105.49,0.04,1324.22
+2025-11,2025-Q4,PTR-04,C0460,Cedar Eye Care Center,Subscription,33105.49,,,33105.49,0.04,1324.22
+2025-12,2025-Q4,PTR-04,C0460,Cedar Eye Care Center,Subscription,33105.49,,,33105.49,0.04,1324.22
+2026-01,2026-Q1,PTR-04,C0460,Cedar Eye Care Center,Subscription,33105.49,,,33105.49,0.04,1324.22
+2026-02,2026-Q1,PTR-04,C0460,Cedar Eye Care Center,Subscription,33105.49,,,33105.49,0.04,1324.22
+2026-03,2026-Q1,PTR-04,C0460,Cedar Eye Care Center,Subscription,33105.49,,,33105.49,0.04,1324.22
+2026-04,2026-Q2,PTR-04,C0460,Cedar Eye Care Center,Subscription,33105.49,,,33105.49,0.04,1324.22
+2026-05,2026-Q2,PTR-04,C0460,Cedar Eye Care Center,Subscription,33105.49,,,33105.49,0.04,1324.22
+2026-06,2026-Q2,PTR-04,C0460,Cedar Eye Care Center,Subscription,33105.49,,,33105.49,0.04,1324.22
+2026-07,2026-Q3,PTR-04,C0460,Cedar Eye Care Center,Subscription,33105.49,,,33105.49,0.04,1324.22
+2026-08,2026-Q3,PTR-04,C0460,Cedar Eye Care Center,Subscription,33105.46,,,33105.46,0.04,1324.22
+2026-09,2026-Q3,PTR-04,C0460,Cedar Eye Care Center,Subscription,48726.04,,,48726.04,0.04,1949.04
+2026-10,2026-Q4,PTR-04,C0460,Cedar Eye Care Center,Subscription,48726.04,,,48726.04,0.04,1949.04
+2026-05,2026-Q2,PTR-02,C0477,Golden State Physical Therapy,Subscription,42523.1,42523.1,0.0,0.0,0.03,0.0
+2026-06,2026-Q2,PTR-02,C0477,Golden State Physical Therapy,Subscription,42523.1,85046.2,629658.0,85046.2,0.03,2551.39
+2026-07,2026-Q3,PTR-02,C0477,Golden State Physical Therapy,Subscription,42523.1,127569.3,629658.0,42523.1,0.03,1275.69
+2026-08,2026-Q3,PTR-02,C0477,Golden State Physical Therapy,Subscription,42523.1,170092.4,723906.0,42523.1,0.03,1275.69
+2026-09,2026-Q3,PTR-02,C0477,Golden State Physical Therapy,Subscription,42523.1,212615.5,813006.0,42523.1,0.03,1275.69
+2026-10,2026-Q4,PTR-02,C0477,Golden State Physical Therapy,Subscription,42523.1,255138.6,860130.0,42523.1,0.03,1275.69

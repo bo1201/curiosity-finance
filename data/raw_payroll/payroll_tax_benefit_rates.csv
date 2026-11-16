@@ -1,0 +1,8 @@
+rate_type,item,rate,wage_base_2024,wage_base_2025,wage_base_2026,basis
+Employer tax,Social Security (OASDI),0.062,168600.0,176100.0,184500.0,Gross wages up to wage base
+Employer tax,Medicare,0.0145,,,,All gross wages
+Employer tax,FUTA (net of credit),0.006,7000.0,7000.0,7000.0,"First $7,000 per employee"
+Employer tax,CA SUI,0.034,7000.0,7000.0,7000.0,"First $7,000 per employee"
+Employer tax,CA ETT,0.001,7000.0,7000.0,7000.0,"First $7,000 per employee"
+Benefit,Medical / dental / vision (employer share),1150.0,,,,Per employee per month
+Benefit,401(k) employer match,0.04,,,,Percent of gross wages

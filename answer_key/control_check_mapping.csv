@@ -1,0 +1,57 @@
+check_id,account,control,catches_outliers
+C-01,1000 Cash - Operating,Bank-to-GL match,"O1, O39"
+C-02,1000 Cash - Operating,Duplicate cash postings,O2
+C-03,1010 / 2250 Customer deposits,Stale deposits,O63
+C-04,2250 Customer deposits,Deposit liability by customer,O64
+A-01,1100 Accounts Receivable,Aging review,"O5, O47, O49"
+A-02,1100 Accounts Receivable,Negative AR balances,"O6, O48"
+A-03,1100 / 2200,Billing after churn,O49
+A-04,1100 / 4090,Customer credits & research grants,O48
+A-05,1100 Accounts Receivable,GL vs subledger by customer,"O4, O18, O64"
+A-06,1100 Accounts Receivable,Duplicate receipts,O6
+U-01,1200 Unbilled Receivables,Stale unbilled,O7
+U-02,1200 / 4010,Duplicate usage accrual,O8
+R-01,4020 / 2200,Hardware cutoff,O37
+R-02,4000-4040 Revenue,Revenue GL vs schedule by customer,"O28, O36, O37"
+P-01,1400 Prepaid Expenses,Prepaid by vendor vs schedule,"O11, O12, O42, O43"
+P-02,1450 Prepayments,Prepayments supported by vendor reports,"O13, O14, O42"
+P-03,1450 Prepayments,Vendor statement roll-forward,O45
+P-04,1450 / 6300,Usage-based expense vs drawdown,O44
+F-01,1700 Fixed Assets,Capitalization policy,"O19, O41"
+F-02,1700 / 2010,Refunds and credits on capex,O40
+F-03,1700 / 1750,Disposals,O20
+AP-01,2000 Accounts Payable,Duplicate invoices,O21
+AP-02,2000 / accruals,Cutoff,O22
+AP-03,2000 Accounts Payable,GL vs subledger by vendor,O2
+AP-04,2000 / PO controls,PO overbilling,O53
+AP-05,2000 / PO controls,Aged and stuck POs,O52
+AP-06,2010 / spend controls,Funds that should be POs,"O50, O51"
+AP-07,2010 Ramp Card Payable,Ramp statement reconciliation,O40
+AP-08,2000 / accruals,Missing bills,O54
+AC-01,2100-2130 Accruals,Stale accruals,"O25, O34"
+AC-02,All,Manual JE review,"O34, O35"
+PB-01,2115 / 6020,Benefit census vs HR,O56
+PB-02,2115 Accrued Benefits,Benefits clear monthly,O56
+PB-03,1000 / 6010,Payroll tax filings vs GL,O39
+E-01,6070 / 3000,Carta vs SBC cost table,"O38, O57"
+PF-01,2150 / 5090,Partner eligibility - agreement date,O58
+PF-02,2150 / 5090,Partner rate schedule,O65
+PF-03,2150 / 5090,Partner eligibility - EHR exclusion,O59
+PF-04,2150 / 5090,Partner eligibility - new-logo rule,O67
+PF-05,2150 / 5090,Partner paid trigger,O66
+PF-06,2150 / 5090,Partner include list,"O68, O69"
+PF-07,2150 / 5090,Partner portal completeness,O70
+PF-08,2150 / 5090,Partner agreement executed,O71
+L-01,1850 / 2400 / 2700,Lease schedule,O60
+T-01,2350 Sales Tax Payable,Returns vs billing,O62
+T-02,2350 Sales Tax Payable,Exemption certificates,O61
+X-01,2300 Income Tax Payable,Tax payment coding,O29
+I-01,1300 Inventory,Perpetual vs GL vs count,"O9, O10"
+IV-01,1500 / 1800 Investments,"Classification, impairment, broker tie-out","O15, O16, O17"
+AC-03,2100 Accrued Legal,Legal accrual vs firm estimate,O23
+AC-04,2110 Accrued Wages,Wage accrual every month,O24
+AC-05,2130 Accrued Compute,Compute accrual vs usage,"O26, O27"
+TX-02,2600 Deferred Tax,DTL vs provision,O30
+AP-09,5xxx COGS coding,Vendor coding consistency,O32
+FX-01,P&L,Flux review,"O33 (legit), O28, O32, O35 and others"
+C-05,1000 Cash - Operating,Timing items,O3 (legit)

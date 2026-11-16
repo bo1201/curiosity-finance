@@ -1,0 +1,29 @@
+name: curiosity
+version: "1.0.0"
+config-version: 2
+profile: curiosity
+
+model-paths: ["models"]
+macro-paths: ["macros"]
+test-paths: ["tests"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+vars:
+  # The month being closed. Change this (e.g. 2026-11-30) to roll every model and control check forward.
+  close_date: "2026-10-31"
+
+models:
+  curiosity:
+    marts:
+      +schema: marts
+      +materialized: view
+    recon:
+      +schema: recon
+      +materialized: view
+
+data_tests:
+  curiosity:
+    +severity: warn            # control checks report exceptions; they don't fail the build
+    +store_failures: true      # exception rows land in the control_check_results schema for you to query
+    +schema: control_check_results

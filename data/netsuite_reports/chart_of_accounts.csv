@@ -1,0 +1,70 @@
+account,account_name,account_type,statement,normal_balance
+1000,Cash - Operating (First Harbor Bank),Asset,BS,Debit
+1010,Cash - Customer Deposit Account (First Harbor Bank),Asset,BS,Debit
+1100,Accounts Receivable,Asset,BS,Debit
+1200,Unbilled Receivables,Asset,BS,Debit
+1250,Contract Assets,Asset,BS,Debit
+1300,Inventory - Hardware,Asset,BS,Debit
+1400,Prepaid Expenses,Asset,BS,Debit
+1450,Prepayments & Vendor Deposits,Asset,BS,Debit
+1500,Short-term Investments,Asset,BS,Debit
+1600,Loan Receivable,Asset,BS,Debit
+1700,Fixed Assets - Computer & Server Equipment,Asset,BS,Debit
+1710,Fixed Assets - Furniture & Fixtures,Asset,BS,Debit
+1750,Accumulated Depreciation,Contra-Asset,BS,Credit
+1800,Long-term Investments,Asset,BS,Debit
+1850,Operating Lease Right-of-Use Asset,Asset,BS,Debit
+2000,Accounts Payable,Liability,BS,Credit
+2010,Ramp Card Payable,Liability,BS,Credit
+2100,Accrued Expenses - Legal,Liability,BS,Credit
+2110,Accrued Expenses - Salaries & Wages,Liability,BS,Credit
+2115,Accrued Benefits (Cigna / Principal),Liability,BS,Credit
+2120,Accrued Expenses - Consulting,Liability,BS,Credit
+2130,Accrued Expenses - Compute / Cloud,Liability,BS,Credit
+2150,Accrued Partner Fees (revenue share),Liability,BS,Credit
+2200,Deferred Revenue,Liability,BS,Credit
+2250,Customer Deposits,Liability,BS,Credit
+2300,Income Tax Payable,Liability,BS,Credit
+2350,Sales Tax Payable,Liability,BS,Credit
+2400,Operating Lease Liability - Current,Liability,BS,Credit
+2600,Deferred Income Tax Liability,Liability,BS,Credit
+2700,Operating Lease Liability - Noncurrent,Liability,BS,Credit
+3000,Common Stock & APIC,Equity,BS,Credit
+3100,Retained Earnings,Equity,BS,Credit
+4000,Revenue - SaaS Subscription,Revenue,PL,Credit
+4010,Revenue - Usage,Revenue,PL,Credit
+4020,Revenue - Hardware,Revenue,PL,Credit
+4030,Revenue - Implementation Services,Revenue,PL,Credit
+4040,Revenue - Support & Maintenance,Revenue,PL,Credit
+4090,Contra Revenue - Customer Credits & Research Grants,Revenue,PL,Credit
+4100,Interest Income,Other Income,PL,Credit
+5000,Cost of Revenue - Baseten,Cost of Revenue,PL,Debit
+5005,Cost of Revenue - CoreWeave,Cost of Revenue,PL,Debit
+5007,Cost of Revenue - Telephony (SkyDial),Cost of Revenue,PL,Debit
+5010,Cost of Revenue - Anthropic,Cost of Revenue,PL,Debit
+5020,Cost of Revenue - OpenAI,Cost of Revenue,PL,Debit
+5030,Cost of Revenue - Google Cloud,Cost of Revenue,PL,Debit
+5040,Cost of Revenue - AWS,Cost of Revenue,PL,Debit
+5050,Cost of Revenue - Hardware,Cost of Revenue,PL,Debit
+5060,Cost of Revenue - Personnel (Support & Infra Ops),Cost of Revenue,PL,Debit
+5070,Cost of Revenue - Freight & Fulfillment,Cost of Revenue,PL,Debit
+5090,Cost of Revenue - Partner Revenue Share,Cost of Revenue,PL,Debit
+6000,Salaries & Wages,Operating Expense,PL,Debit
+6010,Employer Payroll Taxes,Operating Expense,PL,Debit
+6020,Employee Benefits,Operating Expense,PL,Debit
+6070,Stock-Based Compensation,Operating Expense,PL,Debit
+6100,Legal Fees,Operating Expense,PL,Debit
+6200,Consulting Fees,Operating Expense,PL,Debit
+6300,Software & Subscriptions,Operating Expense,PL,Debit
+6400,Insurance,Operating Expense,PL,Debit
+6500,Rent,Operating Expense,PL,Debit
+6600,Depreciation Expense,Operating Expense,PL,Debit
+6700,Marketing,Operating Expense,PL,Debit
+6750,"Travel, Meals & Entertainment",Operating Expense,PL,Debit
+6760,Recruiting & Training,Operating Expense,PL,Debit
+6770,Office Supplies & Small Equipment,Operating Expense,PL,Debit
+6780,"Facilities, Utilities & Maintenance",Operating Expense,PL,Debit
+6800,Bank Fees,Operating Expense,PL,Debit
+6850,Loss on Disposal of Fixed Assets,Operating Expense,PL,Debit
+6900,Income Tax Expense - Current,Income Tax,PL,Debit
+6910,Income Tax Expense - Deferred,Income Tax,PL,Debit

@@ -1,0 +1,13 @@
+plan_id,product_id,tier,plan_name,pricing_model,pricing_unit,list_price,annual_minimum,usage_unit,units_per_seat_month
+P1-T1,P1,Tier 1,Clinical Notes Essentials,Per seat,provider seat / month,99.0,0,,0
+P1-T2,P1,Tier 2,Clinical Notes Professional (EHR integrated),Per seat,provider seat / month,179.0,0,,0
+P1-T3,P1,Tier 3,Clinical Notes Enterprise Unlimited,Unlimited seats - flat annual platform fee,per estimated provider / year,1400.0,60000,,0
+P1-UB,P1,Usage,Clinical Notes Pay-per-Encounter,Encounter-based - annual committed minimum + overage,per patient encounter,1.75,0,encounters,90
+P2-T1,P2,Tier 1,Legal Transcribe Solo,Per seat,attorney seat / month,79.0,0,,0
+P2-T2,P2,Tier 2,Legal Transcribe Firm,Per seat,attorney seat / month,139.0,0,,0
+P2-T3,P2,Tier 3,Legal Transcribe Enterprise Unlimited,Unlimited seats - flat annual platform fee,per estimated attorney / year,1100.0,40000,,0
+P2-UB,P2,Usage,Legal Transcribe Pay-per-Hour,Audio-hour based - annual committed minimum + overage,per audio hour,10.0,0,audio hours,12
+P3-T1,P3,Tier 1,Sales Call Intelligence Starter,Per seat,rep seat / month,49.0,0,,0
+P3-T2,P3,Tier 2,Sales Call Intelligence Pro,Per seat,rep seat / month,99.0,0,,0
+P3-T3,P3,Tier 3,Sales Call Intelligence Enterprise Unlimited,Unlimited seats - flat annual platform fee,per estimated rep / year,800.0,30000,,0
+P3-UB,P3,Usage,Sales Call Intelligence Pay-per-Minute,Call-minute based - annual committed minimum + overage,per call minute,0.06,0,call minutes,1500

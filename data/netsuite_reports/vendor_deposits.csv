@@ -1,0 +1,3 @@
+vendor,reference,paid_date,amount,type,terms
+Google Cloud,GCP-COMMIT-2026,2026-01-18,6550000.0,Committed-use prepayment,Drawn down by monthly usage during CY2026; see gcp_commitment_statement.csv
+Baseten,BAS-DEP-2026,2026-02-09,75000.0,Refundable capacity deposit,Applied against Q4-2027 invoices or refunded at contract end

@@ -1,0 +1,6 @@
+version: 2
+models:
+  - name: recon_1000_cash
+    description: Worked example. GL vs bank for 1000 Cash at the close date, plus reconciling items.
+  - name: recon_status
+    description: One row per balance sheet account - GL balance, balance per source, difference, status.

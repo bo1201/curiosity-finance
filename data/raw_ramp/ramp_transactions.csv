@@ -1,0 +1,1136 @@
+txn_date,cardholder,employee_id,department_id,merchant,category,gl_account,amount,fund_id,sync_status
+2024-01-03,Avery Abara,E016,110,Canyon Video Conferencing,Software Subscriptions,6300,393.3,FUND-110-SOFTWARE,Synced
+2024-01-04,Daniel Ortiz,E101,220,Mission Design Software,Software Subscriptions,6300,111.82,FUND-220-SOFTWARE,Synced
+2024-01-04,Yuki Larsen,E072,210,Parkside E-signature Software,Software Subscriptions,6300,49.04,FUND-210-SOFTWARE,Synced
+2024-01-04,Theo Lindqvist,E074,210,Redwood Deli & Catering,Catering & Meals,6750,140.42,FUND-210-CATERING,Synced
+2024-01-05,Yuki Haddad,E070,210,Pinecrest Stationery Co.,Office Supplies & Printing,6770,184.04,FUND-210-OFFICE,Synced
+2024-01-06,Lina Morales,E058,120,Pacific Catering Co.,Catering & Meals,6750,92.01,FUND-120-CATERING,Synced
+2024-01-07,Sofia Mensah,E033,110,Silver Lake Print & Copy Center,Office Supplies & Printing,6770,138.7,FUND-110-OFFICE,Synced
+2024-01-07,Nora Sato,E081,210,Marina Business Travel Services,Travel & Lodging,6750,697.87,FUND-210-TRAVEL,Synced
+2024-01-07,Diego Patel,E049,120,Silver Lake Print & Copy Center,Office Supplies & Printing,6770,403.29,FUND-120-OFFICE,Synced
+2024-01-07,Priya Lopez,E129,330,Clearwater Office Supply,Office Supplies & Printing,6770,120.01,FUND-330-OFFICE,Synced
+2024-01-08,Lucas Silva,E001,350,Foothill Sign & Banner Shop,Office Supplies & Printing,6770,209.84,FUND-350-OFFICE,Synced
+2024-01-08,Ingrid Moreau,E019,110,Kingston Business Travel Services,Travel & Lodging,6750,373.35,FUND-110-TRAVEL,Synced
+2024-01-11,Yuki Larsen,E072,210,Coastal Stationery Co.,Office Supplies & Printing,6770,1507.39,FUND-210-OFFICE,Synced
+2024-01-12,Leila Iyer,E032,110,Hampton Car Rental,Travel & Lodging,6750,184.78,FUND-110-TRAVEL,Synced
+2024-01-15,Sienna Morales,E121,315,Kensington Travel Agency,Travel & Lodging,6750,109.24,FUND-315-TRAVEL,Synced
+2024-01-18,Kenji Kowalski,E119,315,Meadowbrook Bakery,Catering & Meals,6750,152.89,FUND-315-CATERING,Synced
+2024-01-18,Gabriel Rossi,E002,350,Hillcrest Airport Shuttle,Travel & Lodging,6750,349.78,FUND-350-TRAVEL,Synced
+2024-01-20,Nora Sato,E081,210,Canyon Office Supply,Office Supplies & Printing,6770,83.44,FUND-210-OFFICE,Synced
+2024-01-21,Mateo Costa,E071,210,Hampton Bakery,Catering & Meals,6750,410.07,FUND-210-CATERING,Synced
+2024-01-21,Kenji Kowalski,E119,315,Ironwood Sign & Banner Shop,Office Supplies & Printing,6770,227.12,FUND-315-OFFICE,Synced
+2024-01-21,Yuki Ramirez,E052,120,Canyon Office Supply,Office Supplies & Printing,6770,138.02,FUND-120-OFFICE,Synced
+2024-01-21,Samuel Mensah,E067,210,Coastal Print & Copy Center,Office Supplies & Printing,6770,210.65,FUND-210-OFFICE,Synced
+2024-01-22,Lucas Kowalski,E116,315,Summit Office Coffee Service,Catering & Meals,6750,580.41,FUND-315-CATERING,Synced
+2024-01-24,Avery Abara,E016,110,Sacramento Survey Software,Software Subscriptions,6300,117.87,FUND-110-SOFTWARE,Synced
+2024-01-25,Ravi Tanaka,E061,210,Newport Catering Co.,Catering & Meals,6750,104.92,FUND-210-CATERING,Synced
+2024-01-26,Leila Okafor,E031,110,Vista Sign & Banner Shop,Office Supplies & Printing,6770,192.11,FUND-110-OFFICE,Synced
+2024-01-27,Omar Silva,E092,230,Eastside Sign & Banner Shop,Office Supplies & Printing,6770,371.01,FUND-230-OFFICE,Synced
+2024-02-01,Jordan Torres,E087,230,Riverside Lunch Delivery,Catering & Meals,6750,362.17,FUND-230-CATERING,Synced
+2024-02-02,Tariq Castillo,E021,110,Kingston Business Travel Services,Travel & Lodging,6750,41.3,FUND-110-TRAVEL,Synced
+2024-02-03,Lucas Kowalski,E116,315,Pinecrest Stationery Co.,Office Supplies & Printing,6770,56.54,FUND-315-OFFICE,Synced
+2024-02-05,Samuel Mensah,E067,210,Kingston Stationery Co.,Office Supplies & Printing,6770,643.35,FUND-210-OFFICE,Synced
+2024-02-05,Isaac Moreau,E090,230,Silver Lake Car Rental,Travel & Lodging,6750,179.69,FUND-230-TRAVEL,Synced
+2024-02-05,Isaac Moreau,E090,230,Cedar Airport Shuttle,Travel & Lodging,6750,301.66,FUND-230-TRAVEL,Synced
+2024-02-05,Tariq Adeyemi,E056,120,Sacramento Print & Copy Center,Office Supplies & Printing,6770,579.8,FUND-120-OFFICE,Synced
+2024-02-06,Maya Adeyemi,E044,120,Sacramento Car Rental,Travel & Lodging,6750,102.54,FUND-120-TRAVEL,Synced
+2024-02-08,Jordan Dubois,E098,220,Sacramento Business Travel Services,Travel & Lodging,6750,180.44,FUND-220-TRAVEL,Synced
+2024-02-08,Sofia Mensah,E033,110,Berkeley Hotel & Suites,Travel & Lodging,6750,176.04,FUND-110-TRAVEL,Synced
+2024-02-09,Arjun Kim,E103,220,Liberty Stationery Co.,Office Supplies & Printing,6770,196.33,FUND-220-OFFICE,Synced
+2024-02-09,Ravi Rossi,E065,210,Northgate Hotel & Suites,Travel & Lodging,6750,233.34,FUND-210-TRAVEL,Synced
+2024-02-10,Ravi Herrera,E012,110,Westlake Airport Shuttle,Travel & Lodging,6750,622.21,FUND-110-TRAVEL,Synced
+2024-02-10,Tariq Johansson,E053,120,Kingston Design Software,Software Subscriptions,6300,146.29,FUND-120-SOFTWARE,Synced
+2024-02-11,Tariq Adeyemi,E056,120,Pinecrest Password Manager,Software Subscriptions,6300,197.2,FUND-120-SOFTWARE,Synced
+2024-02-12,Hana Silva,E100,220,Coastal Deli & Catering,Catering & Meals,6750,376.22,FUND-220-CATERING,Synced
+2024-02-13,Tariq Johansson,E053,120,Willow Creek Stationery Co.,Office Supplies & Printing,6770,96.8,FUND-120-OFFICE,Synced
+2024-02-14,Arjun Cohen,E104,220,Willow Creek Airport Shuttle,Travel & Lodging,6750,235.45,FUND-220-TRAVEL,Synced
+2024-02-15,Tariq Adeyemi,E056,120,Northgate Project Management Software,Software Subscriptions,6300,54.08,FUND-120-SOFTWARE,Synced
+2024-02-15,Mateo Mensah,E108,220,Cedar Business Travel Services,Travel & Lodging,6750,256.24,FUND-220-TRAVEL,Synced
+2024-02-16,Lina Morales,E058,120,Valley Bakery,Catering & Meals,6750,52.33,FUND-120-CATERING,Synced
+2024-02-17,Mateo Mensah,E108,220,Bayview Catering Co.,Catering & Meals,6750,239.24,FUND-220-CATERING,Synced
+2024-02-18,Ingrid Costa,E043,120,Summit Office Coffee Service,Catering & Meals,6750,199.38,FUND-120-CATERING,Synced
+2024-02-18,Avery Yamada,E084,230,Willow Creek Hotel & Suites,Travel & Lodging,6750,207.13,FUND-230-TRAVEL,Synced
+2024-02-18,Arjun Cohen,E104,220,Summit Stationery Co.,Office Supplies & Printing,6770,730.94,FUND-220-OFFICE,Synced
+2024-02-18,Yuki Johansson,E122,315,Coastal Office Supply,Office Supplies & Printing,6770,1395.9,FUND-315-OFFICE,Synced
+2024-02-18,Isaac Moreau,E090,230,Mesa Catering Co.,Catering & Meals,6750,614.8,FUND-230-CATERING,Synced
+2024-02-19,Noah Nguyen,E030,110,Silver Lake Deli & Catering,Catering & Meals,6750,194.76,FUND-110-CATERING,Synced
+2024-02-20,Leila Ali,E009,110,Rosewood Office Coffee Service,Catering & Meals,6750,144.22,FUND-110-CATERING,Synced
+2024-02-21,Camila Petrov,E096,230,Orchard Design Software,Software Subscriptions,6300,95.06,FUND-230-SOFTWARE,Synced
+2024-02-21,Lina Wang,E060,120,Coastal Password Manager,Software Subscriptions,6300,123.95,FUND-120-SOFTWARE,Synced
+2024-02-21,Omar Johansson,E037,120,Mission Design Software,Software Subscriptions,6300,558.13,FUND-120-SOFTWARE,Synced
+2024-02-23,Hana Silva,E100,220,Northgate Project Management Software,Software Subscriptions,6300,180.21,FUND-220-SOFTWARE,Synced
+2024-02-23,Chen Novotny,E048,120,Pinecrest Office Coffee Service,Catering & Meals,6750,136.71,FUND-120-CATERING,Synced
+2024-02-24,Camila Petrov,E096,230,Kingston Business Travel Services,Travel & Lodging,6750,363.06,FUND-230-TRAVEL,Synced
+2024-02-24,Leila Kowalski,E008,110,Ironwood Sign & Banner Shop,Office Supplies & Printing,6770,541.09,FUND-110-OFFICE,Synced
+2024-02-25,Olivia Park,E042,120,Laurel Design Software,Software Subscriptions,6300,50.8,FUND-120-SOFTWARE,Synced
+2024-02-25,Avery Cohen,E126,330,Jefferson Office Supply,Office Supplies & Printing,6770,146.32,FUND-330-OFFICE,Synced
+2024-02-25,Lucas Herrera,E107,220,Willow Creek Hotel & Suites,Travel & Lodging,6750,715.2,FUND-220-TRAVEL,Synced
+2024-02-26,Lucas Herrera,E107,220,Parkside Lunch Delivery,Catering & Meals,6750,266.27,FUND-220-CATERING,Synced
+2024-02-27,Omar Adeyemi,E038,120,Brookside Password Manager,Software Subscriptions,6300,171.03,FUND-120-SOFTWARE,Synced
+2024-02-27,Nora Sato,E081,210,Sacramento Survey Software,Software Subscriptions,6300,71.91,FUND-210-SOFTWARE,Synced
+2024-02-28,Noah Nguyen,E030,110,Coastal Password Manager,Software Subscriptions,6300,404.58,FUND-110-SOFTWARE,Synced
+2024-03-01,Tariq Delgado,E004,110,Sacramento Business Travel Services,Travel & Lodging,6750,270.63,FUND-110-TRAVEL,Synced
+2024-03-02,Zara Dubois,E069,210,Valley Print & Copy Center,Office Supplies & Printing,6770,130.49,FUND-210-OFFICE,Synced
+2024-03-03,Zara Dubois,E069,210,Clearwater Office Supply,Office Supplies & Printing,6770,126.33,FUND-210-OFFICE,Synced
+2024-03-03,Maya Adeyemi,E044,120,Laurel Travel Agency,Travel & Lodging,6750,534.86,FUND-120-TRAVEL,Synced
+2024-03-04,Arjun Kim,E103,220,Willow Creek Stationery Co.,Office Supplies & Printing,6770,118.8,FUND-220-OFFICE,Synced
+2024-03-07,Tariq Johansson,E053,120,Kensington Travel Agency,Travel & Lodging,6750,161.45,FUND-120-TRAVEL,Synced
+2024-03-07,Rosa Vargas,E013,110,Oakland Bakery,Catering & Meals,6750,109.49,FUND-110-CATERING,Synced
+2024-03-08,Jordan Torres,E087,230,Mesa Catering Co.,Catering & Meals,6750,86.32,FUND-230-CATERING,Synced
+2024-03-09,Camila Ramirez,E035,110,Jefferson Office Supply,Office Supplies & Printing,6770,64.83,FUND-110-OFFICE,Synced
+2024-03-09,Priya Silva,E015,110,San Mateo Print & Copy Center,Office Supplies & Printing,6770,99.79,FUND-110-OFFICE,Synced
+2024-03-10,Hana Silva,E100,220,Valley Deli & Catering,Catering & Meals,6750,86.44,FUND-220-CATERING,Synced
+2024-03-13,Jordan Petrov,E006,110,Westlake Survey Software,Software Subscriptions,6300,206.88,FUND-110-SOFTWARE,Synced
+2024-03-14,Arjun Kim,E103,220,Sacramento Business Travel Services,Travel & Lodging,6750,408.1,FUND-220-TRAVEL,Synced
+2024-03-15,Diego Delgado,E073,210,Cedar Business Travel Services,Travel & Lodging,6750,173.4,FUND-210-TRAVEL,Synced
+2024-03-15,Kofi Torres,E075,210,Cedar Office Coffee Service,Catering & Meals,6750,269.65,FUND-210-CATERING,Synced
+2024-03-15,Tariq Johansson,E053,120,Ironwood Sign & Banner Shop,Office Supplies & Printing,6770,150.73,FUND-120-OFFICE,Synced
+2024-03-16,Lucas Schmidt,E077,210,Summit Car Rental,Travel & Lodging,6750,722.81,FUND-210-TRAVEL,Synced
+2024-03-17,Priya Petrov,E039,120,Summit Stationery Co.,Office Supplies & Printing,6770,169.93,FUND-120-OFFICE,Synced
+2024-03-18,Sofia Vargas,E102,220,Noe Valley Travel Agency,Travel & Lodging,6750,93.68,FUND-220-TRAVEL,Synced
+2024-03-19,Gabriel Delgado,E106,220,Sunset Deli & Catering,Catering & Meals,6750,1249.41,FUND-220-CATERING,Synced
+2024-03-21,Gabriel Delgado,E106,220,Rosewood Office Supply,Office Supplies & Printing,6770,130.93,FUND-220-OFFICE,Synced
+2024-03-23,Omar Cohen,E167,110,Cedar Airport Shuttle,Travel & Lodging,6750,252.49,FUND-110-TRAVEL,Synced
+2024-03-23,Mateo Silva,E047,120,Jefferson Catering Co.,Catering & Meals,6750,342.56,FUND-120-CATERING,Synced
+2024-03-23,Lina Chandra,E026,110,Marina Office Coffee Service,Catering & Meals,6750,166.9,FUND-110-CATERING,Synced
+2024-03-26,Gabriel Osei,E025,110,Jefferson Password Manager,Software Subscriptions,6300,163.85,FUND-110-SOFTWARE,Synced
+2024-03-27,Ingrid Becker,E174,110,Silver Lake Car Rental,Travel & Lodging,6750,310.05,FUND-110-TRAVEL,Synced
+2024-03-27,Diego Delgado,E073,210,Harbor Password Manager,Software Subscriptions,6300,83.74,FUND-210-SOFTWARE,Synced
+2024-03-28,Maya Adeyemi,E044,120,Seaside Password Manager,Software Subscriptions,6300,1049.18,FUND-120-SOFTWARE,Synced
+2024-03-28,Jordan Petrov,E006,110,Parkside E-signature Software,Software Subscriptions,6300,244.25,FUND-110-SOFTWARE,Synced
+2024-04-01,Yuki Cohen,E175,110,Laurel Sign & Banner Shop,Office Supplies & Printing,6770,110.26,FUND-110-OFFICE,Synced
+2024-04-03,Sofia Mensah,E033,110,Pacific Survey Software,Software Subscriptions,6300,55.18,FUND-110-SOFTWARE,Synced
+2024-04-03,Noah Adeyemi,E176,120,Sacramento Catering Co.,Catering & Meals,6750,453.08,FUND-120-CATERING,Synced
+2024-04-07,Sienna Morales,E121,315,Alder Password Manager,Software Subscriptions,6300,390.24,FUND-315-SOFTWARE,Synced
+2024-04-08,Ravi Park,E076,210,Coastal Password Manager,Software Subscriptions,6300,100.22,FUND-210-SOFTWARE,Synced
+2024-04-08,Tariq Delgado,E004,110,Valley Print & Copy Center,Office Supplies & Printing,6770,287.05,FUND-110-OFFICE,Synced
+2024-04-09,Felix Herrera,E034,110,Northgate Hotel & Suites,Travel & Lodging,6750,247.64,FUND-110-TRAVEL,Synced
+2024-04-10,Grace Wang,E007,110,Valley Bakery,Catering & Meals,6750,814.95,FUND-110-CATERING,Synced
+2024-04-10,Diego Patel,E049,120,Cedar Airport Shuttle,Travel & Lodging,6750,412.84,FUND-120-TRAVEL,Synced
+2024-04-12,Leila Iyer,E032,110,Cedar Business Travel Services,Travel & Lodging,6750,707.38,FUND-110-TRAVEL,Synced
+2024-04-12,Grace Vargas,E063,210,Vista Office Supply,Office Supplies & Printing,6770,178.89,FUND-210-OFFICE,Synced
+2024-04-12,Lucas Schmidt,E077,210,Liberty Hotel & Suites,Travel & Lodging,6750,239.47,FUND-210-TRAVEL,Synced
+2024-04-12,Lina Lopez,E180,220,Berkeley Office Coffee Service,Catering & Meals,6750,191.18,FUND-220-CATERING,Synced
+2024-04-14,Zara Kaur,E179,230,Parkside E-signature Software,Software Subscriptions,6300,217.37,FUND-230-SOFTWARE,Synced
+2024-04-17,Lina Lopez,E180,220,Pinecrest Print & Copy Center,Office Supplies & Printing,6770,629.51,FUND-220-OFFICE,Synced
+2024-04-18,Olivia Park,E042,120,Bayview Catering Co.,Catering & Meals,6750,269.28,FUND-120-CATERING,Synced
+2024-04-20,Priya Silva,E015,110,Birchwood Hotel & Suites,Travel & Lodging,6750,1025.68,FUND-110-TRAVEL,Synced
+2024-04-20,Tariq Abara,E057,120,Tahoe Project Management Software,Software Subscriptions,6300,639.83,FUND-120-SOFTWARE,Synced
+2024-04-21,Samuel Mensah,E067,210,Silver Lake Car Rental,Travel & Lodging,6750,829.63,FUND-210-TRAVEL,Synced
+2024-04-21,Leila Kowalski,E008,110,Berkeley Hotel & Suites,Travel & Lodging,6750,1002.25,FUND-110-TRAVEL,Synced
+2024-04-23,Rosa Ortiz,E045,120,Orchard Design Software,Software Subscriptions,6300,217.62,FUND-120-SOFTWARE,Synced
+2024-04-24,Gabriel Torres,E178,210,Valley Bakery,Catering & Meals,6750,340.55,FUND-210-CATERING,Synced
+2024-04-26,Ingrid Patel,E171,230,Coastal Office Supply,Office Supplies & Printing,6770,109.99,FUND-230-OFFICE,Synced
+2024-04-27,Lucas Kowalski,E116,315,Westlake Airport Shuttle,Travel & Lodging,6750,96.56,FUND-315-TRAVEL,Synced
+2024-04-28,Leila Iyer,E032,110,Vista Hotel & Suites,Travel & Lodging,6750,101.57,FUND-110-TRAVEL,Synced
+2024-05-01,Yuki Ramirez,E052,120,Brookside Travel Agency,Travel & Lodging,6750,548.28,FUND-120-TRAVEL,Synced
+2024-05-02,Kofi Torres,E075,210,Berkeley Business Travel Services,Travel & Lodging,6750,275.84,FUND-210-TRAVEL,Synced
+2024-05-03,Zara Kaur,E179,230,Seaside Password Manager,Software Subscriptions,6300,343.28,FUND-230-SOFTWARE,Synced
+2024-05-04,Omar Castillo,E094,230,Laurel Sign & Banner Shop,Office Supplies & Printing,6770,144.9,FUND-230-OFFICE,Synced
+2024-05-04,Kofi Kowalski,E125,330,Berkeley Hotel & Suites,Travel & Lodging,6750,83.58,FUND-330-TRAVEL,Synced
+2024-05-04,Avery Yamada,E084,230,Orchard Design Software,Software Subscriptions,6300,497.22,FUND-230-SOFTWARE,Synced
+2024-05-06,Daniel Murphy,E123,330,Meadowbrook Project Management Software,Software Subscriptions,6300,352.01,FUND-330-SOFTWARE,Synced
+2024-05-09,Sofia Brennan,E051,120,Sunset Deli & Catering,Catering & Meals,6750,397.69,FUND-120-CATERING,Synced
+2024-05-09,Elena Walsh,E187,110,Presidio Office Supply,Office Supplies & Printing,6770,352.44,FUND-110-OFFICE,Synced
+2024-05-11,Gabriel Lindqvist,E197,110,Cedar Business Travel Services,Travel & Lodging,6750,239.39,FUND-110-TRAVEL,Synced
+2024-05-13,Omar Wang,E118,315,Hampton Bakery,Catering & Meals,6750,204.29,FUND-315-CATERING,Synced
+2024-05-13,Gabriel Lindqvist,E197,110,Northgate Project Management Software,Software Subscriptions,6300,295.86,FUND-110-SOFTWARE,Synced
+2024-05-15,Gabriel Osei,E025,110,Kingston Lunch Delivery,Catering & Meals,6750,136.65,FUND-110-CATERING,Synced
+2024-05-17,Maya Sato,E014,110,Hampton Car Rental,Travel & Lodging,6750,688.92,FUND-110-TRAVEL,Synced
+2024-05-17,Camila Tanaka,E005,110,Newport Catering Co.,Catering & Meals,6750,70.86,FUND-110-CATERING,Synced
+2024-05-18,Isaac Moreau,E090,230,Fairview E-signature Software,Software Subscriptions,6300,108.75,FUND-230-SOFTWARE,Synced
+2024-05-19,Tariq Johansson,E053,120,Vista E-signature Software,Software Subscriptions,6300,233.41,FUND-120-SOFTWARE,Synced
+2024-05-19,Tariq Iyer,E066,210,Sacramento Car Rental,Travel & Lodging,6750,105.39,FUND-210-TRAVEL,Synced
+2024-05-19,Ravi Park,E076,210,Coastal Office Supply,Office Supplies & Printing,6770,242.28,FUND-210-OFFICE,Synced
+2024-05-20,Omar Silva,E092,230,Liberty Hotel & Suites,Travel & Lodging,6750,202.65,FUND-230-TRAVEL,Synced
+2024-05-21,Theo Lindqvist,E074,210,Parkside Deli & Catering,Catering & Meals,6750,86.33,FUND-210-CATERING,Synced
+2024-05-23,Ravi Rossi,E065,210,Alder Print & Copy Center,Office Supplies & Printing,6770,220.17,FUND-210-OFFICE,Synced
+2024-05-23,Lucas Herrera,E107,220,Liberty Stationery Co.,Office Supplies & Printing,6770,66.72,FUND-220-OFFICE,Synced
+2024-05-24,Theo Lopez,E192,220,Summit Stationery Co.,Office Supplies & Printing,6770,184.74,FUND-220-OFFICE,Synced
+2024-05-24,Yuki Ramirez,E052,120,Pacific Catering Co.,Catering & Meals,6750,441.33,FUND-120-CATERING,Synced
+2024-05-24,Leila Okafor,E031,110,Valley Print & Copy Center,Office Supplies & Printing,6770,328.29,FUND-110-OFFICE,Synced
+2024-06-01,Avery Novotny,E083,230,Kingston Survey Software,Software Subscriptions,6300,343.92,FUND-230-SOFTWARE,Synced
+2024-06-01,Omar Yamada,E195,330,Seaside Stationery Co.,Office Supplies & Printing,6770,182.26,FUND-330-OFFICE,Synced
+2024-06-01,Grace Wang,E007,110,Laurel Design Software,Software Subscriptions,6300,322.3,FUND-110-SOFTWARE,Synced
+2024-06-03,Ingrid Moreau,E019,110,Sacramento Catering Co.,Catering & Meals,6750,528.8,FUND-110-CATERING,Synced
+2024-06-05,Tariq Castillo,E021,110,Coastal Password Manager,Software Subscriptions,6300,323.99,FUND-110-SOFTWARE,Synced
+2024-06-06,Nora Murphy,E040,120,Orchard Catering Co.,Catering & Meals,6750,181.47,FUND-120-CATERING,Synced
+2024-06-06,Lucas Osei,E086,230,Orchard Design Software,Software Subscriptions,6300,134.8,FUND-230-SOFTWARE,Synced
+2024-06-09,Noah Yamada,E018,110,Eastside Catering Co.,Catering & Meals,6750,276.86,FUND-110-CATERING,Synced
+2024-06-10,Nora Murphy,E040,120,Laurel Travel Agency,Travel & Lodging,6750,158.97,FUND-120-TRAVEL,Synced
+2024-06-12,Leila Iyer,E032,110,Riverside Lunch Delivery,Catering & Meals,6750,160.96,FUND-110-CATERING,Synced
+2024-06-12,Lucas Delgado,E017,110,Marina Business Travel Services,Travel & Lodging,6750,18.81,FUND-110-TRAVEL,Synced
+2024-06-15,Daniel Ortiz,E101,220,Rosewood Office Supply,Office Supplies & Printing,6770,155.03,FUND-220-OFFICE,Synced
+2024-06-16,Elena Shah,E088,230,Jefferson Password Manager,Software Subscriptions,6300,925.82,FUND-230-SOFTWARE,Synced
+2024-06-16,Aisha Sato,E028,110,Tahoe Project Management Software,Software Subscriptions,6300,132.45,FUND-110-SOFTWARE,Synced
+2024-06-18,Elena Petrov,E010,110,Sacramento Print & Copy Center,Office Supplies & Printing,6770,262.66,FUND-110-OFFICE,Synced
+2024-06-19,Mei Brennan,E046,120,Fremont Hotel & Suites,Travel & Lodging,6750,55.47,FUND-120-TRAVEL,Synced
+2024-06-20,Kenji Ortiz,E210,230,Sacramento Catering Co.,Catering & Meals,6750,101.31,FUND-230-CATERING,Synced
+2024-06-20,Yuki Morales,E054,120,Laurel Sign & Banner Shop,Office Supplies & Printing,6770,89.63,FUND-120-OFFICE,Synced
+2024-06-21,Leila Iyer,E032,110,Brookside Travel Agency,Travel & Lodging,6750,276.72,FUND-110-TRAVEL,Synced
+2024-06-21,Camila Silva,E091,230,Pacific Deli & Catering,Catering & Meals,6750,168.79,FUND-230-CATERING,Synced
+2024-06-22,Rosa Novak,E207,120,Mesa Catering Co.,Catering & Meals,6750,328.69,FUND-120-CATERING,Synced
+2024-06-23,Avery Abara,E016,110,Coastal Bakery,Catering & Meals,6750,273.08,FUND-110-CATERING,Synced
+2024-06-23,Mei Lopez,E209,210,Mission Hotel & Suites,Travel & Lodging,6750,1276.03,FUND-210-TRAVEL,Synced
+2024-06-25,Ethan Lopez,E080,210,Vista E-signature Software,Software Subscriptions,6300,302.57,FUND-210-SOFTWARE,Synced
+2024-06-25,Lina Morales,E058,120,Bayview Print & Copy Center,Office Supplies & Printing,6770,185.58,FUND-120-OFFICE,Synced
+2024-06-28,Kenji Chandra,E208,120,Pacific Stationery Co.,Office Supplies & Printing,6770,452.07,FUND-120-OFFICE,Synced
+2024-07-02,Gabriel Abara,E099,220,Eastside Lunch Delivery,Catering & Meals,6750,442.88,FUND-220-CATERING,Synced
+2024-07-02,Gabriel Walsh,E022,110,Oakland Design Software,Software Subscriptions,6300,64.82,FUND-110-SOFTWARE,Synced
+2024-07-04,Elena Shah,E088,230,Juniper Office Supply,Office Supplies & Printing,6770,54.97,FUND-230-OFFICE,Synced
+2024-07-04,Sofia Mensah,E033,110,Brookside Password Manager,Software Subscriptions,6300,240.98,FUND-110-SOFTWARE,Synced
+2024-07-04,Ingrid Moreau,E019,110,Westlake Survey Software,Software Subscriptions,6300,241.82,FUND-110-SOFTWARE,Synced
+2024-07-10,Camila Silva,E091,230,Presidio Office Supply,Office Supplies & Printing,6770,784.08,FUND-230-OFFICE,Synced
+2024-07-10,Omar Yamada,E195,330,Fremont Business Travel Services,Travel & Lodging,6750,79.65,FUND-330-TRAVEL,Synced
+2024-07-12,Felix Herrera,E034,110,Mission Design Software,Software Subscriptions,6300,285.03,FUND-110-SOFTWARE,Synced
+2024-07-12,Sienna Cohen,E078,210,Kingston Business Travel Services,Travel & Lodging,6750,587.56,FUND-210-TRAVEL,Synced
+2024-07-13,Omar Cohen,E167,110,Rosewood Office Supply,Office Supplies & Printing,6770,489.84,FUND-110-OFFICE,Synced
+2024-07-13,Yuki Haddad,E070,210,Eastside Survey Software,Software Subscriptions,6300,187.85,FUND-210-SOFTWARE,Synced
+2024-07-14,Kenji Patel,E202,230,Berkeley Business Travel Services,Travel & Lodging,6750,572.45,FUND-230-TRAVEL,Synced
+2024-07-15,Jordan Ali,E211,230,Noe Valley Survey Software,Software Subscriptions,6300,469.16,FUND-230-SOFTWARE,Synced
+2024-07-15,Gabriel Osei,E025,110,Riverside Travel Agency,Travel & Lodging,6750,300.39,FUND-110-TRAVEL,Synced
+2024-07-15,Gabriel Kim,E189,120,Sacramento Business Travel Services,Travel & Lodging,6750,220.1,FUND-120-TRAVEL,Synced
+2024-07-17,Ingrid Costa,E043,120,Coastal Deli & Catering,Catering & Meals,6750,119.53,FUND-120-CATERING,Synced
+2024-07-17,Maya Adeyemi,E044,120,Fremont Business Travel Services,Travel & Lodging,6750,183.36,FUND-120-TRAVEL,Synced
+2024-07-19,Daniel Murphy,E123,330,Rosewood Office Supply,Office Supplies & Printing,6770,319.4,FUND-330-OFFICE,Synced
+2024-07-20,Omar Yamada,E195,330,Sunset Deli & Catering,Catering & Meals,6750,178.27,FUND-330-CATERING,Synced
+2024-07-20,Omar Adeyemi,E038,120,Pinecrest Lunch Delivery,Catering & Meals,6750,209.59,FUND-120-CATERING,Synced
+2024-07-21,Noah Adeyemi,E176,120,Rosewood Office Coffee Service,Catering & Meals,6750,701.75,FUND-120-CATERING,Synced
+2024-07-21,Arjun Cohen,E104,220,Clearwater Office Supply,Office Supplies & Printing,6770,315.74,FUND-220-OFFICE,Synced
+2024-07-22,Lina Lopez,E180,220,Del Mar Airport Shuttle,Travel & Lodging,6750,220.3,FUND-220-TRAVEL,Synced
+2024-07-22,Camila Tanaka,E005,110,Oakland Stationery Co.,Office Supplies & Printing,6770,70.65,FUND-110-OFFICE,Synced
+2024-07-23,Samuel Lopez,E205,110,Eastside Car Rental,Travel & Lodging,6750,67.47,FUND-110-TRAVEL,Synced
+2024-07-25,Ingrid Becker,E174,110,Kingston Survey Software,Software Subscriptions,6300,1001.02,FUND-110-SOFTWARE,Synced
+2024-07-26,Zara Dubois,E069,210,Silver Lake Print & Copy Center,Office Supplies & Printing,6770,46.89,FUND-210-OFFICE,Synced
+2024-07-27,Arjun Mensah,E196,110,Kingston Survey Software,Software Subscriptions,6300,375.26,FUND-110-SOFTWARE,Synced
+2024-07-27,Lucas Schmidt,E077,210,Hillcrest Bakery,Catering & Meals,6750,54.59,FUND-210-CATERING,Synced
+2024-07-28,Rosa Silva,E050,120,Silver Lake Print & Copy Center,Office Supplies & Printing,6770,88.31,FUND-120-OFFICE,Synced
+2024-07-28,Lina Lopez,E180,220,Pinecrest Lunch Delivery,Catering & Meals,6750,415.51,FUND-220-CATERING,Synced
+2024-07-28,Priya Silva,E015,110,Eastside Survey Software,Software Subscriptions,6300,122.96,FUND-110-SOFTWARE,Synced
+2024-08-04,Diego Wang,E169,210,Canyon Office Supply,Office Supplies & Printing,6770,237.53,FUND-210-OFFICE,Synced
+2024-08-04,Lina Wang,E060,120,Hampton Bakery,Catering & Meals,6750,153.71,FUND-120-CATERING,Synced
+2024-08-04,Gabriel Osei,E025,110,Summit Expense Software,Software Subscriptions,6300,47.34,FUND-110-SOFTWARE,Synced
+2024-08-04,Rosa Novak,E207,120,Vista Hotel & Suites,Travel & Lodging,6750,316.73,FUND-120-TRAVEL,Synced
+2024-08-04,Aisha Sato,E028,110,Willow Creek Hotel & Suites,Travel & Lodging,6750,224.6,FUND-110-TRAVEL,Synced
+2024-08-05,Leila Fischer,E222,110,Laurel Sign & Banner Shop,Office Supplies & Printing,6770,551.42,FUND-110-OFFICE,Synced
+2024-08-09,Avery Rossi,E024,110,Sacramento Print & Copy Center,Office Supplies & Printing,6770,195.54,FUND-110-OFFICE,Synced
+2024-08-09,Noah Yamada,E018,110,Oakland Hotel & Suites,Travel & Lodging,6750,175.57,FUND-110-TRAVEL,Synced
+2024-08-12,Camila Ramirez,E035,110,Oakland Bakery,Catering & Meals,6750,249.18,FUND-110-CATERING,Synced
+2024-08-12,Grace Kim,E011,110,Eastside Lunch Delivery,Catering & Meals,6750,517.71,FUND-110-CATERING,Synced
+2024-08-12,Kenji Reyes,E120,315,Rosewood Office Supply,Office Supplies & Printing,6770,904.05,FUND-315-OFFICE,Synced
+2024-08-13,Grace Kim,E011,110,Oakland Design Software,Software Subscriptions,6300,247.87,FUND-110-SOFTWARE,Synced
+2024-08-13,Mateo Mensah,E108,220,Jefferson Office Supply,Office Supplies & Printing,6770,130.17,FUND-220-OFFICE,Synced
+2024-08-15,Maya Kowalski,E068,210,Birchwood Hotel & Suites,Travel & Lodging,6750,57.27,FUND-210-TRAVEL,Synced
+2024-08-15,Avery Rossi,E024,110,Alder Password Manager,Software Subscriptions,6300,132.76,FUND-110-SOFTWARE,Synced
+2024-08-17,Gabriel Torres,E178,210,Orchard Catering Co.,Catering & Meals,6750,123.45,FUND-210-CATERING,Synced
+2024-08-18,Maya Sato,E014,110,Pinecrest Stationery Co.,Office Supplies & Printing,6770,841.72,FUND-110-OFFICE,Synced
+2024-08-18,Avery Novotny,E083,230,Sunset Deli & Catering,Catering & Meals,6750,40.44,FUND-230-CATERING,Synced
+2024-08-20,Diego Delgado,E073,210,San Mateo Deli & Catering,Catering & Meals,6750,151.22,FUND-210-CATERING,Synced
+2024-08-20,Noah Nguyen,E030,110,Foothill Sign & Banner Shop,Office Supplies & Printing,6770,236.31,FUND-110-OFFICE,Synced
+2024-08-21,Omar Adeyemi,E038,120,Fremont Business Travel Services,Travel & Lodging,6750,595.12,FUND-120-TRAVEL,Synced
+2024-08-21,Priya Silva,E015,110,Pacific Survey Software,Software Subscriptions,6300,201.33,FUND-110-SOFTWARE,Synced
+2024-08-21,Omar Fischer,E214,315,Willow Creek Airport Shuttle,Travel & Lodging,6750,171.2,FUND-315-TRAVEL,Synced
+2024-08-22,Maya Sato,E014,110,Willow Creek Hotel & Suites,Travel & Lodging,6750,182.39,FUND-110-TRAVEL,Synced
+2024-08-22,Avery Cohen,E126,330,Oakland Design Software,Software Subscriptions,6300,255.7,FUND-330-SOFTWARE,Synced
+2024-08-25,Jordan Sato,E233,120,Brookside Survey Software,Software Subscriptions,6300,305.81,FUND-120-SOFTWARE,Synced
+2024-08-25,Avery Fischer,E241,330,Kingston Survey Software,Software Subscriptions,6300,153.69,FUND-330-SOFTWARE,Synced
+2024-08-27,Omar Becker,E240,315,Sacramento Print & Copy Center,Office Supplies & Printing,6770,141.82,FUND-315-OFFICE,Synced
+2024-09-02,Maya Adeyemi,E044,120,Eastside Lunch Delivery,Catering & Meals,6750,228.79,FUND-120-CATERING,Synced
+2024-09-04,Diego Wang,E169,210,Eastside Survey Software,Software Subscriptions,6300,92.76,FUND-210-SOFTWARE,Synced
+2024-09-05,Isaac Castillo,E023,110,Vista E-signature Software,Software Subscriptions,6300,88.93,FUND-110-SOFTWARE,Synced
+2024-09-05,Elena Murphy,E036,120,Sacramento Print & Copy Center,Office Supplies & Printing,6770,242.1,FUND-120-OFFICE,Synced
+2024-09-06,Yuki Larsen,E072,210,Berkeley Hotel & Suites,Travel & Lodging,6750,173.24,FUND-210-TRAVEL,Synced
+2024-09-06,Yuki Morales,E054,120,Hampton Car Rental,Travel & Lodging,6750,327.68,FUND-120-TRAVEL,Synced
+2024-09-06,Maya Adeyemi,E044,120,Coastal Stationery Co.,Office Supplies & Printing,6770,167.17,FUND-120-OFFICE,Synced
+2024-09-07,Gabriel Singh,E227,230,Orchard Design Software,Software Subscriptions,6300,1335.34,FUND-230-SOFTWARE,Synced
+2024-09-07,Sofia Vargas,E102,220,Willow Creek Airport Shuttle,Travel & Lodging,6750,171.77,FUND-220-TRAVEL,Synced
+2024-09-07,Chen Novotny,E048,120,Union Square Sign & Banner Shop,Office Supplies & Printing,6770,218.11,FUND-120-OFFICE,Synced
+2024-09-09,Ravi Tanaka,E061,210,Orchard Catering Co.,Catering & Meals,6750,743.71,FUND-210-CATERING,Synced
+2024-09-11,Maya Kowalski,E068,210,Seaside Video Conferencing,Software Subscriptions,6300,82.37,FUND-210-SOFTWARE,Synced
+2024-09-11,Omar Silva,E092,230,Mesa Lunch Delivery,Catering & Meals,6750,591.82,FUND-230-CATERING,Synced
+2024-09-13,Elena Petrov,E010,110,Vista Sign & Banner Shop,Office Supplies & Printing,6770,149.73,FUND-110-OFFICE,Synced
+2024-09-13,Jordan Sato,E233,120,Golden State Catering Co.,Catering & Meals,6750,1095.46,FUND-120-CATERING,Synced
+2024-09-13,Leila Fischer,E222,110,Pinecrest Password Manager,Software Subscriptions,6300,457.92,FUND-110-SOFTWARE,Synced
+2024-09-14,Gabriel Torres,E178,210,Pinecrest Office Coffee Service,Catering & Meals,6750,163.31,FUND-210-CATERING,Synced
+2024-09-14,Marcus Cohen,E226,210,Northgate Project Management Software,Software Subscriptions,6300,135.43,FUND-210-SOFTWARE,Synced
+2024-09-16,Theo Johansson,E127,330,Tahoe Lunch Delivery,Catering & Meals,6750,76.04,FUND-330-CATERING,Synced
+2024-09-16,Kenji Reyes,E120,315,Brookside Travel Agency,Travel & Lodging,6750,111.4,FUND-315-TRAVEL,Synced
+2024-09-17,Yuki Larsen,E072,210,Northgate Project Management Software,Software Subscriptions,6300,785.73,FUND-210-SOFTWARE,Synced
+2024-09-18,Lina Tanaka,E201,210,Vista Sign & Banner Shop,Office Supplies & Printing,6770,421.86,FUND-210-OFFICE,Synced
+2024-09-18,Isaac Abara,E177,120,Brookside Survey Software,Software Subscriptions,6300,226.87,FUND-120-SOFTWARE,Synced
+2024-09-21,Camila Ramirez,E035,110,Brookside Travel Agency,Travel & Lodging,6750,281.63,FUND-110-TRAVEL,Synced
+2024-09-22,Omar Silva,E092,230,Seaside Password Manager,Software Subscriptions,6300,196.2,FUND-230-SOFTWARE,Synced
+2024-09-23,Samuel Lopez,E205,110,Alder Password Manager,Software Subscriptions,6300,335.62,FUND-110-SOFTWARE,Synced
+2024-09-27,Grace Bauer,E093,230,Riverside Travel Agency,Travel & Lodging,6750,146.53,FUND-230-TRAVEL,Synced
+2024-09-28,Avery Rossi,E024,110,Summit Office Coffee Service,Catering & Meals,6750,210.83,FUND-110-CATERING,Synced
+2024-10-01,Jordan Ali,E211,230,Brookside Survey Software,Software Subscriptions,6300,286.18,FUND-230-SOFTWARE,Synced
+2024-10-01,Omar Cohen,E167,110,Oakland Stationery Co.,Office Supplies & Printing,6770,264.28,FUND-110-OFFICE,Synced
+2024-10-02,Mateo Petrov,E097,220,Eastside Catering Co.,Catering & Meals,6750,334.85,FUND-220-CATERING,Synced
+2024-10-03,Avery Abara,E016,110,Canyon Video Conferencing,Software Subscriptions,6300,176.23,FUND-110-SOFTWARE,Synced
+2024-10-03,Olivia Novak,E020,110,Harbor Password Manager,Software Subscriptions,6300,359.84,FUND-110-SOFTWARE,Synced
+2024-10-04,Priya Silva,E015,110,Foothill Sign & Banner Shop,Office Supplies & Printing,6770,185.79,FUND-110-OFFICE,Synced
+2024-10-04,Lucas Osei,E086,230,Glenwood Travel Agency,Travel & Lodging,6750,127.5,FUND-230-TRAVEL,Synced
+2024-10-05,Mateo Costa,E071,210,Coastal Office Supply,Office Supplies & Printing,6770,557.73,FUND-210-OFFICE,Synced
+2024-10-08,Tariq Iyer,E066,210,Oakland Hotel & Suites,Travel & Lodging,6750,36.01,FUND-210-TRAVEL,Synced
+2024-10-08,Marcus Cohen,E226,210,Mesa Lunch Delivery,Catering & Meals,6750,368.77,FUND-210-CATERING,Synced
+2024-10-08,Diego Kowalski,E199,120,Eastside Sign & Banner Shop,Office Supplies & Printing,6770,99.57,FUND-120-OFFICE,Synced
+2024-10-09,Gabriel Osei,E025,110,Parkside E-signature Software,Software Subscriptions,6300,159.11,FUND-110-SOFTWARE,Synced
+2024-10-12,Ravi Tanaka,E061,210,Seaside Video Conferencing,Software Subscriptions,6300,46.26,FUND-210-SOFTWARE,Synced
+2024-10-12,Lina Lopez,E180,220,Juniper Office Supply,Office Supplies & Printing,6770,187.99,FUND-220-OFFICE,Synced
+2024-10-12,Camila Iyer,E225,210,Mesa Catering Co.,Catering & Meals,6750,128.33,FUND-210-CATERING,Synced
+2024-10-12,Lucas Osei,E086,230,Harbor Lunch Delivery,Catering & Meals,6750,357.9,FUND-230-CATERING,Synced
+2024-10-15,Chen Ortiz,E257,210,Noe Valley Survey Software,Software Subscriptions,6300,246.36,FUND-210-SOFTWARE,Synced
+2024-10-16,Ravi Nguyen,E254,120,Brookside Travel Agency,Travel & Lodging,6750,180.75,FUND-120-TRAVEL,Synced
+2024-10-17,Amara Ramirez,E128,330,Eastside Car Rental,Travel & Lodging,6750,769.26,FUND-330-TRAVEL,Synced
+2024-10-17,Marcus Cohen,E226,210,Kingston Lunch Delivery,Catering & Meals,6750,197.09,FUND-210-CATERING,Synced
+2024-10-18,Grace Kim,E011,110,Hillcrest Bakery,Catering & Meals,6750,302.23,FUND-110-CATERING,Synced
+2024-10-18,Jordan Dubois,E098,220,Summit Office Coffee Service,Catering & Meals,6750,635.29,FUND-220-CATERING,Synced
+2024-10-20,Kenji Patel,E202,230,Sacramento Car Rental,Travel & Lodging,6750,158.07,FUND-230-TRAVEL,Synced
+2024-10-20,Sofia Walsh,E064,210,Canyon Office Supply,Office Supplies & Printing,6770,191.6,FUND-210-OFFICE,Synced
+2024-10-21,Yuki Ramirez,E052,120,Sacramento Business Travel Services,Travel & Lodging,6750,352.8,FUND-120-TRAVEL,Synced
+2024-10-23,Grace Petrov,E234,120,Liberty Hotel & Suites,Travel & Lodging,6750,716.92,FUND-120-TRAVEL,Synced
+2024-10-23,Mei Brennan,E046,120,Bayview Print & Copy Center,Office Supplies & Printing,6770,213.27,FUND-120-OFFICE,Synced
+2024-10-24,Noah Yamada,E018,110,Silver Lake Car Rental,Travel & Lodging,6750,335.89,FUND-110-TRAVEL,Synced
+2024-10-25,Leila Ali,E009,110,Willow Creek Hotel & Suites,Travel & Lodging,6750,125.52,FUND-110-TRAVEL,Synced
+2024-10-26,Omar Wang,E118,315,Pinecrest Office Coffee Service,Catering & Meals,6750,66.59,FUND-315-CATERING,Synced
+2024-10-27,Ingrid Okafor,E246,120,Oakland Bakery,Catering & Meals,6750,296.32,FUND-120-CATERING,Synced
+2024-10-27,Kenji Ortiz,E210,230,Meadowbrook Project Management Software,Software Subscriptions,6300,65.25,FUND-230-SOFTWARE,Synced
+2024-10-28,Samuel Lopez,E205,110,Sacramento Catering Co.,Catering & Meals,6750,187.51,FUND-110-CATERING,Synced
+2024-10-28,Kenji Torres,E252,120,Seaside Stationery Co.,Office Supplies & Printing,6770,27.82,FUND-120-OFFICE,Synced
+2024-10-28,Yuki Morales,E054,120,Bayview Print & Copy Center,Office Supplies & Printing,6770,149.79,FUND-120-OFFICE,Synced
+2024-11-03,Ingrid Costa,E043,120,Pinecrest Print & Copy Center,Office Supplies & Printing,6770,723.62,FUND-120-OFFICE,Synced
+2024-11-03,Isaac Moreau,E090,230,Meadowbrook Project Management Software,Software Subscriptions,6300,289.8,FUND-230-SOFTWARE,Synced
+2024-11-04,Omar Adeyemi,E038,120,Northgate Project Management Software,Software Subscriptions,6300,163.41,FUND-120-SOFTWARE,Synced
+2024-11-05,Yuki Larsen,E072,210,Bayview Catering Co.,Catering & Meals,6750,129.22,FUND-210-CATERING,Synced
+2024-11-07,Lina Morales,E058,120,Canyon Office Supply,Office Supplies & Printing,6770,128.32,FUND-120-OFFICE,Synced
+2024-11-08,Samuel Mensah,E067,210,Sacramento Catering Co.,Catering & Meals,6750,49.85,FUND-210-CATERING,Synced
+2024-11-08,Lucas Silva,E001,350,Parkside E-signature Software,Software Subscriptions,6300,658.95,FUND-350-SOFTWARE,Synced
+2024-11-08,Diego Patel,E049,120,Oakland Design Software,Software Subscriptions,6300,189.93,FUND-120-SOFTWARE,Synced
+2024-11-09,Arjun Mensah,E196,110,Pinecrest Lunch Delivery,Catering & Meals,6750,105.83,FUND-110-CATERING,Synced
+2024-11-12,Jordan Dubois,E098,220,Northgate Project Management Software,Software Subscriptions,6300,577.53,FUND-220-SOFTWARE,Synced
+2024-11-12,Chen Ortiz,E257,210,Berkeley Hotel & Suites,Travel & Lodging,6750,382.73,FUND-210-TRAVEL,Synced
+2024-11-12,Maya Tanaka,E003,110,Lakeview Airport Shuttle,Travel & Lodging,6750,71.82,FUND-110-TRAVEL,Synced
+2024-11-13,Yuki Murphy,E168,120,Kingston Survey Software,Software Subscriptions,6300,143.94,FUND-120-SOFTWARE,Synced
+2024-11-13,Camila Tanaka,E005,110,Union Square Hotel & Suites,Travel & Lodging,6750,248.53,FUND-110-TRAVEL,Synced
+2024-11-15,Avery Novotny,E083,230,Ironwood Sign & Banner Shop,Office Supplies & Printing,6770,100.79,FUND-230-OFFICE,Synced
+2024-11-18,Noah Adeyemi,E176,120,Mesa E-signature Software,Software Subscriptions,6300,123.78,FUND-120-SOFTWARE,Synced
+2024-11-22,Gabriel Rossi,E002,350,Willow Creek Hotel & Suites,Travel & Lodging,6750,155.64,FUND-350-TRAVEL,Synced
+2024-11-23,Ingrid Costa,E043,120,Vista Office Supply,Office Supplies & Printing,6770,149.1,FUND-120-OFFICE,Synced
+2024-11-23,Mateo Costa,E071,210,Willow Creek Stationery Co.,Office Supplies & Printing,6770,31.43,FUND-210-OFFICE,Synced
+2024-11-24,Yuki Johansson,E122,315,Coastal Bakery,Catering & Meals,6750,210.74,FUND-315-CATERING,Synced
+2024-11-25,Tariq Johansson,E053,120,Jefferson Office Supply,Office Supplies & Printing,6770,426.3,FUND-120-OFFICE,Synced
+2024-11-25,Lucas Osei,E086,230,Hillcrest Airport Shuttle,Travel & Lodging,6750,128.18,FUND-230-TRAVEL,Synced
+2024-11-26,Omar Larsen,E235,210,Foothill Sign & Banner Shop,Office Supplies & Printing,6770,115.09,FUND-210-OFFICE,Synced
+2024-11-26,Diego Mbeki,E082,230,Sacramento Business Travel Services,Travel & Lodging,6750,203.21,FUND-230-TRAVEL,Synced
+2024-11-26,Kofi Nguyen,E029,110,Eastside Sign & Banner Shop,Office Supplies & Printing,6770,38.71,FUND-110-OFFICE,Synced
+2024-11-27,Lucas Mbeki,E268,110,Mission Stationery Co.,Office Supplies & Printing,6770,297.52,FUND-110-OFFICE,Synced
+2024-11-27,Grace Bauer,E093,230,Fairview E-signature Software,Software Subscriptions,6300,79.46,FUND-230-SOFTWARE,Synced
+2024-11-28,Samuel Silva,E258,230,Vista Design Software,Software Subscriptions,6300,147.2,FUND-230-SOFTWARE,Synced
+2024-12-01,Gabriel Novak,E249,230,Kensington Travel Agency,Travel & Lodging,6750,273.66,FUND-230-TRAVEL,Synced
+2024-12-02,Lina Tanaka,E201,210,Northgate Hotel & Suites,Travel & Lodging,6750,204.16,FUND-210-TRAVEL,Synced
+2024-12-02,Priya Lopez,E129,330,Brookside Survey Software,Software Subscriptions,6300,74.65,FUND-330-SOFTWARE,Synced
+2024-12-03,Diego Wang,E169,210,Marina Print & Copy Center,Office Supplies & Printing,6770,216.54,FUND-210-OFFICE,Synced
+2024-12-04,Tariq Delgado,E004,110,Marina Print & Copy Center,Office Supplies & Printing,6770,75.31,FUND-110-OFFICE,Synced
+2024-12-04,Kenji Torres,E252,120,Valley Bakery,Catering & Meals,6750,161.59,FUND-120-CATERING,Synced
+2024-12-04,Kofi Nguyen,E029,110,Laurel Design Software,Software Subscriptions,6300,681.08,FUND-110-SOFTWARE,Synced
+2024-12-05,Mateo Mensah,E108,220,Berkeley Office Coffee Service,Catering & Meals,6750,502.65,FUND-220-CATERING,Synced
+2024-12-06,Kenji Patel,E202,230,Jefferson Catering Co.,Catering & Meals,6750,303.78,FUND-230-CATERING,Synced
+2024-12-06,Tariq Castillo,E021,110,Meadowbrook Bakery,Catering & Meals,6750,428.33,FUND-110-CATERING,Synced
+2024-12-09,Felix Kaur,E272,230,Riverside Travel Agency,Travel & Lodging,6750,231.4,FUND-230-TRAVEL,Synced
+2024-12-10,Priya Lopez,E129,330,Fremont Business Travel Services,Travel & Lodging,6750,365.96,FUND-330-TRAVEL,Synced
+2024-12-11,Noah Adeyemi,E176,120,Foothill Expense Software,Software Subscriptions,6300,735.57,FUND-120-SOFTWARE,Synced
+2024-12-12,Noah Adeyemi,E176,120,Pinecrest Stationery Co.,Office Supplies & Printing,6770,98.55,FUND-120-OFFICE,Synced
+2024-12-13,Maya Moreau,E271,210,Sacramento Car Rental,Travel & Lodging,6750,294.63,FUND-210-TRAVEL,Synced
+2024-12-15,Omar Becker,E240,315,Cedar Business Travel Services,Travel & Lodging,6750,258.28,FUND-315-TRAVEL,Synced
+2024-12-18,Camila Tanaka,E005,110,Cedar Airport Shuttle,Travel & Lodging,6750,383.04,FUND-110-TRAVEL,Synced
+2024-12-19,Noah Mbeki,E041,120,Glenwood Travel Agency,Travel & Lodging,6750,74.69,FUND-120-TRAVEL,Synced
+2024-12-22,Omar Wang,E118,315,Westlake Car Rental,Travel & Lodging,6750,184.25,FUND-315-TRAVEL,Synced
+2024-12-22,Elena Walsh,E187,110,Pinecrest Lunch Delivery,Catering & Meals,6750,234.48,FUND-110-CATERING,Synced
+2024-12-22,Omar Becker,E240,315,Eastside Sign & Banner Shop,Office Supplies & Printing,6770,133.79,FUND-315-OFFICE,Synced
+2024-12-23,Daniel Ortiz,E101,220,Lakeview Office Supply,Office Supplies & Printing,6770,111.95,FUND-220-OFFICE,Synced
+2024-12-23,Priya Petrov,E039,120,Berkeley Hotel & Suites,Travel & Lodging,6750,783.46,FUND-120-TRAVEL,Synced
+2024-12-24,Tariq Castillo,E021,110,Valley Deli & Catering,Catering & Meals,6750,114.84,FUND-110-CATERING,Synced
+2024-12-25,Chen Kim,E204,110,Seaside Password Manager,Software Subscriptions,6300,180.62,FUND-110-SOFTWARE,Synced
+2024-12-26,Lina Lopez,E180,220,Kingston Business Travel Services,Travel & Lodging,6750,551.41,FUND-220-TRAVEL,Synced
+2024-12-26,Grace Kim,E011,110,Bayview Print & Copy Center,Office Supplies & Printing,6770,231.01,FUND-110-OFFICE,Synced
+2024-12-27,Noah Nguyen,E030,110,Mesa Lunch Delivery,Catering & Meals,6750,122.05,FUND-110-CATERING,Synced
+2024-12-28,Mateo Costa,E071,210,Pacific Deli & Catering,Catering & Meals,6750,39.33,FUND-210-CATERING,Synced
+2024-12-28,Ravi Park,E076,210,Laurel Travel Agency,Travel & Lodging,6750,526.5,FUND-210-TRAVEL,Synced
+2025-01-01,Maya Kowalski,E068,210,Marina Office Coffee Service,Catering & Meals,6750,356.23,FUND-210-CATERING,Synced
+2025-01-02,Camila Novotny,E285,220,Valley Bakery,Catering & Meals,6750,2322.29,FUND-220-CATERING,Synced
+2025-01-02,Omar Larsen,E235,210,Valley Bakery,Catering & Meals,6750,284.36,FUND-210-CATERING,Synced
+2025-01-05,Priya Silva,E015,110,Presidio Office Supply,Office Supplies & Printing,6770,356.85,FUND-110-OFFICE,Synced
+2025-01-05,Samuel Singh,E280,110,Fremont Hotel & Suites,Travel & Lodging,6750,727.54,FUND-110-TRAVEL,Synced
+2025-01-06,Lina Morales,E058,120,Marina Print & Copy Center,Office Supplies & Printing,6770,693.37,FUND-120-OFFICE,Synced
+2025-01-07,Leila Iyer,E032,110,Sacramento Car Rental,Travel & Lodging,6750,450.42,FUND-110-TRAVEL,Synced
+2025-01-08,Lucas Silva,E001,350,Jefferson Catering Co.,Catering & Meals,6750,176.62,FUND-350-CATERING,Synced
+2025-01-08,Yuki Morales,E054,120,Alder Password Manager,Software Subscriptions,6300,379.59,FUND-120-SOFTWARE,Synced
+2025-01-09,Omar Castillo,E094,230,Fairview Travel Agency,Travel & Lodging,6750,120.52,FUND-230-TRAVEL,Synced
+2025-01-10,Kenji Chandra,E208,120,Hampton Bakery,Catering & Meals,6750,199.07,FUND-120-CATERING,Synced
+2025-01-11,Theo Lindqvist,E074,210,Jefferson Password Manager,Software Subscriptions,6300,469.84,FUND-210-SOFTWARE,Synced
+2025-01-11,Noah Nguyen,E030,110,Brookside Password Manager,Software Subscriptions,6300,264.76,FUND-110-SOFTWARE,Synced
+2025-01-11,Theo Lindqvist,E074,210,Lakeview Office Supply,Office Supplies & Printing,6770,215.7,FUND-210-OFFICE,Synced
+2025-01-11,Omar Becker,E240,315,Oakland Stationery Co.,Office Supplies & Printing,6770,115.77,FUND-315-OFFICE,Synced
+2025-01-13,Yuki Cohen,E175,110,Fairview Travel Agency,Travel & Lodging,6750,233.21,FUND-110-TRAVEL,Synced
+2025-01-13,Felix Ramirez,E270,120,Orchard Catering Co.,Catering & Meals,6750,251.32,FUND-120-CATERING,Synced
+2025-01-14,Jordan Dubois,E098,220,Pinecrest Office Coffee Service,Catering & Meals,6750,135.69,FUND-220-CATERING,Synced
+2025-01-15,Arjun Brennan,E228,220,Foothill Expense Software,Software Subscriptions,6300,64.02,FUND-220-SOFTWARE,Synced
+2025-01-15,Gabriel Delgado,E106,220,Oakland Design Software,Software Subscriptions,6300,186.25,FUND-220-SOFTWARE,Synced
+2025-01-16,Olivia Bauer,E277,315,Summit Sign & Banner Shop,Office Supplies & Printing,6770,119.87,FUND-315-OFFICE,Synced
+2025-01-16,Samuel Silva,E258,230,Redwood Deli & Catering,Catering & Meals,6750,230.47,FUND-230-CATERING,Synced
+2025-01-16,Sofia Walsh,E064,210,Rosewood Office Coffee Service,Catering & Meals,6750,133.58,FUND-210-CATERING,Synced
+2025-01-17,Arjun Reyes,E062,210,Fairview Travel Agency,Travel & Lodging,6750,531.2,FUND-210-TRAVEL,Synced
+2025-01-17,Ravi Nguyen,E254,120,Foothill Sign & Banner Shop,Office Supplies & Printing,6770,211.71,FUND-120-OFFICE,Synced
+2025-01-18,Avery Cohen,E126,330,Vista Hotel & Suites,Travel & Lodging,6750,326.44,FUND-330-TRAVEL,Synced
+2025-01-19,Gabriel Rossi,E002,350,Canyon Video Conferencing,Software Subscriptions,6300,189.79,FUND-350-SOFTWARE,Synced
+2025-01-20,Jordan Dubois,E098,220,Noe Valley Survey Software,Software Subscriptions,6300,359.26,FUND-220-SOFTWARE,Synced
+2025-01-21,Leila Iyer,E032,110,Eastside Lunch Delivery,Catering & Meals,6750,298.84,FUND-110-CATERING,Synced
+2025-01-22,Omar Cohen,E167,110,Alder Password Manager,Software Subscriptions,6300,399.03,FUND-110-SOFTWARE,Synced
+2025-01-23,Rosa Vargas,E013,110,Del Mar Design Software,Software Subscriptions,6300,91.06,FUND-110-SOFTWARE,Synced
+2025-01-24,Samuel Singh,E280,110,Glenwood Travel Agency,Travel & Lodging,6750,226.29,FUND-110-TRAVEL,Synced
+2025-01-25,Jordan Sato,E233,120,Redwood Sign & Banner Shop,Office Supplies & Printing,6770,57.46,FUND-120-OFFICE,Synced
+2025-01-25,Nora Kim,E290,120,Northgate Hotel & Suites,Travel & Lodging,6750,209.26,FUND-120-TRAVEL,Synced
+2025-01-25,Noah Mbeki,E041,120,Vista E-signature Software,Software Subscriptions,6300,264.63,FUND-120-SOFTWARE,Synced
+2025-01-27,Maya Moreau,E271,210,Vista Design Software,Software Subscriptions,6300,292.55,FUND-210-SOFTWARE,Synced
+2025-01-28,Camila Moreau,E215,330,Silver Lake Deli & Catering,Catering & Meals,6750,2361.91,FUND-330-CATERING,Synced
+2025-02-02,Ravi Herrera,E012,110,Jefferson Catering Co.,Catering & Meals,6750,221.98,FUND-110-CATERING,Synced
+2025-02-02,Yuki Johansson,E122,315,Vista Sign & Banner Shop,Office Supplies & Printing,6770,192.59,FUND-315-OFFICE,Synced
+2025-02-04,Lina Chandra,E026,110,Summit Expense Software,Software Subscriptions,6300,293.78,FUND-110-SOFTWARE,Synced
+2025-02-07,Omar Cohen,E167,110,Eastside Catering Co.,Catering & Meals,6750,197.91,FUND-110-CATERING,Synced
+2025-02-07,Avery Hughes,E237,220,Eastside Catering Co.,Catering & Meals,6750,534.68,FUND-220-CATERING,Synced
+2025-02-09,Priya Lopez,E129,330,Laurel Travel Agency,Travel & Lodging,6750,281.14,FUND-330-TRAVEL,Synced
+2025-02-09,Isaac Herrera,E170,210,Pacific Survey Software,Software Subscriptions,6300,160.65,FUND-210-SOFTWARE,Synced
+2025-02-12,Lucas Schmidt,E077,210,Parkside Lunch Delivery,Catering & Meals,6750,267.95,FUND-210-CATERING,Synced
+2025-02-12,Omar Wang,E118,315,Fremont Business Travel Services,Travel & Lodging,6750,300.08,FUND-315-TRAVEL,Synced
+2025-02-12,Isaac Herrera,E170,210,Del Mar Airport Shuttle,Travel & Lodging,6750,205.95,FUND-210-TRAVEL,Synced
+2025-02-12,Chen Ortiz,E257,210,Berkeley Hotel & Suites,Travel & Lodging,6750,97.12,FUND-210-TRAVEL,Synced
+2025-02-12,Gabriel Singh,E227,230,Seaside Video Conferencing,Software Subscriptions,6300,47.04,FUND-230-SOFTWARE,Synced
+2025-02-12,Theo Moreau,E294,220,Redwood Deli & Catering,Catering & Meals,6750,145.45,FUND-220-CATERING,Synced
+2025-02-13,Noah Nguyen,E030,110,Lakeview Office Supply,Office Supplies & Printing,6770,453.41,FUND-110-OFFICE,Synced
+2025-02-13,Sofia Walsh,E064,210,Seaside Stationery Co.,Office Supplies & Printing,6770,263.79,FUND-210-OFFICE,Synced
+2025-02-14,Mei Brennan,E046,120,Union Square Hotel & Suites,Travel & Lodging,6750,397.41,FUND-120-TRAVEL,Synced
+2025-02-14,Kenji Silva,E190,210,Sacramento Car Rental,Travel & Lodging,6750,76.69,FUND-210-TRAVEL,Synced
+2025-02-15,Hana Silva,E100,220,Redwood Deli & Catering,Catering & Meals,6750,49.96,FUND-220-CATERING,Synced
+2025-02-15,Theo Lopez,E192,220,Oakland Bakery,Catering & Meals,6750,804.43,FUND-220-CATERING,Synced
+2025-02-16,Camila Moreau,E215,330,Summit Office Coffee Service,Catering & Meals,6750,189.56,FUND-330-CATERING,Synced
+2025-02-17,Elena Walsh,E187,110,Pinecrest Office Coffee Service,Catering & Meals,6750,191.55,FUND-110-CATERING,Synced
+2025-02-17,Diego Costa,E307,110,Westlake Car Rental,Travel & Lodging,6750,88.59,FUND-110-TRAVEL,Synced
+2025-02-17,Amara Ramirez,E128,330,Cedar Business Travel Services,Travel & Lodging,6750,356.57,FUND-330-TRAVEL,Synced
+2025-02-17,Isaac Novotny,E310,120,Westlake Survey Software,Software Subscriptions,6300,134.35,FUND-120-SOFTWARE,Synced
+2025-02-18,Jordan Dubois,E098,220,Vista E-signature Software,Software Subscriptions,6300,680.77,FUND-220-SOFTWARE,Synced
+2025-02-18,Isaac Castillo,E023,110,Westlake Survey Software,Software Subscriptions,6300,298.7,FUND-110-SOFTWARE,Synced
+2025-02-20,Sienna Morales,E121,315,Del Mar Airport Shuttle,Travel & Lodging,6750,281.66,FUND-315-TRAVEL,Synced
+2025-02-22,Mateo Costa,E071,210,Fairview Travel Agency,Travel & Lodging,6750,54.35,FUND-210-TRAVEL,Synced
+2025-02-22,Lina Morales,E058,120,Oakland Office Coffee Service,Catering & Meals,6750,825.07,FUND-120-CATERING,Synced
+2025-02-22,Ravi Novotny,E297,330,Canyon Video Conferencing,Software Subscriptions,6300,310.76,FUND-330-SOFTWARE,Synced
+2025-02-23,Avery Hughes,E237,220,Cedar Airport Shuttle,Travel & Lodging,6750,238.46,FUND-220-TRAVEL,Synced
+2025-02-24,Jordan Singh,E232,110,San Mateo Deli & Catering,Catering & Meals,6750,389.62,FUND-110-CATERING,Synced
+2025-02-24,Omar Okafor,E250,110,Orchard Catering Co.,Catering & Meals,6750,215.97,FUND-110-CATERING,Synced
+2025-02-26,Diego Kowalski,E199,120,Newport Catering Co.,Catering & Meals,6750,185.18,FUND-120-CATERING,Synced
+2025-02-26,Sofia Walsh,E064,210,Marina Business Travel Services,Travel & Lodging,6750,41.05,FUND-210-TRAVEL,Synced
+2025-02-27,Ravi Novotny,E297,330,Laurel Sign & Banner Shop,Office Supplies & Printing,6770,77.89,FUND-330-OFFICE,Synced
+2025-02-27,Gabriel Lindqvist,E197,110,Valley Bakery,Catering & Meals,6750,180.94,FUND-110-CATERING,Synced
+2025-03-01,Leila Okafor,E031,110,Eastside Catering Co.,Catering & Meals,6750,364.32,FUND-110-CATERING,Synced
+2025-03-02,Priya Lopez,E129,330,Mission Stationery Co.,Office Supplies & Printing,6770,115.6,FUND-330-OFFICE,Synced
+2025-03-02,Leila Kim,E089,230,Sacramento Print & Copy Center,Office Supplies & Printing,6770,375.85,FUND-230-OFFICE,Synced
+2025-03-03,Omar Yamada,E195,330,Golden State Catering Co.,Catering & Meals,6750,108.73,FUND-330-CATERING,Synced
+2025-03-04,Theo Moreau,E294,220,Laurel Design Software,Software Subscriptions,6300,138.71,FUND-220-SOFTWARE,Synced
+2025-03-05,Daniel Rossi,E256,210,Summit Car Rental,Travel & Lodging,6750,285.23,FUND-210-TRAVEL,Synced
+2025-03-05,Lucas Mbeki,E268,110,Coastal Bakery,Catering & Meals,6750,361.95,FUND-110-CATERING,Synced
+2025-03-05,Yuki Larsen,E072,210,Laurel Design Software,Software Subscriptions,6300,270.0,FUND-210-SOFTWARE,Synced
+2025-03-06,Noah Mbeki,E041,120,Fremont Business Travel Services,Travel & Lodging,6750,191.8,FUND-120-TRAVEL,Synced
+2025-03-07,Kofi Moreau,E292,210,Del Mar Airport Shuttle,Travel & Lodging,6750,163.99,FUND-210-TRAVEL,Synced
+2025-03-07,Omar Silva,E092,230,Westlake Car Rental,Travel & Lodging,6750,205.94,FUND-230-TRAVEL,Synced
+2025-03-08,Kofi Kowalski,E125,330,Del Mar Airport Shuttle,Travel & Lodging,6750,546.74,FUND-330-TRAVEL,Synced
+2025-03-08,Marcus Cohen,E226,210,Kensington Travel Agency,Travel & Lodging,6750,342.54,FUND-210-TRAVEL,Synced
+2025-03-08,Daniel Murphy,E123,330,Kingston Business Travel Services,Travel & Lodging,6750,58.89,FUND-330-TRAVEL,Synced
+2025-03-09,Felix Haddad,E247,120,Alder Print & Copy Center,Office Supplies & Printing,6770,136.51,FUND-120-OFFICE,Synced
+2025-03-09,Noah Mbeki,E041,120,Kingston Design Software,Software Subscriptions,6300,551.16,FUND-120-SOFTWARE,Synced
+2025-03-10,Arjun Abara,E282,120,Parkside E-signature Software,Software Subscriptions,6300,717.45,FUND-120-SOFTWARE,Synced
+2025-03-10,Isaac Herrera,E170,210,Liberty Stationery Co.,Office Supplies & Printing,6770,555.43,FUND-210-OFFICE,Synced
+2025-03-10,Omar Johansson,E037,120,Sacramento Car Rental,Travel & Lodging,6750,381.96,FUND-120-TRAVEL,Synced
+2025-03-11,Amara Ramirez,E128,330,Oakland Bakery,Catering & Meals,6750,95.0,FUND-330-CATERING,Synced
+2025-03-11,Omar Becker,E240,315,Del Mar Design Software,Software Subscriptions,6300,731.01,FUND-315-SOFTWARE,Synced
+2025-03-12,Kofi Nguyen,E029,110,Foothill Expense Software,Software Subscriptions,6300,106.45,FUND-110-SOFTWARE,Synced
+2025-03-14,Avery Singh,E236,210,Willow Creek Airport Shuttle,Travel & Lodging,6750,259.85,FUND-210-TRAVEL,Synced
+2025-03-16,Leila Kim,E089,230,Eastside Survey Software,Software Subscriptions,6300,226.26,FUND-230-SOFTWARE,Synced
+2025-03-16,Felix Kowalski,E312,230,Marina Print & Copy Center,Office Supplies & Printing,6770,190.27,FUND-230-OFFICE,Synced
+2025-03-17,Kofi Kim,E124,330,Kingston Design Software,Software Subscriptions,6300,241.45,FUND-330-SOFTWARE,Synced
+2025-03-17,Kofi Osei,E259,220,Jefferson Password Manager,Software Subscriptions,6300,258.33,FUND-220-SOFTWARE,Synced
+2025-03-17,Maya Sato,E014,110,Pacific Deli & Catering,Catering & Meals,6750,93.04,FUND-110-CATERING,Synced
+2025-03-18,Omar Wang,E118,315,Alder Print & Copy Center,Office Supplies & Printing,6770,194.06,FUND-315-OFFICE,Synced
+2025-03-18,Chen Kim,E204,110,Sacramento Print & Copy Center,Office Supplies & Printing,6770,274.66,FUND-110-OFFICE,Synced
+2025-03-19,Gabriel Torres,E178,210,Northgate Project Management Software,Software Subscriptions,6300,292.17,FUND-210-SOFTWARE,Synced
+2025-03-19,Ravi Park,E076,210,Westlake Car Rental,Travel & Lodging,6750,333.94,FUND-210-TRAVEL,Synced
+2025-03-19,Rosa Chandra,E251,110,Northgate Project Management Software,Software Subscriptions,6300,161.53,FUND-110-SOFTWARE,Synced
+2025-03-19,Avery Cohen,E126,330,Union Square Sign & Banner Shop,Office Supplies & Printing,6770,250.44,FUND-330-OFFICE,Synced
+2025-03-21,Diego Costa,E307,110,Jefferson Password Manager,Software Subscriptions,6300,146.14,FUND-110-SOFTWARE,Synced
+2025-03-23,Tariq Johansson,E053,120,Kingston Stationery Co.,Office Supplies & Printing,6770,304.29,FUND-120-OFFICE,Synced
+2025-03-25,Omar Adeyemi,E038,120,Oakland Bakery,Catering & Meals,6750,190.97,FUND-120-CATERING,Synced
+2025-03-25,Avery Novotny,E083,230,Fremont Business Travel Services,Travel & Lodging,6750,181.93,FUND-230-TRAVEL,Synced
+2025-03-26,Omar Castillo,E094,230,Coastal Bakery,Catering & Meals,6750,1100.9,FUND-230-CATERING,Synced
+2025-03-28,Elena Ali,E279,110,Birchwood Hotel & Suites,Travel & Lodging,6750,1100.46,FUND-110-TRAVEL,Synced
+2025-03-28,Avery Park,E269,110,Canyon Video Conferencing,Software Subscriptions,6300,847.91,FUND-110-SOFTWARE,Synced
+2025-04-01,Noah Castillo,E059,120,Tahoe Project Management Software,Software Subscriptions,6300,412.76,FUND-120-SOFTWARE,Synced
+2025-04-02,Noah Nguyen,E030,110,Alder Print & Copy Center,Office Supplies & Printing,6770,1204.99,FUND-110-OFFICE,Synced
+2025-04-03,Lina Chandra,E026,110,Laurel Sign & Banner Shop,Office Supplies & Printing,6770,113.66,FUND-110-OFFICE,Synced
+2025-04-05,Theo Moreau,E294,220,Bayview Print & Copy Center,Office Supplies & Printing,6770,170.67,FUND-220-OFFICE,Synced
+2025-04-08,Kenji Silva,E190,210,Oakland Stationery Co.,Office Supplies & Printing,6770,156.49,FUND-210-OFFICE,Synced
+2025-04-09,Camila Iyer,E225,210,Ironwood Sign & Banner Shop,Office Supplies & Printing,6770,80.32,FUND-210-OFFICE,Synced
+2025-04-09,Avery Singh,E236,210,Liberty Stationery Co.,Office Supplies & Printing,6770,120.09,FUND-210-OFFICE,Synced
+2025-04-12,Ingrid Ortiz,E319,120,Parkside Deli & Catering,Catering & Meals,6750,989.65,FUND-120-CATERING,Synced
+2025-04-13,Priya Lopez,E129,330,Canyon Video Conferencing,Software Subscriptions,6300,862.1,FUND-330-SOFTWARE,Synced
+2025-04-14,Tariq Johansson,E053,120,Valley Print & Copy Center,Office Supplies & Printing,6770,133.68,FUND-120-OFFICE,Synced
+2025-04-14,Lucas Herrera,E107,220,Brookside Password Manager,Software Subscriptions,6300,823.24,FUND-220-SOFTWARE,Synced
+2025-04-15,Chen Kim,E204,110,Fairview E-signature Software,Software Subscriptions,6300,801.21,FUND-110-SOFTWARE,Synced
+2025-04-15,Gabriel Delgado,E106,220,Del Mar Airport Shuttle,Travel & Lodging,6750,147.29,FUND-220-TRAVEL,Synced
+2025-04-15,Elena Kowalski,E105,220,Sunset Deli & Catering,Catering & Meals,6750,199.15,FUND-220-CATERING,Synced
+2025-04-17,Amara Larsen,E317,110,San Mateo Print & Copy Center,Office Supplies & Printing,6770,312.19,FUND-110-OFFICE,Synced
+2025-04-18,Hana Bauer,E203,350,Clearwater Office Supply,Office Supplies & Printing,6770,181.46,FUND-350-OFFICE,Synced
+2025-04-19,Nora Murphy,E040,120,Oakland Design Software,Software Subscriptions,6300,232.7,FUND-120-SOFTWARE,Synced
+2025-04-19,Grace Bauer,E093,230,Brookside Password Manager,Software Subscriptions,6300,383.09,FUND-230-SOFTWARE,Synced
+2025-04-20,Ingrid Moreau,E019,110,Canyon Video Conferencing,Software Subscriptions,6300,288.42,FUND-110-SOFTWARE,Synced
+2025-04-21,Jordan Ali,E211,230,Sunset Deli & Catering,Catering & Meals,6750,540.17,FUND-230-CATERING,Synced
+2025-04-22,Omar Okafor,E250,110,Laurel Sign & Banner Shop,Office Supplies & Printing,6770,191.77,FUND-110-OFFICE,Synced
+2025-04-23,Arjun Singh,E338,330,Pacific Survey Software,Software Subscriptions,6300,125.09,FUND-330-SOFTWARE,Synced
+2025-04-24,Sofia Vargas,E102,220,Willow Creek Stationery Co.,Office Supplies & Printing,6770,407.07,FUND-220-OFFICE,Synced
+2025-04-25,Diego Morales,E314,220,Berkeley Business Travel Services,Travel & Lodging,6750,241.67,FUND-220-TRAVEL,Synced
+2025-04-27,Diego Kaur,E337,315,Redwood Deli & Catering,Catering & Meals,6750,917.51,FUND-315-CATERING,Synced
+2025-04-28,Ravi Novotny,E297,330,Vista Design Software,Software Subscriptions,6300,372.8,FUND-330-SOFTWARE,Synced
+2025-04-28,Felix Kowalski,E312,230,Hampton Bakery,Catering & Meals,6750,305.0,FUND-230-CATERING,Synced
+2025-05-01,Yuki Johansson,E122,315,Pacific Deli & Catering,Catering & Meals,6750,130.55,FUND-315-CATERING,Synced
+2025-05-02,Sofia Mensah,E033,110,Silver Lake Deli & Catering,Catering & Meals,6750,102.21,FUND-110-CATERING,Synced
+2025-05-03,Gabriel Adeyemi,E055,120,Willow Creek Hotel & Suites,Travel & Lodging,6750,43.59,FUND-120-TRAVEL,Synced
+2025-05-03,Theo Torres,E095,230,Noe Valley Travel Agency,Travel & Lodging,6750,478.38,FUND-230-TRAVEL,Synced
+2025-05-03,Arjun Brennan,E228,220,Fairview Travel Agency,Travel & Lodging,6750,124.13,FUND-220-TRAVEL,Synced
+2025-05-03,Mateo Becker,E188,110,Sacramento Catering Co.,Catering & Meals,6750,1057.78,FUND-110-CATERING,Synced
+2025-05-04,Isaac Castillo,E023,110,Mission Design Software,Software Subscriptions,6300,196.62,FUND-110-SOFTWARE,Synced
+2025-05-04,Samuel Lopez,E205,110,Tahoe Lunch Delivery,Catering & Meals,6750,647.82,FUND-110-CATERING,Synced
+2025-05-04,Rosa Chandra,E251,110,Berkeley Office Coffee Service,Catering & Meals,6750,467.72,FUND-110-CATERING,Synced
+2025-05-04,Mei Moreau,E315,350,Pinecrest Password Manager,Software Subscriptions,6300,137.35,FUND-350-SOFTWARE,Synced
+2025-05-05,Rosa Costa,E334,230,Noe Valley Survey Software,Software Subscriptions,6300,365.14,FUND-230-SOFTWARE,Synced
+2025-05-05,Rosa Vargas,E013,110,San Mateo Print & Copy Center,Office Supplies & Printing,6770,136.59,FUND-110-OFFICE,Synced
+2025-05-05,Felix Herrera,E034,110,Orchard Catering Co.,Catering & Meals,6750,185.74,FUND-110-CATERING,Synced
+2025-05-06,Lina Lopez,E180,220,Liberty Stationery Co.,Office Supplies & Printing,6770,108.42,FUND-220-OFFICE,Synced
+2025-05-08,Arjun Singh,E338,330,Fremont Hotel & Suites,Travel & Lodging,6750,793.21,FUND-330-TRAVEL,Synced
+2025-05-10,Leila Ali,E009,110,Sacramento Survey Software,Software Subscriptions,6300,46.7,FUND-110-SOFTWARE,Synced
+2025-05-12,Maya Kowalski,E068,210,Juniper Office Supply,Office Supplies & Printing,6770,1068.99,FUND-210-OFFICE,Synced
+2025-05-14,Tariq Evans,E248,210,Parkside Lunch Delivery,Catering & Meals,6750,76.38,FUND-210-CATERING,Synced
+2025-05-16,Rosa Costa,E334,230,Mission Hotel & Suites,Travel & Lodging,6750,246.02,FUND-230-TRAVEL,Synced
+2025-05-17,Nora Sato,E081,210,Bayview Catering Co.,Catering & Meals,6750,173.25,FUND-210-CATERING,Synced
+2025-05-18,Ethan Lopez,E080,210,Mission Stationery Co.,Office Supplies & Printing,6770,117.75,FUND-210-OFFICE,Synced
+2025-05-19,Ethan Singh,E288,110,Hillcrest Bakery,Catering & Meals,6750,286.95,FUND-110-CATERING,Synced
+2025-05-21,Kenji Torres,E252,120,Lakeview Office Supply,Office Supplies & Printing,6770,340.7,FUND-120-OFFICE,Synced
+2025-05-21,Sienna Morales,E121,315,Sacramento Car Rental,Travel & Lodging,6750,549.23,FUND-315-TRAVEL,Synced
+2025-05-23,Maya Sato,E014,110,Vista E-signature Software,Software Subscriptions,6300,212.41,FUND-110-SOFTWARE,Synced
+2025-05-23,Ethan Lopez,E080,210,Golden State Video Conferencing,Software Subscriptions,6300,313.93,FUND-210-SOFTWARE,Synced
+2025-05-23,Diego Morales,E314,220,Coastal Print & Copy Center,Office Supplies & Printing,6770,1026.62,FUND-220-OFFICE,Synced
+2025-05-23,Ethan Singh,E288,110,Berkeley Business Travel Services,Travel & Lodging,6750,319.5,FUND-110-TRAVEL,Synced
+2025-05-24,Lucas Murphy,E347,120,Laurel Design Software,Software Subscriptions,6300,293.61,FUND-120-SOFTWARE,Synced
+2025-05-24,Diego Delgado,E073,210,Mission Hotel & Suites,Travel & Lodging,6750,458.78,FUND-210-TRAVEL,Synced
+2025-05-25,Gabriel Sato,E332,210,Sacramento Catering Co.,Catering & Meals,6750,754.63,FUND-210-CATERING,Synced
+2025-06-03,Grace Vargas,E063,210,Oakland Bakery,Catering & Meals,6750,90.19,FUND-210-CATERING,Synced
+2025-06-04,Gabriel Torres,E178,210,Eastside Catering Co.,Catering & Meals,6750,230.75,FUND-210-CATERING,Synced
+2025-06-05,Leila Kim,E089,230,Golden State Catering Co.,Catering & Meals,6750,200.84,FUND-230-CATERING,Synced
+2025-06-05,Olivia Novak,E020,110,Brookside Survey Software,Software Subscriptions,6300,353.5,FUND-110-SOFTWARE,Synced
+2025-06-06,Rosa Novak,E207,120,Silver Lake Car Rental,Travel & Lodging,6750,307.0,FUND-120-TRAVEL,Synced
+2025-06-06,Noah Mbeki,E041,120,Vista E-signature Software,Software Subscriptions,6300,74.79,FUND-120-SOFTWARE,Synced
+2025-06-07,Jordan Singh,E232,110,Summit Car Rental,Travel & Lodging,6750,506.52,FUND-110-TRAVEL,Synced
+2025-06-08,Ravi Tanaka,E061,210,Orchard Design Software,Software Subscriptions,6300,265.73,FUND-210-SOFTWARE,Synced
+2025-06-08,Omar Johansson,E037,120,Riverside Travel Agency,Travel & Lodging,6750,112.21,FUND-120-TRAVEL,Synced
+2025-06-08,Sofia Mensah,E033,110,Pinecrest Office Coffee Service,Catering & Meals,6750,35.8,FUND-110-CATERING,Synced
+2025-06-10,Nora Kim,E290,120,Kensington Sign & Banner Shop,Office Supplies & Printing,6770,102.0,FUND-120-OFFICE,Synced
+2025-06-11,Zara Park,E244,110,Westlake Car Rental,Travel & Lodging,6750,144.93,FUND-110-TRAVEL,Synced
+2025-06-11,Elena Petrov,E010,110,Pacific Catering Co.,Catering & Meals,6750,192.25,FUND-110-CATERING,Synced
+2025-06-11,Avery Singh,E236,210,Coastal Password Manager,Software Subscriptions,6300,745.54,FUND-210-SOFTWARE,Synced
+2025-06-15,Yuki Novotny,E191,230,Alder Print & Copy Center,Office Supplies & Printing,6770,840.47,FUND-230-OFFICE,Synced
+2025-06-15,Felix Ramirez,E270,120,Willow Creek Hotel & Suites,Travel & Lodging,6750,101.67,FUND-120-TRAVEL,Synced
+2025-06-15,Olivia Park,E042,120,Union Square Hotel & Suites,Travel & Lodging,6750,217.8,FUND-120-TRAVEL,Synced
+2025-06-15,Diego Morales,E314,220,Orchard Design Software,Software Subscriptions,6300,175.1,FUND-220-SOFTWARE,Synced
+2025-06-16,Lina Wang,E060,120,Sunset Deli & Catering,Catering & Meals,6750,660.73,FUND-120-CATERING,Synced
+2025-06-16,Tariq Larsen,E348,120,Harbor Lunch Delivery,Catering & Meals,6750,106.23,FUND-120-CATERING,Synced
+2025-06-17,Yuki Johansson,E122,315,Birchwood Hotel & Suites,Travel & Lodging,6750,207.26,FUND-315-TRAVEL,Synced
+2025-06-17,Rosa Kim,E273,230,Brookside Survey Software,Software Subscriptions,6300,183.52,FUND-230-SOFTWARE,Synced
+2025-06-18,Mateo Silva,E047,120,Golden State Catering Co.,Catering & Meals,6750,192.22,FUND-120-CATERING,Synced
+2025-06-18,Kofi Nguyen,E029,110,Tahoe Project Management Software,Software Subscriptions,6300,793.07,FUND-110-SOFTWARE,Synced
+2025-06-19,Diego Costa,E307,110,Coastal Deli & Catering,Catering & Meals,6750,87.98,FUND-110-CATERING,Synced
+2025-06-20,Arjun Kim,E103,220,Laurel Design Software,Software Subscriptions,6300,99.54,FUND-220-SOFTWARE,Synced
+2025-06-20,Tariq Johansson,E053,120,Noe Valley Travel Agency,Travel & Lodging,6750,1332.69,FUND-120-TRAVEL,Synced
+2025-06-20,Samuel Silva,E258,230,Tahoe Lunch Delivery,Catering & Meals,6750,52.07,FUND-230-CATERING,Synced
+2025-06-21,Jordan Lindqvist,E306,110,Jefferson Catering Co.,Catering & Meals,6750,276.83,FUND-110-CATERING,Synced
+2025-06-22,Ravi Nguyen,E254,120,Mission Design Software,Software Subscriptions,6300,165.0,FUND-120-SOFTWARE,Synced
+2025-06-22,Ravi Herrera,E012,110,Clearwater Office Supply,Office Supplies & Printing,6770,344.47,FUND-110-OFFICE,Synced
+2025-06-23,Kenji Torres,E252,120,Orchard Catering Co.,Catering & Meals,6750,212.19,FUND-120-CATERING,Synced
+2025-06-23,Gabriel Lindqvist,E197,110,Willow Creek Airport Shuttle,Travel & Lodging,6750,884.02,FUND-110-TRAVEL,Synced
+2025-06-24,Ravi Rossi,E065,210,Eastside Car Rental,Travel & Lodging,6750,108.44,FUND-210-TRAVEL,Synced
+2025-06-25,Noah Mbeki,E041,120,Fairview Travel Agency,Travel & Lodging,6750,724.34,FUND-120-TRAVEL,Synced
+2025-06-26,Nora Sato,E081,210,Silver Lake Print & Copy Center,Office Supplies & Printing,6770,243.51,FUND-210-OFFICE,Synced
+2025-06-26,Grace Delgado,E200,210,Glenwood Travel Agency,Travel & Lodging,6750,121.17,FUND-210-TRAVEL,Synced
+2025-06-27,Mateo Ali,E223,110,Foothill Sign & Banner Shop,Office Supplies & Printing,6770,358.26,FUND-110-OFFICE,Synced
+2025-06-27,Tariq Castillo,E021,110,Coastal Password Manager,Software Subscriptions,6300,593.26,FUND-110-SOFTWARE,Synced
+2025-06-27,Felix Ramirez,E270,120,Hampton Bakery,Catering & Meals,6750,189.24,FUND-120-CATERING,Synced
+2025-06-28,Mei Lopez,E209,210,Vista Hotel & Suites,Travel & Lodging,6750,809.8,FUND-210-TRAVEL,Synced
+2025-06-28,Felix Kowalski,E312,230,Kensington Travel Agency,Travel & Lodging,6750,212.18,FUND-230-TRAVEL,Synced
+2025-07-01,Mei Brennan,E046,120,Eastside Lunch Delivery,Catering & Meals,6750,183.49,FUND-120-CATERING,Synced
+2025-07-01,Theo Torres,E095,230,Bayview Print & Copy Center,Office Supplies & Printing,6770,348.21,FUND-230-OFFICE,Synced
+2025-07-03,Jordan Petrov,E006,110,Mesa E-signature Software,Software Subscriptions,6300,80.81,FUND-110-SOFTWARE,Synced
+2025-07-05,Omar Johansson,E037,120,Del Mar Airport Shuttle,Travel & Lodging,6750,86.18,FUND-120-TRAVEL,Synced
+2025-07-05,Lucas Ortiz,E284,230,Tahoe Lunch Delivery,Catering & Meals,6750,218.63,FUND-230-CATERING,Synced
+2025-07-06,Camila Tanaka,E005,110,Jefferson Catering Co.,Catering & Meals,6750,184.08,FUND-110-CATERING,Synced
+2025-07-07,Avery Rossi,E024,110,Mesa Catering Co.,Catering & Meals,6750,816.21,FUND-110-CATERING,Synced
+2025-07-07,Chen Ortiz,E257,210,Pacific Catering Co.,Catering & Meals,6750,797.98,FUND-210-CATERING,Synced
+2025-07-07,Omar Wang,E118,315,Mesa E-signature Software,Software Subscriptions,6300,223.39,FUND-315-SOFTWARE,Synced
+2025-07-07,Chen Kim,E204,110,San Mateo Deli & Catering,Catering & Meals,6750,124.41,FUND-110-CATERING,Synced
+2025-07-08,Omar Larsen,E235,210,Brookside Survey Software,Software Subscriptions,6300,211.9,FUND-210-SOFTWARE,Synced
+2025-07-09,Omar Adeyemi,E038,120,Mesa Catering Co.,Catering & Meals,6750,140.65,FUND-120-CATERING,Synced
+2025-07-09,Grace Delgado,E200,210,Cedar Airport Shuttle,Travel & Lodging,6750,344.66,FUND-210-TRAVEL,Synced
+2025-07-11,Sofia Mensah,E033,110,Pinecrest Lunch Delivery,Catering & Meals,6750,127.51,FUND-110-CATERING,Synced
+2025-07-13,Omar Becker,E240,315,Liberty Stationery Co.,Office Supplies & Printing,6770,361.74,FUND-315-OFFICE,Synced
+2025-07-13,Tariq Iyer,E066,210,Hillcrest Bakery,Catering & Meals,6750,200.79,FUND-210-CATERING,Synced
+2025-07-14,Arjun Brennan,E228,220,Lakeview Airport Shuttle,Travel & Lodging,6750,153.45,FUND-220-TRAVEL,Synced
+2025-07-14,Omar Adeyemi,E038,120,Brookside Password Manager,Software Subscriptions,6300,334.43,FUND-120-SOFTWARE,Synced
+2025-07-14,Elena Novak,E349,210,Lakeview Airport Shuttle,Travel & Lodging,6750,253.79,FUND-210-TRAVEL,Synced
+2025-07-14,Mei Brennan,E046,120,Fairview E-signature Software,Software Subscriptions,6300,722.31,FUND-120-SOFTWARE,Synced
+2025-07-14,Camila Iyer,E225,210,Fremont Business Travel Services,Travel & Lodging,6750,787.42,FUND-210-TRAVEL,Synced
+2025-07-15,Yuki Morales,E054,120,Clearwater Office Supply,Office Supplies & Printing,6770,268.73,FUND-120-OFFICE,Synced
+2025-07-16,Felix Haddad,E247,120,Coastal Stationery Co.,Office Supplies & Printing,6770,472.2,FUND-120-OFFICE,Synced
+2025-07-16,Maya Larsen,E325,110,Kensington Sign & Banner Shop,Office Supplies & Printing,6770,215.77,FUND-110-OFFICE,Synced
+2025-07-17,Zara Kaur,E179,230,Valley Deli & Catering,Catering & Meals,6750,897.41,FUND-230-CATERING,Synced
+2025-07-17,Mateo Becker,E188,110,Jefferson Office Supply,Office Supplies & Printing,6770,36.85,FUND-110-OFFICE,Synced
+2025-07-18,Daniel Sato,E363,110,Fairview E-signature Software,Software Subscriptions,6300,688.01,FUND-110-SOFTWARE,Synced
+2025-07-18,Samuel Singh,E280,110,Seaside Video Conferencing,Software Subscriptions,6300,1005.79,FUND-110-SOFTWARE,Synced
+2025-07-22,Kofi Yamada,E330,120,Westlake Survey Software,Software Subscriptions,6300,125.12,FUND-120-SOFTWARE,Synced
+2025-07-22,Jordan Singh,E232,110,Sunset Deli & Catering,Catering & Meals,6750,284.79,FUND-110-CATERING,Synced
+2025-07-25,Amara Larsen,E317,110,Kingston Survey Software,Software Subscriptions,6300,70.37,FUND-110-SOFTWARE,Synced
+2025-07-25,Ingrid Ortiz,E319,120,Sacramento Car Rental,Travel & Lodging,6750,80.16,FUND-120-TRAVEL,Synced
+2025-07-26,Lucas Herrera,E107,220,Eastside Catering Co.,Catering & Meals,6750,18.4,FUND-220-CATERING,Synced
+2025-07-27,Elena Petrov,E010,110,Pinecrest Print & Copy Center,Office Supplies & Printing,6770,337.69,FUND-110-OFFICE,Synced
+2025-07-28,Lina Lopez,E180,220,Laurel Travel Agency,Travel & Lodging,6750,184.1,FUND-220-TRAVEL,Synced
+2025-08-04,Gabriel Rossi,E002,350,Summit Stationery Co.,Office Supplies & Printing,6770,189.54,FUND-350-OFFICE,Synced
+2025-08-04,Gabriel Torres,E178,210,Riverside Travel Agency,Travel & Lodging,6750,93.39,FUND-210-TRAVEL,Synced
+2025-08-05,Jordan Singh,E232,110,Cedar Airport Shuttle,Travel & Lodging,6750,402.39,FUND-110-TRAVEL,Synced
+2025-08-07,Amara Hughes,E255,210,Alder Password Manager,Software Subscriptions,6300,131.23,FUND-210-SOFTWARE,Synced
+2025-08-09,Olivia Park,E042,120,Eastside Sign & Banner Shop,Office Supplies & Printing,6770,391.61,FUND-120-OFFICE,Synced
+2025-08-10,Marcus Cohen,E226,210,Alder Print & Copy Center,Office Supplies & Printing,6770,75.84,FUND-210-OFFICE,Synced
+2025-08-10,Maya Tanaka,E003,110,Jefferson Office Supply,Office Supplies & Printing,6770,195.08,FUND-110-OFFICE,Synced
+2025-08-11,Aisha Sato,E028,110,Eastside Sign & Banner Shop,Office Supplies & Printing,6770,68.24,FUND-110-OFFICE,Synced
+2025-08-12,Noah Castillo,E059,120,Riverside Lunch Delivery,Catering & Meals,6750,454.27,FUND-120-CATERING,Synced
+2025-08-12,Rosa Costa,E334,230,Harbor Password Manager,Software Subscriptions,6300,283.52,FUND-230-SOFTWARE,Synced
+2025-08-14,Marcus Torres,E366,120,Summit Expense Software,Software Subscriptions,6300,124.62,FUND-120-SOFTWARE,Synced
+2025-08-15,Lucas Osei,E086,230,Silver Lake Print & Copy Center,Office Supplies & Printing,6770,250.78,FUND-230-OFFICE,Synced
+2025-08-17,Camila Silva,E091,230,Eastside Survey Software,Software Subscriptions,6300,135.17,FUND-230-SOFTWARE,Synced
+2025-08-19,Nora Gupta,E318,110,Marina Print & Copy Center,Office Supplies & Printing,6770,480.86,FUND-110-OFFICE,Synced
+2025-08-21,Omar Castillo,E094,230,Summit Sign & Banner Shop,Office Supplies & Printing,6770,330.16,FUND-230-OFFICE,Synced
+2025-08-21,Omar Cohen,E167,110,Mesa Catering Co.,Catering & Meals,6750,163.77,FUND-110-CATERING,Synced
+2025-08-22,Lucas Delgado,E017,110,Vista Office Supply,Office Supplies & Printing,6770,368.83,FUND-110-OFFICE,Synced
+2025-08-23,Leila Adeyemi,E361,330,Pinecrest Office Coffee Service,Catering & Meals,6750,622.85,FUND-330-CATERING,Synced
+2025-08-23,Mateo Gupta,E308,120,Kingston Business Travel Services,Travel & Lodging,6750,101.93,FUND-120-TRAVEL,Synced
+2025-08-23,Priya Murphy,E291,210,Liberty Stationery Co.,Office Supplies & Printing,6770,350.99,FUND-210-OFFICE,Synced
+2025-08-23,Omar Becker,E240,315,Juniper Office Supply,Office Supplies & Printing,6770,60.65,FUND-315-OFFICE,Synced
+2025-08-24,Omar Okafor,E250,110,Coastal Password Manager,Software Subscriptions,6300,206.25,FUND-110-SOFTWARE,Synced
+2025-08-24,Sofia Brennan,E051,120,Parkside Lunch Delivery,Catering & Meals,6750,905.03,FUND-120-CATERING,Synced
+2025-08-24,Kenji Patel,E202,230,Sacramento Survey Software,Software Subscriptions,6300,97.13,FUND-230-SOFTWARE,Synced
+2025-08-25,Grace Bauer,E093,230,Eastside Catering Co.,Catering & Meals,6750,110.75,FUND-230-CATERING,Synced
+2025-08-25,Ingrid Lindqvist,E309,120,Orchard Catering Co.,Catering & Meals,6750,87.08,FUND-120-CATERING,Synced
+2025-08-27,Leila Adeyemi,E361,330,Orchard Catering Co.,Catering & Meals,6750,535.1,FUND-330-CATERING,Synced
+2025-08-27,Grace Nguyen,E388,330,Oakland Stationery Co.,Office Supplies & Printing,6770,750.04,FUND-330-OFFICE,Synced
+2025-08-27,Jordan Walsh,E313,220,Canyon Office Supply,Office Supplies & Printing,6770,299.52,FUND-220-OFFICE,Synced
+2025-08-28,Jordan Dubois,E098,220,Rosewood Office Supply,Office Supplies & Printing,6770,62.8,FUND-220-OFFICE,Synced
+2025-08-28,Mei Larsen,E358,220,Summit Expense Software,Software Subscriptions,6300,707.9,FUND-220-SOFTWARE,Synced
+2025-09-01,Nora Mbeki,E379,110,Parkside Deli & Catering,Catering & Meals,6750,156.64,FUND-110-CATERING,Synced
+2025-09-01,Amara Adeyemi,E243,110,Del Mar Design Software,Software Subscriptions,6300,94.58,FUND-110-SOFTWARE,Synced
+2025-09-02,Lucas Osei,E086,230,Eastside Car Rental,Travel & Lodging,6750,220.5,FUND-230-TRAVEL,Synced
+2025-09-04,Lina Morales,E058,120,Oakland Office Coffee Service,Catering & Meals,6750,371.13,FUND-120-CATERING,Synced
+2025-09-04,Avery Cohen,E126,330,Del Mar Airport Shuttle,Travel & Lodging,6750,194.62,FUND-330-TRAVEL,Synced
+2025-09-04,Jordan Singh,E232,110,Parkside Lunch Delivery,Catering & Meals,6750,609.02,FUND-110-CATERING,Synced
+2025-09-04,Gabriel Singh,E227,230,Vista Sign & Banner Shop,Office Supplies & Printing,6770,389.25,FUND-230-OFFICE,Synced
+2025-09-06,Leila Adeyemi,E361,330,Westlake Survey Software,Software Subscriptions,6300,149.71,FUND-330-SOFTWARE,Synced
+2025-09-08,Sofia Ortiz,E360,315,Pinecrest Print & Copy Center,Office Supplies & Printing,6770,560.47,FUND-315-OFFICE,Synced
+2025-09-09,Tariq Evans,E248,210,Laurel Travel Agency,Travel & Lodging,6750,246.91,FUND-210-TRAVEL,Synced
+2025-09-10,Gabriel Singh,E227,230,Union Square Sign & Banner Shop,Office Supplies & Printing,6770,79.3,FUND-230-OFFICE,Synced
+2025-09-10,Lucas Ortiz,E284,230,Westlake Car Rental,Travel & Lodging,6750,233.31,FUND-230-TRAVEL,Synced
+2025-09-11,Priya Bauer,E289,110,Fremont Hotel & Suites,Travel & Lodging,6750,671.0,FUND-110-TRAVEL,Synced
+2025-09-12,Noah Kim,E117,315,Union Square Hotel & Suites,Travel & Lodging,6750,79.1,FUND-315-TRAVEL,Synced
+2025-09-13,Diego Mbeki,E082,230,Vista Hotel & Suites,Travel & Lodging,6750,420.12,FUND-230-TRAVEL,Synced
+2025-09-13,Mei Moreau,E315,350,Glenwood Travel Agency,Travel & Lodging,6750,182.23,FUND-350-TRAVEL,Synced
+2025-09-13,Diego Kaur,E337,315,Meadowbrook Bakery,Catering & Meals,6750,129.09,FUND-315-CATERING,Synced
+2025-09-13,Avery Singh,E236,210,Foothill Sign & Banner Shop,Office Supplies & Printing,6770,185.2,FUND-210-OFFICE,Synced
+2025-09-13,Mateo Costa,E071,210,Westlake Airport Shuttle,Travel & Lodging,6750,205.14,FUND-210-TRAVEL,Synced
+2025-09-14,Mei Lopez,E209,210,Clearwater Office Supply,Office Supplies & Printing,6770,211.53,FUND-210-OFFICE,Synced
+2025-09-14,Lucas Silva,E001,350,Riverside Lunch Delivery,Catering & Meals,6750,239.97,FUND-350-CATERING,Synced
+2025-09-17,Isaac Moreau,E090,230,Parkside Lunch Delivery,Catering & Meals,6750,427.12,FUND-230-CATERING,Synced
+2025-09-17,Maya Tanaka,E003,110,Jefferson Office Supply,Office Supplies & Printing,6770,69.94,FUND-110-OFFICE,Synced
+2025-09-18,Olivia Novak,E020,110,San Mateo Deli & Catering,Catering & Meals,6750,80.8,FUND-110-CATERING,Synced
+2025-09-19,Gabriel Novak,E249,230,Noe Valley Travel Agency,Travel & Lodging,6750,98.66,FUND-230-TRAVEL,Synced
+2025-09-19,Tariq Patel,E231,110,Vista Sign & Banner Shop,Office Supplies & Printing,6770,390.6,FUND-110-OFFICE,Synced
+2025-09-20,Yuki Johansson,E122,315,Riverside Travel Agency,Travel & Lodging,6750,424.14,FUND-315-TRAVEL,Synced
+2025-09-22,Jordan Torres,E087,230,Parkside E-signature Software,Software Subscriptions,6300,205.03,FUND-230-SOFTWARE,Synced
+2025-09-22,Ravi Herrera,E012,110,Kensington Sign & Banner Shop,Office Supplies & Printing,6770,84.52,FUND-110-OFFICE,Synced
+2025-09-23,Camila Tanaka,E005,110,Pacific Stationery Co.,Office Supplies & Printing,6770,76.23,FUND-110-OFFICE,Synced
+2025-09-24,Gabriel Novak,E249,230,Berkeley Business Travel Services,Travel & Lodging,6750,111.35,FUND-230-TRAVEL,Synced
+2025-09-25,Sienna Mensah,E380,110,Harbor Password Manager,Software Subscriptions,6300,174.92,FUND-110-SOFTWARE,Synced
+2025-09-25,Nora Mbeki,E379,110,Meadowbrook Project Management Software,Software Subscriptions,6300,129.48,FUND-110-SOFTWARE,Synced
+2025-09-25,Sofia Vargas,E102,220,Golden State Catering Co.,Catering & Meals,6750,180.13,FUND-220-CATERING,Synced
+2025-09-26,Noah Castillo,E059,120,Kensington Sign & Banner Shop,Office Supplies & Printing,6770,282.78,FUND-120-OFFICE,Synced
+2025-09-26,Ethan Osei,E333,210,Fremont Business Travel Services,Travel & Lodging,6750,633.16,FUND-210-TRAVEL,Synced
+2025-09-28,Samuel Singh,E280,110,Hampton Car Rental,Travel & Lodging,6750,189.32,FUND-110-TRAVEL,Synced
+2025-10-01,Arjun Singh,E338,330,Summit Sign & Banner Shop,Office Supplies & Printing,6770,341.96,FUND-330-OFFICE,Synced
+2025-10-01,Ingrid Tanaka,E296,315,Coastal Office Supply,Office Supplies & Printing,6770,887.34,FUND-315-OFFICE,Synced
+2025-10-02,Avery Fischer,E241,330,Clearwater Office Supply,Office Supplies & Printing,6770,141.52,FUND-330-OFFICE,Synced
+2025-10-02,Rosa Vargas,E013,110,Coastal Office Supply,Office Supplies & Printing,6770,163.84,FUND-110-OFFICE,Synced
+2025-10-03,Ravi Herrera,E012,110,Parkside E-signature Software,Software Subscriptions,6300,591.87,FUND-110-SOFTWARE,Synced
+2025-10-03,Noah Mbeki,E041,120,Kingston Stationery Co.,Office Supplies & Printing,6770,170.01,FUND-120-OFFICE,Synced
+2025-10-03,Nora Mbeki,E379,110,Rosewood Office Coffee Service,Catering & Meals,6750,115.07,FUND-110-CATERING,Synced
+2025-10-04,Grace Wang,E007,110,Coastal Deli & Catering,Catering & Meals,6750,157.45,FUND-110-CATERING,Synced
+2025-10-05,Camila Larsen,E382,120,Tahoe Lunch Delivery,Catering & Meals,6750,327.41,FUND-120-CATERING,Synced
+2025-10-06,Leila Kowalski,E008,110,Jefferson Catering Co.,Catering & Meals,6750,200.58,FUND-110-CATERING,Synced
+2025-10-07,Elena Lopez,E398,210,Summit Office Coffee Service,Catering & Meals,6750,256.37,FUND-210-CATERING,Synced
+2025-10-07,Diego Wang,E169,210,Parkside E-signature Software,Software Subscriptions,6300,231.41,FUND-210-SOFTWARE,Synced
+2025-10-07,Omar Cohen,E167,110,Marina Business Travel Services,Travel & Lodging,6750,167.52,FUND-110-TRAVEL,Synced
+2025-10-08,Ingrid Lindqvist,E309,120,Vista Office Supply,Office Supplies & Printing,6770,796.45,FUND-120-OFFICE,Synced
+2025-10-08,Gabriel Delgado,E106,220,Orchard Design Software,Software Subscriptions,6300,446.21,FUND-220-SOFTWARE,Synced
+2025-10-08,Yuki Cohen,E175,110,Mesa E-signature Software,Software Subscriptions,6300,468.31,FUND-110-SOFTWARE,Synced
+2025-10-09,Tariq Johansson,E053,120,Marina Office Coffee Service,Catering & Meals,6750,57.72,FUND-120-CATERING,Synced
+2025-10-10,Daniel Murphy,E123,330,Pinecrest Office Coffee Service,Catering & Meals,6750,131.57,FUND-330-CATERING,Synced
+2025-10-12,Daniel Rossi,E256,210,Presidio Office Supply,Office Supplies & Printing,6770,54.82,FUND-210-OFFICE,Synced
+2025-10-14,Samuel Nguyen,E224,120,Sacramento Catering Co.,Catering & Meals,6750,38.42,FUND-120-CATERING,Synced
+2025-10-14,Kofi Kim,E124,330,Oakland Design Software,Software Subscriptions,6300,80.42,FUND-330-SOFTWARE,Synced
+2025-10-14,Elena Murphy,E036,120,Mission Design Software,Software Subscriptions,6300,149.75,FUND-120-SOFTWARE,Synced
+2025-10-14,Lina Novak,E407,110,Kensington Travel Agency,Travel & Lodging,6750,217.0,FUND-110-TRAVEL,Synced
+2025-10-15,Gabriel Adeyemi,E055,120,Redwood Deli & Catering,Catering & Meals,6750,149.97,FUND-120-CATERING,Synced
+2025-10-16,Grace Bauer,E093,230,Liberty Hotel & Suites,Travel & Lodging,6750,317.12,FUND-230-TRAVEL,Synced
+2025-10-16,Zara Ali,E405,110,Mesa E-signature Software,Software Subscriptions,6300,209.68,FUND-110-SOFTWARE,Synced
+2025-10-17,Avery Bauer,E344,110,Clearwater Office Supply,Office Supplies & Printing,6770,301.71,FUND-110-OFFICE,Synced
+2025-10-21,Gabriel Walsh,E022,110,Jefferson Catering Co.,Catering & Meals,6750,757.9,FUND-110-CATERING,Synced
+2025-10-22,Daniel Rossi,E256,210,Seaside Stationery Co.,Office Supplies & Printing,6770,85.92,FUND-210-OFFICE,Synced
+2025-10-22,Leila Iyer,E032,110,Cedar Business Travel Services,Travel & Lodging,6750,437.4,FUND-110-TRAVEL,Synced
+2025-10-24,Kofi Kim,E124,330,Laurel Travel Agency,Travel & Lodging,6750,126.53,FUND-330-TRAVEL,Synced
+2025-10-24,Lucas Kowalski,E116,315,Marina Business Travel Services,Travel & Lodging,6750,326.89,FUND-315-TRAVEL,Synced
+2025-10-25,Ethan Hughes,E327,110,Tahoe Lunch Delivery,Catering & Meals,6750,127.38,FUND-110-CATERING,Synced
+2025-10-25,Ingrid Okafor,E246,120,San Mateo Print & Copy Center,Office Supplies & Printing,6770,95.69,FUND-120-OFFICE,Synced
+2025-11-01,Samuel Singh,E280,110,Sacramento Business Travel Services,Travel & Lodging,6750,325.4,FUND-110-TRAVEL,Synced
+2025-11-01,Theo Johansson,E127,330,Vista Design Software,Software Subscriptions,6300,39.45,FUND-330-SOFTWARE,Synced
+2025-11-03,Jordan Kaur,E350,230,Eastside Catering Co.,Catering & Meals,6750,332.71,FUND-230-CATERING,Synced
+2025-11-03,Felix Kowalski,E312,230,Jefferson Catering Co.,Catering & Meals,6750,136.95,FUND-230-CATERING,Synced
+2025-11-03,Ingrid Abara,E390,110,Harbor Lunch Delivery,Catering & Meals,6750,622.69,FUND-110-CATERING,Synced
+2025-11-04,Ravi Novotny,E297,330,Fremont Business Travel Services,Travel & Lodging,6750,424.02,FUND-330-TRAVEL,Synced
+2025-11-05,Rosa Castillo,E369,230,Redwood Sign & Banner Shop,Office Supplies & Printing,6770,174.5,FUND-230-OFFICE,Synced
+2025-11-05,Nora Sato,E081,210,Westlake Airport Shuttle,Travel & Lodging,6750,80.39,FUND-210-TRAVEL,Synced
+2025-11-06,Diego Costa,E307,110,Harbor Lunch Delivery,Catering & Meals,6750,307.43,FUND-110-CATERING,Synced
+2025-11-06,Avery Cohen,E126,330,Brookside Survey Software,Software Subscriptions,6300,50.83,FUND-330-SOFTWARE,Synced
+2025-11-08,Theo Park,E335,220,Redwood Deli & Catering,Catering & Meals,6750,679.66,FUND-220-CATERING,Synced
+2025-11-09,Tariq Sato,E370,220,Westlake Airport Shuttle,Travel & Lodging,6750,284.22,FUND-220-TRAVEL,Synced
+2025-11-09,Diego Delgado,E073,210,Westlake Airport Shuttle,Travel & Lodging,6750,84.68,FUND-210-TRAVEL,Synced
+2025-11-09,Yuki Larsen,E072,210,Westlake Car Rental,Travel & Lodging,6750,121.98,FUND-210-TRAVEL,Synced
+2025-11-10,Elena Evans,E311,210,Eastside Sign & Banner Shop,Office Supplies & Printing,6770,223.54,FUND-210-OFFICE,Synced
+2025-11-11,Lina Tanaka,E201,210,Vista Hotel & Suites,Travel & Lodging,6750,315.31,FUND-210-TRAVEL,Synced
+2025-11-12,Theo Park,E335,220,Jefferson Password Manager,Software Subscriptions,6300,64.51,FUND-220-SOFTWARE,Synced
+2025-11-12,Ravi Nguyen,E254,120,Eastside Car Rental,Travel & Lodging,6750,238.01,FUND-120-TRAVEL,Synced
+2025-11-12,Lucas Morales,E321,210,Jefferson Password Manager,Software Subscriptions,6300,602.41,FUND-210-SOFTWARE,Synced
+2025-11-15,Kenji Reyes,E120,315,Jefferson Office Supply,Office Supplies & Printing,6770,153.04,FUND-315-OFFICE,Synced
+2025-11-16,Omar Fischer,E214,315,Pacific Catering Co.,Catering & Meals,6750,180.16,FUND-315-CATERING,Synced
+2025-11-16,Rosa Abara,E274,220,San Mateo Print & Copy Center,Office Supplies & Printing,6770,129.18,FUND-220-OFFICE,Synced
+2025-11-17,Rosa Silva,E050,120,Mesa Lunch Delivery,Catering & Meals,6750,146.72,FUND-120-CATERING,Synced
+2025-11-17,Felix Ramirez,E270,120,Vista Sign & Banner Shop,Office Supplies & Printing,6770,1906.34,FUND-120-OFFICE,Synced
+2025-11-18,Ingrid Moreau,E019,110,Mesa E-signature Software,Software Subscriptions,6300,141.0,FUND-110-SOFTWARE,Synced
+2025-11-19,Arjun Abara,E282,120,Riverside Lunch Delivery,Catering & Meals,6750,292.39,FUND-120-CATERING,Synced
+2025-11-20,Nora Gupta,E318,110,Coastal Print & Copy Center,Office Supplies & Printing,6770,38.43,FUND-110-OFFICE,Synced
+2025-11-20,Ravi Park,E076,210,Mesa Lunch Delivery,Catering & Meals,6750,732.72,FUND-210-CATERING,Synced
+2025-11-20,Sienna Mensah,E380,110,Summit Car Rental,Travel & Lodging,6750,167.36,FUND-110-TRAVEL,Synced
+2025-11-22,Tariq Adeyemi,E056,120,Juniper Office Supply,Office Supplies & Printing,6770,417.2,FUND-120-OFFICE,Synced
+2025-11-22,Ravi Herrera,E012,110,Eastside Sign & Banner Shop,Office Supplies & Printing,6770,93.04,FUND-110-OFFICE,Synced
+2025-11-23,Amara Iyer,E326,110,Silver Lake Print & Copy Center,Office Supplies & Printing,6770,121.94,FUND-110-OFFICE,Synced
+2025-11-24,Felix Kaur,E272,230,Laurel Travel Agency,Travel & Lodging,6750,536.43,FUND-230-TRAVEL,Synced
+2025-11-24,Felix Torres,E245,110,Presidio Office Supply,Office Supplies & Printing,6770,204.31,FUND-110-OFFICE,Synced
+2025-11-25,Zara Schmidt,E364,110,Northgate Hotel & Suites,Travel & Lodging,6750,282.58,FUND-110-TRAVEL,Synced
+2025-11-25,Jordan Okafor,E428,220,Berkeley Hotel & Suites,Travel & Lodging,6750,464.27,FUND-220-TRAVEL,Synced
+2025-11-26,Mateo Yamada,E425,120,Laurel Design Software,Software Subscriptions,6300,89.04,FUND-120-SOFTWARE,Synced
+2025-11-26,Marcus Cohen,E226,210,Union Square Sign & Banner Shop,Office Supplies & Printing,6770,71.27,FUND-210-OFFICE,Synced
+2025-11-26,Rosa Ortiz,E045,120,Rosewood Office Supply,Office Supplies & Printing,6770,298.73,FUND-120-OFFICE,Synced
+2025-11-28,Rosa Vargas,E013,110,Fairview E-signature Software,Software Subscriptions,6300,683.01,FUND-110-SOFTWARE,Synced
+2025-12-01,Olivia Larsen,E406,110,Sacramento Print & Copy Center,Office Supplies & Printing,6770,1210.86,FUND-110-OFFICE,Synced
+2025-12-03,Samuel Iyer,E408,120,Meadowbrook Bakery,Catering & Meals,6750,205.04,FUND-120-CATERING,Synced
+2025-12-03,Hana Hughes,E410,210,Oakland Office Coffee Service,Catering & Meals,6750,157.54,FUND-210-CATERING,Synced
+2025-12-05,Ravi Park,E076,210,Marina Business Travel Services,Travel & Lodging,6750,594.21,FUND-210-TRAVEL,Synced
+2025-12-05,Ethan Tanaka,E384,230,Glenwood Travel Agency,Travel & Lodging,6750,257.15,FUND-230-TRAVEL,Synced
+2025-12-06,Gabriel Lindqvist,E197,110,Mission Design Software,Software Subscriptions,6300,452.22,FUND-110-SOFTWARE,Synced
+2025-12-06,Jordan Kaur,E350,230,Mission Stationery Co.,Office Supplies & Printing,6770,441.98,FUND-230-OFFICE,Synced
+2025-12-07,Samuel Lopez,E205,110,Del Mar Design Software,Software Subscriptions,6300,169.26,FUND-110-SOFTWARE,Synced
+2025-12-08,Isaac Herrera,E170,210,Kingston Survey Software,Software Subscriptions,6300,200.98,FUND-210-SOFTWARE,Synced
+2025-12-08,Mateo Ali,E223,110,Vista Office Supply,Office Supplies & Printing,6770,230.26,FUND-110-OFFICE,Synced
+2025-12-09,Elena Walsh,E187,110,Eastside Sign & Banner Shop,Office Supplies & Printing,6770,76.49,FUND-110-OFFICE,Synced
+2025-12-10,Priya Murphy,E291,210,Golden State Catering Co.,Catering & Meals,6750,144.48,FUND-210-CATERING,Synced
+2025-12-10,Zara Larsen,E397,210,Westlake Airport Shuttle,Travel & Lodging,6750,195.13,FUND-210-TRAVEL,Synced
+2025-12-11,Omar Wang,E118,315,Union Square Sign & Banner Shop,Office Supplies & Printing,6770,339.38,FUND-315-OFFICE,Synced
+2025-12-12,Maya Adeyemi,E044,120,Fremont Hotel & Suites,Travel & Lodging,6750,249.47,FUND-120-TRAVEL,Synced
+2025-12-14,Sienna Morales,E121,315,Kingston Business Travel Services,Travel & Lodging,6750,446.79,FUND-315-TRAVEL,Synced
+2025-12-14,Olivia Park,E042,120,Pinecrest Stationery Co.,Office Supplies & Printing,6770,263.44,FUND-120-OFFICE,Synced
+2025-12-15,Avery Bauer,E344,110,Summit Office Coffee Service,Catering & Meals,6750,269.71,FUND-110-CATERING,Synced
+2025-12-15,Gabriel Torres,E178,210,Pinecrest Stationery Co.,Office Supplies & Printing,6770,56.75,FUND-210-OFFICE,Synced
+2025-12-15,Jordan Walsh,E313,220,Silver Lake Print & Copy Center,Office Supplies & Printing,6770,247.36,FUND-220-OFFICE,Synced
+2025-12-16,Grace Vargas,E063,210,Liberty Hotel & Suites,Travel & Lodging,6750,236.49,FUND-210-TRAVEL,Synced
+2025-12-16,Rosa Chandra,E251,110,Noe Valley Survey Software,Software Subscriptions,6300,436.69,FUND-110-SOFTWARE,Synced
+2025-12-16,Theo Lindqvist,E074,210,Presidio Office Supply,Office Supplies & Printing,6770,87.34,FUND-210-OFFICE,Synced
+2025-12-17,Noah Larsen,E383,210,Pacific Stationery Co.,Office Supplies & Printing,6770,202.28,FUND-210-OFFICE,Synced
+2025-12-18,Sofia Mensah,E033,110,Pinecrest Print & Copy Center,Office Supplies & Printing,6770,234.05,FUND-110-OFFICE,Synced
+2025-12-18,Arjun Abara,E282,120,Pacific Survey Software,Software Subscriptions,6300,982.06,FUND-120-SOFTWARE,Synced
+2025-12-20,Isaac Castillo,E023,110,Harbor Password Manager,Software Subscriptions,6300,285.12,FUND-110-SOFTWARE,Synced
+2025-12-20,Gabriel Torres,E178,210,Union Square Hotel & Suites,Travel & Lodging,6750,434.63,FUND-210-TRAVEL,Synced
+2025-12-20,Lina Chandra,E026,110,Foothill Sign & Banner Shop,Office Supplies & Printing,6770,144.24,FUND-110-OFFICE,Synced
+2025-12-20,Grace Kim,E011,110,Vista Hotel & Suites,Travel & Lodging,6750,627.8,FUND-110-TRAVEL,Synced
+2025-12-21,Ravi Park,E076,210,Oakland Stationery Co.,Office Supplies & Printing,6770,244.64,FUND-210-OFFICE,Synced
+2025-12-22,Gabriel Torres,E178,210,Northgate Project Management Software,Software Subscriptions,6300,365.09,FUND-210-SOFTWARE,Synced
+2025-12-23,Felix Torres,E245,110,Lakeview Airport Shuttle,Travel & Lodging,6750,95.07,FUND-110-TRAVEL,Synced
+2025-12-23,Priya Cohen,E392,110,Golden State Catering Co.,Catering & Meals,6750,403.83,FUND-110-CATERING,Synced
+2025-12-25,Sienna Morales,E121,315,Foothill Sign & Banner Shop,Office Supplies & Printing,6770,179.65,FUND-315-OFFICE,Synced
+2025-12-26,Leila Kowalski,E008,110,Redwood Sign & Banner Shop,Office Supplies & Printing,6770,186.86,FUND-110-OFFICE,Synced
+2025-12-26,Omar Wang,E118,315,Meadowbrook Bakery,Catering & Meals,6750,357.48,FUND-315-CATERING,Synced
+2025-12-26,Marcus Cohen,E226,210,Valley Deli & Catering,Catering & Meals,6750,868.85,FUND-210-CATERING,Synced
+2025-12-27,Lucas Chandra,E400,220,Orchard Catering Co.,Catering & Meals,6750,1186.68,FUND-220-CATERING,Synced
+2025-12-28,Lucas Ortiz,E284,230,Laurel Travel Agency,Travel & Lodging,6750,139.65,FUND-230-TRAVEL,Synced
+2026-01-01,Zara Larsen,E397,210,Mesa Lunch Delivery,Catering & Meals,6750,512.38,FUND-210-CATERING,Synced
+2026-01-02,Ingrid Lindqvist,E309,120,Eastside Survey Software,Software Subscriptions,6300,60.37,FUND-120-SOFTWARE,Synced
+2026-01-02,Noah Castillo,E059,120,Summit Expense Software,Software Subscriptions,6300,93.57,FUND-120-SOFTWARE,Synced
+2026-01-02,Avery Bauer,E344,110,Coastal Password Manager,Software Subscriptions,6300,333.3,FUND-110-SOFTWARE,Synced
+2026-01-04,Kenji Silva,E190,210,Sacramento Business Travel Services,Travel & Lodging,6750,170.14,FUND-210-TRAVEL,Synced
+2026-01-04,Mei Lopez,E209,210,San Mateo Deli & Catering,Catering & Meals,6750,452.64,FUND-210-CATERING,Synced
+2026-01-05,Mei Brennan,E046,120,Liberty Stationery Co.,Office Supplies & Printing,6770,80.9,FUND-120-OFFICE,Synced
+2026-01-05,Ravi Herrera,E012,110,Foothill Sign & Banner Shop,Office Supplies & Printing,6770,324.36,FUND-110-OFFICE,Synced
+2026-01-07,Gabriel Torres,E178,210,Seaside Stationery Co.,Office Supplies & Printing,6770,93.09,FUND-210-OFFICE,Synced
+2026-01-07,Tariq Patel,E231,110,Seaside Video Conferencing,Software Subscriptions,6300,639.17,FUND-110-SOFTWARE,Synced
+2026-01-08,Camila Silva,E091,230,Kingston Lunch Delivery,Catering & Meals,6750,347.88,FUND-230-CATERING,Synced
+2026-01-09,Amara Iyer,E326,110,Oakland Office Coffee Service,Catering & Meals,6750,184.49,FUND-110-CATERING,Synced
+2026-01-11,Elena Petrov,E010,110,Westlake Survey Software,Software Subscriptions,6300,254.11,FUND-110-SOFTWARE,Synced
+2026-01-12,Zara Park,E244,110,Alder Print & Copy Center,Office Supplies & Printing,6770,953.56,FUND-110-OFFICE,Synced
+2026-01-13,Mateo Ali,E223,110,Brookside Password Manager,Software Subscriptions,6300,250.76,FUND-110-SOFTWARE,Synced
+2026-01-14,Leila Adeyemi,E361,330,Tahoe Project Management Software,Software Subscriptions,6300,111.48,FUND-330-SOFTWARE,Synced
+2026-01-14,Gabriel Novak,E249,230,Mesa Catering Co.,Catering & Meals,6750,1180.15,FUND-230-CATERING,Synced
+2026-01-15,Tariq Johansson,E053,120,Mission Stationery Co.,Office Supplies & Printing,6770,454.42,FUND-120-OFFICE,Synced
+2026-01-15,Gabriel Walsh,E022,110,Silver Lake Deli & Catering,Catering & Meals,6750,246.9,FUND-110-CATERING,Synced
+2026-01-15,Gabriel Singh,E227,230,Willow Creek Stationery Co.,Office Supplies & Printing,6770,433.24,FUND-230-OFFICE,Synced
+2026-01-16,Mei Brennan,E046,120,Westlake Car Rental,Travel & Lodging,6750,42.6,FUND-120-TRAVEL,Synced
+2026-01-16,Tariq Abara,E057,120,Golden State Video Conferencing,Software Subscriptions,6300,59.11,FUND-120-SOFTWARE,Synced
+2026-01-18,Leila Fischer,E222,110,Meadowbrook Bakery,Catering & Meals,6750,312.28,FUND-110-CATERING,Synced
+2026-01-19,Omar Cohen,E167,110,Brookside Travel Agency,Travel & Lodging,6750,83.16,FUND-110-TRAVEL,Synced
+2026-01-19,Sofia Novotny,E362,110,Redwood Sign & Banner Shop,Office Supplies & Printing,6770,164.87,FUND-110-OFFICE,Synced
+2026-01-20,Elena Novak,E349,210,Vista Design Software,Software Subscriptions,6300,124.68,FUND-210-SOFTWARE,Synced
+2026-01-20,Mei Larsen,E358,220,Riverside Lunch Delivery,Catering & Meals,6750,149.68,FUND-220-CATERING,Synced
+2026-01-20,Felix Kowalski,E312,230,Harbor Password Manager,Software Subscriptions,6300,84.64,FUND-230-SOFTWARE,Synced
+2026-01-21,Felix Kaur,E272,230,Laurel Design Software,Software Subscriptions,6300,874.82,FUND-230-SOFTWARE,Synced
+2026-01-21,Leila Adeyemi,E361,330,Cedar Airport Shuttle,Travel & Lodging,6750,238.74,FUND-330-TRAVEL,Synced
+2026-01-21,Maya Kowalski,E068,210,Marina Print & Copy Center,Office Supplies & Printing,6770,227.96,FUND-210-OFFICE,Synced
+2026-01-24,Yuki Larsen,E072,210,Mesa E-signature Software,Software Subscriptions,6300,146.85,FUND-210-SOFTWARE,Synced
+2026-01-24,Rosa Castillo,E369,230,Eastside Sign & Banner Shop,Office Supplies & Printing,6770,269.82,FUND-230-OFFICE,Synced
+2026-01-27,Tariq Abara,E057,120,Hampton Car Rental,Travel & Lodging,6750,115.82,FUND-120-TRAVEL,Synced
+2026-01-27,Arjun Herrera,E409,120,Eastside Car Rental,Travel & Lodging,6750,872.7,FUND-120-TRAVEL,Synced
+2026-02-01,Omar Okafor,E250,110,Seaside Stationery Co.,Office Supplies & Printing,6770,172.86,FUND-110-OFFICE,Synced
+2026-02-02,Yuki Larsen,E072,210,Harbor Lunch Delivery,Catering & Meals,6750,208.1,FUND-210-CATERING,Synced
+2026-02-02,Ingrid Ortiz,E319,120,Liberty Hotel & Suites,Travel & Lodging,6750,212.51,FUND-120-TRAVEL,Synced
+2026-02-03,Yuki Johansson,E122,315,Vista Sign & Banner Shop,Office Supplies & Printing,6770,621.41,FUND-315-OFFICE,Synced
+2026-02-04,Noah Larsen,E383,210,Mission Hotel & Suites,Travel & Lodging,6750,939.02,FUND-210-TRAVEL,Synced
+2026-02-05,Omar Becker,E240,315,Parkside E-signature Software,Software Subscriptions,6300,121.27,FUND-315-SOFTWARE,Synced
+2026-02-06,Omar Fischer,E214,315,Sacramento Survey Software,Software Subscriptions,6300,114.05,FUND-315-SOFTWARE,Synced
+2026-02-07,Samuel Iyer,E408,120,Ironwood Sign & Banner Shop,Office Supplies & Printing,6770,512.42,FUND-120-OFFICE,Synced
+2026-02-07,Felix Torres,E245,110,Marina Print & Copy Center,Office Supplies & Printing,6770,557.02,FUND-110-OFFICE,Synced
+2026-02-07,Ravi Tanaka,E061,210,Seaside Video Conferencing,Software Subscriptions,6300,247.07,FUND-210-SOFTWARE,Synced
+2026-02-08,Zara Larsen,E397,210,Coastal Bakery,Catering & Meals,6750,250.83,FUND-210-CATERING,Synced
+2026-02-08,Rosa Novak,E207,120,Liberty Hotel & Suites,Travel & Lodging,6750,1143.35,FUND-120-TRAVEL,Synced
+2026-02-09,Olivia Park,E042,120,Harbor Lunch Delivery,Catering & Meals,6750,252.58,FUND-120-CATERING,Synced
+2026-02-09,Felix Chandra,E331,120,Kingston Lunch Delivery,Catering & Meals,6750,247.08,FUND-120-CATERING,Synced
+2026-02-10,Jordan Gupta,E150,340,Apple Business Store,Computer & IT Equipment,1700,2950.0,FUND-340-IT,Synced
+2026-02-11,Avery Herrera,E323,220,Riverside Lunch Delivery,Catering & Meals,6750,237.74,FUND-220-CATERING,Synced
+2026-02-11,Ravi Park,E076,210,Del Mar Airport Shuttle,Travel & Lodging,6750,128.49,FUND-210-TRAVEL,Synced
+2026-02-12,Noah Nguyen,E030,110,Noe Valley Survey Software,Software Subscriptions,6300,136.39,FUND-110-SOFTWARE,Synced
+2026-02-12,Ravi Nguyen,E254,120,Kingston Lunch Delivery,Catering & Meals,6750,354.82,FUND-120-CATERING,Synced
+2026-02-13,Jordan Lindqvist,E306,110,Kingston Design Software,Software Subscriptions,6300,276.87,FUND-110-SOFTWARE,Synced
+2026-02-14,Camila Petrov,E096,230,Ironwood Sign & Banner Shop,Office Supplies & Printing,6770,414.1,FUND-230-OFFICE,Synced
+2026-02-19,Yuki Ramirez,E052,120,Vista E-signature Software,Software Subscriptions,6300,130.57,FUND-120-SOFTWARE,Synced
+2026-02-22,Rosa Novotny,E449,230,Pinecrest Password Manager,Software Subscriptions,6300,342.81,FUND-230-SOFTWARE,Synced
+2026-02-22,Avery Herrera,E323,220,Kingston Lunch Delivery,Catering & Meals,6750,1234.18,FUND-220-CATERING,Synced
+2026-02-24,Priya Silva,E015,110,Jefferson Office Supply,Office Supplies & Printing,6770,127.91,FUND-110-OFFICE,Synced
+2026-02-24,Arjun Herrera,E409,120,Oakland Design Software,Software Subscriptions,6300,54.78,FUND-120-SOFTWARE,Synced
+2026-02-24,Kenji Reyes,E120,315,Summit Car Rental,Travel & Lodging,6750,274.44,FUND-315-TRAVEL,Synced
+2026-02-24,Felix Chandra,E331,120,Silver Lake Car Rental,Travel & Lodging,6750,310.64,FUND-120-TRAVEL,Synced
+2026-02-25,Mateo Ali,E223,110,Marina Print & Copy Center,Office Supplies & Printing,6770,246.54,FUND-110-OFFICE,Synced
+2026-02-25,Felix Herrera,E034,110,Summit Expense Software,Software Subscriptions,6300,32.83,FUND-110-SOFTWARE,Synced
+2026-02-26,Gabriel Adeyemi,E055,120,Fremont Business Travel Services,Travel & Lodging,6750,24.53,FUND-120-TRAVEL,Synced
+2026-02-26,Mateo Becker,E188,110,Summit Expense Software,Software Subscriptions,6300,76.57,FUND-110-SOFTWARE,Synced
+2026-02-26,Samuel Larsen,E283,210,Silver Lake Print & Copy Center,Office Supplies & Printing,6770,350.36,FUND-210-OFFICE,Synced
+2026-02-28,Lina Novak,E407,110,Eastside Survey Software,Software Subscriptions,6300,388.88,FUND-110-SOFTWARE,Synced
+2026-02-28,Mateo Costa,E071,210,Pacific Deli & Catering,Catering & Meals,6750,91.44,FUND-210-CATERING,Synced
+2026-02-28,Chen Ortiz,E257,210,Seaside Stationery Co.,Office Supplies & Printing,6770,365.45,FUND-210-OFFICE,Synced
+2026-03-01,Camila Ramirez,E035,110,Northgate Project Management Software,Software Subscriptions,6300,42.61,FUND-110-SOFTWARE,Synced
+2026-03-03,Leila Adeyemi,E361,330,Kingston Design Software,Software Subscriptions,6300,69.13,FUND-330-SOFTWARE,Synced
+2026-03-05,Arjun Kim,E103,220,Rosewood Office Coffee Service,Catering & Meals,6750,549.86,FUND-220-CATERING,Synced
+2026-03-05,Kofi Kim,E124,330,Laurel Travel Agency,Travel & Lodging,6750,446.62,FUND-330-TRAVEL,Synced
+2026-03-05,Lina Novak,E407,110,Laurel Travel Agency,Travel & Lodging,6750,457.61,FUND-110-TRAVEL,Synced
+2026-03-05,Gabriel Novak,E249,230,Sacramento Business Travel Services,Travel & Lodging,6750,98.47,FUND-230-TRAVEL,Synced
+2026-03-06,Jordan Gupta,E150,340,Apple Business Store,Computer & IT Equipment,1700,-2950.0,FUND-340-IT,Not synced - refund
+2026-03-08,Zara Park,E244,110,Newport Catering Co.,Catering & Meals,6750,115.46,FUND-110-CATERING,Synced
+2026-03-09,Arjun Kim,E103,220,Willow Creek Hotel & Suites,Travel & Lodging,6750,274.87,FUND-220-TRAVEL,Synced
+2026-03-09,Rosa Castillo,E369,230,Pinecrest Password Manager,Software Subscriptions,6300,160.26,FUND-230-SOFTWARE,Synced
+2026-03-09,Mateo Petrov,E097,220,Tahoe Project Management Software,Software Subscriptions,6300,119.35,FUND-220-SOFTWARE,Synced
+2026-03-09,Samuel Iyer,E408,120,Vista Hotel & Suites,Travel & Lodging,6750,200.41,FUND-120-TRAVEL,Synced
+2026-03-10,Diego Kaur,E337,315,Del Mar Airport Shuttle,Travel & Lodging,6750,428.37,FUND-315-TRAVEL,Synced
+2026-03-12,Avery Singh,E236,210,Meadowbrook Project Management Software,Software Subscriptions,6300,627.45,FUND-210-SOFTWARE,Synced
+2026-03-12,Sofia Kaur,E411,230,San Mateo Deli & Catering,Catering & Meals,6750,203.1,FUND-230-CATERING,Synced
+2026-03-14,Jordan Okafor,E428,220,Parkside Lunch Delivery,Catering & Meals,6750,214.12,FUND-220-CATERING,Synced
+2026-03-15,Elena Shah,E088,230,Northgate Hotel & Suites,Travel & Lodging,6750,58.94,FUND-230-TRAVEL,Synced
+2026-03-16,Jordan Walsh,E313,220,Canyon Office Supply,Office Supplies & Printing,6770,86.48,FUND-220-OFFICE,Synced
+2026-03-17,Avery Singh,E236,210,Vista E-signature Software,Software Subscriptions,6300,108.49,FUND-210-SOFTWARE,Synced
+2026-03-20,Olivia Bauer,E277,315,Marina Print & Copy Center,Office Supplies & Printing,6770,177.9,FUND-315-OFFICE,Synced
+2026-03-22,Leila Kowalski,E008,110,Liberty Hotel & Suites,Travel & Lodging,6750,99.23,FUND-110-TRAVEL,Synced
+2026-03-24,Arjun Adeyemi,E378,110,Cedar Airport Shuttle,Travel & Lodging,6750,57.08,FUND-110-TRAVEL,Synced
+2026-03-25,Zara Dubois,E069,210,Vista E-signature Software,Software Subscriptions,6300,92.59,FUND-210-SOFTWARE,Synced
+2026-03-26,Daniel Sato,E363,110,Fremont Business Travel Services,Travel & Lodging,6750,66.47,FUND-110-TRAVEL,Synced
+2026-03-27,Maya Larsen,E325,110,Hampton Bakery,Catering & Meals,6750,291.85,FUND-110-CATERING,Synced
+2026-03-28,Daniel Murphy,E123,330,Vista Design Software,Software Subscriptions,6300,205.57,FUND-330-SOFTWARE,Synced
+2026-04-01,Avery Novotny,E083,230,Del Mar Airport Shuttle,Travel & Lodging,6750,78.45,FUND-230-TRAVEL,Synced
+2026-04-01,Maya Kowalski,E068,210,Rosewood Office Coffee Service,Catering & Meals,6750,132.55,FUND-210-CATERING,Synced
+2026-04-02,Felix Herrera,E034,110,Eastside Catering Co.,Catering & Meals,6750,857.05,FUND-110-CATERING,Synced
+2026-04-02,Mateo Mensah,E108,220,Eastside Catering Co.,Catering & Meals,6750,623.4,FUND-220-CATERING,Synced
+2026-04-04,Priya Silva,E015,110,Fairview Travel Agency,Travel & Lodging,6750,96.41,FUND-110-TRAVEL,Synced
+2026-04-04,Rosa Novak,E207,120,Vista Hotel & Suites,Travel & Lodging,6750,47.2,FUND-120-TRAVEL,Synced
+2026-04-05,Lucas Murphy,E347,120,Northgate Hotel & Suites,Travel & Lodging,6750,160.41,FUND-120-TRAVEL,Synced
+2026-04-07,Mei Brennan,E046,120,Pinecrest Print & Copy Center,Office Supplies & Printing,6770,166.15,FUND-120-OFFICE,Synced
+2026-04-09,Lucas Chandra,E400,220,Vista Hotel & Suites,Travel & Lodging,6750,639.73,FUND-220-TRAVEL,Synced
+2026-04-09,Priya Lopez,E129,330,Marina Office Coffee Service,Catering & Meals,6750,223.56,FUND-330-CATERING,Synced
+2026-04-10,Arjun Herrera,E409,120,Mission Stationery Co.,Office Supplies & Printing,6770,102.4,FUND-120-OFFICE,Synced
+2026-04-13,Mei Brennan,E046,120,Pacific Catering Co.,Catering & Meals,6750,227.46,FUND-120-CATERING,Synced
+2026-04-13,Tariq Iyer,E066,210,Seaside Video Conferencing,Software Subscriptions,6300,205.18,FUND-210-SOFTWARE,Synced
+2026-04-13,Gabriel Shah,E387,315,Meadowbrook Project Management Software,Software Subscriptions,6300,494.9,FUND-315-SOFTWARE,Synced
+2026-04-14,Ethan Hughes,E327,110,Sunset Deli & Catering,Catering & Meals,6750,82.67,FUND-110-CATERING,Synced
+2026-04-15,Lucas Kowalski,E116,315,Glenwood Travel Agency,Travel & Lodging,6750,545.02,FUND-315-TRAVEL,Synced
+2026-04-17,Omar Okafor,E250,110,Valley Deli & Catering,Catering & Meals,6750,102.5,FUND-110-CATERING,Synced
+2026-04-17,Ethan Gupta,E424,110,Union Square Sign & Banner Shop,Office Supplies & Printing,6770,31.28,FUND-110-OFFICE,Synced
+2026-04-17,Jordan Shah,E365,120,Mesa E-signature Software,Software Subscriptions,6300,182.4,FUND-120-SOFTWARE,Synced
+2026-04-18,Samuel Singh,E280,110,Riverside Lunch Delivery,Catering & Meals,6750,252.16,FUND-110-CATERING,Synced
+2026-04-18,Gabriel Cohen,E440,210,Pinecrest Password Manager,Software Subscriptions,6300,313.21,FUND-210-SOFTWARE,Synced
+2026-04-19,Elena Lopez,E398,210,Clearwater Office Supply,Office Supplies & Printing,6770,105.97,FUND-210-OFFICE,Synced
+2026-04-20,Isaac Costa,E322,230,Alder Print & Copy Center,Office Supplies & Printing,6770,42.48,FUND-230-OFFICE,Synced
+2026-04-21,Mateo Silva,E047,120,Parkside E-signature Software,Software Subscriptions,6300,175.15,FUND-120-SOFTWARE,Synced
+2026-04-22,Zara Kaur,E179,230,Glenwood Travel Agency,Travel & Lodging,6750,162.45,FUND-230-TRAVEL,Synced
+2026-04-24,Nora Mbeki,E379,110,Summit Car Rental,Travel & Lodging,6750,232.02,FUND-110-TRAVEL,Synced
+2026-04-24,Leila Kowalski,E008,110,Orchard Catering Co.,Catering & Meals,6750,712.15,FUND-110-CATERING,Synced
+2026-04-26,Samuel Silva,E258,230,Harbor Lunch Delivery,Catering & Meals,6750,100.58,FUND-230-CATERING,Synced
+2026-04-26,Gabriel Torres,E178,210,Laurel Sign & Banner Shop,Office Supplies & Printing,6770,66.45,FUND-210-OFFICE,Synced
+2026-04-27,Sofia Cohen,E346,120,Golden State Video Conferencing,Software Subscriptions,6300,462.48,FUND-120-SOFTWARE,Synced
+2026-05-02,Hana Hughes,E410,210,Laurel Design Software,Software Subscriptions,6300,183.84,FUND-210-SOFTWARE,Synced
+2026-05-03,Mei Rossi,E329,120,Sunset Deli & Catering,Catering & Meals,6750,261.95,FUND-120-CATERING,Synced
+2026-05-03,Samuel Okafor,E423,110,Northgate Project Management Software,Software Subscriptions,6300,145.01,FUND-110-SOFTWARE,Synced
+2026-05-04,Isaac Herrera,E170,210,Juniper Office Supply,Office Supplies & Printing,6770,167.34,FUND-210-OFFICE,Synced
+2026-05-05,Ethan Johansson,E484,120,Brookside Password Manager,Software Subscriptions,6300,271.89,FUND-120-SOFTWARE,Synced
+2026-05-06,Omar Larsen,E235,210,Coastal Print & Copy Center,Office Supplies & Printing,6770,355.47,FUND-210-OFFICE,Synced
+2026-05-06,Avery Bauer,E344,110,Oakland Design Software,Software Subscriptions,6300,148.03,FUND-110-SOFTWARE,Synced
+2026-05-07,Grace Bauer,E093,230,Union Square Hotel & Suites,Travel & Lodging,6750,492.48,FUND-230-TRAVEL,Synced
+2026-05-08,Kenji Ortiz,E210,230,Mission Stationery Co.,Office Supplies & Printing,6770,219.5,FUND-230-OFFICE,Synced
+2026-05-08,Marcus Delgado,E367,210,Brookside Survey Software,Software Subscriptions,6300,111.42,FUND-210-SOFTWARE,Synced
+2026-05-09,Elena Walsh,E187,110,Mission Hotel & Suites,Travel & Lodging,6750,107.35,FUND-110-TRAVEL,Synced
+2026-05-10,Amara Brennan,E473,110,Summit Stationery Co.,Office Supplies & Printing,6770,173.36,FUND-110-OFFICE,Synced
+2026-05-10,Mei Johansson,E474,120,Noe Valley Travel Agency,Travel & Lodging,6750,88.91,FUND-120-TRAVEL,Synced
+2026-05-13,Ingrid Ortiz,E319,120,Tahoe Lunch Delivery,Catering & Meals,6750,402.42,FUND-120-CATERING,Synced
+2026-05-13,Ravi Petrov,E395,120,Sacramento Business Travel Services,Travel & Lodging,6750,715.08,FUND-120-TRAVEL,Synced
+2026-05-13,Elena Ali,E279,110,Alder Print & Copy Center,Office Supplies & Printing,6770,143.04,FUND-110-OFFICE,Synced
+2026-05-14,Leila Fischer,E222,110,Brookside Password Manager,Software Subscriptions,6300,865.94,FUND-110-SOFTWARE,Synced
+2026-05-15,Kofi Osei,E259,220,Marina Print & Copy Center,Office Supplies & Printing,6770,282.47,FUND-220-OFFICE,Synced
+2026-05-16,Arjun Abara,E282,120,Seaside Stationery Co.,Office Supplies & Printing,6770,919.38,FUND-120-OFFICE,Synced
+2026-05-17,Tariq Patel,E231,110,Pacific Deli & Catering,Catering & Meals,6750,361.68,FUND-110-CATERING,Synced
+2026-05-18,Theo Torres,E095,230,Coastal Print & Copy Center,Office Supplies & Printing,6770,214.22,FUND-230-OFFICE,Synced
+2026-05-18,Lucas Herrera,E107,220,Marina Office Coffee Service,Catering & Meals,6750,72.58,FUND-220-CATERING,Synced
+2026-05-20,Chen Kim,E204,110,Eastside Car Rental,Travel & Lodging,6750,50.24,FUND-110-TRAVEL,Synced
+2026-05-20,Samuel Okafor,E423,110,Vista Office Supply,Office Supplies & Printing,6770,301.68,FUND-110-OFFICE,Synced
+2026-05-21,Marcus Delgado,E367,210,Coastal Bakery,Catering & Meals,6750,310.23,FUND-210-CATERING,Synced
+2026-05-22,Mei Moreau,E315,350,Meadowbrook Project Management Software,Software Subscriptions,6300,762.36,FUND-350-SOFTWARE,Synced
+2026-05-23,Lucas Mensah,E438,120,Sacramento Business Travel Services,Travel & Lodging,6750,300.66,FUND-120-TRAVEL,Synced
+2026-05-23,Daniel Tanaka,E393,120,Rosewood Office Coffee Service,Catering & Meals,6750,683.87,FUND-120-CATERING,Synced
+2026-05-24,Maya Lopez,E412,220,Summit Expense Software,Software Subscriptions,6300,884.53,FUND-220-SOFTWARE,Synced
+2026-05-24,Kenji Ortiz,E210,230,Union Square Sign & Banner Shop,Office Supplies & Printing,6770,228.32,FUND-230-OFFICE,Synced
+2026-05-25,Amara Shah,E460,210,Foothill Expense Software,Software Subscriptions,6300,336.19,FUND-210-SOFTWARE,Synced
+2026-05-25,Gabriel Novak,E249,230,Pinecrest Password Manager,Software Subscriptions,6300,170.3,FUND-230-SOFTWARE,Synced
+2026-05-26,Mateo Becker,E188,110,Parkside E-signature Software,Software Subscriptions,6300,52.24,FUND-110-SOFTWARE,Synced
+2026-05-26,Ravi Herrera,E012,110,Mission Hotel & Suites,Travel & Lodging,6750,121.45,FUND-110-TRAVEL,Synced
+2026-05-27,Felix Hughes,E391,110,Kingston Lunch Delivery,Catering & Meals,6750,235.92,FUND-110-CATERING,Synced
+2026-05-27,Yuki Dubois,E399,230,Orchard Design Software,Software Subscriptions,6300,112.33,FUND-230-SOFTWARE,Synced
+2026-05-28,Jordan Lindqvist,E306,110,Clearwater Office Supply,Office Supplies & Printing,6770,112.87,FUND-110-OFFICE,Synced
+2026-05-28,Felix Iyer,E482,110,Sacramento Survey Software,Software Subscriptions,6300,536.13,FUND-110-SOFTWARE,Synced
+2026-06-01,Omar Yamada,E195,330,Oakland Bakery,Catering & Meals,6750,212.55,FUND-330-CATERING,Synced
+2026-06-01,Theo Park,E335,220,Brookside Survey Software,Software Subscriptions,6300,171.17,FUND-220-SOFTWARE,Synced
+2026-06-03,Felix Kaur,E272,230,Willow Creek Airport Shuttle,Travel & Lodging,6750,303.99,FUND-230-TRAVEL,Synced
+2026-06-03,Avery Park,E269,110,Sacramento Print & Copy Center,Office Supplies & Printing,6770,42.99,FUND-110-OFFICE,Synced
+2026-06-03,Zara Schmidt,E364,110,Silver Lake Print & Copy Center,Office Supplies & Printing,6770,371.46,FUND-110-OFFICE,Synced
+2026-06-04,Felix Okafor,E431,315,Hillcrest Airport Shuttle,Travel & Lodging,6750,193.8,FUND-315-TRAVEL,Synced
+2026-06-04,Kenji Silva,E190,210,Willow Creek Hotel & Suites,Travel & Lodging,6750,236.12,FUND-210-TRAVEL,Synced
+2026-06-04,Mateo Yamada,E425,120,Pacific Survey Software,Software Subscriptions,6300,135.81,FUND-120-SOFTWARE,Synced
+2026-06-05,Avery Evans,E493,110,Orchard Catering Co.,Catering & Meals,6750,75.4,FUND-110-CATERING,Synced
+2026-06-07,Diego Kaur,E337,315,Parkside E-signature Software,Software Subscriptions,6300,346.42,FUND-315-SOFTWARE,Synced
+2026-06-08,Ethan Gupta,E424,110,Mission Hotel & Suites,Travel & Lodging,6750,153.27,FUND-110-TRAVEL,Synced
+2026-06-08,Omar Okafor,E250,110,Liberty Stationery Co.,Office Supplies & Printing,6770,187.54,FUND-110-OFFICE,Synced
+2026-06-08,Kofi Ali,E328,120,Redwood Deli & Catering,Catering & Meals,6750,115.33,FUND-120-CATERING,Synced
+2026-06-09,Rosa Silva,E050,120,Fremont Hotel & Suites,Travel & Lodging,6750,553.3,FUND-120-TRAVEL,Synced
+2026-06-09,Marcus Delgado,E367,210,Ironwood Sign & Banner Shop,Office Supplies & Printing,6770,46.48,FUND-210-OFFICE,Synced
+2026-06-09,Samuel Rossi,E483,110,Rosewood Office Supply,Office Supplies & Printing,6770,309.21,FUND-110-OFFICE,Synced
+2026-06-11,Marcus Delgado,E367,210,Fremont Business Travel Services,Travel & Lodging,6750,290.14,FUND-210-TRAVEL,Synced
+2026-06-11,Omar Shah,E437,120,Kingston Design Software,Software Subscriptions,6300,178.16,FUND-120-SOFTWARE,Synced
+2026-06-12,Avery Novotny,E083,230,Kingston Stationery Co.,Office Supplies & Printing,6770,305.24,FUND-230-OFFICE,Synced
+2026-06-12,Amara Hughes,E255,210,Valley Bakery,Catering & Meals,6750,253.97,FUND-210-CATERING,Synced
+2026-06-13,Zara Park,E244,110,Cedar Office Coffee Service,Catering & Meals,6750,198.94,FUND-110-CATERING,Synced
+2026-06-14,Elena Murphy,E036,120,Noe Valley Travel Agency,Travel & Lodging,6750,121.29,FUND-120-TRAVEL,Synced
+2026-06-15,Avery Cohen,E126,330,Mesa Lunch Delivery,Catering & Meals,6750,328.43,FUND-330-CATERING,Synced
+2026-06-15,Avery Cohen,E126,330,Parkside Lunch Delivery,Catering & Meals,6750,394.29,FUND-330-CATERING,Synced
+2026-06-16,Yuki Gupta,E454,330,Sacramento Survey Software,Software Subscriptions,6300,880.69,FUND-330-SOFTWARE,Synced
+2026-06-17,Omar Ortiz,E434,110,Laurel Design Software,Software Subscriptions,6300,121.37,FUND-110-SOFTWARE,Synced
+2026-06-18,Theo Torres,E095,230,Oakland Office Coffee Service,Catering & Meals,6750,111.9,FUND-230-CATERING,Synced
+2026-06-19,Grace Larsen,E472,110,Valley Deli & Catering,Catering & Meals,6750,66.95,FUND-110-CATERING,Synced
+2026-06-19,Elena Walsh,E187,110,Fairview E-signature Software,Software Subscriptions,6300,566.4,FUND-110-SOFTWARE,Synced
+2026-06-21,Grace Larsen,E472,110,Lakeview Office Supply,Office Supplies & Printing,6770,200.62,FUND-110-OFFICE,Synced
+2026-06-24,Kofi Becker,E499,210,Hampton Car Rental,Travel & Lodging,6750,194.67,FUND-210-TRAVEL,Synced
+2026-06-25,Gabriel Cohen,E440,210,Mission Hotel & Suites,Travel & Lodging,6750,197.97,FUND-210-TRAVEL,Synced
+2026-06-25,Elena Gupta,E497,120,Mesa Lunch Delivery,Catering & Meals,6750,130.67,FUND-120-CATERING,Synced
+2026-06-25,Grace Kaur,E432,330,Riverside Lunch Delivery,Catering & Meals,6750,361.8,FUND-330-CATERING,Synced
+2026-06-25,Isaac Moreau,E090,230,Willow Creek Hotel & Suites,Travel & Lodging,6750,1997.43,FUND-230-TRAVEL,Synced
+2026-06-26,Rosa Castillo,E369,230,Foothill Sign & Banner Shop,Office Supplies & Printing,6770,164.22,FUND-230-OFFICE,Synced
+2026-06-27,Rosa Chandra,E251,110,Mission Hotel & Suites,Travel & Lodging,6750,145.57,FUND-110-TRAVEL,Synced
+2026-06-28,Diego Kaur,E337,315,Eastside Survey Software,Software Subscriptions,6300,452.99,FUND-315-SOFTWARE,Synced
+2026-07-01,Grace Kim,E011,110,Berkeley Office Coffee Service,Catering & Meals,6750,118.63,FUND-110-CATERING,Synced
+2026-07-02,Ingrid Becker,E174,110,Sacramento Business Travel Services,Travel & Lodging,6750,173.75,FUND-110-TRAVEL,Synced
+2026-07-03,Grace Petrov,E234,120,Noe Valley Travel Agency,Travel & Lodging,6750,131.16,FUND-120-TRAVEL,Synced
+2026-07-03,Omar Fischer,E214,315,Meadowbrook Bakery,Catering & Meals,6750,71.64,FUND-315-CATERING,Synced
+2026-07-03,Diego Morales,E314,220,Westlake Car Rental,Travel & Lodging,6750,74.34,FUND-220-TRAVEL,Synced
+2026-07-06,Lucas Schmidt,E077,210,Sacramento Print & Copy Center,Office Supplies & Printing,6770,138.46,FUND-210-OFFICE,Synced
+2026-07-07,Yuki Gupta,E454,330,Del Mar Airport Shuttle,Travel & Lodging,6750,230.86,FUND-330-TRAVEL,Synced
+2026-07-07,Yuki Kaur,E194,315,Marina Business Travel Services,Travel & Lodging,6750,324.0,FUND-315-TRAVEL,Synced
+2026-07-07,Camila Novotny,E285,220,Coastal Deli & Catering,Catering & Meals,6750,105.94,FUND-220-CATERING,Synced
+2026-07-08,Mateo Ali,E223,110,Pinecrest Password Manager,Software Subscriptions,6300,435.63,FUND-110-SOFTWARE,Synced
+2026-07-09,Ingrid Tanaka,E296,315,Willow Creek Stationery Co.,Office Supplies & Printing,6770,159.56,FUND-315-OFFICE,Synced
+2026-07-12,Omar Okafor,E250,110,Parkside Lunch Delivery,Catering & Meals,6750,38.83,FUND-110-CATERING,Synced
+2026-07-13,Noah Mbeki,E041,120,Hampton Bakery,Catering & Meals,6750,147.35,FUND-120-CATERING,Synced
+2026-07-13,Avery Rossi,E024,110,Northgate Hotel & Suites,Travel & Lodging,6750,157.86,FUND-110-TRAVEL,Synced
+2026-07-14,Marcus Torres,E366,120,Tahoe Lunch Delivery,Catering & Meals,6750,239.2,FUND-120-CATERING,Synced
+2026-07-14,Lucas Herrera,E107,220,Vista Office Supply,Office Supplies & Printing,6770,539.75,FUND-220-OFFICE,Synced
+2026-07-17,Olivia Sato,E522,330,Kensington Travel Agency,Travel & Lodging,6750,91.15,FUND-330-TRAVEL,Synced
+2026-07-18,Marcus Torres,E366,120,Laurel Design Software,Software Subscriptions,6300,594.64,FUND-120-SOFTWARE,Synced
+2026-07-20,Diego Schmidt,E463,330,Glenwood Travel Agency,Travel & Lodging,6750,233.74,FUND-330-TRAVEL,Synced
+2026-07-21,Ethan Singh,E288,110,Pacific Catering Co.,Catering & Meals,6750,188.85,FUND-110-CATERING,Synced
+2026-07-21,Felix Ramirez,E270,120,Fairview E-signature Software,Software Subscriptions,6300,268.89,FUND-120-SOFTWARE,Synced
+2026-07-22,Avery Singh,E236,210,Hampton Car Rental,Travel & Lodging,6750,107.08,FUND-210-TRAVEL,Synced
+2026-07-23,Marcus Torres,E366,120,Westlake Airport Shuttle,Travel & Lodging,6750,277.04,FUND-120-TRAVEL,Synced
+2026-07-24,Maya Moreau,E271,210,Marina Print & Copy Center,Office Supplies & Printing,6770,39.66,FUND-210-OFFICE,Synced
+2026-07-27,Avery Abara,E016,110,Sacramento Car Rental,Travel & Lodging,6750,120.94,FUND-110-TRAVEL,Synced
+2026-07-27,Samuel Okafor,E423,110,Pinecrest Password Manager,Software Subscriptions,6300,190.61,FUND-110-SOFTWARE,Synced
+2026-07-28,Diego Morales,E314,220,Marina Print & Copy Center,Office Supplies & Printing,6770,255.44,FUND-220-OFFICE,Synced
+2026-07-28,Kofi Chandra,E427,230,Summit Stationery Co.,Office Supplies & Printing,6770,194.93,FUND-230-OFFICE,Synced
+2026-08-01,Gabriel Reyes,E447,210,Lakeview Office Supply,Office Supplies & Printing,6770,160.3,FUND-210-OFFICE,Synced
+2026-08-02,Ravi Petrov,E395,120,Silver Lake Car Rental,Travel & Lodging,6750,590.5,FUND-120-TRAVEL,Synced
+2026-08-02,Ethan Hughes,E327,110,Sacramento Catering Co.,Catering & Meals,6750,312.16,FUND-110-CATERING,Synced
+2026-08-03,Isaac Novotny,E310,120,Eastside Lunch Delivery,Catering & Meals,6750,204.3,FUND-120-CATERING,Synced
+2026-08-03,Sofia Mensah,E033,110,Hampton Bakery,Catering & Meals,6750,73.73,FUND-110-CATERING,Synced
+2026-08-04,Ravi Novotny,E297,330,Foothill Sign & Banner Shop,Office Supplies & Printing,6770,162.22,FUND-330-OFFICE,Synced
+2026-08-04,Rosa Abara,E274,220,Sacramento Print & Copy Center,Office Supplies & Printing,6770,137.77,FUND-220-OFFICE,Synced
+2026-08-05,Arjun Reyes,E062,210,Westlake Car Rental,Travel & Lodging,6750,101.73,FUND-210-TRAVEL,Synced
+2026-08-06,Chen Park,E320,120,Glenwood Travel Agency,Travel & Lodging,6750,241.34,FUND-120-TRAVEL,Synced
+2026-08-06,Camila Silva,E091,230,Del Mar Design Software,Software Subscriptions,6300,759.77,FUND-230-SOFTWARE,Synced
+2026-08-07,Yuki Dubois,E399,230,Hampton Bakery,Catering & Meals,6750,513.73,FUND-230-CATERING,Synced
+2026-08-07,Grace Kaur,E432,330,Sacramento Catering Co.,Catering & Meals,6750,145.17,FUND-330-CATERING,Synced
+2026-08-07,Mei Nguyen,E487,210,Laurel Design Software,Software Subscriptions,6300,100.76,FUND-210-SOFTWARE,Synced
+2026-08-08,Ravi Costa,E521,315,Golden State Video Conferencing,Software Subscriptions,6300,124.93,FUND-315-SOFTWARE,Synced
+2026-08-08,Ravi Tanaka,E061,220,Berkeley Conference Center,Events & Conferences,6700,12400.0,FUND-950,Synced
+2026-08-09,Chen Ortiz,E257,210,Northgate Project Management Software,Software Subscriptions,6300,428.74,FUND-210-SOFTWARE,Synced
+2026-08-09,Tariq Larsen,E348,120,Liberty Hotel & Suites,Travel & Lodging,6750,200.09,FUND-120-TRAVEL,Synced
+2026-08-11,Sienna Morales,E121,315,Pacific Deli & Catering,Catering & Meals,6750,632.02,FUND-315-CATERING,Synced
+2026-08-12,Elena Walsh,E187,110,Parkside E-signature Software,Software Subscriptions,6300,202.67,FUND-110-SOFTWARE,Synced
+2026-08-12,Samuel Mensah,E067,210,Rosewood Office Supply,Office Supplies & Printing,6770,240.08,FUND-210-OFFICE,Synced
+2026-08-12,Rosa Novotny,E449,230,San Mateo Print & Copy Center,Office Supplies & Printing,6770,58.47,FUND-230-OFFICE,Synced
+2026-08-16,Avery Herrera,E323,220,Brookside Survey Software,Software Subscriptions,6300,341.0,FUND-220-SOFTWARE,Synced
+2026-08-17,Olivia Fischer,E511,110,Pacific Deli & Catering,Catering & Meals,6750,101.86,FUND-110-CATERING,Synced
+2026-08-18,Lucas Silva,E001,350,Oakland Bakery,Catering & Meals,6750,250.85,FUND-350-CATERING,Synced
+2026-08-18,Kofi Kim,E124,330,Noe Valley Travel Agency,Travel & Lodging,6750,149.96,FUND-330-TRAVEL,Synced
+2026-08-18,Ingrid Abara,E390,110,Eastside Lunch Delivery,Catering & Meals,6750,1721.04,FUND-110-CATERING,Synced
+2026-08-20,Isaac Castillo,E023,110,Laurel Sign & Banner Shop,Office Supplies & Printing,6770,132.08,FUND-110-OFFICE,Synced
+2026-08-21,Mei Johansson,E474,120,Orchard Design Software,Software Subscriptions,6300,65.17,FUND-120-SOFTWARE,Synced
+2026-08-21,Diego Morales,E314,220,Kensington Travel Agency,Travel & Lodging,6750,87.02,FUND-220-TRAVEL,Synced
+2026-08-22,Ravi Tanaka,E061,220,Berkeley Trade Show Services,Events & Conferences,6700,9800.0,FUND-950,Synced
+2026-08-23,Diego Mbeki,E082,230,Northgate Project Management Software,Software Subscriptions,6300,233.71,FUND-230-SOFTWARE,Synced
+2026-08-24,Amara Iyer,E326,110,Canyon Video Conferencing,Software Subscriptions,6300,322.41,FUND-110-SOFTWARE,Synced
+2026-08-24,Isaac Cohen,E458,120,Clearwater Office Supply,Office Supplies & Printing,6770,240.13,FUND-120-OFFICE,Synced
+2026-08-25,Tariq Abara,E057,120,Mission Design Software,Software Subscriptions,6300,179.41,FUND-120-SOFTWARE,Synced
+2026-08-25,Avery Evans,E493,110,Sacramento Business Travel Services,Travel & Lodging,6750,76.75,FUND-110-TRAVEL,Synced
+2026-08-26,Theo Torres,E095,230,Birchwood Hotel & Suites,Travel & Lodging,6750,342.24,FUND-230-TRAVEL,Synced
+2026-08-26,Ravi Petrov,E395,120,Fremont Hotel & Suites,Travel & Lodging,6750,622.12,FUND-120-TRAVEL,Synced
+2026-09-01,Yuki Morales,E054,120,Hillcrest Airport Shuttle,Travel & Lodging,6750,429.81,FUND-120-TRAVEL,Synced
+2026-09-01,Zara Schmidt,E364,110,Oakland Design Software,Software Subscriptions,6300,138.1,FUND-110-SOFTWARE,Synced
+2026-09-02,Camila Moreau,E215,330,Summit Sign & Banner Shop,Office Supplies & Printing,6770,138.41,FUND-330-OFFICE,Synced
+2026-09-04,Daniel Rossi,E256,210,Alder Password Manager,Software Subscriptions,6300,161.17,FUND-210-SOFTWARE,Synced
+2026-09-05,Ravi Tanaka,E061,220,Cedar Expo Booth Builders,Events & Conferences,6700,11600.0,FUND-950,Synced
+2026-09-06,Amara Iyer,E326,110,Union Square Hotel & Suites,Travel & Lodging,6750,238.41,FUND-110-TRAVEL,Synced
+2026-09-07,Lucas Osei,E086,230,Mission Design Software,Software Subscriptions,6300,695.34,FUND-230-SOFTWARE,Synced
+2026-09-07,Jordan Kowalski,E498,120,Fremont Business Travel Services,Travel & Lodging,6750,465.74,FUND-120-TRAVEL,Synced
+2026-09-07,Grace Petrov,E234,120,Tahoe Lunch Delivery,Catering & Meals,6750,214.2,FUND-120-CATERING,Synced
+2026-09-08,Olivia Novak,E020,110,Coastal Deli & Catering,Catering & Meals,6750,220.12,FUND-110-CATERING,Synced
+2026-09-09,Sofia Ortiz,E360,315,Seaside Stationery Co.,Office Supplies & Printing,6770,204.93,FUND-315-OFFICE,Synced
+2026-09-10,Kofi Ramirez,E547,330,Cedar Airport Shuttle,Travel & Lodging,6750,42.08,FUND-330-TRAVEL,Synced
+2026-09-11,Grace Reyes,E514,120,Birchwood Hotel & Suites,Travel & Lodging,6750,115.31,FUND-120-TRAVEL,Synced
+2026-09-13,Ingrid Abara,E390,110,Lakeview Airport Shuttle,Travel & Lodging,6750,395.23,FUND-110-TRAVEL,Synced
+2026-09-14,Maya Tanaka,E003,110,Canyon Video Conferencing,Software Subscriptions,6300,9800.0,FUND-951,Synced
+2026-09-14,Maya Tanaka,E003,110,Coastal Password Manager,Software Subscriptions,6300,12400.0,FUND-951,Synced
+2026-09-14,Maya Tanaka,E003,110,Del Mar Design Software,Software Subscriptions,6300,11300.0,FUND-951,Synced
+2026-09-14,Mateo Gupta,E308,120,Canyon Office Supply,Office Supplies & Printing,6770,459.35,FUND-120-OFFICE,Synced
+2026-09-14,Maya Tanaka,E003,110,Eastside Survey Software,Software Subscriptions,6300,13000.0,FUND-951,Synced
+2026-09-14,Lucas Morales,E321,210,Coastal Password Manager,Software Subscriptions,6300,265.55,FUND-210-SOFTWARE,Synced
+2026-09-16,Grace Petrov,E234,120,Vista Office Supply,Office Supplies & Printing,6770,182.55,FUND-120-OFFICE,Synced
+2026-09-16,Jordan Torres,E087,230,Oakland Design Software,Software Subscriptions,6300,242.32,FUND-230-SOFTWARE,Synced
+2026-09-17,Ethan Novotny,E532,220,Marina Print & Copy Center,Office Supplies & Printing,6770,93.96,FUND-220-OFFICE,Synced
+2026-09-17,Mei Moreau,E315,350,Rosewood Office Coffee Service,Catering & Meals,6750,215.77,FUND-350-CATERING,Synced
+2026-09-19,Ravi Tanaka,E061,220,Berkeley Conference Center,Events & Conferences,6700,10300.0,FUND-950,Synced
+2026-09-21,Tariq Haddad,E528,120,Westlake Survey Software,Software Subscriptions,6300,371.5,FUND-120-SOFTWARE,Synced
+2026-09-22,Lucas Osei,E086,230,Alder Password Manager,Software Subscriptions,6300,299.91,FUND-230-SOFTWARE,Synced
+2026-09-22,Marcus Castillo,E401,330,Summit Expense Software,Software Subscriptions,6300,275.74,FUND-330-SOFTWARE,Synced
+2026-09-23,Leila Evans,E357,230,Eastside Car Rental,Travel & Lodging,6750,77.68,FUND-230-TRAVEL,Synced
+2026-09-23,Elena Ali,E279,110,Liberty Hotel & Suites,Travel & Lodging,6750,697.3,FUND-110-TRAVEL,Synced
+2026-09-23,Mei Larsen,E358,220,Noe Valley Travel Agency,Travel & Lodging,6750,119.69,FUND-220-TRAVEL,Synced
+2026-09-23,Camila Silva,E091,230,Eastside Survey Software,Software Subscriptions,6300,825.26,FUND-230-SOFTWARE,Synced
+2026-09-23,Isaac Castillo,E023,110,Fremont Hotel & Suites,Travel & Lodging,6750,200.69,FUND-110-TRAVEL,Synced
+2026-09-23,Grace Mensah,E530,230,Presidio Office Supply,Office Supplies & Printing,6770,219.53,FUND-230-OFFICE,Synced
+2026-09-24,Samuel Larsen,E283,210,Bayview Print & Copy Center,Office Supplies & Printing,6770,320.35,FUND-210-OFFICE,Synced
+2026-09-24,Yuki Larsen,E072,210,Eastside Sign & Banner Shop,Office Supplies & Printing,6770,388.38,FUND-210-OFFICE,Synced
+2026-09-26,Samuel Mensah,E067,210,Eastside Survey Software,Software Subscriptions,6300,135.5,FUND-210-SOFTWARE,Synced
+2026-09-26,Ingrid Ortiz,E319,120,Lakeview Airport Shuttle,Travel & Lodging,6750,77.99,FUND-120-TRAVEL,Synced
+2026-09-27,Aisha Sato,E028,110,Vista Sign & Banner Shop,Office Supplies & Printing,6770,148.12,FUND-110-OFFICE,Synced
+2026-09-27,Omar Larsen,E235,210,Birchwood Hotel & Suites,Travel & Lodging,6750,139.01,FUND-210-TRAVEL,Synced
+2026-10-02,Daniel Dubois,E448,210,Golden State Catering Co.,Catering & Meals,6750,108.81,FUND-210-CATERING,Synced
+2026-10-03,Ravi Tanaka,E061,220,Berkeley Trade Show Services,Events & Conferences,6700,8900.0,FUND-950,Synced
+2026-10-03,Mei Johansson,E474,120,Riverside Lunch Delivery,Catering & Meals,6750,373.57,FUND-120-CATERING,Synced
+2026-10-03,Theo Herrera,E496,120,Sacramento Business Travel Services,Travel & Lodging,6750,482.26,FUND-120-TRAVEL,Synced
+2026-10-07,Grace Petrov,E234,120,Riverside Travel Agency,Travel & Lodging,6750,262.09,FUND-120-TRAVEL,Synced
+2026-10-08,Priya Bauer,E289,110,Jefferson Catering Co.,Catering & Meals,6750,94.37,FUND-110-CATERING,Synced
+2026-10-09,Gabriel Singh,E227,230,Kingston Design Software,Software Subscriptions,6300,144.16,FUND-230-SOFTWARE,Synced
+2026-10-10,Ravi Tanaka,E061,220,Cedar Expo Booth Builders,Events & Conferences,6700,11200.0,FUND-950,Synced
+2026-10-10,Camila Iyer,E225,210,Oakland Stationery Co.,Office Supplies & Printing,6770,151.5,FUND-210-OFFICE,Synced
+2026-10-10,Mateo Mensah,E108,220,Willow Creek Hotel & Suites,Travel & Lodging,6750,407.26,FUND-220-TRAVEL,Synced
+2026-10-11,Arjun Kim,E103,220,Fairview E-signature Software,Software Subscriptions,6300,312.36,FUND-220-SOFTWARE,Synced
+2026-10-12,Leila Iyer,E032,110,Bayview Print & Copy Center,Office Supplies & Printing,6770,574.68,FUND-110-OFFICE,Synced
+2026-10-13,Omar Silva,E092,230,Westlake Car Rental,Travel & Lodging,6750,145.07,FUND-230-TRAVEL,Synced
+2026-10-13,Mei Nguyen,E487,210,Berkeley Business Travel Services,Travel & Lodging,6750,640.25,FUND-210-TRAVEL,Synced
+2026-10-14,Maya Larsen,E325,110,Del Mar Airport Shuttle,Travel & Lodging,6750,39.94,FUND-110-TRAVEL,Synced
+2026-10-15,Daniel Sato,E363,110,Coastal Password Manager,Software Subscriptions,6300,187.38,FUND-110-SOFTWARE,Synced
+2026-10-15,Kofi Ramirez,E547,330,Fairview E-signature Software,Software Subscriptions,6300,49.06,FUND-330-SOFTWARE,Synced
+2026-10-15,Jordan Ali,E211,230,Silver Lake Print & Copy Center,Office Supplies & Printing,6770,40.08,FUND-230-OFFICE,Synced
+2026-10-16,Felix Okafor,E431,315,Bayview Catering Co.,Catering & Meals,6750,199.36,FUND-315-CATERING,Synced
+2026-10-18,Omar Silva,E092,230,Redwood Sign & Banner Shop,Office Supplies & Printing,6770,555.91,FUND-230-OFFICE,Synced
+2026-10-18,Tariq Larsen,E348,120,Fairview E-signature Software,Software Subscriptions,6300,875.05,FUND-120-SOFTWARE,Synced
+2026-10-19,Isaac Osei,E568,210,Redwood Sign & Banner Shop,Office Supplies & Printing,6770,254.59,FUND-210-OFFICE,Synced
+2026-10-20,Ethan Evans,E433,110,Kensington Travel Agency,Travel & Lodging,6750,121.69,FUND-110-TRAVEL,Synced
+2026-10-20,Ravi Torres,E476,210,Hillcrest Bakery,Catering & Meals,6750,160.9,FUND-210-CATERING,Synced
+2026-10-21,Tariq Castillo,E021,110,Meadowbrook Bakery,Catering & Meals,6750,715.66,FUND-110-CATERING,Synced
+2026-10-22,Omar Ortiz,E434,110,Vista Sign & Banner Shop,Office Supplies & Printing,6770,32.93,FUND-110-OFFICE,Synced
+2026-10-22,Ingrid Ortiz,E319,120,Kingston Survey Software,Software Subscriptions,6300,1013.47,FUND-120-SOFTWARE,Synced
+2026-10-23,Lucas Kowalski,E116,315,Berkeley Business Travel Services,Travel & Lodging,6750,97.42,FUND-315-TRAVEL,Synced
+2026-10-23,Sienna Kim,E485,120,Canyon Video Conferencing,Software Subscriptions,6300,299.34,FUND-120-SOFTWARE,Synced
+2026-10-24,Kofi Ramirez,E547,330,Hillcrest Bakery,Catering & Meals,6750,143.92,FUND-330-CATERING,Synced
+2026-10-26,Mei Haddad,E253,120,Parkside Lunch Delivery,Catering & Meals,6750,208.29,FUND-120-CATERING,Synced
+2026-10-26,Samuel Iyer,E408,120,Marina Print & Copy Center,Office Supplies & Printing,6770,324.59,FUND-120-OFFICE,Synced
+2026-10-27,Gabriel Novak,E249,230,Mission Hotel & Suites,Travel & Lodging,6750,82.66,FUND-230-TRAVEL,Synced
+2026-10-27,Elena Shah,E088,230,Pinecrest Stationery Co.,Office Supplies & Printing,6770,359.74,FUND-230-OFFICE,Synced
+2026-10-27,Amara Iyer,E326,110,Mission Stationery Co.,Office Supplies & Printing,6770,329.3,FUND-110-OFFICE,Synced
+2026-10-27,Marcus Walsh,E488,230,Kingston Design Software,Software Subscriptions,6300,49.73,FUND-230-SOFTWARE,Synced
+2026-10-28,Arjun Abara,E282,120,Parkside Lunch Delivery,Catering & Meals,6750,71.54,FUND-120-CATERING,Synced
+2026-10-28,Priya Lopez,E129,330,Silver Lake Deli & Catering,Catering & Meals,6750,356.89,FUND-330-CATERING,Synced

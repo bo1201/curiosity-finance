@@ -1,0 +1,70 @@
+id,acctnumber,accountsearchdisplayname,fullname,accttype,isinactive
+100,1000,Cash - Operating (First Harbor Bank),1000 Cash - Operating (First Harbor Bank),Bank,F
+101,1010,Cash - Customer Deposit Account (First Harbor Bank),1010 Cash - Customer Deposit Account (First Harbor Bank),Bank,F
+102,1100,Accounts Receivable,1100 Accounts Receivable,AcctRec,F
+103,1200,Unbilled Receivables,1200 Unbilled Receivables,UnbilledRec,F
+104,1250,Contract Assets,1250 Contract Assets,OthCurrAsset,F
+105,1300,Inventory - Hardware,1300 Inventory - Hardware,OthCurrAsset,F
+106,1400,Prepaid Expenses,1400 Prepaid Expenses,OthCurrAsset,F
+107,1450,Prepayments & Vendor Deposits,1450 Prepayments & Vendor Deposits,OthCurrAsset,F
+108,1500,Short-term Investments,1500 Short-term Investments,OthCurrAsset,F
+109,1600,Loan Receivable,1600 Loan Receivable,OthCurrAsset,F
+110,1700,Fixed Assets - Computer & Server Equipment,1700 Fixed Assets - Computer & Server Equipment,FixedAsset,F
+111,1710,Fixed Assets - Furniture & Fixtures,1710 Fixed Assets - Furniture & Fixtures,FixedAsset,F
+112,1750,Accumulated Depreciation,1750 Accumulated Depreciation,FixedAsset,F
+113,1800,Long-term Investments,1800 Long-term Investments,OthAsset,F
+114,1850,Operating Lease Right-of-Use Asset,1850 Operating Lease Right-of-Use Asset,OthAsset,F
+115,2000,Accounts Payable,2000 Accounts Payable,AcctPay,F
+116,2010,Ramp Card Payable,2010 Ramp Card Payable,CredCard,F
+117,2100,Accrued Expenses - Legal,2100 Accrued Expenses - Legal,OthCurrLiab,F
+118,2110,Accrued Expenses - Salaries & Wages,2110 Accrued Expenses - Salaries & Wages,OthCurrLiab,F
+119,2115,Accrued Benefits (Cigna / Principal),2115 Accrued Benefits (Cigna / Principal),OthCurrLiab,F
+120,2120,Accrued Expenses - Consulting,2120 Accrued Expenses - Consulting,OthCurrLiab,F
+121,2130,Accrued Expenses - Compute / Cloud,2130 Accrued Expenses - Compute / Cloud,OthCurrLiab,F
+122,2150,Accrued Partner Fees (revenue share),2150 Accrued Partner Fees (revenue share),OthCurrLiab,F
+123,2200,Deferred Revenue,2200 Deferred Revenue,DeferRevenue,F
+124,2250,Customer Deposits,2250 Customer Deposits,OthCurrLiab,F
+125,2300,Income Tax Payable,2300 Income Tax Payable,OthCurrLiab,F
+126,2350,Sales Tax Payable,2350 Sales Tax Payable,OthCurrLiab,F
+127,2400,Operating Lease Liability - Current,2400 Operating Lease Liability - Current,OthCurrLiab,F
+128,2600,Deferred Income Tax Liability,2600 Deferred Income Tax Liability,LongTermLiab,F
+129,2700,Operating Lease Liability - Noncurrent,2700 Operating Lease Liability - Noncurrent,LongTermLiab,F
+130,3000,Common Stock & APIC,3000 Common Stock & APIC,Equity,F
+131,3100,Retained Earnings,3100 Retained Earnings,Equity,F
+132,4000,Revenue - SaaS Subscription,4000 Revenue - SaaS Subscription,Income,F
+133,4010,Revenue - Usage,4010 Revenue - Usage,Income,F
+134,4020,Revenue - Hardware,4020 Revenue - Hardware,Income,F
+135,4030,Revenue - Implementation Services,4030 Revenue - Implementation Services,Income,F
+136,4040,Revenue - Support & Maintenance,4040 Revenue - Support & Maintenance,Income,F
+137,4090,Contra Revenue - Customer Credits & Research Grants,4090 Contra Revenue - Customer Credits & Research Grants,Income,F
+138,4100,Interest Income,4100 Interest Income,OthIncome,F
+139,5000,Cost of Revenue - Baseten,5000 Cost of Revenue - Baseten,COGS,F
+140,5005,Cost of Revenue - CoreWeave,5005 Cost of Revenue - CoreWeave,COGS,F
+141,5007,Cost of Revenue - Telephony (SkyDial),5007 Cost of Revenue - Telephony (SkyDial),COGS,F
+142,5010,Cost of Revenue - Anthropic,5010 Cost of Revenue - Anthropic,COGS,F
+143,5020,Cost of Revenue - OpenAI,5020 Cost of Revenue - OpenAI,COGS,F
+144,5030,Cost of Revenue - Google Cloud,5030 Cost of Revenue - Google Cloud,COGS,F
+145,5040,Cost of Revenue - AWS,5040 Cost of Revenue - AWS,COGS,F
+146,5050,Cost of Revenue - Hardware,5050 Cost of Revenue - Hardware,COGS,F
+147,5060,Cost of Revenue - Personnel (Support & Infra Ops),5060 Cost of Revenue - Personnel (Support & Infra Ops),COGS,F
+148,5070,Cost of Revenue - Freight & Fulfillment,5070 Cost of Revenue - Freight & Fulfillment,COGS,F
+149,5090,Cost of Revenue - Partner Revenue Share,5090 Cost of Revenue - Partner Revenue Share,COGS,F
+150,6000,Salaries & Wages,6000 Salaries & Wages,Expense,F
+151,6010,Employer Payroll Taxes,6010 Employer Payroll Taxes,Expense,F
+152,6020,Employee Benefits,6020 Employee Benefits,Expense,F
+153,6070,Stock-Based Compensation,6070 Stock-Based Compensation,Expense,F
+154,6100,Legal Fees,6100 Legal Fees,Expense,F
+155,6200,Consulting Fees,6200 Consulting Fees,Expense,F
+156,6300,Software & Subscriptions,6300 Software & Subscriptions,Expense,F
+157,6400,Insurance,6400 Insurance,Expense,F
+158,6500,Rent,6500 Rent,Expense,F
+159,6600,Depreciation Expense,6600 Depreciation Expense,Expense,F
+160,6700,Marketing,6700 Marketing,Expense,F
+161,6750,"Travel, Meals & Entertainment","6750 Travel, Meals & Entertainment",Expense,F
+162,6760,Recruiting & Training,6760 Recruiting & Training,Expense,F
+163,6770,Office Supplies & Small Equipment,6770 Office Supplies & Small Equipment,Expense,F
+164,6780,"Facilities, Utilities & Maintenance","6780 Facilities, Utilities & Maintenance",Expense,F
+165,6800,Bank Fees,6800 Bank Fees,Expense,F
+166,6850,Loss on Disposal of Fixed Assets,6850 Loss on Disposal of Fixed Assets,Expense,F
+167,6900,Income Tax Expense - Current,6900 Income Tax Expense - Current,OthExpense,F
+168,6910,Income Tax Expense - Deferred,6910 Income Tax Expense - Deferred,OthExpense,F

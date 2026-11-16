@@ -1,0 +1,126 @@
+# curiosity-finance
+
+A practice finance data stack for **Curiosity AI, Inc.**, a fictional AI company that runs on NetSuite.
+It has 500 employees, $142M revenue in FY2026 to date, and is closing **October 2026**.
+The data is set up the way a real accounting team works with it: NetSuite and the other finance systems
+land in a warehouse, a dbt project builds the reconciliations and runs the close control checks, and GitHub
+Actions runs the close on every push.
+
+```
+ Source systems (data/<schema>/*.csv)            Warehouse                          dbt (dbt/)
+ ───────────────────────────────────────        ─────────────────────────          ──────────────────────────────
+ raw_netsuite       NetSuite replica  ──┐                                          marts   gl_detail, trial_balance_close,
+ netsuite_reports   GL, TB, AR, AP,     │       DuckDB (local file)                        gl_balance_by_party
+                    schedules           │  ──▶  MotherDuck (hosted DuckDB)   ──▶   recon   recon_1000_cash (worked example),
+ raw_salesforce     contracts, ARR      │       Snowflake                                  recon_status (close board)
+ raw_ramp / raw_payroll / raw_carta     │       one schema per source              tests   56 control checks → exceptions in
+ raw_bank / raw_vendor_portals          │                                                  control_check_results.*
+ raw_partners / raw_product             │
+ close_support      lease, tax, counts ─┘                                          GitHub Actions: close.yml on every push
+```
+
+Supporting documents (contracts, Carta export, partner agreements, the close folder) live in Google Drive under
+**Curiosity AI, Inc. (practice company) → Finance Data Room**.
+
+## Quick start (VS Code)
+
+```bash
+git clone <your repo> && cd curiosity-finance
+python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+
+python load/load.py                    # CSVs -> warehouse/curiosity.duckdb, one schema per source system
+cd dbt && dbt build --profiles-dir .   # models + 56 control checks (warnings = exceptions found)
+cd .. && python ci/control_check_report.py     # close report: exceptions by check
+```
+
+Or with `make`: `make install`, then `make all`.
+
+Open the recommended VS Code extensions when prompted (`.vscode/extensions.json`): Python, dbt Power User,
+SQLTools with the DuckDB driver (a connection to `warehouse/curiosity.duckdb` is already configured), and GitHub Actions.
+
+Query anything:
+
+```sql
+select * from recon.recon_1000_cash;                       -- worked example: GL vs bank with reconciling items
+select * from recon.recon_status;                          -- close board, one row per balance sheet account
+select * from control_check_results.cc_a_01;               -- AR aging exceptions (> 90 / > 120 days)
+select * from raw_netsuite.transactionaccountingline limit 10;
+```
+
+Or run the starter SQL: `python run_sql.py sql/09_control_checks.sql`.
+
+## What's in the repo
+
+```
+data/<schema>/*.csv        87 tables, filed by source system (see load/sources.py for the map)
+load/sources.py            table -> schema map (single source of truth for the loaders and dbt)
+load/load.py               load to --target duckdb | motherduck | snowflake
+dbt/                       dbt project: sources, marts, recon models, control-check tests, close-date macros
+  scripts/sync_from_sql.py regenerates dbt sources + tests from load/sources.py and sql/09_control_checks.sql
+sql/                       starter queries 01-09 (schema-qualified, run on DuckDB or Snowflake)
+ci/control_check_report.py close report (also posted to the GitHub Actions run summary)
+.github/workflows/         close.yml (every push) and deploy.yml (manual: MotherDuck or Snowflake)
+generate/                  the deterministic data generator + Google Drive package builder
+answer_key/                SPOILERS - planted problems, reference reconciliations, verify_ties.py
+docs/DATASET.md            the company, products, contracts, policies, data dictionary
+```
+
+## The close
+
+* **Periods:** books run Jan-2024 to Oct-2026. FY2025 is closed. FY2026 is open, and **10/31/2026 is the close
+  you are reconciling**.
+* **The close date is a dbt variable.** `dbt build --vars "{close_date: '2026-09-30'}"` rolls every model and
+  control check back to September, with no SQL edits.
+* **The work:** for each balance sheet account, build a `recon_<account>` model like `recon_1000_cash`. Each one
+  shows the GL balance, the balance per the source, the reconciling items, and an unexplained difference that
+  should be 0. Then add the account to `recon_status`.
+* **The control checks** (`dbt/tests/control_checks/`, catalog in `close_support.control_checks_catalog`) each return
+  exception rows. They are set to `warn`, so a build with exceptions still passes. Finding them is the job.
+* **68 problems are planted** across every balance sheet area. The answers are in `answer_key/`; don't look until
+  you've done your reconciliations.
+
+## GitHub Actions
+
+| Workflow | When | What |
+|---|---|---|
+| `close.yml` | every push / PR, or manually with a close date | load DuckDB → `verify_ties.py` (data integrity) → `dbt build` → close report on the run page → artifact with every check's exceptions as CSV plus the warehouse file |
+| `deploy.yml` | manual (Actions → deploy → Run workflow) | load **MotherDuck** or **Snowflake** and run `dbt build` there |
+
+Secrets for `deploy.yml` (Settings → Secrets and variables → Actions):
+
+| Target | Secrets |
+|---|---|
+| MotherDuck | `MOTHERDUCK_TOKEN` (MotherDuck → Settings → Access tokens) |
+| Snowflake | `SNOWFLAKE_ACCOUNT` (e.g. `abc12345.us-east-1`), `SNOWFLAKE_USER`, `SNOWFLAKE_PASSWORD`; optional `SNOWFLAKE_ROLE`, `SNOWFLAKE_WAREHOUSE` |
+
+Make the repository **private** if you don't want the answer key public.
+
+## MotherDuck
+
+The free tier doesn't expire, and it's the same DuckDB engine in the cloud:
+
+```bash
+export MOTHERDUCK_TOKEN=...            # or put it in .env
+python load/load.py --target motherduck
+cd dbt && dbt build --profiles-dir . --target motherduck
+python ../run_sql.py ../sql/09_control_checks.sql --target motherduck
+```
+
+If MotherDuck reports an unsupported DuckDB version, pin `duckdb` in `requirements.txt` to the version MotherDuck lists.
+
+## Snowflake
+
+```bash
+pip install -r requirements-snowflake.txt
+export SNOWFLAKE_ACCOUNT=... SNOWFLAKE_USER=... SNOWFLAKE_PASSWORD=...
+python load/load.py --target snowflake         # creates database CURIOSITY with the same schemas
+cd dbt && dbt build --profiles-dir . --target snowflake
+```
+
+A trial lasts 30 days with $400 of credits. Use an X-Small warehouse with auto-suspend at 60 seconds.
+
+## Regenerating the data
+
+`make regenerate` reruns the seeded generator (identical output each time), files the CSVs by source system, and
+re-syncs the dbt sources and tests. Run `python answer_key/verify_ties.py` afterwards; it should print `ALL TIE`.

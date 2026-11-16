@@ -1,0 +1,4 @@
+share_class,authorized,original_issue_price,liquidation_preference,conversion_ratio
+Common,60000000,0.0001,n/a,1.0
+Series A Preferred,10000000,2.5,1x non-participating,1.0
+Series B Preferred,10000000,8.0,"1x non-participating, senior to Series A",1.0

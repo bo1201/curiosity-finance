@@ -1,0 +1,1519 @@
+period,account,account_name,account_type,statement,normal_balance,beginning_balance,debits,credits,ending_balance
+2025-01,1000,Cash - Operating (First Harbor Bank),Asset,BS,Debit,94855533.96,8533920.11,10434159.91,92955294.16
+2025-01,1010,Cash - Customer Deposit Account (First Harbor Bank),Asset,BS,Debit,0.0,181525.0,0.0,181525.0
+2025-01,1100,Accounts Receivable,Asset,BS,Debit,5097774.52,5303838.68,5521751.34,4879861.86
+2025-01,1200,Unbilled Receivables,Asset,BS,Debit,155980.18,220191.98,155980.18,220191.98
+2025-01,1250,Contract Assets,Asset,BS,Debit,617685.76,664533.72,617685.76,664533.72
+2025-01,1300,Inventory - Hardware,Asset,BS,Debit,290520.0,723000.0,308280.0,705240.0
+2025-01,1400,Prepaid Expenses,Asset,BS,Debit,75166.65,0.0,14166.67,60999.98
+2025-01,1450,Prepayments & Vendor Deposits,Asset,BS,Debit,0.0,15000.0,4248.69,10751.31
+2025-01,1500,Short-term Investments,Asset,BS,Debit,2987000.0,2948141.66,3000000.0,2935141.66
+2025-01,1600,Loan Receivable,Asset,BS,Debit,348645.16,0.0,10425.54,338219.62
+2025-01,1700,Fixed Assets - Computer & Server Equipment,Asset,BS,Debit,247000.0,2800.0,0.0,249800.0
+2025-01,1710,Fixed Assets - Furniture & Fixtures,Asset,BS,Debit,60000.0,0.0,0.0,60000.0
+2025-01,1750,Accumulated Depreciation,Contra-Asset,BS,Credit,-43066.08,0.0,6153.19,-49219.27
+2025-01,1800,Long-term Investments,Asset,BS,Debit,500000.0,0.0,0.0,500000.0
+2025-01,1850,Operating Lease Right-of-Use Asset,Asset,BS,Debit,1242965.97,0.0,22527.58,1220438.39
+2025-01,2000,Accounts Payable,Liability,BS,Credit,-2082102.83,1992516.24,2687783.06,-2777369.65
+2025-01,2010,Ramp Card Payable,Liability,BS,Credit,-8577.56,8577.56,14306.77,-14306.77
+2025-01,2100,Accrued Expenses - Legal,Liability,BS,Credit,-33085.52,33085.52,30270.33,-30270.33
+2025-01,2110,Accrued Expenses - Salaries & Wages,Liability,BS,Credit,-2283922.25,2283922.25,734995.43,-734995.43
+2025-01,2115,Accrued Benefits (Cigna / Principal),Liability,BS,Credit,0.0,642494.86,642494.86,0.0
+2025-01,2120,Accrued Expenses - Consulting,Liability,BS,Credit,-26750.0,26750.0,30000.0,-30000.0
+2025-01,2130,Accrued Expenses - Compute / Cloud,Liability,BS,Credit,-1055134.13,1055134.13,1184913.4,-1184913.4
+2025-01,2150,Accrued Partner Fees (revenue share),Liability,BS,Credit,-22415.7,22415.7,8833.73,-8833.73
+2025-01,2200,Deferred Revenue,Liability,BS,Credit,-14554887.88,4707363.37,5805042.22,-15652566.73
+2025-01,2250,Customer Deposits,Liability,BS,Credit,0.0,0.0,181525.0,-181525.0
+2025-01,2300,Income Tax Payable,Liability,BS,Credit,0.0,0.0,0.0,0.0
+2025-01,2350,Sales Tax Payable,Liability,BS,Credit,-79080.6,79080.6,7350.0,-7350.0
+2025-01,2400,Operating Lease Liability - Current,Liability,BS,Credit,-335251.62,28840.0,7203.58,-313615.2
+2025-01,2600,Deferred Income Tax Liability,Liability,BS,Credit,-55426.13,0.0,0.0,-55426.13
+2025-01,2700,Operating Lease Liability - Noncurrent,Liability,BS,Credit,-928488.27,0.0,0.0,-928488.27
+2025-01,3000,Common Stock & APIC,Equity,BS,Credit,-105436773.32,0.0,66447.92,-105503221.24
+2025-01,3100,Retained Earnings,Equity,BS,Credit,20466689.69,0.0,0.0,20466689.69
+2025-01,4000,Revenue - SaaS Subscription,Revenue,PL,Credit,0.0,0.0,1345498.87,-1345498.87
+2025-01,4010,Revenue - Usage,Revenue,PL,Credit,0.0,0.0,1589722.2,-1589722.2
+2025-01,4020,Revenue - Hardware,Revenue,PL,Credit,0.0,0.0,869415.42,-869415.42
+2025-01,4030,Revenue - Implementation Services,Revenue,PL,Credit,0.0,0.0,188013.01,-188013.01
+2025-01,4040,Revenue - Support & Maintenance,Revenue,PL,Credit,0.0,0.0,317220.09,-317220.09
+2025-01,4090,Contra Revenue - Customer Credits & Research Grants,Revenue,PL,Credit,0.0,0.0,0.0,0.0
+2025-01,4100,Interest Income,Other Income,PL,Credit,0.0,0.0,15101.56,-15101.56
+2025-01,5000,Cost of Revenue - Baseten,Cost of Revenue,PL,Debit,0.0,242053.38,115686.37,126367.01
+2025-01,5005,Cost of Revenue - CoreWeave,Cost of Revenue,PL,Debit,0.0,0.0,0.0,0.0
+2025-01,5007,Cost of Revenue - Telephony (SkyDial),Cost of Revenue,PL,Debit,0.0,4248.69,0.0,4248.69
+2025-01,5010,Cost of Revenue - Anthropic,Cost of Revenue,PL,Debit,0.0,693150.34,322247.2,370903.14
+2025-01,5020,Cost of Revenue - OpenAI,Cost of Revenue,PL,Debit,0.0,451936.48,201974.9,249961.58
+2025-01,5030,Cost of Revenue - Google Cloud,Cost of Revenue,PL,Debit,0.0,540079.56,250222.37,289857.19
+2025-01,5040,Cost of Revenue - AWS,Cost of Revenue,PL,Debit,0.0,328319.92,165003.29,163316.63
+2025-01,5050,Cost of Revenue - Hardware,Cost of Revenue,PL,Debit,0.0,308280.0,0.0,308280.0
+2025-01,5060,Cost of Revenue - Personnel (Support & Infra Ops),Cost of Revenue,PL,Debit,0.0,732530.65,247527.61,485003.04
+2025-01,5070,Cost of Revenue - Freight & Fulfillment,Cost of Revenue,PL,Debit,0.0,3043.59,0.0,3043.59
+2025-01,5090,Cost of Revenue - Partner Revenue Share,Cost of Revenue,PL,Debit,0.0,8833.73,0.0,8833.73
+2025-01,6000,Salaries & Wages,Operating Expense,PL,Debit,0.0,5052033.15,2036394.64,3015638.51
+2025-01,6010,Employer Payroll Taxes,Operating Expense,PL,Debit,0.0,441516.29,0.0,441516.29
+2025-01,6020,Employee Benefits,Operating Expense,PL,Debit,0.0,574857.38,0.0,574857.38
+2025-01,6070,Stock-Based Compensation,Operating Expense,PL,Debit,0.0,66447.92,0.0,66447.92
+2025-01,6100,Legal Fees,Operating Expense,PL,Debit,0.0,64723.73,33085.52,31638.21
+2025-01,6200,Consulting Fees,Operating Expense,PL,Debit,0.0,68494.84,26750.0,41744.84
+2025-01,6300,Software & Subscriptions,Operating Expense,PL,Debit,0.0,17086.57,0.0,17086.57
+2025-01,6400,Insurance,Operating Expense,PL,Debit,0.0,4166.67,0.0,4166.67
+2025-01,6500,Rent,Operating Expense,PL,Debit,0.0,29731.16,0.0,29731.16
+2025-01,6600,Depreciation Expense,Operating Expense,PL,Debit,0.0,6153.19,0.0,6153.19
+2025-01,6700,Marketing,Operating Expense,PL,Debit,0.0,60481.04,0.0,60481.04
+2025-01,6750,"Travel, Meals & Entertainment",Operating Expense,PL,Debit,0.0,21057.15,0.0,21057.15
+2025-01,6760,Recruiting & Training,Operating Expense,PL,Debit,0.0,10892.86,0.0,10892.86
+2025-01,6770,Office Supplies & Small Equipment,Operating Expense,PL,Debit,0.0,4511.51,0.0,4511.51
+2025-01,6780,"Facilities, Utilities & Maintenance",Operating Expense,PL,Debit,0.0,12497.03,0.0,12497.03
+2025-01,6800,Bank Fees,Operating Expense,PL,Debit,0.0,150.0,0.0,150.0
+2025-01,6850,Loss on Disposal of Fixed Assets,Operating Expense,PL,Debit,0.0,0.0,0.0,0.0
+2025-01,6900,Income Tax Expense - Current,Income Tax,PL,Debit,0.0,0.0,0.0,0.0
+2025-01,6910,Income Tax Expense - Deferred,Income Tax,PL,Debit,0.0,0.0,0.0,0.0
+2025-02,1000,Cash - Operating (First Harbor Bank),Asset,BS,Debit,92955294.16,3946815.59,6337470.98,90564638.77
+2025-02,1010,Cash - Customer Deposit Account (First Harbor Bank),Asset,BS,Debit,181525.0,0.0,181525.0,0.0
+2025-02,1100,Accounts Receivable,Asset,BS,Debit,4879861.86,8760483.89,3934646.82,9705698.93
+2025-02,1200,Unbilled Receivables,Asset,BS,Debit,220191.98,264716.96,220191.98,264716.96
+2025-02,1250,Contract Assets,Asset,BS,Debit,664533.72,699884.86,664533.72,699884.86
+2025-02,1300,Inventory - Hardware,Asset,BS,Debit,705240.0,447000.0,817740.0,334500.0
+2025-02,1400,Prepaid Expenses,Asset,BS,Debit,60999.98,48000.0,14166.67,94833.31
+2025-02,1450,Prepayments & Vendor Deposits,Asset,BS,Debit,10751.31,0.0,4632.12,6119.19
+2025-02,1500,Short-term Investments,Asset,BS,Debit,2935141.66,10033.34,0.0,2945175.0
+2025-02,1600,Loan Receivable,Asset,BS,Debit,338219.62,0.0,10477.67,327741.95
+2025-02,1700,Fixed Assets - Computer & Server Equipment,Asset,BS,Debit,249800.0,53400.0,0.0,303200.0
+2025-02,1710,Fixed Assets - Furniture & Fixtures,Asset,BS,Debit,60000.0,0.0,0.0,60000.0
+2025-02,1750,Accumulated Depreciation,Contra-Asset,BS,Credit,-49219.27,0.0,7136.52,-56355.79
+2025-02,1800,Long-term Investments,Asset,BS,Debit,500000.0,0.0,0.0,500000.0
+2025-02,1850,Operating Lease Right-of-Use Asset,Asset,BS,Debit,1220438.39,0.0,22653.79,1197784.6
+2025-02,2000,Accounts Payable,Liability,BS,Credit,-2777369.65,2609778.29,2426404.66,-2593996.02
+2025-02,2010,Ramp Card Payable,Liability,BS,Credit,-14306.77,14306.77,9733.05,-9733.05
+2025-02,2100,Accrued Expenses - Legal,Liability,BS,Credit,-30270.33,30270.33,37580.59,-37580.59
+2025-02,2110,Accrued Expenses - Salaries & Wages,Liability,BS,Credit,-734995.43,734995.43,756738.99,-756738.99
+2025-02,2115,Accrued Benefits (Cigna / Principal),Liability,BS,Credit,0.0,450666.05,450666.05,0.0
+2025-02,2120,Accrued Expenses - Consulting,Liability,BS,Credit,-30000.0,30000.0,31750.0,-31750.0
+2025-02,2130,Accrued Expenses - Compute / Cloud,Liability,BS,Credit,-1184913.4,1184913.4,1199828.98,-1199828.98
+2025-02,2150,Accrued Partner Fees (revenue share),Liability,BS,Credit,-8833.73,0.0,9457.76,-18291.49
+2025-02,2200,Deferred Revenue,Liability,BS,Credit,-15652566.73,6471748.89,9193399.27,-18374217.11
+2025-02,2250,Customer Deposits,Liability,BS,Credit,-181525.0,181525.0,0.0,0.0
+2025-02,2300,Income Tax Payable,Liability,BS,Credit,0.0,0.0,0.0,0.0
+2025-02,2350,Sales Tax Payable,Liability,BS,Credit,-7350.0,0.0,46777.5,-54127.5
+2025-02,2400,Operating Lease Liability - Current,Liability,BS,Credit,-313615.2,28840.0,7077.37,-291852.57
+2025-02,2600,Deferred Income Tax Liability,Liability,BS,Credit,-55426.13,0.0,0.0,-55426.13
+2025-02,2700,Operating Lease Liability - Noncurrent,Liability,BS,Credit,-928488.27,0.0,0.0,-928488.27
+2025-02,3000,Common Stock & APIC,Equity,BS,Credit,-105503221.24,0.0,75810.87,-105579032.11
+2025-02,3100,Retained Earnings,Equity,BS,Credit,20466689.69,0.0,0.0,20466689.69
+2025-02,4000,Revenue - SaaS Subscription,Revenue,PL,Credit,-1345498.87,0.0,1602778.27,-2948277.14
+2025-02,4010,Revenue - Usage,Revenue,PL,Credit,-1589722.2,0.0,1599891.03,-3189613.23
+2025-02,4020,Revenue - Hardware,Revenue,PL,Credit,-869415.42,0.0,2301025.91,-3170441.33
+2025-02,4030,Revenue - Implementation Services,Revenue,PL,Credit,-188013.01,0.0,223427.36,-411440.37
+2025-02,4040,Revenue - Support & Maintenance,Revenue,PL,Credit,-317220.09,0.0,344809.56,-662029.65
+2025-02,4090,Contra Revenue - Customer Credits & Research Grants,Revenue,PL,Credit,0.0,0.0,0.0,0.0
+2025-02,4100,Interest Income,Other Income,PL,Credit,-15101.56,0.0,11724.44,-26826.0
+2025-02,5000,Cost of Revenue - Baseten,Cost of Revenue,PL,Debit,126367.01,243710.79,123724.87,246352.93
+2025-02,5005,Cost of Revenue - CoreWeave,Cost of Revenue,PL,Debit,0.0,0.0,0.0,0.0
+2025-02,5007,Cost of Revenue - Telephony (SkyDial),Cost of Revenue,PL,Debit,4248.69,4632.12,0.0,8880.81
+2025-02,5010,Cost of Revenue - Anthropic,Cost of Revenue,PL,Debit,370903.14,734318.57,367984.49,737237.22
+2025-02,5020,Cost of Revenue - OpenAI,Cost of Revenue,PL,Debit,249961.58,470493.5,246502.96,473952.12
+2025-02,5030,Cost of Revenue - Google Cloud,Cost of Revenue,PL,Debit,289857.19,609262.1,284332.32,614786.97
+2025-02,5040,Cost of Revenue - AWS,Cost of Revenue,PL,Debit,163316.63,347706.13,162368.76,348654.0
+2025-02,5050,Cost of Revenue - Hardware,Cost of Revenue,PL,Debit,308280.0,817740.0,0.0,1126020.0
+2025-02,5060,Cost of Revenue - Personnel (Support & Infra Ops),Cost of Revenue,PL,Debit,485003.04,530007.19,79159.33,935850.9
+2025-02,5070,Cost of Revenue - Freight & Fulfillment,Cost of Revenue,PL,Debit,3043.59,13650.7,0.0,16694.29
+2025-02,5090,Cost of Revenue - Partner Revenue Share,Cost of Revenue,PL,Debit,8833.73,9457.76,0.0,18291.49
+2025-02,6000,Salaries & Wages,Operating Expense,PL,Debit,3015638.51,3751120.5,655836.1,6110922.91
+2025-02,6010,Employer Payroll Taxes,Operating Expense,PL,Debit,441516.29,239110.72,0.0,680627.01
+2025-02,6020,Employee Benefits,Operating Expense,PL,Debit,574857.38,404917.55,0.0,979774.93
+2025-02,6070,Stock-Based Compensation,Operating Expense,PL,Debit,66447.92,75810.87,0.0,142258.79
+2025-02,6100,Legal Fees,Operating Expense,PL,Debit,31638.21,68137.94,30270.33,69505.82
+2025-02,6200,Consulting Fees,Operating Expense,PL,Debit,41744.84,82656.86,30000.0,94401.7
+2025-02,6300,Software & Subscriptions,Operating Expense,PL,Debit,17086.57,13798.78,0.0,30885.35
+2025-02,6400,Insurance,Operating Expense,PL,Debit,4166.67,4166.67,0.0,8333.34
+2025-02,6500,Rent,Operating Expense,PL,Debit,29731.16,29731.16,0.0,59462.32
+2025-02,6600,Depreciation Expense,Operating Expense,PL,Debit,6153.19,7136.52,0.0,13289.71
+2025-02,6700,Marketing,Operating Expense,PL,Debit,60481.04,61907.93,0.0,122388.97
+2025-02,6750,"Travel, Meals & Entertainment",Operating Expense,PL,Debit,21057.15,9143.43,0.0,30200.58
+2025-02,6760,Recruiting & Training,Operating Expense,PL,Debit,10892.86,17344.86,0.0,28237.72
+2025-02,6770,Office Supplies & Small Equipment,Operating Expense,PL,Debit,4511.51,3967.38,0.0,8478.89
+2025-02,6780,"Facilities, Utilities & Maintenance",Operating Expense,PL,Debit,12497.03,6777.26,0.0,19274.29
+2025-02,6800,Bank Fees,Operating Expense,PL,Debit,150.0,150.0,0.0,300.0
+2025-02,6850,Loss on Disposal of Fixed Assets,Operating Expense,PL,Debit,0.0,0.0,0.0,0.0
+2025-02,6900,Income Tax Expense - Current,Income Tax,PL,Debit,0.0,0.0,0.0,0.0
+2025-02,6910,Income Tax Expense - Deferred,Income Tax,PL,Debit,0.0,0.0,0.0,0.0
+2025-03,1000,Cash - Operating (First Harbor Bank),Asset,BS,Debit,90564638.77,8155239.58,6791492.15,91928386.2
+2025-03,1010,Cash - Customer Deposit Account (First Harbor Bank),Asset,BS,Debit,0.0,0.0,0.0,0.0
+2025-03,1100,Accounts Receivable,Asset,BS,Debit,9705698.93,5508691.92,8136568.71,7077822.14
+2025-03,1200,Unbilled Receivables,Asset,BS,Debit,264716.96,251836.05,264716.96,251836.05
+2025-03,1250,Contract Assets,Asset,BS,Debit,699884.86,920918.84,699884.86,920918.84
+2025-03,1300,Inventory - Hardware,Asset,BS,Debit,334500.0,174000.0,340980.0,167520.0
+2025-03,1400,Prepaid Expenses,Asset,BS,Debit,94833.31,0.0,14166.67,80666.64
+2025-03,1450,Prepayments & Vendor Deposits,Asset,BS,Debit,6119.19,0.0,5139.11,980.08
+2025-03,1500,Short-term Investments,Asset,BS,Debit,2945175.0,11108.33,0.0,2956283.33
+2025-03,1600,Loan Receivable,Asset,BS,Debit,327741.95,0.0,10530.06,317211.89
+2025-03,1700,Fixed Assets - Computer & Server Equipment,Asset,BS,Debit,303200.0,5600.0,0.0,308800.0
+2025-03,1710,Fixed Assets - Furniture & Fixtures,Asset,BS,Debit,60000.0,0.0,0.0,60000.0
+2025-03,1750,Accumulated Depreciation,Contra-Asset,BS,Credit,-56355.79,0.0,7292.08,-63647.87
+2025-03,1800,Long-term Investments,Asset,BS,Debit,500000.0,0.0,0.0,500000.0
+2025-03,1850,Operating Lease Right-of-Use Asset,Asset,BS,Debit,1197784.6,0.0,22780.74,1175003.86
+2025-03,2000,Accounts Payable,Liability,BS,Credit,-2593996.02,2983880.28,2053899.2,-1664014.94
+2025-03,2010,Ramp Card Payable,Liability,BS,Credit,-9733.05,9733.05,13453.86,-13453.86
+2025-03,2100,Accrued Expenses - Legal,Liability,BS,Credit,-37580.59,37580.59,37547.18,-37547.18
+2025-03,2110,Accrued Expenses - Salaries & Wages,Liability,BS,Credit,-756738.99,756738.99,1245484.1,-1245484.1
+2025-03,2115,Accrued Benefits (Cigna / Principal),Liability,BS,Credit,0.0,460641.64,460641.64,0.0
+2025-03,2120,Accrued Expenses - Consulting,Liability,BS,Credit,-31750.0,31750.0,23250.0,-23250.0
+2025-03,2130,Accrued Expenses - Compute / Cloud,Liability,BS,Credit,-1199828.98,1199828.98,1437618.12,-1437618.12
+2025-03,2150,Accrued Partner Fees (revenue share),Liability,BS,Credit,-18291.49,0.0,9470.26,-27761.75
+2025-03,2200,Deferred Revenue,Liability,BS,Credit,-18374217.11,5525712.84,6164893.8,-19013398.07
+2025-03,2250,Customer Deposits,Liability,BS,Credit,0.0,0.0,0.0,0.0
+2025-03,2300,Income Tax Payable,Liability,BS,Credit,0.0,0.0,0.0,0.0
+2025-03,2350,Sales Tax Payable,Liability,BS,Credit,-54127.5,0.0,0.0,-54127.5
+2025-03,2400,Operating Lease Liability - Current,Liability,BS,Credit,-291852.57,28840.0,6950.42,-269962.99
+2025-03,2600,Deferred Income Tax Liability,Liability,BS,Credit,-55426.13,0.0,8655.82,-64081.95
+2025-03,2700,Operating Lease Liability - Noncurrent,Liability,BS,Credit,-928488.27,0.0,0.0,-928488.27
+2025-03,3000,Common Stock & APIC,Equity,BS,Credit,-105579032.11,0.0,86486.31,-105665518.42
+2025-03,3100,Retained Earnings,Equity,BS,Credit,20466689.69,0.0,0.0,20466689.69
+2025-03,4000,Revenue - SaaS Subscription,Revenue,PL,Credit,-2948277.14,0.0,1710615.14,-4658892.28
+2025-03,4010,Revenue - Usage,Revenue,PL,Credit,-3189613.23,0.0,1753303.56,-4942916.79
+2025-03,4020,Revenue - Hardware,Revenue,PL,Credit,-3170441.33,0.0,1042727.72,-4213169.05
+2025-03,4030,Revenue - Implementation Services,Revenue,PL,Credit,-411440.37,0.0,208615.4,-620055.77
+2025-03,4040,Revenue - Support & Maintenance,Revenue,PL,Credit,-662029.65,0.0,362402.21,-1024431.86
+2025-03,4090,Contra Revenue - Customer Credits & Research Grants,Revenue,PL,Credit,0.0,0.0,0.0,0.0
+2025-03,4100,Interest Income,Other Income,PL,Credit,-26826.0,0.0,12747.04,-39573.04
+2025-03,5000,Cost of Revenue - Baseten,Cost of Revenue,PL,Debit,246352.93,256072.11,118055.15,384369.89
+2025-03,5005,Cost of Revenue - CoreWeave,Cost of Revenue,PL,Debit,0.0,0.0,0.0,0.0
+2025-03,5007,Cost of Revenue - Telephony (SkyDial),Cost of Revenue,PL,Debit,8880.81,5139.11,0.0,14019.92
+2025-03,5010,Cost of Revenue - Anthropic,Cost of Revenue,PL,Debit,737237.22,788369.19,359516.63,1166089.78
+2025-03,5020,Cost of Revenue - OpenAI,Cost of Revenue,PL,Debit,473952.12,507568.36,217282.44,764238.04
+2025-03,5030,Cost of Revenue - Google Cloud,Cost of Revenue,PL,Debit,614786.97,684284.76,319819.32,979252.41
+2025-03,5040,Cost of Revenue - AWS,Cost of Revenue,PL,Debit,348654.0,413276.93,185155.44,576775.49
+2025-03,5050,Cost of Revenue - Hardware,Cost of Revenue,PL,Debit,1126020.0,340980.0,0.0,1467000.0
+2025-03,5060,Cost of Revenue - Personnel (Support & Infra Ops),Cost of Revenue,PL,Debit,935850.9,591114.8,81263.27,1445702.43
+2025-03,5070,Cost of Revenue - Freight & Fulfillment,Cost of Revenue,PL,Debit,16694.29,5014.57,0.0,21708.86
+2025-03,5090,Cost of Revenue - Partner Revenue Share,Cost of Revenue,PL,Debit,18291.49,9470.26,0.0,27761.75
+2025-03,6000,Salaries & Wages,Operating Expense,PL,Debit,6110922.91,4260526.0,675475.72,9695973.19
+2025-03,6010,Employer Payroll Taxes,Operating Expense,PL,Debit,680627.01,242752.13,0.0,923379.14
+2025-03,6020,Employee Benefits,Operating Expense,PL,Debit,979774.93,414051.63,0.0,1393826.56
+2025-03,6070,Stock-Based Compensation,Operating Expense,PL,Debit,142258.79,79984.21,0.0,222243.0
+2025-03,6100,Legal Fees,Operating Expense,PL,Debit,69505.82,75654.93,37580.59,107580.16
+2025-03,6200,Consulting Fees,Operating Expense,PL,Debit,94401.7,64977.34,31750.0,127629.04
+2025-03,6300,Software & Subscriptions,Operating Expense,PL,Debit,30885.35,14688.57,0.0,45573.92
+2025-03,6400,Insurance,Operating Expense,PL,Debit,8333.34,4166.67,0.0,12500.01
+2025-03,6500,Rent,Operating Expense,PL,Debit,59462.32,29731.16,0.0,89193.48
+2025-03,6600,Depreciation Expense,Operating Expense,PL,Debit,13289.71,7292.08,0.0,20581.79
+2025-03,6700,Marketing,Operating Expense,PL,Debit,122388.97,50680.14,0.0,173069.11
+2025-03,6750,"Travel, Meals & Entertainment",Operating Expense,PL,Debit,30200.58,9926.79,0.0,40127.37
+2025-03,6760,Recruiting & Training,Operating Expense,PL,Debit,28237.72,10702.86,0.0,38940.58
+2025-03,6770,Office Supplies & Small Equipment,Operating Expense,PL,Debit,8478.89,3280.6,0.0,11759.49
+2025-03,6780,"Facilities, Utilities & Maintenance",Operating Expense,PL,Debit,19274.29,17599.57,0.0,36873.86
+2025-03,6800,Bank Fees,Operating Expense,PL,Debit,300.0,150.0,0.0,450.0
+2025-03,6850,Loss on Disposal of Fixed Assets,Operating Expense,PL,Debit,0.0,0.0,0.0,0.0
+2025-03,6900,Income Tax Expense - Current,Income Tax,PL,Debit,0.0,0.0,0.0,0.0
+2025-03,6910,Income Tax Expense - Deferred,Income Tax,PL,Debit,0.0,8655.82,0.0,8655.82
+2025-04,1000,Cash - Operating (First Harbor Bank),Asset,BS,Debit,91928386.2,6290631.02,5893392.87,92325624.35
+2025-04,1010,Cash - Customer Deposit Account (First Harbor Bank),Asset,BS,Debit,0.0,0.0,0.0,0.0
+2025-04,1100,Accounts Receivable,Asset,BS,Debit,7077822.14,5663836.9,6278462.25,6463196.79
+2025-04,1200,Unbilled Receivables,Asset,BS,Debit,251836.05,278081.02,251836.05,278081.02
+2025-04,1250,Contract Assets,Asset,BS,Debit,920918.84,1154340.55,920918.84,1154340.55
+2025-04,1300,Inventory - Hardware,Asset,BS,Debit,167520.0,246000.0,161820.0,251700.0
+2025-04,1400,Prepaid Expenses,Asset,BS,Debit,80666.64,18000.0,14166.67,84499.97
+2025-04,1450,Prepayments & Vendor Deposits,Asset,BS,Debit,980.08,15000.0,4276.75,11703.33
+2025-04,1500,Short-term Investments,Asset,BS,Debit,2956283.33,10750.0,0.0,2967033.33
+2025-04,1600,Loan Receivable,Asset,BS,Debit,317211.89,0.0,10582.71,306629.18
+2025-04,1700,Fixed Assets - Computer & Server Equipment,Asset,BS,Debit,308800.0,14000.0,0.0,322800.0
+2025-04,1710,Fixed Assets - Furniture & Fixtures,Asset,BS,Debit,60000.0,0.0,0.0,60000.0
+2025-04,1750,Accumulated Depreciation,Contra-Asset,BS,Credit,-63647.87,0.0,7680.97,-71328.84
+2025-04,1800,Long-term Investments,Asset,BS,Debit,500000.0,0.0,0.0,500000.0
+2025-04,1850,Operating Lease Right-of-Use Asset,Asset,BS,Debit,1175003.86,0.0,22908.43,1152095.43
+2025-04,2000,Accounts Payable,Liability,BS,Credit,-1664014.94,1823385.9,2465752.23,-2306381.27
+2025-04,2010,Ramp Card Payable,Liability,BS,Credit,-13453.86,13453.86,10714.24,-10714.24
+2025-04,2100,Accrued Expenses - Legal,Liability,BS,Credit,-37547.18,37547.18,26669.63,-26669.63
+2025-04,2110,Accrued Expenses - Salaries & Wages,Liability,BS,Credit,-1245484.1,1245484.1,1617901.0,-1617901.0
+2025-04,2115,Accrued Benefits (Cigna / Principal),Liability,BS,Credit,0.0,477054.9,477054.9,0.0
+2025-04,2120,Accrued Expenses - Consulting,Liability,BS,Credit,-23250.0,23250.0,19500.0,-19500.0
+2025-04,2130,Accrued Expenses - Compute / Cloud,Liability,BS,Credit,-1437618.12,1437618.12,1588712.45,-1588712.45
+2025-04,2150,Accrued Partner Fees (revenue share),Liability,BS,Credit,-27761.75,27761.75,10208.59,-10208.59
+2025-04,2200,Deferred Revenue,Liability,BS,Credit,-19013398.07,6441746.12,6613460.85,-19185112.8
+2025-04,2250,Customer Deposits,Liability,BS,Credit,0.0,0.0,0.0,0.0
+2025-04,2300,Income Tax Payable,Liability,BS,Credit,0.0,25000.0,0.0,25000.0
+2025-04,2350,Sales Tax Payable,Liability,BS,Credit,-54127.5,54127.5,12680.55,-12680.55
+2025-04,2400,Operating Lease Liability - Current,Liability,BS,Credit,-269962.99,28840.0,6822.73,-247945.72
+2025-04,2600,Deferred Income Tax Liability,Liability,BS,Credit,-64081.95,0.0,0.0,-64081.95
+2025-04,2700,Operating Lease Liability - Noncurrent,Liability,BS,Credit,-928488.27,0.0,0.0,-928488.27
+2025-04,3000,Common Stock & APIC,Equity,BS,Credit,-105665518.42,0.0,77276.36,-105742794.78
+2025-04,3100,Retained Earnings,Equity,BS,Credit,20466689.69,0.0,0.0,20466689.69
+2025-04,4000,Revenue - SaaS Subscription,Revenue,PL,Credit,-4658892.28,0.0,1851612.22,-6510504.5
+2025-04,4010,Revenue - Usage,Revenue,PL,Credit,-4942916.79,0.02,2067438.89,-7010355.66
+2025-04,4020,Revenue - Hardware,Revenue,PL,Credit,-4213169.05,0.0,1061489.05,-5274658.1
+2025-04,4030,Revenue - Implementation Services,Revenue,PL,Credit,-620055.77,0.0,358648.78,-978704.55
+2025-04,4040,Revenue - Support & Maintenance,Revenue,PL,Credit,-1024431.86,0.0,399919.38,-1424351.24
+2025-04,4090,Contra Revenue - Customer Credits & Research Grants,Revenue,PL,Credit,0.0,0.0,0.0,0.0
+2025-04,4100,Interest Income,Other Income,PL,Credit,-39573.04,0.0,12336.06,-51909.1
+2025-04,5000,Cost of Revenue - Baseten,Cost of Revenue,PL,Debit,384369.89,295635.93,136601.93,543403.89
+2025-04,5005,Cost of Revenue - CoreWeave,Cost of Revenue,PL,Debit,0.0,0.0,0.0,0.0
+2025-04,5007,Cost of Revenue - Telephony (SkyDial),Cost of Revenue,PL,Debit,14019.92,4276.75,0.0,18296.67
+2025-04,5010,Cost of Revenue - Anthropic,Cost of Revenue,PL,Debit,1166089.78,897801.48,427324.93,1636566.33
+2025-04,5020,Cost of Revenue - OpenAI,Cost of Revenue,PL,Debit,764238.04,616219.64,283943.22,1096514.46
+2025-04,5030,Cost of Revenue - Google Cloud,Cost of Revenue,PL,Debit,979252.41,765544.94,364336.48,1380460.87
+2025-04,5040,Cost of Revenue - AWS,Cost of Revenue,PL,Debit,576775.49,472698.9,225411.56,824062.83
+2025-04,5050,Cost of Revenue - Hardware,Cost of Revenue,PL,Debit,1467000.0,161820.0,0.0,1628820.0
+2025-04,5060,Cost of Revenue - Personnel (Support & Infra Ops),Cost of Revenue,PL,Debit,1445702.43,651981.86,134482.14,1963202.15
+2025-04,5070,Cost of Revenue - Freight & Fulfillment,Cost of Revenue,PL,Debit,21708.86,10518.57,0.0,32227.43
+2025-04,5090,Cost of Revenue - Partner Revenue Share,Cost of Revenue,PL,Debit,27761.75,10208.59,0.0,37970.34
+2025-04,6000,Salaries & Wages,Operating Expense,PL,Debit,9695973.19,4701282.22,1111001.96,13286253.45
+2025-04,6010,Employer Payroll Taxes,Operating Expense,PL,Debit,923379.14,295571.81,0.0,1218950.95
+2025-04,6020,Employee Benefits,Operating Expense,PL,Debit,1393826.56,428225.62,0.0,1822052.18
+2025-04,6070,Stock-Based Compensation,Operating Expense,PL,Debit,222243.0,77276.36,0.0,299519.36
+2025-04,6100,Legal Fees,Operating Expense,PL,Debit,107580.16,65954.95,37547.18,135987.93
+2025-04,6200,Consulting Fees,Operating Expense,PL,Debit,127629.04,82488.5,23250.0,186867.54
+2025-04,6300,Software & Subscriptions,Operating Expense,PL,Debit,45573.92,17085.03,0.0,62658.95
+2025-04,6400,Insurance,Operating Expense,PL,Debit,12500.01,4166.67,0.0,16666.68
+2025-04,6500,Rent,Operating Expense,PL,Debit,89193.48,29731.16,0.0,118924.64
+2025-04,6600,Depreciation Expense,Operating Expense,PL,Debit,20581.79,7680.97,0.0,28262.76
+2025-04,6700,Marketing,Operating Expense,PL,Debit,173069.11,30235.76,0.0,203304.87
+2025-04,6750,"Travel, Meals & Entertainment",Operating Expense,PL,Debit,40127.37,8200.82,0.0,48328.19
+2025-04,6760,Recruiting & Training,Operating Expense,PL,Debit,38940.58,15487.91,0.0,54428.49
+2025-04,6770,Office Supplies & Small Equipment,Operating Expense,PL,Debit,11759.49,4438.15,0.0,16197.64
+2025-04,6780,"Facilities, Utilities & Maintenance",Operating Expense,PL,Debit,36873.86,7551.32,0.0,44425.18
+2025-04,6800,Bank Fees,Operating Expense,PL,Debit,450.0,150.0,0.0,600.0
+2025-04,6850,Loss on Disposal of Fixed Assets,Operating Expense,PL,Debit,0.0,0.0,0.0,0.0
+2025-04,6900,Income Tax Expense - Current,Income Tax,PL,Debit,0.0,0.0,0.0,0.0
+2025-04,6910,Income Tax Expense - Deferred,Income Tax,PL,Debit,8655.82,0.0,0.0,8655.82
+2025-05,1000,Cash - Operating (First Harbor Bank),Asset,BS,Debit,92325624.35,6311332.16,6654156.32,91982800.19
+2025-05,1010,Cash - Customer Deposit Account (First Harbor Bank),Asset,BS,Debit,0.0,326259.63,0.0,326259.63
+2025-05,1100,Accounts Receivable,Asset,BS,Debit,6463196.79,10401419.39,6299163.39,10565452.79
+2025-05,1200,Unbilled Receivables,Asset,BS,Debit,278081.02,125956.73,278081.02,125956.73
+2025-05,1250,Contract Assets,Asset,BS,Debit,1154340.55,1232395.43,1154340.55,1232395.43
+2025-05,1300,Inventory - Hardware,Asset,BS,Debit,251700.0,240000.0,257160.0,234540.0
+2025-05,1400,Prepaid Expenses,Asset,BS,Debit,84499.97,0.0,14166.67,70333.3
+2025-05,1450,Prepayments & Vendor Deposits,Asset,BS,Debit,11703.33,0.0,4031.32,7672.01
+2025-05,1500,Short-term Investments,Asset,BS,Debit,2967033.33,11108.34,0.0,2978141.67
+2025-05,1600,Loan Receivable,Asset,BS,Debit,306629.18,0.0,10635.62,295993.56
+2025-05,1700,Fixed Assets - Computer & Server Equipment,Asset,BS,Debit,322800.0,8400.0,0.0,331200.0
+2025-05,1710,Fixed Assets - Furniture & Fixtures,Asset,BS,Debit,60000.0,0.0,0.0,60000.0
+2025-05,1750,Accumulated Depreciation,Contra-Asset,BS,Credit,-71328.84,0.0,7914.3,-79243.14
+2025-05,1800,Long-term Investments,Asset,BS,Debit,500000.0,0.0,0.0,500000.0
+2025-05,1850,Operating Lease Right-of-Use Asset,Asset,BS,Debit,1152095.43,0.0,23036.86,1129058.57
+2025-05,2000,Accounts Payable,Liability,BS,Credit,-2306381.27,2589757.85,2535579.69,-2252203.11
+2025-05,2010,Ramp Card Payable,Liability,BS,Credit,-10714.24,10714.24,11260.7,-11260.7
+2025-05,2100,Accrued Expenses - Legal,Liability,BS,Credit,-26669.63,26669.63,30467.94,-30467.94
+2025-05,2110,Accrued Expenses - Salaries & Wages,Liability,BS,Credit,-1617901.0,1617901.0,2138723.64,-2138723.64
+2025-05,2115,Accrued Benefits (Cigna / Principal),Liability,BS,Credit,0.0,493064.1,493064.1,0.0
+2025-05,2120,Accrued Expenses - Consulting,Liability,BS,Credit,-19500.0,19500.0,28750.0,-28750.0
+2025-05,2130,Accrued Expenses - Compute / Cloud,Liability,BS,Credit,-1588712.45,1588712.45,1535860.49,-1535860.49
+2025-05,2150,Accrued Partner Fees (revenue share),Liability,BS,Credit,-10208.59,0.0,10404.59,-20613.18
+2025-05,2200,Deferred Revenue,Liability,BS,Credit,-19185112.8,6719343.88,11357367.67,-23823136.59
+2025-05,2250,Customer Deposits,Liability,BS,Credit,0.0,0.0,326259.63,-326259.63
+2025-05,2300,Income Tax Payable,Liability,BS,Credit,25000.0,0.0,0.0,25000.0
+2025-05,2350,Sales Tax Payable,Liability,BS,Credit,-12680.55,0.0,11038.13,-23718.68
+2025-05,2400,Operating Lease Liability - Current,Liability,BS,Credit,-247945.72,28840.0,6694.3,-225800.02
+2025-05,2600,Deferred Income Tax Liability,Liability,BS,Credit,-64081.95,0.0,0.0,-64081.95
+2025-05,2700,Operating Lease Liability - Noncurrent,Liability,BS,Credit,-928488.27,0.0,0.0,-928488.27
+2025-05,3000,Common Stock & APIC,Equity,BS,Credit,-105742794.78,0.0,95642.94,-105838437.72
+2025-05,3100,Retained Earnings,Equity,BS,Credit,20466689.69,0.0,0.0,20466689.69
+2025-05,4000,Revenue - SaaS Subscription,Revenue,PL,Credit,-6510504.5,0.0,2048025.38,-8558529.88
+2025-05,4010,Revenue - Usage,Revenue,PL,Credit,-7010355.66,0.0,1832897.25,-8843252.91
+2025-05,4020,Revenue - Hardware,Revenue,PL,Credit,-5274658.1,0.0,860531.03,-6135189.13
+2025-05,4030,Revenue - Implementation Services,Revenue,PL,Credit,-978704.55,0.0,496776.26,-1475480.81
+2025-05,4040,Revenue - Support & Maintenance,Revenue,PL,Credit,-1424351.24,0.0,440058.14,-1864409.38
+2025-05,4090,Contra Revenue - Customer Credits & Research Grants,Revenue,PL,Credit,0.0,0.0,0.0,0.0
+2025-05,4100,Interest Income,Other Income,PL,Credit,-51909.1,0.0,12641.49,-64550.59
+2025-05,5000,Cost of Revenue - Baseten,Cost of Revenue,PL,Debit,543403.89,330000.84,157458.13,715946.6
+2025-05,5005,Cost of Revenue - CoreWeave,Cost of Revenue,PL,Debit,0.0,0.0,0.0,0.0
+2025-05,5007,Cost of Revenue - Telephony (SkyDial),Cost of Revenue,PL,Debit,18296.67,4031.32,0.0,22327.99
+2025-05,5010,Cost of Revenue - Anthropic,Cost of Revenue,PL,Debit,1636566.33,896477.22,459142.18,2073901.37
+2025-05,5020,Cost of Revenue - OpenAI,Cost of Revenue,PL,Debit,1096514.46,614923.32,326868.18,1384569.6
+2025-05,5030,Cost of Revenue - Google Cloud,Cost of Revenue,PL,Debit,1380460.87,818861.65,400642.24,1798680.28
+2025-05,5040,Cost of Revenue - AWS,Cost of Revenue,PL,Debit,824062.83,481346.22,244601.72,1060807.33
+2025-05,5050,Cost of Revenue - Hardware,Cost of Revenue,PL,Debit,1628820.0,257160.0,0.0,1885980.0
+2025-05,5060,Cost of Revenue - Personnel (Support & Infra Ops),Cost of Revenue,PL,Debit,1963202.15,718451.85,174319.79,2507334.21
+2025-05,5070,Cost of Revenue - Freight & Fulfillment,Cost of Revenue,PL,Debit,32227.43,5097.97,0.0,37325.4
+2025-05,5090,Cost of Revenue - Partner Revenue Share,Cost of Revenue,PL,Debit,37970.34,10404.59,0.0,48374.93
+2025-05,6000,Salaries & Wages,Operating Expense,PL,Debit,13286253.45,5268672.55,1443581.21,17111344.79
+2025-05,6010,Employer Payroll Taxes,Operating Expense,PL,Debit,1218950.95,260190.75,0.0,1479141.7
+2025-05,6020,Employee Benefits,Operating Expense,PL,Debit,1822052.18,442881.82,0.0,2264934.0
+2025-05,6070,Stock-Based Compensation,Operating Expense,PL,Debit,299519.36,95642.94,0.0,395162.3
+2025-05,6100,Legal Fees,Operating Expense,PL,Debit,135987.93,56131.26,26669.63,165449.56
+2025-05,6200,Consulting Fees,Operating Expense,PL,Debit,186867.54,56705.6,19500.0,224073.14
+2025-05,6300,Software & Subscriptions,Operating Expense,PL,Debit,62658.95,16633.92,0.0,79292.87
+2025-05,6400,Insurance,Operating Expense,PL,Debit,16666.68,4166.67,0.0,20833.35
+2025-05,6500,Rent,Operating Expense,PL,Debit,118924.64,29731.16,0.0,148655.8
+2025-05,6600,Depreciation Expense,Operating Expense,PL,Debit,28262.76,7914.3,0.0,36177.06
+2025-05,6700,Marketing,Operating Expense,PL,Debit,203304.87,58752.25,0.0,262057.12
+2025-05,6750,"Travel, Meals & Entertainment",Operating Expense,PL,Debit,48328.19,7947.02,0.0,56275.21
+2025-05,6760,Recruiting & Training,Operating Expense,PL,Debit,54428.49,15520.57,0.0,69949.06
+2025-05,6770,Office Supplies & Small Equipment,Operating Expense,PL,Debit,16197.64,5824.65,0.0,22022.29
+2025-05,6780,"Facilities, Utilities & Maintenance",Operating Expense,PL,Debit,44425.18,12517.23,0.0,56942.41
+2025-05,6800,Bank Fees,Operating Expense,PL,Debit,600.0,150.0,0.0,750.0
+2025-05,6850,Loss on Disposal of Fixed Assets,Operating Expense,PL,Debit,0.0,0.0,0.0,0.0
+2025-05,6900,Income Tax Expense - Current,Income Tax,PL,Debit,0.0,0.0,0.0,0.0
+2025-05,6910,Income Tax Expense - Deferred,Income Tax,PL,Debit,8655.82,0.0,0.0,8655.82
+2025-06,1000,Cash - Operating (First Harbor Bank),Asset,BS,Debit,91982800.19,8202022.35,8284469.46,91900353.08
+2025-06,1010,Cash - Customer Deposit Account (First Harbor Bank),Asset,BS,Debit,326259.63,0.0,326259.63,0.0
+2025-06,1100,Accounts Receivable,Asset,BS,Debit,10565452.79,6839162.44,8189853.58,9214761.65
+2025-06,1200,Unbilled Receivables,Asset,BS,Debit,125956.73,93485.06,125956.73,93485.06
+2025-06,1250,Contract Assets,Asset,BS,Debit,1232395.43,1227447.6,1232395.43,1227447.6
+2025-06,1300,Inventory - Hardware,Asset,BS,Debit,234540.0,216000.0,227460.0,223080.0
+2025-06,1400,Prepaid Expenses,Asset,BS,Debit,70333.3,60000.0,14166.67,116166.63
+2025-06,1450,Prepayments & Vendor Deposits,Asset,BS,Debit,7672.01,0.0,3921.25,3750.76
+2025-06,1500,Short-term Investments,Asset,BS,Debit,2978141.67,10750.0,0.0,2988891.67
+2025-06,1600,Loan Receivable,Asset,BS,Debit,295993.56,0.0,10688.8,285304.76
+2025-06,1700,Fixed Assets - Computer & Server Equipment,Asset,BS,Debit,331200.0,59000.0,0.0,390200.0
+2025-06,1710,Fixed Assets - Furniture & Fixtures,Asset,BS,Debit,60000.0,0.0,0.0,60000.0
+2025-06,1750,Accumulated Depreciation,Contra-Asset,BS,Credit,-79243.14,0.0,9053.19,-88296.33
+2025-06,1800,Long-term Investments,Asset,BS,Debit,500000.0,2000000.0,0.0,2500000.0
+2025-06,1850,Operating Lease Right-of-Use Asset,Asset,BS,Debit,1129058.57,0.0,23166.04,1105892.53
+2025-06,2000,Accounts Payable,Liability,BS,Credit,-2252203.11,2112445.63,2614378.21,-2754135.69
+2025-06,2010,Ramp Card Payable,Liability,BS,Credit,-11260.7,11260.7,13655.11,-13655.11
+2025-06,2100,Accrued Expenses - Legal,Liability,BS,Credit,-30467.94,30467.94,33692.63,-33692.63
+2025-06,2110,Accrued Expenses - Salaries & Wages,Liability,BS,Credit,-2138723.64,2138723.64,2535479.38,-2535479.38
+2025-06,2115,Accrued Benefits (Cigna / Principal),Liability,BS,Credit,0.0,503962.25,503962.25,0.0
+2025-06,2120,Accrued Expenses - Consulting,Liability,BS,Credit,-28750.0,28750.0,37000.0,-37000.0
+2025-06,2130,Accrued Expenses - Compute / Cloud,Liability,BS,Credit,-1535860.49,1535860.49,1577106.81,-1577106.81
+2025-06,2150,Accrued Partner Fees (revenue share),Liability,BS,Credit,-20613.18,0.0,9173.21,-29786.39
+2025-06,2200,Deferred Revenue,Liability,BS,Credit,-23823136.59,6746354.55,7899133.31,-24975915.35
+2025-06,2250,Customer Deposits,Liability,BS,Credit,-326259.63,326259.63,0.0,0.0
+2025-06,2300,Income Tax Payable,Liability,BS,Credit,25000.0,25000.0,0.0,50000.0
+2025-06,2350,Sales Tax Payable,Liability,BS,Credit,-23718.68,0.0,48720.0,-72438.68
+2025-06,2400,Operating Lease Liability - Current,Liability,BS,Credit,-225800.02,28840.0,6565.12,-203525.14
+2025-06,2600,Deferred Income Tax Liability,Liability,BS,Credit,-64081.95,0.0,11917.82,-75999.77
+2025-06,2700,Operating Lease Liability - Noncurrent,Liability,BS,Credit,-928488.27,0.0,0.0,-928488.27
+2025-06,3000,Common Stock & APIC,Equity,BS,Credit,-105838437.72,0.0,99821.63,-105938259.35
+2025-06,3100,Retained Earnings,Equity,BS,Credit,20466689.69,0.0,0.0,20466689.69
+2025-06,4000,Revenue - SaaS Subscription,Revenue,PL,Credit,-8558529.88,0.0,2384579.4,-10943109.28
+2025-06,4010,Revenue - Usage,Revenue,PL,Credit,-8843252.91,0.01,1737308.31,-10580561.21
+2025-06,4020,Revenue - Hardware,Revenue,PL,Credit,-6135189.13,0.0,528069.14,-6663258.27
+2025-06,4030,Revenue - Implementation Services,Revenue,PL,Credit,-1475480.81,0.0,490406.72,-1965887.53
+2025-06,4040,Revenue - Support & Maintenance,Revenue,PL,Credit,-1864409.38,0.0,459880.62,-2324290.0
+2025-06,4090,Contra Revenue - Customer Credits & Research Grants,Revenue,PL,Credit,0.0,0.0,0.0,0.0
+2025-06,4100,Interest Income,Other Income,PL,Credit,-64550.59,0.0,12229.97,-76780.56
+2025-06,5000,Cost of Revenue - Baseten,Cost of Revenue,PL,Debit,715946.6,323306.54,169119.9,870133.24
+2025-06,5005,Cost of Revenue - CoreWeave,Cost of Revenue,PL,Debit,0.0,0.0,0.0,0.0
+2025-06,5007,Cost of Revenue - Telephony (SkyDial),Cost of Revenue,PL,Debit,22327.99,3921.25,0.0,26249.24
+2025-06,5010,Cost of Revenue - Anthropic,Cost of Revenue,PL,Debit,2073901.37,883163.28,432460.16,2524604.49
+2025-06,5020,Cost of Revenue - OpenAI,Cost of Revenue,PL,Debit,1384569.6,633293.54,285711.54,1732151.6
+2025-06,5030,Cost of Revenue - Google Cloud,Cost of Revenue,PL,Debit,1798680.28,815691.04,418117.0,2196254.32
+2025-06,5040,Cost of Revenue - AWS,Cost of Revenue,PL,Debit,1060807.33,484035.85,230451.89,1314391.29
+2025-06,5050,Cost of Revenue - Hardware,Cost of Revenue,PL,Debit,1885980.0,227460.0,0.0,2113440.0
+2025-06,5060,Cost of Revenue - Personnel (Support & Infra Ops),Cost of Revenue,PL,Debit,2507334.21,771663.89,229967.69,3049030.41
+2025-06,5070,Cost of Revenue - Freight & Fulfillment,Cost of Revenue,PL,Debit,37325.4,8454.55,0.0,45779.95
+2025-06,5090,Cost of Revenue - Partner Revenue Share,Cost of Revenue,PL,Debit,48374.93,9173.21,0.0,57548.14
+2025-06,6000,Salaries & Wages,Operating Expense,PL,Debit,17111344.79,5691213.1,1908755.95,20893801.94
+2025-06,6010,Employer Payroll Taxes,Operating Expense,PL,Debit,1479141.7,264477.82,0.0,1743619.52
+2025-06,6020,Employee Benefits,Operating Expense,PL,Debit,2264934.0,452724.95,0.0,2717658.95
+2025-06,6070,Stock-Based Compensation,Operating Expense,PL,Debit,395162.3,99821.63,0.0,494983.93
+2025-06,6100,Legal Fees,Operating Expense,PL,Debit,165449.56,65638.06,30467.94,200619.68
+2025-06,6200,Consulting Fees,Operating Expense,PL,Debit,224073.14,67605.02,28750.0,262928.16
+2025-06,6300,Software & Subscriptions,Operating Expense,PL,Debit,79292.87,16435.34,0.0,95728.21
+2025-06,6400,Insurance,Operating Expense,PL,Debit,20833.35,4166.67,0.0,25000.02
+2025-06,6500,Rent,Operating Expense,PL,Debit,148655.8,29731.16,0.0,178386.96
+2025-06,6600,Depreciation Expense,Operating Expense,PL,Debit,36177.06,9053.19,0.0,45230.25
+2025-06,6700,Marketing,Operating Expense,PL,Debit,262057.12,69563.34,0.0,331620.46
+2025-06,6750,"Travel, Meals & Entertainment",Operating Expense,PL,Debit,56275.21,19980.99,0.0,76256.2
+2025-06,6760,Recruiting & Training,Operating Expense,PL,Debit,69949.06,6027.33,0.0,75976.39
+2025-06,6770,Office Supplies & Small Equipment,Operating Expense,PL,Debit,22022.29,4527.78,0.0,26550.07
+2025-06,6780,"Facilities, Utilities & Maintenance",Operating Expense,PL,Debit,56942.41,15282.85,0.0,72225.26
+2025-06,6800,Bank Fees,Operating Expense,PL,Debit,750.0,150.0,0.0,900.0
+2025-06,6850,Loss on Disposal of Fixed Assets,Operating Expense,PL,Debit,0.0,0.0,0.0,0.0
+2025-06,6900,Income Tax Expense - Current,Income Tax,PL,Debit,0.0,0.0,0.0,0.0
+2025-06,6910,Income Tax Expense - Deferred,Income Tax,PL,Debit,8655.82,11917.82,0.0,20573.64
+2025-07,1000,Cash - Operating (First Harbor Bank),Asset,BS,Debit,91900353.08,11165302.38,10112549.91,92953105.55
+2025-07,1010,Cash - Customer Deposit Account (First Harbor Bank),Asset,BS,Debit,0.0,0.0,0.0,0.0
+2025-07,1100,Accounts Receivable,Asset,BS,Debit,9214761.65,5859241.6,8133867.46,6940135.79
+2025-07,1200,Unbilled Receivables,Asset,BS,Debit,93485.06,147802.06,93485.06,147802.06
+2025-07,1250,Contract Assets,Asset,BS,Debit,1227447.6,902442.77,1227447.6,902442.77
+2025-07,1300,Inventory - Hardware,Asset,BS,Debit,223080.0,294000.0,227220.0,289860.0
+2025-07,1400,Prepaid Expenses,Asset,BS,Debit,116166.63,41000.0,14666.63,142500.0
+2025-07,1450,Prepayments & Vendor Deposits,Asset,BS,Debit,3750.76,15000.0,4387.07,14363.69
+2025-07,1500,Short-term Investments,Asset,BS,Debit,2988891.67,2945891.66,3000000.0,2934783.33
+2025-07,1600,Loan Receivable,Asset,BS,Debit,285304.76,0.0,10742.25,274562.51
+2025-07,1700,Fixed Assets - Computer & Server Equipment,Asset,BS,Debit,390200.0,2800.0,0.0,393000.0
+2025-07,1710,Fixed Assets - Furniture & Fixtures,Asset,BS,Debit,60000.0,0.0,0.0,60000.0
+2025-07,1750,Accumulated Depreciation,Contra-Asset,BS,Credit,-88296.33,0.0,9130.97,-97427.3
+2025-07,1800,Long-term Investments,Asset,BS,Debit,2500000.0,0.0,0.0,2500000.0
+2025-07,1850,Operating Lease Right-of-Use Asset,Asset,BS,Debit,1105892.53,0.0,23295.98,1082596.55
+2025-07,2000,Accounts Payable,Liability,BS,Credit,-2754135.69,2806337.28,2724425.48,-2672223.89
+2025-07,2010,Ramp Card Payable,Liability,BS,Credit,-13655.11,13655.11,11387.43,-11387.43
+2025-07,2100,Accrued Expenses - Legal,Liability,BS,Credit,-33692.63,33692.63,30097.52,-30097.52
+2025-07,2110,Accrued Expenses - Salaries & Wages,Liability,BS,Credit,-2535479.38,2535479.38,3167364.79,-3167364.79
+2025-07,2115,Accrued Benefits (Cigna / Principal),Liability,BS,Credit,0.0,518217.39,518217.39,0.0
+2025-07,2120,Accrued Expenses - Consulting,Liability,BS,Credit,-37000.0,37000.0,32250.0,-32250.0
+2025-07,2130,Accrued Expenses - Compute / Cloud,Liability,BS,Credit,-1577106.81,1577106.81,1876286.28,-1876286.28
+2025-07,2150,Accrued Partner Fees (revenue share),Liability,BS,Credit,-29786.39,29786.39,13887.92,-13887.92
+2025-07,2200,Deferred Revenue,Liability,BS,Credit,-24975915.35,7336638.66,6660009.31,-24299286.0
+2025-07,2250,Customer Deposits,Liability,BS,Credit,0.0,0.0,0.0,0.0
+2025-07,2300,Income Tax Payable,Liability,BS,Credit,50000.0,0.0,0.0,50000.0
+2025-07,2350,Sales Tax Payable,Liability,BS,Credit,-72438.68,72438.68,8190.0,-8190.0
+2025-07,2400,Operating Lease Liability - Current,Liability,BS,Credit,-203525.14,28840.0,6435.18,-181120.32
+2025-07,2600,Deferred Income Tax Liability,Liability,BS,Credit,-75999.77,0.0,0.0,-75999.77
+2025-07,2700,Operating Lease Liability - Noncurrent,Liability,BS,Credit,-928488.27,0.0,0.0,-928488.27
+2025-07,3000,Common Stock & APIC,Equity,BS,Credit,-105938259.35,0.0,120846.88,-106059106.23
+2025-07,3100,Retained Earnings,Equity,BS,Credit,20466689.69,0.0,0.0,20466689.69
+2025-07,4000,Revenue - SaaS Subscription,Revenue,PL,Credit,-10943109.28,0.0,2688045.71,-13631154.99
+2025-07,4010,Revenue - Usage,Revenue,PL,Credit,-10580561.21,0.0,1795524.48,-12376085.69
+2025-07,4020,Revenue - Hardware,Revenue,PL,Credit,-6663258.27,0.0,739283.72,-7402541.99
+2025-07,4030,Revenue - Implementation Services,Revenue,PL,Credit,-1965887.53,0.0,536247.3,-2502134.83
+2025-07,4040,Revenue - Support & Maintenance,Revenue,PL,Credit,-2324290.0,0.0,497891.91,-2822181.91
+2025-07,4090,Contra Revenue - Customer Credits & Research Grants,Revenue,PL,Credit,0.0,0.0,0.0,0.0
+2025-07,4100,Interest Income,Other Income,PL,Credit,-76780.56,0.0,20034.85,-96815.41
+2025-07,5000,Cost of Revenue - Baseten,Cost of Revenue,PL,Debit,870133.24,358929.98,149329.89,1079733.33
+2025-07,5005,Cost of Revenue - CoreWeave,Cost of Revenue,PL,Debit,0.0,0.0,0.0,0.0
+2025-07,5007,Cost of Revenue - Telephony (SkyDial),Cost of Revenue,PL,Debit,26249.24,4387.07,0.0,30636.31
+2025-07,5010,Cost of Revenue - Anthropic,Cost of Revenue,PL,Debit,2524604.49,986861.68,445543.83,3065922.34
+2025-07,5020,Cost of Revenue - OpenAI,Cost of Revenue,PL,Debit,1732151.6,725133.52,344149.39,2113135.73
+2025-07,5030,Cost of Revenue - Google Cloud,Cost of Revenue,PL,Debit,2196254.32,873830.32,390022.29,2680062.35
+2025-07,5040,Cost of Revenue - AWS,Cost of Revenue,PL,Debit,1314391.29,543071.75,248061.41,1609401.63
+2025-07,5050,Cost of Revenue - Hardware,Cost of Revenue,PL,Debit,2113440.0,227220.0,0.0,2340660.0
+2025-07,5060,Cost of Revenue - Personnel (Support & Infra Ops),Cost of Revenue,PL,Debit,3049030.41,853126.66,273063.91,3629093.16
+2025-07,5070,Cost of Revenue - Freight & Fulfillment,Cost of Revenue,PL,Debit,45779.95,10282.37,0.0,56062.32
+2025-07,5090,Cost of Revenue - Partner Revenue Share,Cost of Revenue,PL,Debit,57548.14,13887.92,0.0,71436.06
+2025-07,6000,Salaries & Wages,Operating Expense,PL,Debit,20893801.94,6345583.05,2262415.47,24976969.52
+2025-07,6010,Employer Payroll Taxes,Operating Expense,PL,Debit,1743619.52,311722.0,0.0,2055341.52
+2025-07,6020,Employee Benefits,Operating Expense,PL,Debit,2717658.95,465555.98,0.0,3183214.93
+2025-07,6070,Stock-Based Compensation,Operating Expense,PL,Debit,494983.93,109080.73,0.0,604064.66
+2025-07,6100,Legal Fees,Operating Expense,PL,Debit,200619.68,62443.6,33692.63,229370.65
+2025-07,6200,Consulting Fees,Operating Expense,PL,Debit,262928.16,71743.42,37000.0,297671.58
+2025-07,6300,Software & Subscriptions,Operating Expense,PL,Debit,95728.21,14613.96,0.0,110342.17
+2025-07,6400,Insurance,Operating Expense,PL,Debit,25000.02,4166.63,0.0,29166.65
+2025-07,6500,Rent,Operating Expense,PL,Debit,178386.96,29731.16,0.0,208118.12
+2025-07,6600,Depreciation Expense,Operating Expense,PL,Debit,45230.25,9130.97,0.0,54361.22
+2025-07,6700,Marketing,Operating Expense,PL,Debit,331620.46,52221.11,0.0,383841.57
+2025-07,6750,"Travel, Meals & Entertainment",Operating Expense,PL,Debit,76256.2,9510.36,0.0,85766.56
+2025-07,6760,Recruiting & Training,Operating Expense,PL,Debit,75976.39,5203.99,0.0,81180.38
+2025-07,6770,Office Supplies & Small Equipment,Operating Expense,PL,Debit,26550.07,6943.94,0.0,33494.01
+2025-07,6780,"Facilities, Utilities & Maintenance",Operating Expense,PL,Debit,72225.26,29292.93,0.0,101518.19
+2025-07,6800,Bank Fees,Operating Expense,PL,Debit,900.0,150.0,0.0,1050.0
+2025-07,6850,Loss on Disposal of Fixed Assets,Operating Expense,PL,Debit,0.0,0.0,0.0,0.0
+2025-07,6900,Income Tax Expense - Current,Income Tax,PL,Debit,0.0,0.0,0.0,0.0
+2025-07,6910,Income Tax Expense - Deferred,Income Tax,PL,Debit,20573.64,0.0,0.0,20573.64
+2025-08,1000,Cash - Operating (First Harbor Bank),Asset,BS,Debit,92953105.55,8056515.34,9848193.97,91161426.92
+2025-08,1010,Cash - Customer Deposit Account (First Harbor Bank),Asset,BS,Debit,0.0,271700.04,0.0,271700.04
+2025-08,1100,Accounts Receivable,Asset,BS,Debit,6940135.79,6960027.12,8036846.57,5863316.34
+2025-08,1200,Unbilled Receivables,Asset,BS,Debit,147802.06,105279.88,147802.06,105279.88
+2025-08,1250,Contract Assets,Asset,BS,Debit,902442.77,1006984.2,902442.77,1006984.2
+2025-08,1300,Inventory - Hardware,Asset,BS,Debit,289860.0,888000.0,315060.0,862800.0
+2025-08,1400,Prepaid Expenses,Asset,BS,Debit,142500.0,0.0,14800.0,127700.0
+2025-08,1450,Prepayments & Vendor Deposits,Asset,BS,Debit,14363.69,0.0,4837.61,9526.08
+2025-08,1500,Short-term Investments,Asset,BS,Debit,2934783.33,11108.33,0.0,2945891.66
+2025-08,1600,Loan Receivable,Asset,BS,Debit,274562.51,0.0,10795.96,263766.55
+2025-08,1700,Fixed Assets - Computer & Server Equipment,Asset,BS,Debit,393000.0,5600.0,0.0,398600.0
+2025-08,1710,Fixed Assets - Furniture & Fixtures,Asset,BS,Debit,60000.0,0.0,0.0,60000.0
+2025-08,1750,Accumulated Depreciation,Contra-Asset,BS,Credit,-97427.3,0.0,9286.53,-106713.83
+2025-08,1800,Long-term Investments,Asset,BS,Debit,2500000.0,0.0,0.0,2500000.0
+2025-08,1850,Operating Lease Right-of-Use Asset,Asset,BS,Debit,1082596.55,0.0,23426.68,1059169.87
+2025-08,2000,Accounts Payable,Liability,BS,Credit,-2672223.89,3203593.41,3819360.24,-3287990.72
+2025-08,2010,Ramp Card Payable,Liability,BS,Credit,-11387.43,11387.43,9037.32,-9037.32
+2025-08,2100,Accrued Expenses - Legal,Liability,BS,Credit,-30097.52,30097.52,21703.09,-21703.09
+2025-08,2110,Accrued Expenses - Salaries & Wages,Liability,BS,Credit,-3167364.79,3167364.79,1266956.49,-1266956.49
+2025-08,2115,Accrued Benefits (Cigna / Principal),Liability,BS,Credit,0.0,810567.92,810567.92,0.0
+2025-08,2120,Accrued Expenses - Consulting,Liability,BS,Credit,-32250.0,32250.0,30750.0,-30750.0
+2025-08,2130,Accrued Expenses - Compute / Cloud,Liability,BS,Credit,-1876286.28,1876286.28,1936629.97,-1936629.97
+2025-08,2150,Accrued Partner Fees (revenue share),Liability,BS,Credit,-13887.92,0.0,14980.42,-28868.34
+2025-08,2200,Deferred Revenue,Liability,BS,Credit,-24299286.0,7372327.51,7800655.91,-24727614.4
+2025-08,2250,Customer Deposits,Liability,BS,Credit,0.0,0.0,271700.04,-271700.04
+2025-08,2300,Income Tax Payable,Liability,BS,Credit,50000.0,0.0,0.0,50000.0
+2025-08,2350,Sales Tax Payable,Liability,BS,Credit,-8190.0,0.0,18553.35,-26743.35
+2025-08,2400,Operating Lease Liability - Current,Liability,BS,Credit,-181120.32,28840.0,6304.48,-158584.8
+2025-08,2600,Deferred Income Tax Liability,Liability,BS,Credit,-75999.77,0.0,0.0,-75999.77
+2025-08,2700,Operating Lease Liability - Noncurrent,Liability,BS,Credit,-928488.27,0.0,0.0,-928488.27
+2025-08,3000,Common Stock & APIC,Equity,BS,Credit,-106059106.23,0.0,119183.09,-106178289.32
+2025-08,3100,Retained Earnings,Equity,BS,Credit,20466689.69,0.0,0.0,20466689.69
+2025-08,4000,Revenue - SaaS Subscription,Revenue,PL,Credit,-13631154.99,0.0,2839619.11,-16470774.1
+2025-08,4010,Revenue - Usage,Revenue,PL,Credit,-12376085.69,0.0,1778437.97,-14154523.66
+2025-08,4020,Revenue - Hardware,Revenue,PL,Credit,-7402541.99,0.0,907827.96,-8310369.95
+2025-08,4030,Revenue - Implementation Services,Revenue,PL,Credit,-2502134.83,0.0,527050.02,-3029184.85
+2025-08,4040,Revenue - Support & Maintenance,Revenue,PL,Credit,-2822181.91,0.0,522229.56,-3344411.47
+2025-08,4090,Contra Revenue - Customer Credits & Research Grants,Revenue,PL,Credit,0.0,0.0,0.0,0.0
+2025-08,4100,Interest Income,Other Income,PL,Credit,-96815.41,0.0,19981.14,-116796.55
+2025-08,5000,Cost of Revenue - Baseten,Cost of Revenue,PL,Debit,1079733.33,397056.65,208237.05,1268552.93
+2025-08,5005,Cost of Revenue - CoreWeave,Cost of Revenue,PL,Debit,0.0,0.0,0.0,0.0
+2025-08,5007,Cost of Revenue - Telephony (SkyDial),Cost of Revenue,PL,Debit,30636.31,4837.61,0.0,35473.92
+2025-08,5010,Cost of Revenue - Anthropic,Cost of Revenue,PL,Debit,3065922.34,1119803.48,529292.95,3656432.87
+2025-08,5020,Cost of Revenue - OpenAI,Cost of Revenue,PL,Debit,2113135.73,752273.23,376950.15,2488458.81
+2025-08,5030,Cost of Revenue - Google Cloud,Cost of Revenue,PL,Debit,2680062.35,994109.26,473854.11,3200317.5
+2025-08,5040,Cost of Revenue - AWS,Cost of Revenue,PL,Debit,1609401.63,573119.38,287952.02,1894568.99
+2025-08,5050,Cost of Revenue - Hardware,Cost of Revenue,PL,Debit,2340660.0,315060.0,0.0,2655720.0
+2025-08,5060,Cost of Revenue - Personnel (Support & Infra Ops),Cost of Revenue,PL,Debit,3629093.16,942384.98,340712.28,4230765.86
+2025-08,5070,Cost of Revenue - Freight & Fulfillment,Cost of Revenue,PL,Debit,56062.32,16254.5,0.0,72316.82
+2025-08,5090,Cost of Revenue - Partner Revenue Share,Cost of Revenue,PL,Debit,71436.06,14980.42,0.0,86416.48
+2025-08,6000,Salaries & Wages,Operating Expense,PL,Debit,24976969.52,6626911.34,2826652.51,28777228.35
+2025-08,6010,Employer Payroll Taxes,Operating Expense,PL,Debit,2055341.52,421750.41,0.0,2477091.93
+2025-08,6020,Employee Benefits,Operating Expense,PL,Debit,3183214.93,725030.81,0.0,3908245.74
+2025-08,6070,Stock-Based Compensation,Operating Expense,PL,Debit,604064.66,119183.09,0.0,723247.75
+2025-08,6100,Legal Fees,Operating Expense,PL,Debit,229370.65,52710.13,30097.52,251983.26
+2025-08,6200,Consulting Fees,Operating Expense,PL,Debit,297671.58,68733.08,32250.0,334154.66
+2025-08,6300,Software & Subscriptions,Operating Expense,PL,Debit,110342.17,20700.89,0.0,131043.06
+2025-08,6400,Insurance,Operating Expense,PL,Debit,29166.65,4300.0,0.0,33466.65
+2025-08,6500,Rent,Operating Expense,PL,Debit,208118.12,29731.16,0.0,237849.28
+2025-08,6600,Depreciation Expense,Operating Expense,PL,Debit,54361.22,9286.53,0.0,63647.75
+2025-08,6700,Marketing,Operating Expense,PL,Debit,383841.57,30214.21,0.0,414055.78
+2025-08,6750,"Travel, Meals & Entertainment",Operating Expense,PL,Debit,85766.56,12435.49,0.0,98202.05
+2025-08,6760,Recruiting & Training,Operating Expense,PL,Debit,81180.38,32533.26,0.0,113713.64
+2025-08,6770,Office Supplies & Small Equipment,Operating Expense,PL,Debit,33494.01,9045.18,0.0,42539.19
+2025-08,6780,"Facilities, Utilities & Maintenance",Operating Expense,PL,Debit,101518.19,10493.96,0.0,112012.15
+2025-08,6800,Bank Fees,Operating Expense,PL,Debit,1050.0,150.0,0.0,1200.0
+2025-08,6850,Loss on Disposal of Fixed Assets,Operating Expense,PL,Debit,0.0,0.0,0.0,0.0
+2025-08,6900,Income Tax Expense - Current,Income Tax,PL,Debit,0.0,0.0,0.0,0.0
+2025-08,6910,Income Tax Expense - Deferred,Income Tax,PL,Debit,20573.64,0.0,0.0,20573.64
+2025-09,1000,Cash - Operating (First Harbor Bank),Asset,BS,Debit,91161426.92,6308849.91,7310957.75,90159319.08
+2025-09,1010,Cash - Customer Deposit Account (First Harbor Bank),Asset,BS,Debit,271700.04,0.0,271700.04,0.0
+2025-09,1100,Accounts Receivable,Asset,BS,Debit,5863316.34,8429824.86,6285265.14,8007876.06
+2025-09,1200,Unbilled Receivables,Asset,BS,Debit,105279.88,13114.72,105279.88,13114.72
+2025-09,1250,Contract Assets,Asset,BS,Debit,1006984.2,1362554.88,1006984.2,1362554.88
+2025-09,1300,Inventory - Hardware,Asset,BS,Debit,862800.0,918000.0,1017180.0,763620.0
+2025-09,1400,Prepaid Expenses,Asset,BS,Debit,127700.0,0.0,14800.0,112900.0
+2025-09,1450,Prepayments & Vendor Deposits,Asset,BS,Debit,9526.08,0.0,4947.88,4578.2
+2025-09,1500,Short-term Investments,Asset,BS,Debit,2945891.66,10750.0,0.0,2956641.66
+2025-09,1600,Loan Receivable,Asset,BS,Debit,263766.55,0.0,10849.94,252916.61
+2025-09,1700,Fixed Assets - Computer & Server Equipment,Asset,BS,Debit,398600.0,2800.0,0.0,401400.0
+2025-09,1710,Fixed Assets - Furniture & Fixtures,Asset,BS,Debit,60000.0,0.0,0.0,60000.0
+2025-09,1750,Accumulated Depreciation,Contra-Asset,BS,Credit,-106713.83,0.0,9364.31,-116078.14
+2025-09,1800,Long-term Investments,Asset,BS,Debit,2500000.0,0.0,0.0,2500000.0
+2025-09,1850,Operating Lease Right-of-Use Asset,Asset,BS,Debit,1059169.87,0.0,23558.13,1035611.74
+2025-09,2000,Accounts Payable,Liability,BS,Credit,-3287990.72,2747170.13,3661899.28,-4202719.87
+2025-09,2010,Ramp Card Payable,Liability,BS,Credit,-9037.32,9037.32,9187.0,-9187.0
+2025-09,2100,Accrued Expenses - Legal,Liability,BS,Credit,-21703.09,21703.09,28962.44,-28962.44
+2025-09,2110,Accrued Expenses - Salaries & Wages,Liability,BS,Credit,-1266956.49,1266956.49,1657952.88,-1657952.88
+2025-09,2115,Accrued Benefits (Cigna / Principal),Liability,BS,Credit,0.0,553984.3,553984.3,0.0
+2025-09,2120,Accrued Expenses - Consulting,Liability,BS,Credit,-30750.0,30750.0,20500.0,-20500.0
+2025-09,2130,Accrued Expenses - Compute / Cloud,Liability,BS,Credit,-1936629.97,1936629.97,2159575.04,-2159575.04
+2025-09,2150,Accrued Partner Fees (revenue share),Liability,BS,Credit,-28868.34,0.0,16387.23,-45255.57
+2025-09,2200,Deferred Revenue,Liability,BS,Credit,-24727614.4,9235891.03,9662729.96,-25154453.33
+2025-09,2250,Customer Deposits,Liability,BS,Credit,-271700.04,271700.04,0.0,0.0
+2025-09,2300,Income Tax Payable,Liability,BS,Credit,50000.0,25000.0,0.0,75000.0
+2025-09,2350,Sales Tax Payable,Liability,BS,Credit,-26743.35,0.0,24369.9,-51113.25
+2025-09,2400,Operating Lease Liability - Current,Liability,BS,Credit,-158584.8,28840.0,6173.03,-135917.83
+2025-09,2600,Deferred Income Tax Liability,Liability,BS,Credit,-75999.77,3482.18,0.0,-72517.59
+2025-09,2700,Operating Lease Liability - Noncurrent,Liability,BS,Credit,-928488.27,0.0,0.0,-928488.27
+2025-09,3000,Common Stock & APIC,Equity,BS,Credit,-106178289.32,0.0,134236.6,-106312525.92
+2025-09,3100,Retained Earnings,Equity,BS,Credit,20466689.69,0.0,0.0,20466689.69
+2025-09,4000,Revenue - SaaS Subscription,Revenue,PL,Credit,-16470774.1,0.0,3084298.23,-19555072.33
+2025-09,4010,Revenue - Usage,Revenue,PL,Credit,-14154523.66,0.0,2016416.62,-16170940.28
+2025-09,4020,Revenue - Hardware,Revenue,PL,Credit,-8310369.95,0.0,2002877.24,-10313247.19
+2025-09,4030,Revenue - Implementation Services,Revenue,PL,Credit,-3029184.85,0.0,578738.12,-3607922.97
+2025-09,4040,Revenue - Support & Maintenance,Revenue,PL,Credit,-3344411.47,0.0,559691.34,-3904102.81
+2025-09,4090,Contra Revenue - Customer Credits & Research Grants,Revenue,PL,Credit,0.0,0.0,0.0,0.0
+2025-09,4100,Interest Income,Other Income,PL,Credit,-116796.55,0.0,19568.83,-136365.38
+2025-09,5000,Cost of Revenue - Baseten,Cost of Revenue,PL,Debit,1268552.93,399884.54,186609.26,1481828.21
+2025-09,5005,Cost of Revenue - CoreWeave,Cost of Revenue,PL,Debit,0.0,0.0,0.0,0.0
+2025-09,5007,Cost of Revenue - Telephony (SkyDial),Cost of Revenue,PL,Debit,35473.92,4947.88,0.0,40421.8
+2025-09,5010,Cost of Revenue - Anthropic,Cost of Revenue,PL,Debit,3656432.87,1257227.96,575672.68,4337988.15
+2025-09,5020,Cost of Revenue - OpenAI,Cost of Revenue,PL,Debit,2488458.81,814835.69,375205.23,2928089.27
+2025-09,5030,Cost of Revenue - Google Cloud,Cost of Revenue,PL,Debit,3200317.5,1034095.82,518216.64,3716196.68
+2025-09,5040,Cost of Revenue - AWS,Cost of Revenue,PL,Debit,1894568.99,612795.67,280926.16,2226438.5
+2025-09,5050,Cost of Revenue - Hardware,Cost of Revenue,PL,Debit,2655720.0,1017180.0,0.0,3672900.0
+2025-09,5060,Cost of Revenue - Personnel (Support & Infra Ops),Cost of Revenue,PL,Debit,4230765.86,731200.4,137167.64,4824798.62
+2025-09,5070,Cost of Revenue - Freight & Fulfillment,Cost of Revenue,PL,Debit,72316.82,8172.28,0.0,80489.1
+2025-09,5090,Cost of Revenue - Partner Revenue Share,Cost of Revenue,PL,Debit,86416.48,16387.23,0.0,102803.71
+2025-09,6000,Salaries & Wages,Operating Expense,PL,Debit,28777228.35,5240413.41,1129788.85,32887852.91
+2025-09,6010,Employer Payroll Taxes,Operating Expense,PL,Debit,2477091.93,278175.47,0.0,2755267.4
+2025-09,6020,Employee Benefits,Operating Expense,PL,Debit,3908245.74,497358.2,0.0,4405603.94
+2025-09,6070,Stock-Based Compensation,Operating Expense,PL,Debit,723247.75,130454.53,133.93,853568.35
+2025-09,6100,Legal Fees,Operating Expense,PL,Debit,251983.26,51314.91,21703.09,281595.08
+2025-09,6200,Consulting Fees,Operating Expense,PL,Debit,334154.66,78214.35,30750.0,381619.01
+2025-09,6300,Software & Subscriptions,Operating Expense,PL,Debit,131043.06,13831.44,0.0,144874.5
+2025-09,6400,Insurance,Operating Expense,PL,Debit,33466.65,4300.0,0.0,37766.65
+2025-09,6500,Rent,Operating Expense,PL,Debit,237849.28,29731.16,0.0,267580.44
+2025-09,6600,Depreciation Expense,Operating Expense,PL,Debit,63647.75,9364.31,0.0,73012.06
+2025-09,6700,Marketing,Operating Expense,PL,Debit,414055.78,56275.4,0.0,470331.18
+2025-09,6750,"Travel, Meals & Entertainment",Operating Expense,PL,Debit,98202.05,16838.8,0.0,115040.85
+2025-09,6760,Recruiting & Training,Operating Expense,PL,Debit,113713.64,20240.07,0.0,133953.71
+2025-09,6770,Office Supplies & Small Equipment,Operating Expense,PL,Debit,42539.19,6323.53,0.0,48862.72
+2025-09,6780,"Facilities, Utilities & Maintenance",Operating Expense,PL,Debit,112012.15,11339.0,0.0,123351.15
+2025-09,6800,Bank Fees,Operating Expense,PL,Debit,1200.0,150.0,0.0,1350.0
+2025-09,6850,Loss on Disposal of Fixed Assets,Operating Expense,PL,Debit,0.0,0.0,0.0,0.0
+2025-09,6900,Income Tax Expense - Current,Income Tax,PL,Debit,0.0,0.0,0.0,0.0
+2025-09,6910,Income Tax Expense - Deferred,Income Tax,PL,Debit,20573.64,0.0,3482.18,17091.46
+2025-10,1000,Cash - Operating (First Harbor Bank),Asset,BS,Debit,90159319.08,7414456.04,10193727.09,87380048.03
+2025-10,1010,Cash - Customer Deposit Account (First Harbor Bank),Asset,BS,Debit,0.0,0.0,0.0,0.0
+2025-10,1100,Accounts Receivable,Asset,BS,Debit,8007876.06,13335142.05,7390949.92,13952068.19
+2025-10,1200,Unbilled Receivables,Asset,BS,Debit,13114.72,18189.52,13114.72,18189.52
+2025-10,1250,Contract Assets,Asset,BS,Debit,1362554.88,1344452.89,1362554.88,1344452.89
+2025-10,1300,Inventory - Hardware,Asset,BS,Debit,763620.0,1170000.0,889740.0,1043880.0
+2025-10,1400,Prepaid Expenses,Asset,BS,Debit,112900.0,0.0,14800.0,98100.0
+2025-10,1450,Prepayments & Vendor Deposits,Asset,BS,Debit,4578.2,15000.0,4360.51,15217.69
+2025-10,1500,Short-term Investments,Asset,BS,Debit,2956641.66,11108.34,0.0,2967750.0
+2025-10,1600,Loan Receivable,Asset,BS,Debit,252916.61,0.0,10904.19,242012.42
+2025-10,1700,Fixed Assets - Computer & Server Equipment,Asset,BS,Debit,401400.0,47800.0,0.0,449200.0
+2025-10,1710,Fixed Assets - Furniture & Fixtures,Asset,BS,Debit,60000.0,0.0,0.0,60000.0
+2025-10,1750,Accumulated Depreciation,Contra-Asset,BS,Credit,-116078.14,0.0,10192.09,-126270.23
+2025-10,1800,Long-term Investments,Asset,BS,Debit,2500000.0,0.0,0.0,2500000.0
+2025-10,1850,Operating Lease Right-of-Use Asset,Asset,BS,Debit,1035611.74,0.0,23690.36,1011921.38
+2025-10,2000,Accounts Payable,Liability,BS,Credit,-4202719.87,5458261.83,4286241.52,-3030699.56
+2025-10,2010,Ramp Card Payable,Liability,BS,Credit,-9187.0,9187.0,9129.21,-9129.21
+2025-10,2100,Accrued Expenses - Legal,Liability,BS,Credit,-28962.44,28962.44,41747.81,-41747.81
+2025-10,2110,Accrued Expenses - Salaries & Wages,Liability,BS,Credit,-1657952.88,1657952.88,2284241.57,-2284241.57
+2025-10,2115,Accrued Benefits (Cigna / Principal),Liability,BS,Credit,0.0,566963.57,566963.57,0.0
+2025-10,2120,Accrued Expenses - Consulting,Liability,BS,Credit,-20500.0,20500.0,31250.0,-31250.0
+2025-10,2130,Accrued Expenses - Compute / Cloud,Liability,BS,Credit,-2159575.04,2159575.04,2010443.0,-2010443.0
+2025-10,2150,Accrued Partner Fees (revenue share),Liability,BS,Credit,-45255.57,45255.57,17740.97,-17740.97
+2025-10,2200,Deferred Revenue,Liability,BS,Credit,-25154453.33,10498119.45,14586615.84,-29242949.72
+2025-10,2250,Customer Deposits,Liability,BS,Credit,0.0,0.0,0.0,0.0
+2025-10,2300,Income Tax Payable,Liability,BS,Credit,75000.0,0.0,0.0,75000.0
+2025-10,2350,Sales Tax Payable,Liability,BS,Credit,-51113.25,51113.25,92964.38,-92964.38
+2025-10,2400,Operating Lease Liability - Current,Liability,BS,Credit,-135917.83,28840.0,6040.8,-113118.63
+2025-10,2600,Deferred Income Tax Liability,Liability,BS,Credit,-72517.59,0.0,0.0,-72517.59
+2025-10,2700,Operating Lease Liability - Noncurrent,Liability,BS,Credit,-928488.27,0.0,0.0,-928488.27
+2025-10,3000,Common Stock & APIC,Equity,BS,Credit,-106312525.92,0.0,141098.64,-106453624.56
+2025-10,3100,Retained Earnings,Equity,BS,Credit,20466689.69,0.0,0.0,20466689.69
+2025-10,4000,Revenue - SaaS Subscription,Revenue,PL,Credit,-19555072.33,0.0,3277323.5,-22832395.83
+2025-10,4010,Revenue - Usage,Revenue,PL,Credit,-16170940.28,0.0,2157189.15,-18328129.43
+2025-10,4020,Revenue - Hardware,Revenue,PL,Credit,-10313247.19,0.0,2588887.69,-12902134.88
+2025-10,4030,Revenue - Implementation Services,Revenue,PL,Credit,-3607922.97,0.0,531117.88,-4139040.85
+2025-10,4040,Revenue - Support & Maintenance,Revenue,PL,Credit,-3904102.81,0.0,586135.87,-4490238.68
+2025-10,4090,Contra Revenue - Customer Credits & Research Grants,Revenue,PL,Credit,0.0,0.0,0.0,0.0
+2025-10,4100,Interest Income,Other Income,PL,Credit,-136365.38,0.0,19872.92,-156238.3
+2025-10,5000,Cost of Revenue - Baseten,Cost of Revenue,PL,Debit,1481828.21,421757.4,212476.87,1691108.74
+2025-10,5005,Cost of Revenue - CoreWeave,Cost of Revenue,PL,Debit,0.0,0.0,0.0,0.0
+2025-10,5007,Cost of Revenue - Telephony (SkyDial),Cost of Revenue,PL,Debit,40421.8,4360.51,0.0,44782.31
+2025-10,5010,Cost of Revenue - Anthropic,Cost of Revenue,PL,Debit,4337988.15,1322781.2,677527.24,4983242.11
+2025-10,5020,Cost of Revenue - OpenAI,Cost of Revenue,PL,Debit,2928089.27,811968.7,428649.24,3311408.73
+2025-10,5030,Cost of Revenue - Google Cloud,Cost of Revenue,PL,Debit,3716196.68,1006910.43,515248.65,4207858.46
+2025-10,5040,Cost of Revenue - AWS,Cost of Revenue,PL,Debit,2226438.5,639724.77,325673.04,2540490.23
+2025-10,5050,Cost of Revenue - Hardware,Cost of Revenue,PL,Debit,3672900.0,889740.0,0.0,4562640.0
+2025-10,5060,Cost of Revenue - Personnel (Support & Infra Ops),Cost of Revenue,PL,Debit,4824798.62,814141.06,180435.94,5458503.74
+2025-10,5070,Cost of Revenue - Freight & Fulfillment,Cost of Revenue,PL,Debit,80489.1,20502.94,0.0,100992.04
+2025-10,5090,Cost of Revenue - Partner Revenue Share,Cost of Revenue,PL,Debit,102803.71,17740.97,0.0,120544.68
+2025-10,6000,Salaries & Wages,Operating Expense,PL,Debit,32887852.91,5894316.35,1477516.94,37304652.32
+2025-10,6010,Employer Payroll Taxes,Operating Expense,PL,Debit,2755267.4,314973.69,0.0,3070241.09
+2025-10,6020,Employee Benefits,Operating Expense,PL,Debit,4405603.94,508489.05,0.0,4914092.99
+2025-10,6070,Stock-Based Compensation,Operating Expense,PL,Debit,853568.35,137261.29,0.0,990829.64
+2025-10,6100,Legal Fees,Operating Expense,PL,Debit,281595.08,69804.19,28962.44,322436.83
+2025-10,6200,Consulting Fees,Operating Expense,PL,Debit,381619.01,67796.29,20500.0,428915.3
+2025-10,6300,Software & Subscriptions,Operating Expense,PL,Debit,144874.5,12677.65,0.0,157552.15
+2025-10,6400,Insurance,Operating Expense,PL,Debit,37766.65,4300.0,0.0,42066.65
+2025-10,6500,Rent,Operating Expense,PL,Debit,267580.44,29731.16,0.0,297311.6
+2025-10,6600,Depreciation Expense,Operating Expense,PL,Debit,73012.06,10192.09,0.0,83204.15
+2025-10,6700,Marketing,Operating Expense,PL,Debit,470331.18,69473.11,0.0,539804.29
+2025-10,6750,"Travel, Meals & Entertainment",Operating Expense,PL,Debit,115040.85,8015.18,0.0,123056.03
+2025-10,6760,Recruiting & Training,Operating Expense,PL,Debit,133953.71,35875.4,0.0,169829.11
+2025-10,6770,Office Supplies & Small Equipment,Operating Expense,PL,Debit,48862.72,12204.43,0.0,61067.15
+2025-10,6780,"Facilities, Utilities & Maintenance",Operating Expense,PL,Debit,123351.15,10260.71,0.0,133611.86
+2025-10,6800,Bank Fees,Operating Expense,PL,Debit,1350.0,150.0,0.0,1500.0
+2025-10,6850,Loss on Disposal of Fixed Assets,Operating Expense,PL,Debit,0.0,0.0,0.0,0.0
+2025-10,6900,Income Tax Expense - Current,Income Tax,PL,Debit,0.0,0.0,0.0,0.0
+2025-10,6910,Income Tax Expense - Deferred,Income Tax,PL,Debit,17091.46,0.0,0.0,17091.46
+2025-11,1000,Cash - Operating (First Harbor Bank),Asset,BS,Debit,87380048.03,13146067.48,7829874.04,92696241.47
+2025-11,1010,Cash - Customer Deposit Account (First Harbor Bank),Asset,BS,Debit,0.0,207900.0,0.0,207900.0
+2025-11,1100,Accounts Receivable,Asset,BS,Debit,13952068.19,11625413.84,13124910.96,12452571.07
+2025-11,1200,Unbilled Receivables,Asset,BS,Debit,18189.52,17661.95,18189.52,17661.95
+2025-11,1250,Contract Assets,Asset,BS,Debit,1344452.89,1897976.04,1344452.89,1897976.04
+2025-11,1300,Inventory - Hardware,Asset,BS,Debit,1043880.0,504000.0,1244640.0,303240.0
+2025-11,1400,Prepaid Expenses,Asset,BS,Debit,98100.0,0.0,14800.0,83300.0
+2025-11,1450,Prepayments & Vendor Deposits,Asset,BS,Debit,15217.69,0.0,3870.72,11346.97
+2025-11,1500,Short-term Investments,Asset,BS,Debit,2967750.0,10750.0,0.0,2978500.0
+2025-11,1600,Loan Receivable,Asset,BS,Debit,242012.42,0.0,10958.71,231053.71
+2025-11,1700,Fixed Assets - Computer & Server Equipment,Asset,BS,Debit,449200.0,14000.0,0.0,463200.0
+2025-11,1710,Fixed Assets - Furniture & Fixtures,Asset,BS,Debit,60000.0,0.0,0.0,60000.0
+2025-11,1750,Accumulated Depreciation,Contra-Asset,BS,Credit,-126270.23,0.0,10580.98,-136851.21
+2025-11,1800,Long-term Investments,Asset,BS,Debit,2500000.0,0.0,0.0,2500000.0
+2025-11,1850,Operating Lease Right-of-Use Asset,Asset,BS,Debit,1011921.38,0.0,23823.35,988098.03
+2025-11,2000,Accounts Payable,Liability,BS,Credit,-3030699.56,3064684.15,3399997.88,-3366013.29
+2025-11,2010,Ramp Card Payable,Liability,BS,Credit,-9129.21,9129.21,12257.85,-12257.85
+2025-11,2100,Accrued Expenses - Legal,Liability,BS,Credit,-41747.81,41747.81,39901.06,-39901.06
+2025-11,2110,Accrued Expenses - Salaries & Wages,Liability,BS,Credit,-2284241.57,2284241.57,2720396.08,-2720396.08
+2025-11,2115,Accrued Benefits (Cigna / Principal),Liability,BS,Credit,0.0,587575.56,587575.56,0.0
+2025-11,2120,Accrued Expenses - Consulting,Liability,BS,Credit,-31250.0,31250.0,33500.0,-33500.0
+2025-11,2130,Accrued Expenses - Compute / Cloud,Liability,BS,Credit,-2010443.0,2010443.0,2356947.84,-2356947.84
+2025-11,2150,Accrued Partner Fees (revenue share),Liability,BS,Credit,-17740.97,0.0,19077.51,-36818.48
+2025-11,2200,Deferred Revenue,Liability,BS,Credit,-29242949.72,11494641.56,13414637.86,-31162946.02
+2025-11,2250,Customer Deposits,Liability,BS,Credit,0.0,0.0,207900.0,-207900.0
+2025-11,2300,Income Tax Payable,Liability,BS,Credit,75000.0,0.0,0.0,75000.0
+2025-11,2350,Sales Tax Payable,Liability,BS,Credit,-92964.38,0.0,90562.5,-183526.88
+2025-11,2400,Operating Lease Liability - Current,Liability,BS,Credit,-113118.63,28840.0,5907.81,-90186.44
+2025-11,2600,Deferred Income Tax Liability,Liability,BS,Credit,-72517.59,0.0,0.0,-72517.59
+2025-11,2700,Operating Lease Liability - Noncurrent,Liability,BS,Credit,-928488.27,0.0,0.0,-928488.27
+2025-11,3000,Common Stock & APIC,Equity,BS,Credit,-106453624.56,0.0,147203.49,-106600828.05
+2025-11,3100,Retained Earnings,Equity,BS,Credit,20466689.69,0.0,0.0,20466689.69
+2025-11,4000,Revenue - SaaS Subscription,Revenue,PL,Credit,-22832395.83,0.0,3713248.19,-26545644.02
+2025-11,4010,Revenue - Usage,Revenue,PL,Credit,-18328129.43,0.0,2103235.13,-20431364.56
+2025-11,4020,Revenue - Hardware,Revenue,PL,Credit,-12902134.88,0.0,3007196.26,-15909331.14
+2025-11,4030,Revenue - Implementation Services,Revenue,PL,Credit,-4139040.85,0.0,679538.56,-4818579.41
+2025-11,4040,Revenue - Support & Maintenance,Revenue,PL,Credit,-4490238.68,0.0,664632.48,-5154871.16
+2025-11,4090,Contra Revenue - Customer Credits & Research Grants,Revenue,PL,Credit,0.0,0.0,0.0,0.0
+2025-11,4100,Interest Income,Other Income,PL,Credit,-156238.3,0.0,19460.06,-175698.36
+2025-11,5000,Cost of Revenue - Baseten,Cost of Revenue,PL,Debit,1691108.74,452410.55,204779.78,1938739.51
+2025-11,5005,Cost of Revenue - CoreWeave,Cost of Revenue,PL,Debit,0.0,0.0,0.0,0.0
+2025-11,5007,Cost of Revenue - Telephony (SkyDial),Cost of Revenue,PL,Debit,44782.31,3870.72,0.0,48653.03
+2025-11,5010,Cost of Revenue - Anthropic,Cost of Revenue,PL,Debit,4983242.11,1353669.5,628641.95,5708269.66
+2025-11,5020,Cost of Revenue - OpenAI,Cost of Revenue,PL,Debit,3311408.73,810066.07,379192.43,3742282.37
+2025-11,5030,Cost of Revenue - Google Cloud,Cost of Revenue,PL,Debit,4207858.46,1097091.56,488645.18,4816304.84
+2025-11,5040,Cost of Revenue - AWS,Cost of Revenue,PL,Debit,2540490.23,693335.9,309183.66,2924642.47
+2025-11,5050,Cost of Revenue - Hardware,Cost of Revenue,PL,Debit,4562640.0,1244640.0,0.0,5807280.0
+2025-11,5060,Cost of Revenue - Personnel (Support & Infra Ops),Cost of Revenue,PL,Debit,5458503.74,870306.56,247291.7,6081518.6
+2025-11,5070,Cost of Revenue - Freight & Fulfillment,Cost of Revenue,PL,Debit,100992.04,5670.88,0.0,106662.92
+2025-11,5090,Cost of Revenue - Partner Revenue Share,Cost of Revenue,PL,Debit,120544.68,19077.51,0.0,139622.19
+2025-11,6000,Salaries & Wages,Operating Expense,PL,Debit,37304652.32,6419341.55,2036949.87,41687044.0
+2025-11,6010,Employer Payroll Taxes,Operating Expense,PL,Debit,3070241.09,252656.81,0.0,3322897.9
+2025-11,6020,Employee Benefits,Operating Expense,PL,Debit,4914092.99,527412.4,0.0,5441505.39
+2025-11,6070,Stock-Based Compensation,Operating Expense,PL,Debit,990829.64,145715.74,0.0,1136545.38
+2025-11,6100,Legal Fees,Operating Expense,PL,Debit,322436.83,80887.61,41747.81,361576.63
+2025-11,6200,Consulting Fees,Operating Expense,PL,Debit,428915.3,80906.44,31250.0,478571.74
+2025-11,6300,Software & Subscriptions,Operating Expense,PL,Debit,157552.15,15265.04,0.0,172817.19
+2025-11,6400,Insurance,Operating Expense,PL,Debit,42066.65,4300.0,0.0,46366.65
+2025-11,6500,Rent,Operating Expense,PL,Debit,297311.6,29731.16,0.0,327042.76
+2025-11,6600,Depreciation Expense,Operating Expense,PL,Debit,83204.15,10580.98,0.0,93785.13
+2025-11,6700,Marketing,Operating Expense,PL,Debit,539804.29,84120.23,0.0,623924.52
+2025-11,6750,"Travel, Meals & Entertainment",Operating Expense,PL,Debit,123056.03,13838.2,0.0,136894.23
+2025-11,6760,Recruiting & Training,Operating Expense,PL,Debit,169829.11,6143.45,0.0,175972.56
+2025-11,6770,Office Supplies & Small Equipment,Operating Expense,PL,Debit,61067.15,5168.52,0.0,66235.67
+2025-11,6780,"Facilities, Utilities & Maintenance",Operating Expense,PL,Debit,133611.86,14280.12,0.0,147891.98
+2025-11,6800,Bank Fees,Operating Expense,PL,Debit,1500.0,150.0,0.0,1650.0
+2025-11,6850,Loss on Disposal of Fixed Assets,Operating Expense,PL,Debit,0.0,0.0,0.0,0.0
+2025-11,6900,Income Tax Expense - Current,Income Tax,PL,Debit,0.0,0.0,0.0,0.0
+2025-11,6910,Income Tax Expense - Deferred,Income Tax,PL,Debit,17091.46,0.0,0.0,17091.46
+2025-12,1000,Cash - Operating (First Harbor Bank),Asset,BS,Debit,92696241.47,12994421.14,8284246.08,97406416.53
+2025-12,1010,Cash - Customer Deposit Account (First Harbor Bank),Asset,BS,Debit,207900.0,0.0,207900.0,0.0
+2025-12,1100,Accounts Receivable,Asset,BS,Debit,12452571.07,8443115.58,12974752.37,7920934.28
+2025-12,1200,Unbilled Receivables,Asset,BS,Debit,17661.95,140885.38,17661.95,140885.38
+2025-12,1250,Contract Assets,Asset,BS,Debit,1897976.04,2044688.77,1897976.04,2044688.77
+2025-12,1300,Inventory - Hardware,Asset,BS,Debit,303240.0,477000.0,307860.0,472380.0
+2025-12,1400,Prepaid Expenses,Asset,BS,Debit,83300.0,12000.0,14800.0,80500.0
+2025-12,1450,Prepayments & Vendor Deposits,Asset,BS,Debit,11346.97,0.0,4752.93,6594.04
+2025-12,1500,Short-term Investments,Asset,BS,Debit,2978500.0,11108.33,0.0,2989608.33
+2025-12,1600,Loan Receivable,Asset,BS,Debit,231053.71,0.0,11013.5,220040.21
+2025-12,1700,Fixed Assets - Computer & Server Equipment,Asset,BS,Debit,463200.0,8400.0,0.0,471600.0
+2025-12,1710,Fixed Assets - Furniture & Fixtures,Asset,BS,Debit,60000.0,0.0,0.0,60000.0
+2025-12,1750,Accumulated Depreciation,Contra-Asset,BS,Credit,-136851.21,0.0,10814.31,-147665.52
+2025-12,1800,Long-term Investments,Asset,BS,Debit,2500000.0,0.0,0.0,2500000.0
+2025-12,1850,Operating Lease Right-of-Use Asset,Asset,BS,Debit,988098.03,0.0,23957.12,964140.91
+2025-12,2000,Accounts Payable,Liability,BS,Credit,-3366013.29,3396880.79,3732577.65,-3701710.15
+2025-12,2010,Ramp Card Payable,Liability,BS,Credit,-12257.85,12257.85,13907.0,-13907.0
+2025-12,2100,Accrued Expenses - Legal,Liability,BS,Credit,-39901.06,39901.06,23666.31,-23666.31
+2025-12,2110,Accrued Expenses - Salaries & Wages,Liability,BS,Credit,-2720396.08,2720396.08,3617502.6,-3617502.6
+2025-12,2115,Accrued Benefits (Cigna / Principal),Liability,BS,Credit,0.0,601205.16,601205.16,0.0
+2025-12,2120,Accrued Expenses - Consulting,Liability,BS,Credit,-33500.0,33500.0,56500.0,-56500.0
+2025-12,2130,Accrued Expenses - Compute / Cloud,Liability,BS,Credit,-2356947.84,2356947.84,2426448.72,-2426448.72
+2025-12,2150,Accrued Partner Fees (revenue share),Liability,BS,Credit,-36818.48,0.0,19077.51,-55895.99
+2025-12,2200,Deferred Revenue,Liability,BS,Credit,-31162946.02,10524301.62,10428247.4,-31066891.8
+2025-12,2250,Customer Deposits,Liability,BS,Credit,-207900.0,207900.0,0.0,0.0
+2025-12,2300,Income Tax Payable,Liability,BS,Credit,75000.0,25000.0,0.0,100000.0
+2025-12,2350,Sales Tax Payable,Liability,BS,Credit,-183526.88,0.0,41895.0,-225421.88
+2025-12,2400,Operating Lease Liability - Current,Liability,BS,Credit,-90186.44,28840.0,283962.73,-345309.17
+2025-12,2600,Deferred Income Tax Liability,Liability,BS,Credit,-72517.59,0.0,8108.65,-80626.24
+2025-12,2700,Operating Lease Liability - Noncurrent,Liability,BS,Credit,-928488.27,278188.69,0.0,-650299.58
+2025-12,3000,Common Stock & APIC,Equity,BS,Credit,-106600828.05,0.0,134132.94,-106734960.99
+2025-12,3100,Retained Earnings,Equity,BS,Credit,20466689.69,0.0,0.0,20466689.69
+2025-12,4000,Revenue - SaaS Subscription,Revenue,PL,Credit,-26545644.02,0.0,3832783.26,-30378427.28
+2025-12,4010,Revenue - Usage,Revenue,PL,Credit,-20431364.56,0.0,2305382.81,-22736747.37
+2025-12,4020,Revenue - Hardware,Revenue,PL,Credit,-15909331.14,0.0,1216039.0,-17125370.14
+2025-12,4030,Revenue - Implementation Services,Revenue,PL,Credit,-4818579.41,0.0,740292.18,-5558871.59
+2025-12,4040,Revenue - Support & Maintenance,Revenue,PL,Credit,-5154871.16,0.0,672713.71,-5827584.87
+2025-12,4090,Contra Revenue - Customer Credits & Research Grants,Revenue,PL,Credit,0.0,0.0,0.0,0.0
+2025-12,4100,Interest Income,Other Income,PL,Credit,-175698.36,0.0,19763.6,-195461.96
+2025-12,5000,Cost of Revenue - Baseten,Cost of Revenue,PL,Debit,1938739.51,495564.82,247020.97,2187283.36
+2025-12,5005,Cost of Revenue - CoreWeave,Cost of Revenue,PL,Debit,0.0,0.0,0.0,0.0
+2025-12,5007,Cost of Revenue - Telephony (SkyDial),Cost of Revenue,PL,Debit,48653.03,4752.93,0.0,53405.96
+2025-12,5010,Cost of Revenue - Anthropic,Cost of Revenue,PL,Debit,5708269.66,1441126.16,716040.04,6433355.78
+2025-12,5020,Cost of Revenue - OpenAI,Cost of Revenue,PL,Debit,3742282.37,931265.18,419184.45,4254363.1
+2025-12,5030,Cost of Revenue - Google Cloud,Cost of Revenue,PL,Debit,4816304.84,1212227.22,598669.41,5429862.65
+2025-12,5040,Cost of Revenue - AWS,Cost of Revenue,PL,Debit,2924642.47,740594.51,376032.97,3289204.01
+2025-12,5050,Cost of Revenue - Hardware,Cost of Revenue,PL,Debit,5807280.0,307860.0,0.0,6115140.0
+2025-12,5060,Cost of Revenue - Personnel (Support & Infra Ops),Cost of Revenue,PL,Debit,6081518.6,973498.43,293082.34,6761934.69
+2025-12,5070,Cost of Revenue - Freight & Fulfillment,Cost of Revenue,PL,Debit,106662.92,6632.27,0.0,113295.19
+2025-12,5090,Cost of Revenue - Partner Revenue Share,Cost of Revenue,PL,Debit,139622.19,19077.51,0.0,158699.7
+2025-12,6000,Salaries & Wages,Operating Expense,PL,Debit,41687044.0,7316989.91,2427313.74,46576720.17
+2025-12,6010,Employer Payroll Taxes,Operating Expense,PL,Debit,3322897.9,244201.44,0.0,3567099.34
+2025-12,6020,Employee Benefits,Operating Expense,PL,Debit,5441505.39,539960.42,0.0,5981465.81
+2025-12,6070,Stock-Based Compensation,Operating Expense,PL,Debit,1136545.38,134132.94,0.0,1270678.32
+2025-12,6100,Legal Fees,Operating Expense,PL,Debit,361576.63,65311.25,39901.06,386986.82
+2025-12,6200,Consulting Fees,Operating Expense,PL,Debit,478571.74,93263.68,33500.0,538335.42
+2025-12,6300,Software & Subscriptions,Operating Expense,PL,Debit,172817.19,13812.18,0.0,186629.37
+2025-12,6400,Insurance,Operating Expense,PL,Debit,46366.65,4300.0,0.0,50666.65
+2025-12,6500,Rent,Operating Expense,PL,Debit,327042.76,29731.16,0.0,356773.92
+2025-12,6600,Depreciation Expense,Operating Expense,PL,Debit,93785.13,10814.31,0.0,104599.44
+2025-12,6700,Marketing,Operating Expense,PL,Debit,623924.52,55026.61,0.0,678951.13
+2025-12,6750,"Travel, Meals & Entertainment",Operating Expense,PL,Debit,136894.23,16800.01,0.0,153694.24
+2025-12,6760,Recruiting & Training,Operating Expense,PL,Debit,175972.56,32500.31,0.0,208472.87
+2025-12,6770,Office Supplies & Small Equipment,Operating Expense,PL,Debit,66235.67,5328.5,0.0,71564.17
+2025-12,6780,"Facilities, Utilities & Maintenance",Operating Expense,PL,Debit,147891.98,20716.82,0.0,168608.8
+2025-12,6800,Bank Fees,Operating Expense,PL,Debit,1650.0,150.0,0.0,1800.0
+2025-12,6850,Loss on Disposal of Fixed Assets,Operating Expense,PL,Debit,0.0,0.0,0.0,0.0
+2025-12,6900,Income Tax Expense - Current,Income Tax,PL,Debit,0.0,0.0,0.0,0.0
+2025-12,6910,Income Tax Expense - Deferred,Income Tax,PL,Debit,17091.46,8108.65,0.0,25200.11
+2026-01,1000,Cash - Operating (First Harbor Bank),Asset,BS,Debit,97406416.53,13497439.68,21564174.67,89339681.54
+2026-01,1010,Cash - Customer Deposit Account (First Harbor Bank),Asset,BS,Debit,0.0,572746.24,0.0,572746.24
+2026-01,1100,Accounts Receivable,Asset,BS,Debit,7920934.28,13162303.54,10477770.91,10605466.91
+2026-01,1200,Unbilled Receivables,Asset,BS,Debit,140885.38,154847.0,140885.38,154847.0
+2026-01,1250,Contract Assets,Asset,BS,Debit,2044688.77,1459425.8,2044688.77,1459425.8
+2026-01,1300,Inventory - Hardware,Asset,BS,Debit,472380.0,690000.0,540540.0,621840.0
+2026-01,1400,Prepaid Expenses,Asset,BS,Debit,80500.0,0.0,14800.0,65700.0
+2026-01,1450,Prepayments & Vendor Deposits,Asset,BS,Debit,6594.04,6601000.0,602027.27,6005566.77
+2026-01,1500,Short-term Investments,Asset,BS,Debit,2989608.33,2945891.67,3000000.0,2935500.0
+2026-01,1600,Loan Receivable,Asset,BS,Debit,220040.21,0.0,11068.57,208971.64
+2026-01,1700,Fixed Assets - Computer & Server Equipment,Asset,BS,Debit,471600.0,5600.0,4500.0,472700.0
+2026-01,1710,Fixed Assets - Furniture & Fixtures,Asset,BS,Debit,60000.0,0.0,0.0,60000.0
+2026-01,1750,Accumulated Depreciation,Contra-Asset,BS,Credit,-147665.52,0.0,10894.87,-158560.39
+2026-01,1800,Long-term Investments,Asset,BS,Debit,2500000.0,0.0,0.0,2500000.0
+2026-01,1850,Operating Lease Right-of-Use Asset,Asset,BS,Debit,964140.91,0.0,24096.72,940044.19
+2026-01,2000,Accounts Payable,Liability,BS,Credit,-3701710.15,10388456.98,11032541.74,-4345794.91
+2026-01,2010,Ramp Card Payable,Liability,BS,Credit,-13907.0,13907.0,10944.64,-10944.64
+2026-01,2100,Accrued Expenses - Legal,Liability,BS,Credit,-23666.31,23666.31,39349.44,-39349.44
+2026-01,2110,Accrued Expenses - Salaries & Wages,Liability,BS,Credit,-3617502.6,3617502.6,0.0,0.0
+2026-01,2115,Accrued Benefits (Cigna / Principal),Liability,BS,Credit,0.0,932737.26,932737.26,0.0
+2026-01,2120,Accrued Expenses - Consulting,Liability,BS,Credit,-56500.0,28500.0,32500.0,-60500.0
+2026-01,2130,Accrued Expenses - Compute / Cloud,Liability,BS,Credit,-2426448.72,2426448.72,1870316.89,-1870316.89
+2026-01,2150,Accrued Partner Fees (revenue share),Liability,BS,Credit,-55895.99,55895.99,18829.68,-18829.68
+2026-01,2200,Deferred Revenue,Liability,BS,Credit,-31066891.8,11247772.79,14436228.41,-34255347.42
+2026-01,2250,Customer Deposits,Liability,BS,Credit,0.0,0.0,572746.24,-572746.24
+2026-01,2300,Income Tax Payable,Liability,BS,Credit,100000.0,0.0,0.0,100000.0
+2026-01,2350,Sales Tax Payable,Liability,BS,Credit,-225421.88,225421.88,44615.55,-44615.55
+2026-01,2400,Operating Lease Liability - Current,Liability,BS,Credit,-345309.17,29705.2,5634.44,-321238.41
+2026-01,2600,Deferred Income Tax Liability,Liability,BS,Credit,-80626.24,0.0,0.0,-80626.24
+2026-01,2700,Operating Lease Liability - Noncurrent,Liability,BS,Credit,-650299.58,0.0,0.0,-650299.58
+2026-01,3000,Common Stock & APIC,Equity,BS,Credit,-106734960.99,0.0,163607.72,-106898568.71
+2026-01,3100,Retained Earnings,Equity,BS,Credit,33769017.5,0.0,0.0,33769017.5
+2026-01,4000,Revenue - SaaS Subscription,Revenue,PL,Credit,0.0,0.0,3965843.87,-3965843.87
+2026-01,4010,Revenue - Usage,Revenue,PL,Credit,0.0,0.0,2455777.7,-2455777.7
+2026-01,4020,Revenue - Hardware,Revenue,PL,Credit,0.0,0.0,1264785.79,-1264785.79
+2026-01,4030,Revenue - Implementation Services,Revenue,PL,Credit,0.0,0.0,962990.78,-962990.78
+2026-01,4040,Revenue - Support & Maintenance,Revenue,PL,Credit,0.0,0.0,708532.88,-708532.88
+2026-01,4090,Contra Revenue - Customer Credits & Research Grants,Revenue,PL,Credit,0.0,0.0,0.0,0.0
+2026-01,4100,Interest Income,Other Income,PL,Credit,0.0,0.0,19708.54,-19708.54
+2026-01,5000,Cost of Revenue - Baseten,Cost of Revenue,PL,Debit,0.0,542562.1,243498.08,299064.02
+2026-01,5005,Cost of Revenue - CoreWeave,Cost of Revenue,PL,Debit,0.0,0.0,0.0,0.0
+2026-01,5007,Cost of Revenue - Telephony (SkyDial),Cost of Revenue,PL,Debit,0.0,4018.28,0.0,4018.28
+2026-01,5010,Cost of Revenue - Anthropic,Cost of Revenue,PL,Debit,0.0,1517052.74,718725.97,798326.77
+2026-01,5020,Cost of Revenue - OpenAI,Cost of Revenue,PL,Debit,0.0,1010466.23,504975.19,505491.04
+2026-01,5030,Cost of Revenue - Google Cloud,Cost of Revenue,PL,Debit,0.0,1206229.52,600093.84,606135.68
+2026-01,5040,Cost of Revenue - AWS,Cost of Revenue,PL,Debit,0.0,718331.59,359155.64,359175.95
+2026-01,5050,Cost of Revenue - Hardware,Cost of Revenue,PL,Debit,0.0,540540.0,0.0,540540.0
+2026-01,5060,Cost of Revenue - Personnel (Support & Infra Ops),Cost of Revenue,PL,Debit,0.0,954501.15,388522.9,565978.25
+2026-01,5070,Cost of Revenue - Freight & Fulfillment,Cost of Revenue,PL,Debit,0.0,15706.48,0.0,15706.48
+2026-01,5090,Cost of Revenue - Partner Revenue Share,Cost of Revenue,PL,Debit,0.0,18829.68,0.0,18829.68
+2026-01,6000,Salaries & Wages,Operating Expense,PL,Debit,0.0,6505436.2,3228979.7,3276456.5
+2026-01,6010,Employer Payroll Taxes,Operating Expense,PL,Debit,0.0,649776.05,0.0,649776.05
+2026-01,6020,Employee Benefits,Operating Expense,PL,Debit,0.0,835189.34,0.0,835189.34
+2026-01,6070,Stock-Based Compensation,Operating Expense,PL,Debit,0.0,163607.72,0.0,163607.72
+2026-01,6100,Legal Fees,Operating Expense,PL,Debit,0.0,63665.65,23666.31,39999.34
+2026-01,6200,Consulting Fees,Operating Expense,PL,Debit,0.0,92115.67,28500.0,63615.67
+2026-01,6300,Software & Subscriptions,Operating Expense,PL,Debit,0.0,19706.73,0.0,19706.73
+2026-01,6400,Insurance,Operating Expense,PL,Debit,0.0,4300.0,0.0,4300.0
+2026-01,6500,Rent,Operating Expense,PL,Debit,0.0,29731.16,0.0,29731.16
+2026-01,6600,Depreciation Expense,Operating Expense,PL,Debit,0.0,10894.87,0.0,10894.87
+2026-01,6700,Marketing,Operating Expense,PL,Debit,0.0,49518.46,0.0,49518.46
+2026-01,6750,"Travel, Meals & Entertainment",Operating Expense,PL,Debit,0.0,13529.51,0.0,13529.51
+2026-01,6760,Recruiting & Training,Operating Expense,PL,Debit,0.0,5648.35,0.0,5648.35
+2026-01,6770,Office Supplies & Small Equipment,Operating Expense,PL,Debit,0.0,9417.31,0.0,9417.31
+2026-01,6780,"Facilities, Utilities & Maintenance",Operating Expense,PL,Debit,0.0,9062.91,0.0,9062.91
+2026-01,6800,Bank Fees,Operating Expense,PL,Debit,0.0,150.0,0.0,150.0
+2026-01,6850,Loss on Disposal of Fixed Assets,Operating Expense,PL,Debit,0.0,0.0,0.0,0.0
+2026-01,6900,Income Tax Expense - Current,Income Tax,PL,Debit,0.0,0.0,0.0,0.0
+2026-01,6910,Income Tax Expense - Deferred,Income Tax,PL,Debit,0.0,0.0,0.0,0.0
+2026-02,1000,Cash - Operating (First Harbor Bank),Asset,BS,Debit,89339681.54,12766769.26,9731746.35,92374704.45
+2026-02,1010,Cash - Customer Deposit Account (First Harbor Bank),Asset,BS,Debit,572746.24,134600.0,572746.24,134600.0
+2026-02,1100,Accounts Receivable,Asset,BS,Debit,10605466.91,14003414.52,13270709.13,11338172.3
+2026-02,1200,Unbilled Receivables,Asset,BS,Debit,154847.0,258190.65,154847.0,258190.65
+2026-02,1250,Contract Assets,Asset,BS,Debit,1459425.8,1534072.26,1459425.8,1534072.26
+2026-02,1300,Inventory - Hardware,Asset,BS,Debit,621840.0,948000.0,724500.0,845340.0
+2026-02,1400,Prepaid Expenses,Asset,BS,Debit,65700.0,48000.0,14800.0,98900.0
+2026-02,1450,Prepayments & Vendor Deposits,Asset,BS,Debit,6005566.77,0.0,648685.24,5356881.53
+2026-02,1500,Short-term Investments,Asset,BS,Debit,2935500.0,10033.33,0.0,2945533.33
+2026-02,1600,Loan Receivable,Asset,BS,Debit,208971.64,0.0,11123.91,197847.73
+2026-02,1700,Fixed Assets - Computer & Server Equipment,Asset,BS,Debit,472700.0,57500.0,0.0,530200.0
+2026-02,1710,Fixed Assets - Furniture & Fixtures,Asset,BS,Debit,60000.0,0.0,0.0,60000.0
+2026-02,1750,Accumulated Depreciation,Contra-Asset,BS,Credit,-158560.39,0.0,11992.08,-170552.47
+2026-02,1800,Long-term Investments,Asset,BS,Debit,2500000.0,0.0,0.0,2500000.0
+2026-02,1850,Operating Lease Right-of-Use Asset,Asset,BS,Debit,940044.19,0.0,24237.14,915807.05
+2026-02,2000,Accounts Payable,Liability,BS,Credit,-4345794.91,4373790.11,3804612.98,-3776617.78
+2026-02,2010,Ramp Card Payable,Liability,BS,Credit,-10944.64,10944.64,14149.91,-14149.91
+2026-02,2100,Accrued Expenses - Legal,Liability,BS,Credit,-39349.44,39349.44,26866.56,-26866.56
+2026-02,2110,Accrued Expenses - Salaries & Wages,Liability,BS,Credit,0.0,0.0,1312086.86,-1312086.86
+2026-02,2115,Accrued Benefits (Cigna / Principal),Liability,BS,Credit,0.0,637230.46,637230.46,0.0
+2026-02,2120,Accrued Expenses - Consulting,Liability,BS,Credit,-60500.0,32500.0,15250.0,-43250.0
+2026-02,2130,Accrued Expenses - Compute / Cloud,Liability,BS,Credit,-1870316.89,1870316.89,1975395.52,-1975395.52
+2026-02,2150,Accrued Partner Fees (revenue share),Liability,BS,Credit,-18829.68,0.0,21209.39,-40039.07
+2026-02,2200,Deferred Revenue,Liability,BS,Credit,-34255347.42,11582179.39,15067713.28,-37740881.31
+2026-02,2250,Customer Deposits,Liability,BS,Credit,-572746.24,1145492.48,134600.0,438146.24
+2026-02,2300,Income Tax Payable,Liability,BS,Credit,100000.0,0.0,0.0,100000.0
+2026-02,2350,Sales Tax Payable,Liability,BS,Credit,-44615.55,0.0,51423.75,-96039.3
+2026-02,2400,Operating Lease Liability - Current,Liability,BS,Credit,-321238.41,29705.2,5494.02,-297027.23
+2026-02,2600,Deferred Income Tax Liability,Liability,BS,Credit,-80626.24,0.0,0.0,-80626.24
+2026-02,2700,Operating Lease Liability - Noncurrent,Liability,BS,Credit,-650299.58,0.0,0.0,-650299.58
+2026-02,3000,Common Stock & APIC,Equity,BS,Credit,-106898568.71,0.0,220391.09,-107118959.8
+2026-02,3100,Retained Earnings,Equity,BS,Credit,33769017.5,0.0,0.0,33769017.5
+2026-02,4000,Revenue - SaaS Subscription,Revenue,PL,Credit,-3965843.87,0.0,4642229.28,-8608073.15
+2026-02,4010,Revenue - Usage,Revenue,PL,Credit,-2455777.7,0.0,2660462.72,-5116240.42
+2026-02,4020,Revenue - Hardware,Revenue,PL,Credit,-1264785.79,0.0,1645785.1,-2910570.89
+2026-02,4030,Revenue - Implementation Services,Revenue,PL,Credit,-962990.78,0.0,899834.41,-1862825.19
+2026-02,4040,Revenue - Support & Maintenance,Revenue,PL,Credit,-708532.88,0.0,796135.48,-1504668.36
+2026-02,4090,Contra Revenue - Customer Credits & Research Grants,Revenue,PL,Credit,0.0,0.0,0.0,0.0
+2026-02,4100,Interest Income,Other Income,PL,Credit,-19708.54,0.0,18578.19,-38286.73
+2026-02,5000,Cost of Revenue - Baseten,Cost of Revenue,PL,Debit,299064.02,477400.87,220194.84,556270.05
+2026-02,5005,Cost of Revenue - CoreWeave,Cost of Revenue,PL,Debit,0.0,0.0,0.0,0.0
+2026-02,5007,Cost of Revenue - Telephony (SkyDial),Cost of Revenue,PL,Debit,4018.28,3767.71,0.0,7785.99
+2026-02,5010,Cost of Revenue - Anthropic,Cost of Revenue,PL,Debit,798326.77,1615854.96,795573.48,1618608.25
+2026-02,5020,Cost of Revenue - OpenAI,Cost of Revenue,PL,Debit,505491.04,1032389.71,501675.85,1036204.9
+2026-02,5030,Cost of Revenue - Google Cloud,Cost of Revenue,PL,Debit,606135.68,641917.53,0.0,1248053.21
+2026-02,5040,Cost of Revenue - AWS,Cost of Revenue,PL,Debit,359175.95,740244.74,352872.72,746547.97
+2026-02,5050,Cost of Revenue - Hardware,Cost of Revenue,PL,Debit,540540.0,724500.0,0.0,1265040.0
+2026-02,5060,Cost of Revenue - Personnel (Support & Infra Ops),Cost of Revenue,PL,Debit,565978.25,786253.28,0.0,1352231.53
+2026-02,5070,Cost of Revenue - Freight & Fulfillment,Cost of Revenue,PL,Debit,15706.48,0.0,0.0,15706.48
+2026-02,5090,Cost of Revenue - Partner Revenue Share,Cost of Revenue,PL,Debit,18829.68,21209.39,0.0,40039.07
+2026-02,6000,Salaries & Wages,Operating Expense,PL,Debit,3276456.5,5601705.01,0.0,8878161.51
+2026-02,6010,Employer Payroll Taxes,Operating Expense,PL,Debit,649776.05,342049.1,0.0,991825.15
+2026-02,6020,Employee Benefits,Operating Expense,PL,Debit,835189.34,572486.53,0.0,1407675.87
+2026-02,6070,Stock-Based Compensation,Operating Expense,PL,Debit,163607.72,175753.49,0.0,339361.21
+2026-02,6100,Legal Fees,Operating Expense,PL,Debit,39999.34,67477.48,39349.44,68127.38
+2026-02,6200,Consulting Fees,Operating Expense,PL,Debit,63615.67,55492.31,32500.0,86607.98
+2026-02,6300,Software & Subscriptions,Operating Expense,PL,Debit,19706.73,16063.59,0.0,35770.32
+2026-02,6400,Insurance,Operating Expense,PL,Debit,4300.0,4300.0,0.0,8600.0
+2026-02,6500,Rent,Operating Expense,PL,Debit,29731.16,29731.16,0.0,59462.32
+2026-02,6600,Depreciation Expense,Operating Expense,PL,Debit,10894.87,11992.08,0.0,22886.95
+2026-02,6700,Marketing,Operating Expense,PL,Debit,49518.46,47358.48,0.0,96876.94
+2026-02,6750,"Travel, Meals & Entertainment",Operating Expense,PL,Debit,13529.51,16006.19,0.0,29535.7
+2026-02,6760,Recruiting & Training,Operating Expense,PL,Debit,5648.35,25934.19,0.0,31582.54
+2026-02,6770,Office Supplies & Small Equipment,Operating Expense,PL,Debit,9417.31,6622.6,0.0,16039.91
+2026-02,6780,"Facilities, Utilities & Maintenance",Operating Expense,PL,Debit,9062.91,17679.19,0.0,26742.1
+2026-02,6800,Bank Fees,Operating Expense,PL,Debit,150.0,150.0,0.0,300.0
+2026-02,6850,Loss on Disposal of Fixed Assets,Operating Expense,PL,Debit,0.0,0.0,0.0,0.0
+2026-02,6900,Income Tax Expense - Current,Income Tax,PL,Debit,0.0,0.0,0.0,0.0
+2026-02,6910,Income Tax Expense - Deferred,Income Tax,PL,Debit,0.0,0.0,0.0,0.0
+2026-03,1000,Cash - Operating (First Harbor Bank),Asset,BS,Debit,92374704.45,13121918.01,9323501.7,96173120.76
+2026-03,1010,Cash - Customer Deposit Account (First Harbor Bank),Asset,BS,Debit,134600.0,0.0,134600.0,0.0
+2026-03,1100,Accounts Receivable,Asset,BS,Debit,11338172.3,17666955.04,13102249.24,15902878.1
+2026-03,1200,Unbilled Receivables,Asset,BS,Debit,258190.65,341699.88,258190.65,341699.88
+2026-03,1250,Contract Assets,Asset,BS,Debit,1534072.26,1681922.37,1534072.26,1681922.37
+2026-03,1300,Inventory - Hardware,Asset,BS,Debit,845340.0,714000.0,987600.0,571740.0
+2026-03,1400,Prepaid Expenses,Asset,BS,Debit,98900.0,0.0,14800.0,84100.0
+2026-03,1450,Prepayments & Vendor Deposits,Asset,BS,Debit,5356881.53,0.0,752483.96,4604397.57
+2026-03,1500,Short-term Investments,Asset,BS,Debit,2945533.33,11108.33,0.0,2956641.66
+2026-03,1600,Loan Receivable,Asset,BS,Debit,197847.73,0.0,11179.53,186668.2
+2026-03,1700,Fixed Assets - Computer & Server Equipment,Asset,BS,Debit,530200.0,2800.0,0.0,533000.0
+2026-03,1710,Fixed Assets - Furniture & Fixtures,Asset,BS,Debit,60000.0,25000.0,0.0,85000.0
+2026-03,1750,Accumulated Depreciation,Contra-Asset,BS,Credit,-170552.47,0.0,12367.48,-182919.95
+2026-03,1800,Long-term Investments,Asset,BS,Debit,2500000.0,0.0,0.0,2500000.0
+2026-03,1850,Operating Lease Right-of-Use Asset,Asset,BS,Debit,915807.05,0.0,24378.37,891428.68
+2026-03,2000,Accounts Payable,Liability,BS,Credit,-3776617.78,3819746.57,3635777.71,-3592648.92
+2026-03,2010,Ramp Card Payable,Liability,BS,Credit,-14149.91,14149.91,5252.29,-5252.29
+2026-03,2100,Accrued Expenses - Legal,Liability,BS,Credit,-26866.56,26866.56,43111.36,-43111.36
+2026-03,2110,Accrued Expenses - Salaries & Wages,Liability,BS,Credit,-1312086.86,1312086.86,2000668.55,-2000668.55
+2026-03,2115,Accrued Benefits (Cigna / Principal),Liability,BS,Credit,0.0,655067.85,655067.85,0.0
+2026-03,2120,Accrued Expenses - Consulting,Liability,BS,Credit,-43250.0,15250.0,35250.0,-63250.0
+2026-03,2130,Accrued Expenses - Compute / Cloud,Liability,BS,Credit,-1975395.52,1975395.52,2488206.19,-2488206.19
+2026-03,2150,Accrued Partner Fees (revenue share),Liability,BS,Credit,-40039.07,0.0,25432.6,-65471.67
+2026-03,2200,Deferred Revenue,Liability,BS,Credit,-37740881.31,13797153.24,19077745.01,-43021473.08
+2026-03,2250,Customer Deposits,Liability,BS,Credit,438146.24,134600.0,0.0,572746.24
+2026-03,2300,Income Tax Payable,Liability,BS,Credit,100000.0,0.0,214321.5,-114321.5
+2026-03,2350,Sales Tax Payable,Liability,BS,Credit,-96039.3,0.0,68801.25,-164840.55
+2026-03,2400,Operating Lease Liability - Current,Liability,BS,Credit,-297027.23,29705.2,5352.79,-272674.82
+2026-03,2600,Deferred Income Tax Liability,Liability,BS,Credit,-80626.24,0.0,10740.57,-91366.81
+2026-03,2700,Operating Lease Liability - Noncurrent,Liability,BS,Credit,-650299.58,0.0,0.0,-650299.58
+2026-03,3000,Common Stock & APIC,Equity,BS,Credit,-107118959.8,0.0,183379.37,-107302339.17
+2026-03,3100,Retained Earnings,Equity,BS,Credit,33769017.5,0.0,0.0,33769017.5
+2026-03,4000,Revenue - SaaS Subscription,Revenue,PL,Credit,-8608073.15,0.0,4895475.96,-13503549.11
+2026-03,4010,Revenue - Usage,Revenue,PL,Credit,-5116240.42,0.0,2841078.41,-7957318.83
+2026-03,4020,Revenue - Hardware,Revenue,PL,Credit,-2910570.89,0.0,2529217.16,-5439788.05
+2026-03,4030,Revenue - Implementation Services,Revenue,PL,Credit,-1862825.19,0.0,1418177.77,-3281002.96
+2026-03,4040,Revenue - Support & Maintenance,Revenue,PL,Credit,-1504668.36,0.0,864972.06,-2369640.42
+2026-03,4090,Contra Revenue - Customer Credits & Research Grants,Revenue,PL,Credit,0.0,0.0,0.0,0.0
+2026-03,4100,Interest Income,Other Income,PL,Credit,-38286.73,0.0,19597.57,-57884.3
+2026-03,5000,Cost of Revenue - Baseten,Cost of Revenue,PL,Debit,556270.05,611248.25,253911.73,913606.57
+2026-03,5005,Cost of Revenue - CoreWeave,Cost of Revenue,PL,Debit,0.0,0.0,0.0,0.0
+2026-03,5007,Cost of Revenue - Telephony (SkyDial),Cost of Revenue,PL,Debit,7785.99,3952.17,0.0,11738.16
+2026-03,5010,Cost of Revenue - Anthropic,Cost of Revenue,PL,Debit,1618608.25,1825632.9,807582.89,2636658.26
+2026-03,5020,Cost of Revenue - OpenAI,Cost of Revenue,PL,Debit,1036204.9,1174932.71,526900.97,1684236.64
+2026-03,5030,Cost of Revenue - Google Cloud,Cost of Revenue,PL,Debit,1248053.21,745531.79,0.0,1993585.0
+2026-03,5040,Cost of Revenue - AWS,Cost of Revenue,PL,Debit,746547.97,886951.03,386999.93,1246499.07
+2026-03,5050,Cost of Revenue - Hardware,Cost of Revenue,PL,Debit,1265040.0,987600.0,0.0,2252640.0
+2026-03,5060,Cost of Revenue - Personnel (Support & Infra Ops),Cost of Revenue,PL,Debit,1352231.53,879189.49,141294.13,2090126.89
+2026-03,5070,Cost of Revenue - Freight & Fulfillment,Cost of Revenue,PL,Debit,15706.48,4176.75,0.0,19883.23
+2026-03,5090,Cost of Revenue - Partner Revenue Share,Cost of Revenue,PL,Debit,40039.07,25432.6,0.0,65471.67
+2026-03,6000,Salaries & Wages,Operating Expense,PL,Debit,8878161.51,6332903.25,1170792.73,14040272.03
+2026-03,6010,Employer Payroll Taxes,Operating Expense,PL,Debit,991825.15,351222.87,0.0,1343048.02
+2026-03,6020,Employee Benefits,Operating Expense,PL,Debit,1407675.87,588356.01,0.0,1996031.88
+2026-03,6070,Stock-Based Compensation,Operating Expense,PL,Debit,339361.21,183379.37,0.0,522740.58
+2026-03,6100,Legal Fees,Operating Expense,PL,Debit,68127.38,71185.3,26866.56,112446.12
+2026-03,6200,Consulting Fees,Operating Expense,PL,Debit,86607.98,50500.0,15250.0,121857.98
+2026-03,6300,Software & Subscriptions,Operating Expense,PL,Debit,35770.32,19089.76,0.0,54860.08
+2026-03,6400,Insurance,Operating Expense,PL,Debit,8600.0,4300.0,0.0,12900.0
+2026-03,6500,Rent,Operating Expense,PL,Debit,59462.32,29731.16,0.0,89193.48
+2026-03,6600,Depreciation Expense,Operating Expense,PL,Debit,22886.95,12367.48,0.0,35254.43
+2026-03,6700,Marketing,Operating Expense,PL,Debit,96876.94,88881.27,0.0,185758.21
+2026-03,6750,"Travel, Meals & Entertainment",Operating Expense,PL,Debit,29535.7,6573.66,0.0,36109.36
+2026-03,6760,Recruiting & Training,Operating Expense,PL,Debit,31582.54,32541.59,0.0,64124.13
+2026-03,6770,Office Supplies & Small Equipment,Operating Expense,PL,Debit,16039.91,5727.58,0.0,21767.49
+2026-03,6780,"Facilities, Utilities & Maintenance",Operating Expense,PL,Debit,26742.1,10603.7,0.0,37345.8
+2026-03,6800,Bank Fees,Operating Expense,PL,Debit,300.0,150.0,0.0,450.0
+2026-03,6850,Loss on Disposal of Fixed Assets,Operating Expense,PL,Debit,0.0,0.0,0.0,0.0
+2026-03,6900,Income Tax Expense - Current,Income Tax,PL,Debit,0.0,214321.5,0.0,214321.5
+2026-03,6910,Income Tax Expense - Deferred,Income Tax,PL,Debit,0.0,10740.57,0.0,10740.57
+2026-04,1000,Cash - Operating (First Harbor Bank),Asset,BS,Debit,96173120.76,10888021.24,9650121.8,97411020.2
+2026-04,1010,Cash - Customer Deposit Account (First Harbor Bank),Asset,BS,Debit,0.0,314994.96,0.0,314994.96
+2026-04,1100,Accounts Receivable,Asset,BS,Debit,15902878.1,11843184.28,10895602.47,16850459.91
+2026-04,1200,Unbilled Receivables,Asset,BS,Debit,341699.88,551287.73,341699.88,551287.73
+2026-04,1250,Contract Assets,Asset,BS,Debit,1681922.37,1699436.9,1681922.37,1699436.9
+2026-04,1300,Inventory - Hardware,Asset,BS,Debit,571740.0,828000.0,658080.0,741660.0
+2026-04,1400,Prepaid Expenses,Asset,BS,Debit,84100.0,18000.0,14800.0,87300.0
+2026-04,1450,Prepayments & Vendor Deposits,Asset,BS,Debit,4604397.57,255000.0,770811.47,4088586.1
+2026-04,1500,Short-term Investments,Asset,BS,Debit,2956641.66,10750.01,0.0,2967391.67
+2026-04,1600,Loan Receivable,Asset,BS,Debit,186668.2,0.0,11235.43,175432.77
+2026-04,1700,Fixed Assets - Computer & Server Equipment,Asset,BS,Debit,533000.0,2800.0,0.0,535800.0
+2026-04,1710,Fixed Assets - Furniture & Fixtures,Asset,BS,Debit,85000.0,0.0,0.0,85000.0
+2026-04,1750,Accumulated Depreciation,Contra-Asset,BS,Credit,-182919.95,0.0,12445.26,-195365.21
+2026-04,1800,Long-term Investments,Asset,BS,Debit,2500000.0,0.0,0.0,2500000.0
+2026-04,1850,Operating Lease Right-of-Use Asset,Asset,BS,Debit,891428.68,0.0,24520.42,866908.26
+2026-04,2000,Accounts Payable,Liability,BS,Credit,-3592648.92,3622354.12,4569898.5,-4540193.3
+2026-04,2010,Ramp Card Payable,Liability,BS,Credit,-5252.29,2302.29,7623.82,-10573.82
+2026-04,2100,Accrued Expenses - Legal,Liability,BS,Credit,-43111.36,43111.36,35939.11,-35939.11
+2026-04,2110,Accrued Expenses - Salaries & Wages,Liability,BS,Credit,-2000668.55,2000668.55,2487021.41,-2487021.41
+2026-04,2115,Accrued Benefits (Cigna / Principal),Liability,BS,Credit,0.0,666539.01,666539.01,0.0
+2026-04,2120,Accrued Expenses - Consulting,Liability,BS,Credit,-63250.0,35250.0,35000.0,-63000.0
+2026-04,2130,Accrued Expenses - Compute / Cloud,Liability,BS,Credit,-2488206.19,2488206.19,2447482.82,-2447482.82
+2026-04,2150,Accrued Partner Fees (revenue share),Liability,BS,Credit,-65471.67,65471.67,29385.77,-29385.77
+2026-04,2200,Deferred Revenue,Liability,BS,Credit,-43021473.08,12893266.32,13174647.9,-43302854.66
+2026-04,2250,Customer Deposits,Liability,BS,Credit,572746.24,0.0,314994.96,257751.28
+2026-04,2300,Income Tax Payable,Liability,BS,Credit,-114321.5,214321.5,0.0,100000.0
+2026-04,2350,Sales Tax Payable,Liability,BS,Credit,-164840.55,164840.55,56239.65,-56239.65
+2026-04,2400,Operating Lease Liability - Current,Liability,BS,Credit,-272674.82,29705.2,5210.74,-248180.36
+2026-04,2600,Deferred Income Tax Liability,Liability,BS,Credit,-91366.81,0.0,0.0,-91366.81
+2026-04,2700,Operating Lease Liability - Noncurrent,Liability,BS,Credit,-650299.58,0.0,0.0,-650299.58
+2026-04,3000,Common Stock & APIC,Equity,BS,Credit,-107302339.17,0.0,195128.16,-107497467.33
+2026-04,3100,Retained Earnings,Equity,BS,Credit,33769017.5,0.0,0.0,33769017.5
+2026-04,4000,Revenue - SaaS Subscription,Revenue,PL,Credit,-13503549.11,0.0,5316754.7,-18820303.81
+2026-04,4010,Revenue - Usage,Revenue,PL,Credit,-7957318.83,0.01,3019959.29,-10977278.11
+2026-04,4020,Revenue - Hardware,Revenue,PL,Credit,-5439788.05,0.0,1424803.59,-6864591.64
+2026-04,4030,Revenue - Implementation Services,Revenue,PL,Credit,-3281002.96,0.0,1034810.82,-4315813.78
+2026-04,4040,Revenue - Support & Maintenance,Revenue,PL,Credit,-2369640.42,0.0,936337.04,-3305977.46
+2026-04,4090,Contra Revenue - Customer Credits & Research Grants,Revenue,PL,Credit,0.0,30000.0,0.0,30000.0
+2026-04,4100,Interest Income,Other Income,PL,Credit,-57884.3,0.0,19183.35,-77067.65
+2026-04,5000,Cost of Revenue - Baseten,Cost of Revenue,PL,Debit,913606.57,688002.03,351496.47,1250112.13
+2026-04,5005,Cost of Revenue - CoreWeave,Cost of Revenue,PL,Debit,0.0,0.0,0.0,0.0
+2026-04,5007,Cost of Revenue - Telephony (SkyDial),Cost of Revenue,PL,Debit,11738.16,4546.16,0.0,16284.32
+2026-04,5010,Cost of Revenue - Anthropic,Cost of Revenue,PL,Debit,2636658.26,1944822.22,1002751.09,3578729.39
+2026-04,5020,Cost of Revenue - OpenAI,Cost of Revenue,PL,Debit,1684236.64,1334620.41,644177.77,2374679.28
+2026-04,5030,Cost of Revenue - Google Cloud,Cost of Revenue,PL,Debit,1993585.0,763265.31,0.0,2756850.31
+2026-04,5040,Cost of Revenue - AWS,Cost of Revenue,PL,Debit,1246499.07,991937.44,489780.86,1748655.65
+2026-04,5050,Cost of Revenue - Hardware,Cost of Revenue,PL,Debit,2252640.0,658080.0,0.0,2910720.0
+2026-04,5060,Cost of Revenue - Personnel (Support & Infra Ops),Cost of Revenue,PL,Debit,2090126.89,945245.8,216331.77,2819040.92
+2026-04,5070,Cost of Revenue - Freight & Fulfillment,Cost of Revenue,PL,Debit,19883.23,4873.2,0.0,24756.43
+2026-04,5090,Cost of Revenue - Partner Revenue Share,Cost of Revenue,PL,Debit,65471.67,29385.77,0.0,94857.44
+2026-04,6000,Salaries & Wages,Operating Expense,PL,Debit,14040272.03,6841641.97,1784336.78,19097577.22
+2026-04,6010,Employer Payroll Taxes,Operating Expense,PL,Debit,1343048.02,421151.99,0.0,1764200.01
+2026-04,6020,Employee Benefits,Operating Expense,PL,Debit,1996031.88,598229.0,0.0,2594260.88
+2026-04,6070,Stock-Based Compensation,Operating Expense,PL,Debit,522740.58,192378.16,0.0,715118.74
+2026-04,6100,Legal Fees,Operating Expense,PL,Debit,112446.12,78746.7,43111.36,148081.46
+2026-04,6200,Consulting Fees,Operating Expense,PL,Debit,121857.98,81369.22,35250.0,167977.2
+2026-04,6300,Software & Subscriptions,Operating Expense,PL,Debit,54860.08,16566.11,0.0,71426.19
+2026-04,6400,Insurance,Operating Expense,PL,Debit,12900.0,4300.0,0.0,17200.0
+2026-04,6500,Rent,Operating Expense,PL,Debit,89193.48,29731.16,0.0,118924.64
+2026-04,6600,Depreciation Expense,Operating Expense,PL,Debit,35254.43,12445.26,0.0,47699.69
+2026-04,6700,Marketing,Operating Expense,PL,Debit,185758.21,56704.31,0.0,242462.52
+2026-04,6750,"Travel, Meals & Entertainment",Operating Expense,PL,Debit,36109.36,10370.45,0.0,46479.81
+2026-04,6760,Recruiting & Training,Operating Expense,PL,Debit,64124.13,11303.2,0.0,75427.33
+2026-04,6770,Office Supplies & Small Equipment,Operating Expense,PL,Debit,21767.49,5702.58,0.0,27470.07
+2026-04,6780,"Facilities, Utilities & Maintenance",Operating Expense,PL,Debit,37345.8,12355.5,0.0,49701.3
+2026-04,6800,Bank Fees,Operating Expense,PL,Debit,450.0,150.0,0.0,600.0
+2026-04,6850,Loss on Disposal of Fixed Assets,Operating Expense,PL,Debit,0.0,0.0,0.0,0.0
+2026-04,6900,Income Tax Expense - Current,Income Tax,PL,Debit,214321.5,0.0,0.0,214321.5
+2026-04,6910,Income Tax Expense - Deferred,Income Tax,PL,Debit,10740.57,0.0,0.0,10740.57
+2026-05,1000,Cash - Operating (First Harbor Bank),Asset,BS,Debit,97411020.2,15382162.42,10299515.9,102493666.72
+2026-05,1010,Cash - Customer Deposit Account (First Harbor Bank),Asset,BS,Debit,314994.96,0.0,314994.96,0.0
+2026-05,1100,Accounts Receivable,Asset,BS,Debit,16850459.91,20287843.92,15361921.1,21776382.73
+2026-05,1200,Unbilled Receivables,Asset,BS,Debit,551287.73,85965.3,551287.73,85965.3
+2026-05,1250,Contract Assets,Asset,BS,Debit,1699436.9,1678495.0,1699436.9,1678495.0
+2026-05,1300,Inventory - Hardware,Asset,BS,Debit,741660.0,1491000.0,849300.0,1383360.0
+2026-05,1400,Prepaid Expenses,Asset,BS,Debit,87300.0,0.0,14800.0,72500.0
+2026-05,1450,Prepayments & Vendor Deposits,Asset,BS,Debit,4088586.1,0.0,7247.17,4081338.93
+2026-05,1500,Short-term Investments,Asset,BS,Debit,2967391.67,11108.33,0.0,2978500.0
+2026-05,1600,Loan Receivable,Asset,BS,Debit,175432.77,0.0,11291.61,164141.16
+2026-05,1700,Fixed Assets - Computer & Server Equipment,Asset,BS,Debit,535800.0,5600.0,0.0,541400.0
+2026-05,1710,Fixed Assets - Furniture & Fixtures,Asset,BS,Debit,85000.0,0.0,0.0,85000.0
+2026-05,1750,Accumulated Depreciation,Contra-Asset,BS,Credit,-195365.21,0.0,12600.82,-207966.03
+2026-05,1800,Long-term Investments,Asset,BS,Debit,2500000.0,0.0,0.0,2500000.0
+2026-05,1850,Operating Lease Right-of-Use Asset,Asset,BS,Debit,866908.26,0.0,24663.31,842244.95
+2026-05,2000,Accounts Payable,Liability,BS,Credit,-4540193.3,4581374.35,4879629.64,-4838448.59
+2026-05,2010,Ramp Card Payable,Liability,BS,Credit,-10573.82,7623.82,11902.68,-14852.68
+2026-05,2100,Accrued Expenses - Legal,Liability,BS,Credit,-35939.11,35939.11,38033.72,-38033.72
+2026-05,2110,Accrued Expenses - Salaries & Wages,Liability,BS,Credit,-2487021.41,2487021.41,3259267.16,-3259267.16
+2026-05,2115,Accrued Benefits (Cigna / Principal),Liability,BS,Credit,0.0,681827.87,681827.87,0.0
+2026-05,2120,Accrued Expenses - Consulting,Liability,BS,Credit,-63000.0,35000.0,33000.0,-61000.0
+2026-05,2130,Accrued Expenses - Compute / Cloud,Liability,BS,Credit,-2447482.82,1764421.44,3000258.48,-3683319.86
+2026-05,2150,Accrued Partner Fees (revenue share),Liability,BS,Credit,-29385.77,0.0,29398.27,-58784.04
+2026-05,2200,Deferred Revenue,Liability,BS,Credit,-43302854.66,15692108.26,21357621.81,-48968368.21
+2026-05,2250,Customer Deposits,Liability,BS,Credit,257751.28,314994.96,0.0,572746.24
+2026-05,2300,Income Tax Payable,Liability,BS,Credit,100000.0,0.0,0.0,100000.0
+2026-05,2350,Sales Tax Payable,Liability,BS,Credit,-56239.65,0.0,67029.38,-123269.03
+2026-05,2400,Operating Lease Liability - Current,Liability,BS,Credit,-248180.36,29705.2,5067.85,-223543.01
+2026-05,2600,Deferred Income Tax Liability,Liability,BS,Credit,-91366.81,0.0,0.0,-91366.81
+2026-05,2700,Operating Lease Liability - Noncurrent,Liability,BS,Credit,-650299.58,0.0,0.0,-650299.58
+2026-05,3000,Common Stock & APIC,Equity,BS,Credit,-107497467.33,0.0,194890.41,-107692357.74
+2026-05,3100,Retained Earnings,Equity,BS,Credit,33769017.5,0.0,0.0,33769017.5
+2026-05,4000,Revenue - SaaS Subscription,Revenue,PL,Credit,-18820303.81,0.0,5733919.54,-24554223.35
+2026-05,4010,Revenue - Usage,Revenue,PL,Credit,-10977278.11,0.0,3139472.43,-14116750.54
+2026-05,4020,Revenue - Hardware,Revenue,PL,Credit,-6864591.64,0.0,3053631.75,-9918223.39
+2026-05,4030,Revenue - Implementation Services,Revenue,PL,Credit,-4315813.78,0.0,1124510.05,-5440323.83
+2026-05,4040,Revenue - Support & Maintenance,Revenue,PL,Credit,-3305977.46,0.0,1017502.89,-4323480.35
+2026-05,4090,Contra Revenue - Customer Credits & Research Grants,Revenue,PL,Credit,30000.0,0.0,0.0,30000.0
+2026-05,4100,Interest Income,Other Income,PL,Credit,-77067.65,0.0,19485.49,-96553.14
+2026-05,5000,Cost of Revenue - Baseten,Cost of Revenue,PL,Debit,1250112.13,720673.67,332538.46,1638247.34
+2026-05,5005,Cost of Revenue - CoreWeave,Cost of Revenue,PL,Debit,0.0,0.0,0.0,0.0
+2026-05,5007,Cost of Revenue - Telephony (SkyDial),Cost of Revenue,PL,Debit,16284.32,4247.17,0.0,20531.49
+2026-05,5010,Cost of Revenue - Anthropic,Cost of Revenue,PL,Debit,3578729.39,2170126.38,941226.62,4807629.15
+2026-05,5020,Cost of Revenue - OpenAI,Cost of Revenue,PL,Debit,2374679.28,1493624.95,0.0,3868304.23
+2026-05,5030,Cost of Revenue - Google Cloud,Cost of Revenue,PL,Debit,2756850.31,0.0,0.0,2756850.31
+2026-05,5040,Cost of Revenue - AWS,Cost of Revenue,PL,Debit,1748655.65,1089926.42,490656.36,2347925.71
+2026-05,5050,Cost of Revenue - Hardware,Cost of Revenue,PL,Debit,2910720.0,849300.0,0.0,3760020.0
+2026-05,5060,Cost of Revenue - Personnel (Support & Infra Ops),Cost of Revenue,PL,Debit,2819040.92,1040910.13,268384.61,3591566.44
+2026-05,5070,Cost of Revenue - Freight & Fulfillment,Cost of Revenue,PL,Debit,24756.43,1409.22,0.0,26165.65
+2026-05,5090,Cost of Revenue - Partner Revenue Share,Cost of Revenue,PL,Debit,94857.44,29398.27,0.0,124255.71
+2026-05,6000,Salaries & Wages,Operating Expense,PL,Debit,19097577.22,7639088.32,2218636.8,24518028.74
+2026-05,6010,Employer Payroll Taxes,Operating Expense,PL,Debit,1764200.01,365951.0,0.0,2130151.01
+2026-05,6020,Employee Benefits,Operating Expense,PL,Debit,2594260.88,612338.31,0.0,3206599.19
+2026-05,6070,Stock-Based Compensation,Operating Expense,PL,Debit,715118.74,194317.86,0.0,909436.6
+2026-05,6100,Legal Fees,Operating Expense,PL,Debit,148081.46,73317.0,35939.11,185459.35
+2026-05,6200,Consulting Fees,Operating Expense,PL,Debit,167977.2,83008.02,35000.0,215985.22
+2026-05,6300,Software & Subscriptions,Operating Expense,PL,Debit,71426.19,25378.39,0.0,96804.58
+2026-05,6400,Insurance,Operating Expense,PL,Debit,17200.0,4300.0,0.0,21500.0
+2026-05,6500,Rent,Operating Expense,PL,Debit,118924.64,29731.16,0.0,148655.8
+2026-05,6600,Depreciation Expense,Operating Expense,PL,Debit,47699.69,12600.82,0.0,60300.51
+2026-05,6700,Marketing,Operating Expense,PL,Debit,242462.52,61075.72,0.0,303538.24
+2026-05,6750,"Travel, Meals & Entertainment",Operating Expense,PL,Debit,46479.81,12211.74,0.0,58691.55
+2026-05,6760,Recruiting & Training,Operating Expense,PL,Debit,75427.33,15955.78,0.0,91383.11
+2026-05,6770,Office Supplies & Small Equipment,Operating Expense,PL,Debit,27470.07,5699.55,0.0,33169.62
+2026-05,6780,"Facilities, Utilities & Maintenance",Operating Expense,PL,Debit,49701.3,8959.61,0.0,58660.91
+2026-05,6800,Bank Fees,Operating Expense,PL,Debit,600.0,150.0,0.0,750.0
+2026-05,6850,Loss on Disposal of Fixed Assets,Operating Expense,PL,Debit,0.0,0.0,0.0,0.0
+2026-05,6900,Income Tax Expense - Current,Income Tax,PL,Debit,214321.5,0.0,0.0,214321.5
+2026-05,6910,Income Tax Expense - Deferred,Income Tax,PL,Debit,10740.57,0.0,0.0,10740.57
+2026-06,1000,Cash - Operating (First Harbor Bank),Asset,BS,Debit,102493666.72,13564489.53,11690162.98,104367993.27
+2026-06,1010,Cash - Customer Deposit Account (First Harbor Bank),Asset,BS,Debit,0.0,478679.24,0.0,478679.24
+2026-06,1100,Accounts Receivable,Asset,BS,Debit,21776382.73,18576160.45,13536264.41,26816278.77
+2026-06,1200,Unbilled Receivables,Asset,BS,Debit,85965.3,129540.73,85965.3,129540.73
+2026-06,1250,Contract Assets,Asset,BS,Debit,1678495.0,2227988.1,1678495.0,2227988.1
+2026-06,1300,Inventory - Hardware,Asset,BS,Debit,1383360.0,1308000.0,1669740.0,1021620.0
+2026-06,1400,Prepaid Expenses,Asset,BS,Debit,72500.0,66000.0,9800.0,128700.0
+2026-06,1450,Prepayments & Vendor Deposits,Asset,BS,Debit,4081338.93,0.0,959897.34,3121441.59
+2026-06,1500,Short-term Investments,Asset,BS,Debit,2978500.0,10750.0,0.0,2989250.0
+2026-06,1600,Loan Receivable,Asset,BS,Debit,164141.16,0.0,11348.06,152793.1
+2026-06,1700,Fixed Assets - Computer & Server Equipment,Asset,BS,Debit,541400.0,50600.0,0.0,592000.0
+2026-06,1710,Fixed Assets - Furniture & Fixtures,Asset,BS,Debit,85000.0,0.0,0.0,85000.0
+2026-06,1750,Accumulated Depreciation,Contra-Asset,BS,Credit,-207966.03,0.0,13506.38,-221472.41
+2026-06,1800,Long-term Investments,Asset,BS,Debit,2500000.0,0.0,0.0,2500000.0
+2026-06,1850,Operating Lease Right-of-Use Asset,Asset,BS,Debit,842244.95,0.0,24807.03,817437.92
+2026-06,2000,Accounts Payable,Liability,BS,Credit,-4838448.59,5635033.5,5383380.84,-4586795.93
+2026-06,2010,Ramp Card Payable,Liability,BS,Credit,-14852.68,11902.68,11118.55,-14068.55
+2026-06,2100,Accrued Expenses - Legal,Liability,BS,Credit,-38033.72,38033.72,37186.3,-37186.3
+2026-06,2110,Accrued Expenses - Salaries & Wages,Liability,BS,Credit,-3259267.16,3259267.16,3792538.78,-3792538.78
+2026-06,2115,Accrued Benefits (Cigna / Principal),Liability,BS,Credit,0.0,697125.17,697125.17,0.0
+2026-06,2120,Accrued Expenses - Consulting,Liability,BS,Credit,-61000.0,33000.0,19750.0,-47750.0
+2026-06,2130,Accrued Expenses - Compute / Cloud,Liability,BS,Credit,-3683319.86,3000258.48,3584946.53,-4268007.91
+2026-06,2150,Accrued Partner Fees (revenue share),Liability,BS,Credit,-58784.04,0.0,32948.08,-91732.12
+2026-06,2200,Deferred Revenue,Liability,BS,Credit,-48968368.21,17642671.85,20596904.2,-51922600.56
+2026-06,2250,Customer Deposits,Liability,BS,Credit,572746.24,0.0,478679.24,94067.0
+2026-06,2300,Income Tax Payable,Liability,BS,Credit,100000.0,214321.5,989561.71,-675240.21
+2026-06,2350,Sales Tax Payable,Liability,BS,Credit,-123269.03,0.0,139488.0,-262757.03
+2026-06,2400,Operating Lease Liability - Current,Liability,BS,Credit,-223543.01,29705.2,4924.13,-198761.94
+2026-06,2600,Deferred Income Tax Liability,Liability,BS,Credit,-91366.81,0.0,4293.98,-95660.79
+2026-06,2700,Operating Lease Liability - Noncurrent,Liability,BS,Credit,-650299.58,0.0,0.0,-650299.58
+2026-06,3000,Common Stock & APIC,Equity,BS,Credit,-107692357.74,0.0,220717.94,-107913075.68
+2026-06,3100,Retained Earnings,Equity,BS,Credit,33769017.5,0.0,0.0,33769017.5
+2026-06,4000,Revenue - SaaS Subscription,Revenue,PL,Credit,-24554223.35,0.0,6047516.8,-30601740.15
+2026-06,4010,Revenue - Usage,Revenue,PL,Credit,-14116750.54,0.01,3521836.86,-17638587.39
+2026-06,4020,Revenue - Hardware,Revenue,PL,Credit,-9918223.39,0.0,4223124.78,-14141348.17
+2026-06,4030,Revenue - Implementation Services,Revenue,PL,Credit,-5440323.83,0.0,1196907.81,-6637231.64
+2026-06,4040,Revenue - Support & Maintenance,Revenue,PL,Credit,-4323480.35,0.0,1086122.39,-5409602.74
+2026-06,4090,Contra Revenue - Customer Credits & Research Grants,Revenue,PL,Credit,30000.0,0.0,0.0,30000.0
+2026-06,4100,Interest Income,Other Income,PL,Credit,-96553.14,0.0,19070.71,-115623.85
+2026-06,5000,Cost of Revenue - Baseten,Cost of Revenue,PL,Debit,1638247.34,1553306.86,385442.08,2806112.12
+2026-06,5005,Cost of Revenue - CoreWeave,Cost of Revenue,PL,Debit,0.0,0.0,0.0,0.0
+2026-06,5007,Cost of Revenue - Telephony (SkyDial),Cost of Revenue,PL,Debit,20531.49,4843.79,0.0,25375.28
+2026-06,5010,Cost of Revenue - Anthropic,Cost of Revenue,PL,Debit,4807629.15,2287719.56,1219238.65,5876110.06
+2026-06,5020,Cost of Revenue - OpenAI,Cost of Revenue,PL,Debit,3868304.23,1590786.79,805139.98,4653951.04
+2026-06,5030,Cost of Revenue - Google Cloud,Cost of Revenue,PL,Debit,2756850.31,952053.55,0.0,3708903.86
+2026-06,5040,Cost of Revenue - AWS,Cost of Revenue,PL,Debit,2347925.71,1194578.51,590437.77,2952066.45
+2026-06,5050,Cost of Revenue - Hardware,Cost of Revenue,PL,Debit,3760020.0,1669740.0,0.0,5429760.0
+2026-06,5060,Cost of Revenue - Personnel (Support & Infra Ops),Cost of Revenue,PL,Debit,3591566.44,1117198.81,351696.03,4357069.22
+2026-06,5070,Cost of Revenue - Freight & Fulfillment,Cost of Revenue,PL,Debit,26165.65,0.0,0.0,26165.65
+2026-06,5090,Cost of Revenue - Partner Revenue Share,Cost of Revenue,PL,Debit,124255.71,32948.08,0.0,157203.79
+2026-06,6000,Salaries & Wages,Operating Expense,PL,Debit,24518028.74,8210495.17,2907571.13,29820952.78
+2026-06,6010,Employer Payroll Taxes,Operating Expense,PL,Debit,2130151.01,371918.02,0.0,2502069.03
+2026-06,6020,Employee Benefits,Operating Expense,PL,Debit,3206599.19,625692.25,0.0,3832291.44
+2026-06,6070,Stock-Based Compensation,Operating Expense,PL,Debit,909436.6,212161.59,0.0,1121598.19
+2026-06,6100,Legal Fees,Operating Expense,PL,Debit,185459.35,75797.84,38033.72,223223.47
+2026-06,6200,Consulting Fees,Operating Expense,PL,Debit,215985.22,56342.48,33000.0,239327.7
+2026-06,6300,Software & Subscriptions,Operating Expense,PL,Debit,96804.58,12632.96,0.0,109437.54
+2026-06,6400,Insurance,Operating Expense,PL,Debit,21500.0,4300.0,0.0,25800.0
+2026-06,6500,Rent,Operating Expense,PL,Debit,148655.8,29731.16,0.0,178386.96
+2026-06,6600,Depreciation Expense,Operating Expense,PL,Debit,60300.51,13506.38,0.0,73806.89
+2026-06,6700,Marketing,Operating Expense,PL,Debit,303538.24,65220.46,0.0,368758.7
+2026-06,6750,"Travel, Meals & Entertainment",Operating Expense,PL,Debit,58691.55,14302.73,0.0,72994.28
+2026-06,6760,Recruiting & Training,Operating Expense,PL,Debit,91383.11,22037.26,0.0,113420.37
+2026-06,6770,Office Supplies & Small Equipment,Operating Expense,PL,Debit,33169.62,3589.53,0.0,36759.15
+2026-06,6780,"Facilities, Utilities & Maintenance",Operating Expense,PL,Debit,58660.91,10251.87,0.0,68912.78
+2026-06,6800,Bank Fees,Operating Expense,PL,Debit,750.0,150.0,0.0,900.0
+2026-06,6850,Loss on Disposal of Fixed Assets,Operating Expense,PL,Debit,0.0,0.0,0.0,0.0
+2026-06,6900,Income Tax Expense - Current,Income Tax,PL,Debit,214321.5,989561.71,0.0,1203883.21
+2026-06,6910,Income Tax Expense - Deferred,Income Tax,PL,Debit,10740.57,4293.98,0.0,15034.55
+2026-07,1000,Cash - Operating (First Harbor Bank),Asset,BS,Debit,104367993.27,21946211.69,16763653.92,109550551.04
+2026-07,1010,Cash - Customer Deposit Account (First Harbor Bank),Asset,BS,Debit,478679.24,0.0,430679.24,48000.0
+2026-07,1100,Accounts Receivable,Asset,BS,Debit,26816278.77,18403629.94,18874236.42,26345672.29
+2026-07,1200,Unbilled Receivables,Asset,BS,Debit,129540.73,230245.15,129540.73,230245.15
+2026-07,1250,Contract Assets,Asset,BS,Debit,2227988.1,2430074.27,2227988.1,2430074.27
+2026-07,1300,Inventory - Hardware,Asset,BS,Debit,1021620.0,2019000.0,1214040.0,1826580.0
+2026-07,1400,Prepaid Expenses,Asset,BS,Debit,128700.0,44500.0,15300.0,157900.0
+2026-07,1450,Prepayments & Vendor Deposits,Asset,BS,Debit,3121441.59,15000.0,914182.14,2222259.45
+2026-07,1500,Short-term Investments,Asset,BS,Debit,2989250.0,2945891.66,3000000.0,2935141.66
+2026-07,1600,Loan Receivable,Asset,BS,Debit,152793.1,0.0,11404.8,141388.3
+2026-07,1700,Fixed Assets - Computer & Server Equipment,Asset,BS,Debit,592000.0,16800.0,0.0,608800.0
+2026-07,1710,Fixed Assets - Furniture & Fixtures,Asset,BS,Debit,85000.0,0.0,0.0,85000.0
+2026-07,1750,Accumulated Depreciation,Contra-Asset,BS,Credit,-221472.41,0.0,13973.05,-235445.46
+2026-07,1800,Long-term Investments,Asset,BS,Debit,2500000.0,0.0,0.0,2500000.0
+2026-07,1850,Operating Lease Right-of-Use Asset,Asset,BS,Debit,817437.92,0.0,24951.58,792486.34
+2026-07,2000,Accounts Payable,Liability,BS,Credit,-4586795.93,4618787.18,7111492.87,-7079501.62
+2026-07,2010,Ramp Card Payable,Liability,BS,Credit,-14068.55,11118.55,5649.93,-8599.93
+2026-07,2100,Accrued Expenses - Legal,Liability,BS,Credit,-37186.3,37186.3,27387.39,-27387.39
+2026-07,2110,Accrued Expenses - Salaries & Wages,Liability,BS,Credit,-3792538.78,3792538.78,1210793.82,-1210793.82
+2026-07,2115,Accrued Benefits (Cigna / Principal),Liability,BS,Credit,0.0,1073256.03,1073256.03,0.0
+2026-07,2120,Accrued Expenses - Consulting,Liability,BS,Credit,-47750.0,19750.0,24000.0,-52000.0
+2026-07,2130,Accrued Expenses - Compute / Cloud,Liability,BS,Credit,-4268007.91,3584946.53,2962905.06,-3645966.44
+2026-07,2150,Accrued Partner Fees (revenue share),Liability,BS,Credit,-91732.12,91732.12,27323.12,-27323.12
+2026-07,2200,Deferred Revenue,Liability,BS,Credit,-51922600.56,17440646.94,20574115.98,-55056069.6
+2026-07,2250,Customer Deposits,Liability,BS,Credit,94067.0,430679.24,0.0,524746.24
+2026-07,2300,Income Tax Payable,Liability,BS,Credit,-675240.21,0.0,0.0,-675240.21
+2026-07,2350,Sales Tax Payable,Liability,BS,Credit,-262757.03,234372.9,178447.5,-206831.63
+2026-07,2400,Operating Lease Liability - Current,Liability,BS,Credit,-198761.94,29705.2,4779.58,-173836.32
+2026-07,2600,Deferred Income Tax Liability,Liability,BS,Credit,-95660.79,0.0,0.0,-95660.79
+2026-07,2700,Operating Lease Liability - Noncurrent,Liability,BS,Credit,-650299.58,0.0,0.0,-650299.58
+2026-07,3000,Common Stock & APIC,Equity,BS,Credit,-107913075.68,0.0,317884.72,-108230960.4
+2026-07,3100,Retained Earnings,Equity,BS,Credit,33769017.5,0.0,0.0,33769017.5
+2026-07,4000,Revenue - SaaS Subscription,Revenue,PL,Credit,-30601740.15,0.0,6495767.65,-37097507.8
+2026-07,4010,Revenue - Usage,Revenue,PL,Credit,-17638587.39,0.0,3757714.75,-21396302.14
+2026-07,4020,Revenue - Hardware,Revenue,PL,Credit,-14141348.17,0.0,2774609.63,-16915957.8
+2026-07,4030,Revenue - Implementation Services,Revenue,PL,Credit,-6637231.64,0.0,1208586.17,-7845817.81
+2026-07,4040,Revenue - Support & Maintenance,Revenue,PL,Credit,-5409602.74,0.0,1157825.79,-6567428.53
+2026-07,4090,Contra Revenue - Customer Credits & Research Grants,Revenue,PL,Credit,30000.0,45000.0,0.0,75000.0
+2026-07,4100,Interest Income,Other Income,PL,Credit,-115623.85,0.0,19372.3,-134996.15
+2026-07,5000,Cost of Revenue - Baseten,Cost of Revenue,PL,Debit,2806112.12,1603305.43,1164400.42,3245017.13
+2026-07,5005,Cost of Revenue - CoreWeave,Cost of Revenue,PL,Debit,0.0,0.0,0.0,0.0
+2026-07,5007,Cost of Revenue - Telephony (SkyDial),Cost of Revenue,PL,Debit,25375.28,0.0,0.0,25375.28
+2026-07,5010,Cost of Revenue - Anthropic,Cost of Revenue,PL,Debit,5876110.06,2281298.42,1053571.0,7103837.48
+2026-07,5020,Cost of Revenue - OpenAI,Cost of Revenue,PL,Debit,4653951.04,1503696.85,775969.35,5381678.54
+2026-07,5030,Cost of Revenue - Google Cloud,Cost of Revenue,PL,Debit,3708903.86,911182.14,0.0,4620086.0
+2026-07,5040,Cost of Revenue - AWS,Cost of Revenue,PL,Debit,2952066.45,1198416.74,591005.76,3559477.43
+2026-07,5050,Cost of Revenue - Hardware,Cost of Revenue,PL,Debit,5429760.0,1214040.0,0.0,6643800.0
+2026-07,5060,Cost of Revenue - Personnel (Support & Infra Ops),Cost of Revenue,PL,Debit,4357069.22,1221635.98,411184.09,5167521.11
+2026-07,5070,Cost of Revenue - Freight & Fulfillment,Cost of Revenue,PL,Debit,26165.65,10459.72,0.0,36625.37
+2026-07,5090,Cost of Revenue - Partner Revenue Share,Cost of Revenue,PL,Debit,157203.79,27323.12,0.0,184526.91
+2026-07,6000,Salaries & Wages,Operating Expense,PL,Debit,29820952.78,8501996.33,3381354.69,34941594.42
+2026-07,6010,Employer Payroll Taxes,Operating Expense,PL,Debit,2502069.03,572366.17,0.0,3074435.2
+2026-07,6020,Employee Benefits,Operating Expense,PL,Debit,3832291.44,959633.33,0.0,4791924.77
+2026-07,6070,Stock-Based Compensation,Operating Expense,PL,Debit,1121598.19,220578.22,0.0,1342176.41
+2026-07,6100,Legal Fees,Operating Expense,PL,Debit,223223.47,65592.29,37186.3,251629.46
+2026-07,6200,Consulting Fees,Operating Expense,PL,Debit,239327.7,46831.48,19750.0,266409.18
+2026-07,6300,Software & Subscriptions,Operating Expense,PL,Debit,109437.54,18496.05,0.0,127933.59
+2026-07,6400,Insurance,Operating Expense,PL,Debit,25800.0,4300.0,0.0,30100.0
+2026-07,6500,Rent,Operating Expense,PL,Debit,178386.96,29731.16,0.0,208118.12
+2026-07,6600,Depreciation Expense,Operating Expense,PL,Debit,73806.89,13973.05,0.0,87779.94
+2026-07,6700,Marketing,Operating Expense,PL,Debit,368758.7,77216.26,0.0,445974.96
+2026-07,6750,"Travel, Meals & Entertainment",Operating Expense,PL,Debit,72994.28,4848.81,0.0,77843.09
+2026-07,6760,Recruiting & Training,Operating Expense,PL,Debit,113420.37,10149.4,0.0,123569.77
+2026-07,6770,Office Supplies & Small Equipment,Operating Expense,PL,Debit,36759.15,4269.89,0.0,41029.04
+2026-07,6780,"Facilities, Utilities & Maintenance",Operating Expense,PL,Debit,68912.78,23720.56,0.0,92633.34
+2026-07,6800,Bank Fees,Operating Expense,PL,Debit,900.0,150.0,0.0,1050.0
+2026-07,6850,Loss on Disposal of Fixed Assets,Operating Expense,PL,Debit,0.0,0.0,0.0,0.0
+2026-07,6900,Income Tax Expense - Current,Income Tax,PL,Debit,1203883.21,0.0,0.0,1203883.21
+2026-07,6910,Income Tax Expense - Deferred,Income Tax,PL,Debit,15034.55,0.0,0.0,15034.55
+2026-08,1000,Cash - Operating (First Harbor Bank),Asset,BS,Debit,109550551.04,19550460.3,12510002.95,116591008.39
+2026-08,1010,Cash - Customer Deposit Account (First Harbor Bank),Asset,BS,Debit,48000.0,0.0,0.0,48000.0
+2026-08,1100,Accounts Receivable,Asset,BS,Debit,26345672.29,22031254.87,19475421.25,28901505.91
+2026-08,1200,Unbilled Receivables,Asset,BS,Debit,230245.15,342930.37,122590.78,450584.74
+2026-08,1250,Contract Assets,Asset,BS,Debit,2430074.27,1601312.2,2430074.27,1601312.2
+2026-08,1300,Inventory - Hardware,Asset,BS,Debit,1826580.0,1272000.0,2214120.0,884460.0
+2026-08,1400,Prepaid Expenses,Asset,BS,Debit,157900.0,36000.0,15708.33,178191.67
+2026-08,1450,Prepayments & Vendor Deposits,Asset,BS,Debit,2222259.45,0.0,1051700.36,1170559.09
+2026-08,1500,Short-term Investments,Asset,BS,Debit,2935141.66,11108.34,0.0,2946250.0
+2026-08,1600,Loan Receivable,Asset,BS,Debit,141388.3,0.0,0.0,141388.3
+2026-08,1700,Fixed Assets - Computer & Server Equipment,Asset,BS,Debit,608800.0,8400.0,0.0,617200.0
+2026-08,1710,Fixed Assets - Furniture & Fixtures,Asset,BS,Debit,85000.0,0.0,0.0,85000.0
+2026-08,1750,Accumulated Depreciation,Contra-Asset,BS,Credit,-235445.46,0.0,14206.38,-249651.84
+2026-08,1800,Long-term Investments,Asset,BS,Debit,2500000.0,0.0,0.0,2500000.0
+2026-08,1850,Operating Lease Right-of-Use Asset,Asset,BS,Debit,792486.34,0.0,25096.98,767389.36
+2026-08,2000,Accounts Payable,Liability,BS,Credit,-7079501.62,6405036.32,6453319.83,-7127785.13
+2026-08,2010,Ramp Card Payable,Liability,BS,Credit,-8599.93,5649.93,32456.23,-35406.23
+2026-08,2100,Accrued Expenses - Legal,Liability,BS,Credit,-27387.39,27387.39,40757.44,-40757.44
+2026-08,2110,Accrued Expenses - Salaries & Wages,Liability,BS,Credit,-1210793.82,1210793.82,1995506.77,-1995506.77
+2026-08,2115,Accrued Benefits (Cigna / Principal),Liability,BS,Credit,0.0,731815.72,731815.72,0.0
+2026-08,2120,Accrued Expenses - Consulting,Liability,BS,Credit,-52000.0,24000.0,34000.0,-62000.0
+2026-08,2130,Accrued Expenses - Compute / Cloud,Liability,BS,Credit,-3645966.44,2962905.06,3410304.08,-4093365.46
+2026-08,2150,Accrued Partner Fees (revenue share),Liability,BS,Credit,-27323.12,0.0,34798.05,-62121.17
+2026-08,2200,Deferred Revenue,Liability,BS,Credit,-55056069.6,20764445.96,23490446.29,-57782069.93
+2026-08,2250,Customer Deposits,Liability,BS,Credit,524746.24,0.0,0.0,524746.24
+2026-08,2300,Income Tax Payable,Liability,BS,Credit,-675240.21,0.0,0.0,-675240.21
+2026-08,2350,Sales Tax Payable,Liability,BS,Credit,-206831.63,0.0,19530.0,-226361.63
+2026-08,2400,Operating Lease Liability - Current,Liability,BS,Credit,-173836.32,29705.2,4634.18,-148765.3
+2026-08,2600,Deferred Income Tax Liability,Liability,BS,Credit,-95660.79,0.0,0.0,-95660.79
+2026-08,2700,Operating Lease Liability - Noncurrent,Liability,BS,Credit,-650299.58,0.0,0.0,-650299.58
+2026-08,3000,Common Stock & APIC,Equity,BS,Credit,-108230960.4,0.0,299704.39,-108530664.79
+2026-08,3100,Retained Earnings,Equity,BS,Credit,33769017.5,0.0,0.0,33769017.5
+2026-08,4000,Revenue - SaaS Subscription,Revenue,PL,Credit,-37097507.8,0.0,6904825.91,-44002333.71
+2026-08,4010,Revenue - Usage,Revenue,PL,Credit,-21396302.14,0.0,3885605.61,-25281907.75
+2026-08,4020,Revenue - Hardware,Revenue,PL,Credit,-16915957.8,0.0,5366547.86,-22282505.66
+2026-08,4030,Revenue - Implementation Services,Revenue,PL,Credit,-7845817.81,0.0,1298958.97,-9144776.78
+2026-08,4040,Revenue - Support & Maintenance,Revenue,PL,Credit,-6567428.53,0.0,1221363.71,-7788792.24
+2026-08,4090,Contra Revenue - Customer Credits & Research Grants,Revenue,PL,Credit,75000.0,0.0,0.0,75000.0
+2026-08,4100,Interest Income,Other Income,PL,Credit,-134996.15,0.0,18608.34,-153604.49
+2026-08,5000,Cost of Revenue - Baseten,Cost of Revenue,PL,Debit,3245017.13,849648.51,423287.89,3671377.75
+2026-08,5005,Cost of Revenue - CoreWeave,Cost of Revenue,PL,Debit,0.0,0.0,0.0,0.0
+2026-08,5007,Cost of Revenue - Telephony (SkyDial),Cost of Revenue,PL,Debit,25375.28,4195.4,0.0,29570.68
+2026-08,5010,Cost of Revenue - Anthropic,Cost of Revenue,PL,Debit,7103837.48,3940643.48,1227128.12,9817352.84
+2026-08,5020,Cost of Revenue - OpenAI,Cost of Revenue,PL,Debit,5381678.54,1557313.08,716845.85,6222145.77
+2026-08,5030,Cost of Revenue - Google Cloud,Cost of Revenue,PL,Debit,4620086.0,1045496.21,0.0,5665582.21
+2026-08,5040,Cost of Revenue - AWS,Cost of Revenue,PL,Debit,3559477.43,1284270.47,595643.2,4248104.7
+2026-08,5050,Cost of Revenue - Hardware,Cost of Revenue,PL,Debit,6643800.0,2214120.0,0.0,8857920.0
+2026-08,5060,Cost of Revenue - Personnel (Support & Infra Ops),Cost of Revenue,PL,Debit,5167521.11,957935.07,131518.58,5993937.6
+2026-08,5070,Cost of Revenue - Freight & Fulfillment,Cost of Revenue,PL,Debit,36625.37,5523.25,0.0,42148.62
+2026-08,5090,Cost of Revenue - Partner Revenue Share,Cost of Revenue,PL,Debit,184526.91,34798.05,0.0,219324.96
+2026-08,6000,Salaries & Wages,Operating Expense,PL,Debit,34941594.42,6833936.11,1079275.24,40696255.29
+2026-08,6010,Employer Payroll Taxes,Operating Expense,PL,Debit,3074435.2,385112.3,0.0,3459547.5
+2026-08,6020,Employee Benefits,Operating Expense,PL,Debit,4791924.77,656795.71,0.0,5448720.48
+2026-08,6070,Stock-Based Compensation,Operating Expense,PL,Debit,1342176.41,232165.34,0.0,1574341.75
+2026-08,6100,Legal Fees,Operating Expense,PL,Debit,251629.46,68962.87,27387.39,293204.94
+2026-08,6200,Consulting Fees,Operating Expense,PL,Debit,266409.18,62892.52,24000.0,305301.7
+2026-08,6300,Software & Subscriptions,Operating Expense,PL,Debit,127933.59,19009.11,0.0,146942.7
+2026-08,6400,Insurance,Operating Expense,PL,Debit,30100.0,4708.33,0.0,34808.33
+2026-08,6500,Rent,Operating Expense,PL,Debit,208118.12,29731.16,0.0,237849.28
+2026-08,6600,Depreciation Expense,Operating Expense,PL,Debit,87779.94,14206.38,0.0,101986.32
+2026-08,6700,Marketing,Operating Expense,PL,Debit,445974.96,63425.37,0.0,509400.33
+2026-08,6750,"Travel, Meals & Entertainment",Operating Expense,PL,Debit,77843.09,10476.28,0.0,88319.37
+2026-08,6760,Recruiting & Training,Operating Expense,PL,Debit,123569.77,21311.22,0.0,144880.99
+2026-08,6770,Office Supplies & Small Equipment,Operating Expense,PL,Debit,41029.04,7404.76,0.0,48433.8
+2026-08,6780,"Facilities, Utilities & Maintenance",Operating Expense,PL,Debit,92633.34,7754.49,0.0,100387.83
+2026-08,6800,Bank Fees,Operating Expense,PL,Debit,1050.0,150.0,0.0,1200.0
+2026-08,6850,Loss on Disposal of Fixed Assets,Operating Expense,PL,Debit,0.0,0.0,0.0,0.0
+2026-08,6900,Income Tax Expense - Current,Income Tax,PL,Debit,1203883.21,0.0,0.0,1203883.21
+2026-08,6910,Income Tax Expense - Deferred,Income Tax,PL,Debit,15034.55,0.0,0.0,15034.55
+2026-09,1000,Cash - Operating (First Harbor Bank),Asset,BS,Debit,116591008.39,17898463.84,14261127.02,120228345.21
+2026-09,1010,Cash - Customer Deposit Account (First Harbor Bank),Asset,BS,Debit,48000.0,0.0,0.0,48000.0
+2026-09,1100,Accounts Receivable,Asset,BS,Debit,28901505.91,21527954.29,17752764.62,32676695.58
+2026-09,1200,Unbilled Receivables,Asset,BS,Debit,450584.74,637702.7,342930.37,745357.07
+2026-09,1250,Contract Assets,Asset,BS,Debit,1601312.2,2305361.2,1601312.2,2305361.2
+2026-09,1300,Inventory - Hardware,Asset,BS,Debit,884460.0,405000.0,1057380.0,232080.0
+2026-09,1400,Prepaid Expenses,Asset,BS,Debit,178191.67,0.0,15708.33,162483.34
+2026-09,1450,Prepayments & Vendor Deposits,Asset,BS,Debit,1170559.09,0.0,6904.77,1163654.32
+2026-09,1500,Short-term Investments,Asset,BS,Debit,2946250.0,0.0,0.0,2946250.0
+2026-09,1600,Loan Receivable,Asset,BS,Debit,141388.3,0.0,11519.14,129869.16
+2026-09,1700,Fixed Assets - Computer & Server Equipment,Asset,BS,Debit,617200.0,11200.0,0.0,628400.0
+2026-09,1710,Fixed Assets - Furniture & Fixtures,Asset,BS,Debit,85000.0,0.0,0.0,85000.0
+2026-09,1750,Accumulated Depreciation,Contra-Asset,BS,Credit,-249651.84,0.0,14517.49,-264169.33
+2026-09,1800,Long-term Investments,Asset,BS,Debit,2500000.0,0.0,0.0,2500000.0
+2026-09,1850,Operating Lease Right-of-Use Asset,Asset,BS,Debit,767389.36,0.0,25243.23,742146.13
+2026-09,2000,Accounts Payable,Liability,BS,Credit,-7127785.13,6969296.04,4939402.57,-5097891.66
+2026-09,2010,Ramp Card Payable,Liability,BS,Credit,-35406.23,32456.23,77615.0,-80565.0
+2026-09,2100,Accrued Expenses - Legal,Liability,BS,Credit,-40757.44,40757.44,41462.57,-41462.57
+2026-09,2110,Accrued Expenses - Salaries & Wages,Liability,BS,Credit,-1995506.77,1995506.77,2512634.12,-2512634.12
+2026-09,2115,Accrued Benefits (Cigna / Principal),Liability,BS,Credit,0.0,757059.26,754759.26,2300.0
+2026-09,2120,Accrued Expenses - Consulting,Liability,BS,Credit,-62000.0,34000.0,78250.0,-106250.0
+2026-09,2130,Accrued Expenses - Compute / Cloud,Liability,BS,Credit,-4093365.46,3410304.08,4362187.53,-5045248.91
+2026-09,2150,Accrued Partner Fees (revenue share),Liability,BS,Credit,-62121.17,0.0,36812.33,-98933.5
+2026-09,2200,Deferred Revenue,Liability,BS,Credit,-57782069.93,19324673.0,23307126.97,-61764523.9
+2026-09,2250,Customer Deposits,Liability,BS,Credit,524746.24,0.0,0.0,524746.24
+2026-09,2300,Income Tax Payable,Liability,BS,Credit,-675240.21,0.0,1980859.45,-2656099.66
+2026-09,2350,Sales Tax Payable,Liability,BS,Credit,-226361.63,0.0,183258.15,-409619.78
+2026-09,2400,Operating Lease Liability - Current,Liability,BS,Credit,-148765.3,29705.2,4487.93,-123548.03
+2026-09,2600,Deferred Income Tax Liability,Liability,BS,Credit,-95660.79,0.0,0.0,-95660.79
+2026-09,2700,Operating Lease Liability - Noncurrent,Liability,BS,Credit,-650299.58,0.0,0.0,-650299.58
+2026-09,3000,Common Stock & APIC,Equity,BS,Credit,-108530664.79,0.0,436031.8,-108966696.59
+2026-09,3100,Retained Earnings,Equity,BS,Credit,33769017.5,0.0,0.0,33769017.5
+2026-09,4000,Revenue - SaaS Subscription,Revenue,PL,Credit,-44002333.71,0.0,7518121.09,-51520454.8
+2026-09,4010,Revenue - Usage,Revenue,PL,Credit,-25281907.75,0.0,4088031.43,-29369939.18
+2026-09,4020,Revenue - Hardware,Revenue,PL,Credit,-22282505.66,0.0,4151213.06,-26433718.72
+2026-09,4030,Revenue - Implementation Services,Revenue,PL,Credit,-9144776.78,0.0,1259515.97,-10404292.75
+2026-09,4040,Revenue - Support & Maintenance,Revenue,PL,Credit,-7788792.24,0.0,1344181.95,-9132974.19
+2026-09,4090,Contra Revenue - Customer Credits & Research Grants,Revenue,PL,Credit,75000.0,0.0,0.0,75000.0
+2026-09,4100,Interest Income,Other Income,PL,Credit,-153604.49,0.0,8149.63,-161754.12
+2026-09,5000,Cost of Revenue - Baseten,Cost of Revenue,PL,Debit,3671377.75,878527.99,423919.72,4125986.02
+2026-09,5005,Cost of Revenue - CoreWeave,Cost of Revenue,PL,Debit,0.0,0.0,0.0,0.0
+2026-09,5007,Cost of Revenue - Telephony (SkyDial),Cost of Revenue,PL,Debit,29570.68,3904.77,0.0,33475.45
+2026-09,5010,Cost of Revenue - Anthropic,Cost of Revenue,PL,Debit,9817352.84,2743699.46,1483473.62,11077578.68
+2026-09,5020,Cost of Revenue - OpenAI,Cost of Revenue,PL,Debit,6222145.77,1687254.41,827642.79,7081757.39
+2026-09,5030,Cost of Revenue - Google Cloud,Cost of Revenue,PL,Debit,5665582.21,1176109.71,991.25,6840700.67
+2026-09,5040,Cost of Revenue - AWS,Cost of Revenue,PL,Debit,4248104.7,1324881.75,674276.7,4898709.75
+2026-09,5050,Cost of Revenue - Hardware,Cost of Revenue,PL,Debit,8857920.0,1057380.0,0.0,9915300.0
+2026-09,5060,Cost of Revenue - Personnel (Support & Infra Ops),Cost of Revenue,PL,Debit,5993937.6,1035544.22,216077.17,6813404.65
+2026-09,5070,Cost of Revenue - Freight & Fulfillment,Cost of Revenue,PL,Debit,42148.62,3844.32,0.0,45992.94
+2026-09,5090,Cost of Revenue - Partner Revenue Share,Cost of Revenue,PL,Debit,219324.96,36812.33,0.0,256137.29
+2026-09,6000,Salaries & Wages,Operating Expense,PL,Debit,40696255.29,7442875.32,1779429.6,46359701.01
+2026-09,6010,Employer Payroll Taxes,Operating Expense,PL,Debit,3459547.5,388572.2,0.0,3848119.7
+2026-09,6020,Employee Benefits,Operating Expense,PL,Debit,5448720.48,677519.68,0.0,6126240.16
+2026-09,6070,Stock-Based Compensation,Operating Expense,PL,Debit,1574341.75,235001.35,0.0,1809343.1
+2026-09,6100,Legal Fees,Operating Expense,PL,Debit,293204.94,82957.23,40757.44,335404.73
+2026-09,6200,Consulting Fees,Operating Expense,PL,Debit,305301.7,210883.73,34000.0,482185.43
+2026-09,6300,Software & Subscriptions,Operating Expense,PL,Debit,146942.7,67778.55,0.0,214721.25
+2026-09,6400,Insurance,Operating Expense,PL,Debit,34808.33,4708.33,0.0,39516.66
+2026-09,6500,Rent,Operating Expense,PL,Debit,237849.28,29731.16,0.0,267580.44
+2026-09,6600,Depreciation Expense,Operating Expense,PL,Debit,101986.32,14517.49,0.0,116503.81
+2026-09,6700,Marketing,Operating Expense,PL,Debit,509400.33,127347.19,0.0,636747.52
+2026-09,6750,"Travel, Meals & Entertainment",Operating Expense,PL,Debit,88319.37,10128.33,0.0,98447.7
+2026-09,6760,Recruiting & Training,Operating Expense,PL,Debit,144880.99,40249.58,0.0,185130.57
+2026-09,6770,Office Supplies & Small Equipment,Operating Expense,PL,Debit,48433.8,4173.55,0.0,52607.35
+2026-09,6780,"Facilities, Utilities & Maintenance",Operating Expense,PL,Debit,100387.83,19662.41,0.0,120050.24
+2026-09,6800,Bank Fees,Operating Expense,PL,Debit,1200.0,150.0,0.0,1350.0
+2026-09,6850,Loss on Disposal of Fixed Assets,Operating Expense,PL,Debit,0.0,0.0,0.0,0.0
+2026-09,6900,Income Tax Expense - Current,Income Tax,PL,Debit,1203883.21,2970421.16,0.0,4174304.37
+2026-09,6910,Income Tax Expense - Deferred,Income Tax,PL,Debit,15034.55,0.0,0.0,15034.55
+2026-10,1000,Cash - Operating (First Harbor Bank),Asset,BS,Debit,120228345.21,19937779.31,11276558.54,128889565.98
+2026-10,1010,Cash - Customer Deposit Account (First Harbor Bank),Asset,BS,Debit,48000.0,0.0,0.0,48000.0
+2026-10,1100,Accounts Receivable,Asset,BS,Debit,32676695.58,12892108.31,19870755.39,25698048.5
+2026-10,1200,Unbilled Receivables,Asset,BS,Debit,745357.07,236256.09,498771.46,482841.7
+2026-10,1250,Contract Assets,Asset,BS,Debit,2305361.2,2942340.17,2305361.2,2942340.17
+2026-10,1300,Inventory - Hardware,Asset,BS,Debit,232080.0,36000.0,223560.0,44520.0
+2026-10,1400,Prepaid Expenses,Asset,BS,Debit,162483.34,0.0,15708.33,146775.01
+2026-10,1450,Prepayments & Vendor Deposits,Asset,BS,Debit,1163654.32,15000.0,7960.25,1170694.07
+2026-10,1500,Short-term Investments,Asset,BS,Debit,2946250.0,11108.33,0.0,2957358.33
+2026-10,1600,Loan Receivable,Asset,BS,Debit,129869.16,0.0,11576.73,118292.43
+2026-10,1700,Fixed Assets - Computer & Server Equipment,Asset,BS,Debit,628400.0,45000.0,0.0,673400.0
+2026-10,1710,Fixed Assets - Furniture & Fixtures,Asset,BS,Debit,85000.0,0.0,0.0,85000.0
+2026-10,1750,Accumulated Depreciation,Contra-Asset,BS,Credit,-264169.33,0.0,15267.49,-279436.82
+2026-10,1800,Long-term Investments,Asset,BS,Debit,2500000.0,0.0,0.0,2500000.0
+2026-10,1850,Operating Lease Right-of-Use Asset,Asset,BS,Debit,742146.13,0.0,25390.33,716755.8
+2026-10,2000,Accounts Payable,Liability,BS,Credit,-5097891.66,4534307.37,5542324.01,-6105908.3
+2026-10,2010,Ramp Card Payable,Liability,BS,Credit,-80565.0,77615.0,30365.82,-33315.82
+2026-10,2100,Accrued Expenses - Legal,Liability,BS,Credit,-41462.57,41462.57,40000.0,-40000.0
+2026-10,2110,Accrued Expenses - Salaries & Wages,Liability,BS,Credit,-2512634.12,2512634.12,3288419.89,-3288419.89
+2026-10,2115,Accrued Benefits (Cigna / Principal),Liability,BS,Credit,2300.0,762600.73,760300.73,4600.0
+2026-10,2120,Accrued Expenses - Consulting,Liability,BS,Credit,-106250.0,28250.0,30500.0,-108500.0
+2026-10,2130,Accrued Expenses - Compute / Cloud,Liability,BS,Credit,-5045248.91,4362187.53,4365584.64,-5048646.02
+2026-10,2150,Accrued Partner Fees (revenue share),Liability,BS,Credit,-98933.5,82135.08,38676.6,-55475.02
+2026-10,2200,Deferred Revenue,Liability,BS,Credit,-61764523.9,17688982.21,15376467.69,-59452009.38
+2026-10,2250,Customer Deposits,Liability,BS,Credit,524746.24,0.0,0.0,524746.24
+2026-10,2300,Income Tax Payable,Liability,BS,Credit,-2656099.66,0.0,0.0,-2656099.66
+2026-10,2350,Sales Tax Payable,Liability,BS,Credit,-409619.78,381235.65,1818.0,-30202.13
+2026-10,2400,Operating Lease Liability - Current,Liability,BS,Credit,-123548.03,29705.2,4340.83,-98183.66
+2026-10,2600,Deferred Income Tax Liability,Liability,BS,Credit,-95660.79,0.0,0.0,-95660.79
+2026-10,2700,Operating Lease Liability - Noncurrent,Liability,BS,Credit,-650299.58,0.0,0.0,-650299.58
+2026-10,3000,Common Stock & APIC,Equity,BS,Credit,-108966696.59,0.0,295042.5,-109261739.09
+2026-10,3100,Retained Earnings,Equity,BS,Credit,33769017.5,0.0,0.0,33769017.5
+2026-10,4000,Revenue - SaaS Subscription,Revenue,PL,Credit,-51520454.8,0.0,7847989.76,-59368444.56
+2026-10,4010,Revenue - Usage,Revenue,PL,Credit,-29369939.18,0.02,4005694.07,-33375633.23
+2026-10,4020,Revenue - Hardware,Revenue,PL,Credit,-26433718.72,0.0,1100449.81,-27534168.53
+2026-10,4030,Revenue - Implementation Services,Revenue,PL,Credit,-10404292.75,0.0,1235827.71,-11640120.46
+2026-10,4040,Revenue - Support & Maintenance,Revenue,PL,Credit,-9132974.19,0.0,1387307.1,-10520281.29
+2026-10,4090,Contra Revenue - Customer Credits & Research Grants,Revenue,PL,Credit,75000.0,0.0,0.0,75000.0
+2026-10,4100,Interest Income,Other Income,PL,Credit,-161754.12,0.0,19200.37,-180954.49
+2026-10,5000,Cost of Revenue - Baseten,Cost of Revenue,PL,Debit,4125986.02,871463.44,444785.7,4552663.76
+2026-10,5005,Cost of Revenue - CoreWeave,Cost of Revenue,PL,Debit,0.0,0.0,0.0,0.0
+2026-10,5007,Cost of Revenue - Telephony (SkyDial),Cost of Revenue,PL,Debit,33475.45,4960.25,0.0,38435.7
+2026-10,5010,Cost of Revenue - Anthropic,Cost of Revenue,PL,Debit,11077578.68,2523474.28,1256526.12,12344526.84
+2026-10,5020,Cost of Revenue - OpenAI,Cost of Revenue,PL,Debit,7081757.39,1779887.57,965868.23,7895776.73
+2026-10,5030,Cost of Revenue - Google Cloud,Cost of Revenue,PL,Debit,6840700.67,1096085.73,1175118.46,6761667.94
+2026-10,5040,Cost of Revenue - AWS,Cost of Revenue,PL,Debit,4898709.75,1325633.21,644889.02,5579453.94
+2026-10,5050,Cost of Revenue - Hardware,Cost of Revenue,PL,Debit,9915300.0,223560.0,0.0,10138860.0
+2026-10,5060,Cost of Revenue - Personnel (Support & Infra Ops),Cost of Revenue,PL,Debit,6813404.65,1125051.86,273572.88,7664883.63
+2026-10,5070,Cost of Revenue - Freight & Fulfillment,Cost of Revenue,PL,Debit,45992.94,3791.78,0.0,49784.72
+2026-10,5090,Cost of Revenue - Partner Revenue Share,Cost of Revenue,PL,Debit,256137.29,38676.6,0.0,294813.89
+2026-10,6000,Salaries & Wages,Operating Expense,PL,Debit,46359701.01,8171156.0,2239061.24,52291795.77
+2026-10,6010,Employer Payroll Taxes,Operating Expense,PL,Debit,3848119.7,360899.71,0.0,4209019.41
+2026-10,6020,Employee Benefits,Operating Expense,PL,Debit,6126240.16,682333.57,0.0,6808573.73
+2026-10,6070,Stock-Based Compensation,Operating Expense,PL,Debit,1809343.1,247687.35,0.0,2057030.45
+2026-10,6100,Legal Fees,Operating Expense,PL,Debit,335404.73,81883.1,41462.57,375825.26
+2026-10,6200,Consulting Fees,Operating Expense,PL,Debit,482185.43,67311.14,28250.0,521246.57
+2026-10,6300,Software & Subscriptions,Operating Expense,PL,Debit,214721.25,1194638.93,0.0,1409360.18
+2026-10,6400,Insurance,Operating Expense,PL,Debit,39516.66,4708.33,0.0,44224.99
+2026-10,6500,Rent,Operating Expense,PL,Debit,267580.44,29731.16,0.0,297311.6
+2026-10,6600,Depreciation Expense,Operating Expense,PL,Debit,116503.81,15267.49,0.0,131771.3
+2026-10,6700,Marketing,Operating Expense,PL,Debit,636747.52,192657.53,0.0,829405.05
+2026-10,6750,"Travel, Meals & Entertainment",Operating Expense,PL,Debit,98447.7,8796.05,0.0,107243.75
+2026-10,6760,Recruiting & Training,Operating Expense,PL,Debit,185130.57,11492.45,0.0,196623.02
+2026-10,6770,Office Supplies & Small Equipment,Operating Expense,PL,Debit,52607.35,5885.66,0.0,58493.01
+2026-10,6780,"Facilities, Utilities & Maintenance",Operating Expense,PL,Debit,120050.24,6862.59,0.0,126912.83
+2026-10,6800,Bank Fees,Operating Expense,PL,Debit,1350.0,150.0,0.0,1500.0
+2026-10,6850,Loss on Disposal of Fixed Assets,Operating Expense,PL,Debit,0.0,0.0,0.0,0.0
+2026-10,6900,Income Tax Expense - Current,Income Tax,PL,Debit,4174304.37,0.0,0.0,4174304.37
+2026-10,6910,Income Tax Expense - Deferred,Income Tax,PL,Debit,15034.55,0.0,0.0,15034.55

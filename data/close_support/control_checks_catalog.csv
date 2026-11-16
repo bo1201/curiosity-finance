@@ -1,0 +1,57 @@
+check_id,account,control,what_it_tests,data_sources,frequency,sql
+C-01,1000 Cash - Operating,Bank-to-GL match,"Every bank transaction has a GL entry (reference match); unmatched bank debits/credits = unrecorded fees, tax payments, sync failures","bank_statement, journal_entries",Monthly,sql/09_control_checks.sql
+C-02,1000 Cash - Operating,Duplicate cash postings,Same payment/receipt reference posted in more than one JE,journal_entries,Monthly,sql/09_control_checks.sql
+C-03,1010 / 2250 Customer deposits,Stale deposits,Deposits unapplied > 60 days; deposit account should sweep to zero,"customer_deposits, bank_statement_customer_deposits",Monthly,sql/09_control_checks.sql
+C-04,2250 Customer deposits,Deposit liability by customer,No customer may have a debit (negative) deposit liability,journal_entries,Monthly,sql/09_control_checks.sql
+A-01,1100 Accounts Receivable,Aging review,Open invoices > 90 / > 120 days by customer; escalate for collection and reserve,"ar_invoices, ar_receipts",Monthly,sql/09_control_checks.sql
+A-02,1100 Accounts Receivable,Negative AR balances,"Customers with credit balances (overpayments, credits/grants exceeding invoices)","ar_invoices, ar_receipts",Monthly,sql/09_control_checks.sql
+A-03,1100 / 2200,Billing after churn,Invoices dated on/after a customer's churn date (renewal never signed),"ar_invoices, arr_movements",Monthly,sql/09_control_checks.sql
+A-04,1100 / 4090,Customer credits & research grants,Grants/credits to customers must hit contra revenue 4090 unless a distinct service is received,"research_grants, journal_entries",Monthly,sql/09_control_checks.sql
+A-05,1100 Accounts Receivable,GL vs subledger by customer,"GL AR by party vs invoice/receipt subledger: unapplied cash, misposted receipts, items missing from GL","journal_entries, ar_invoices, ar_receipts",Monthly,sql/09_control_checks.sql
+A-06,1100 Accounts Receivable,Duplicate receipts,Invoices paid more than once,ar_receipts,Monthly,sql/09_control_checks.sql
+U-01,1200 Unbilled Receivables,Stale unbilled,Usage accrued but not invoiced within 60 days,unbilled_schedule,Monthly,sql/09_control_checks.sql
+U-02,1200 / 4010,Duplicate usage accrual,Usage revenue JE posted more than once for a month,journal_entries,Monthly,sql/09_control_checks.sql
+R-01,4020 / 2200,Hardware cutoff,Hardware revenue only when shipped; orders shipping after period-end stay deferred,"hardware_shipments, journal_entries",Monthly,sql/09_control_checks.sql
+R-02,4000-4040 Revenue,Revenue GL vs schedule by customer,GL revenue by customer and stream equals the contract revenue schedule,"journal_entries, revenue_schedule",Monthly,sql/09_control_checks.sql
+P-01,1400 Prepaid Expenses,Prepaid by vendor vs schedule,GL prepaid by vendor equals amortization schedule; flags expired terms with balances,"journal_entries, prepaid_schedule",Monthly,sql/09_control_checks.sql
+P-02,1450 Prepayments,Prepayments supported by vendor reports,Every prepayment balance has a drawdown report/statement; fixed-term items belong in prepaid,"journal_entries, gcp_commitment_statement, vendor_drawdown_reports, vendor_statements_skydial, vendor_deposits",Monthly,sql/09_control_checks.sql
+P-03,1450 Prepayments,Vendor statement roll-forward,Each statement's beginning balance equals the prior ending balance,vendor_statements_skydial,Monthly,sql/09_control_checks.sql
+P-04,1450 / 6300,Usage-based expense vs drawdown,"Expense on usage commitments follows the vendor drawdown report, not straight-line","vendor_drawdown_reports, journal_entries",Monthly,sql/09_control_checks.sql
+F-01,1700 Fixed Assets,Capitalization policy,"No assets under $2,500 and no negative-cost assets (credits/rebates)",fixed_asset_register,Monthly,sql/09_control_checks.sql
+F-02,1700 / 2010,Refunds and credits on capex,Ramp/AP refunds on capitalized items are synced and the asset retired,"ramp_transactions, fixed_asset_register",Monthly,sql/09_control_checks.sql
+F-03,1700 / 1750,Disposals,Disposed assets removed from GL and depreciation stopped,"fixed_asset_register, journal_entries",Monthly,sql/09_control_checks.sql
+AP-01,2000 Accounts Payable,Duplicate invoices,Same vendor invoice number entered more than once,ap_bills,Weekly,sql/09_control_checks.sql
+AP-02,2000 / accruals,Cutoff,Bills for current-period services posted to the next period,ap_bills,Monthly,sql/09_control_checks.sql
+AP-03,2000 Accounts Payable,GL vs subledger by vendor,"GL AP by vendor equals open bills (duplicate payments, debit balances)","journal_entries, ap_bills",Monthly,sql/09_control_checks.sql
+AP-04,2000 / PO controls,PO overbilling,Billed to date exceeds PO amount (renewals/extensions without change order),"purchase_orders, ap_bills",Monthly,sql/09_control_checks.sql
+AP-05,2000 / PO controls,Aged and stuck POs,POs pending approval > 30 days; approved POs with no billing,purchase_orders,Monthly,sql/09_control_checks.sql
+AP-06,2010 / spend controls,Funds that should be POs,Ramp funds above $50K or combining several vendors/trials must go through the PO process,"ramp_funds, ramp_transactions",Weekly,sql/09_control_checks.sql
+AP-07,2010 Ramp Card Payable,Ramp statement reconciliation,GL card payable equals the unpaid Ramp statement,"journal_entries, ramp_statements",Monthly,sql/09_control_checks.sql
+AP-08,2000 / accruals,Missing bills,Recurring vendors with no bill for the period are accrued,"recurring_vendor_expectations, ap_bills",Monthly,sql/09_control_checks.sql
+AC-01,2100-2130 Accruals,Stale accruals,Accrued balances that have not moved for 3+ months or have no party,journal_entries,Monthly,sql/09_control_checks.sql
+AC-02,All,Manual JE review,"Manual JEs that are weekend/after-hours, unapproved, self-approved, or round-dollar",journal_entries,Monthly,sql/09_control_checks.sql
+PB-01,2115 / 6020,Benefit census vs HR,Provider census must not include terminated employees,"benefit_census, employees",Monthly,sql/09_control_checks.sql
+PB-02,2115 Accrued Benefits,Benefits clear monthly,Benefits accrued through payroll equal provider bills each month,journal_entries,Monthly,sql/09_control_checks.sql
+PB-03,1000 / 6010,Payroll tax filings vs GL,Every state payroll tax payment per filings is recorded in the GL,"wa_payroll_tax_filings, journal_entries",Quarterly,sql/09_control_checks.sql
+E-01,6070 / 3000,Carta vs SBC cost table,"SBC by grant per Carta equals the cost table used for the GL (409A price, forfeitures)","equity_sbc_expense, equity_sbc_cost_table",Monthly,sql/09_control_checks.sql
+PF-01,2150 / 5090,Partner eligibility - agreement date,Meridian EHR fee only on customers that existed at the agreement date,"partner_fee_calculation, customer_partner_attribution, partner_agreements",Monthly,sql/09_control_checks.sql
+PF-02,2150 / 5090,Partner rate schedule,Rate used each quarter equals the contract rate (Meridian phase-out 10% to 2%),"partner_fee_calculation, partner_rate_schedule",Monthly,sql/09_control_checks.sql
+PF-03,2150 / 5090,Partner eligibility - EHR exclusion,"Meridian and Bluegrass fees only for Meridian-EHR customers, Summit only for Summit-EHR","partner_fee_calculation, customer_partner_attribution",Monthly,sql/09_control_checks.sql
+PF-04,2150 / 5090,Partner eligibility - new-logo rule,"Bluegrass: pilots and direct customers eligible, pilot conversions not","partner_fee_calculation, customer_partner_attribution",Monthly,sql/09_control_checks.sql
+PF-05,2150 / 5090,Partner paid trigger,Bluegrass fee only once revenue is recognized AND the customer has paid,"partner_fee_calculation, ar_receipts",Monthly,sql/09_control_checks.sql
+PF-06,2150 / 5090,Partner include list,"Lone Star fees only on the signed include list, and every listed customer with revenue is included","partner_fee_calculation, partner_include_list, revenue_schedule",Monthly,sql/09_control_checks.sql
+PF-07,2150 / 5090,Partner portal completeness,Summit portal submission equals recognized revenue for all Summit-EHR customers,"partner_portal_submissions, revenue_schedule, customer_partner_attribution",Quarterly,sql/09_control_checks.sql
+PF-08,2150 / 5090,Partner agreement executed,No fees accrued for partners without an executed agreement,"partner_fee_calculation, partner_agreements",Monthly,sql/09_control_checks.sql
+L-01,1850 / 2400 / 2700,Lease schedule,ROU asset and current/noncurrent liability equal the ASC 842 schedule,"lease_schedule, trial_balance_monthly",Monthly,sql/09_control_checks.sql
+T-01,2350 Sales Tax Payable,Returns vs billing,Tax reported on returns equals tax collected per billing,"sales_tax_returns, ar_invoice_lines",Quarterly,sql/09_control_checks.sql
+T-02,2350 Sales Tax Payable,Exemption certificates,Customers not charged tax have a valid certificate on file,"customers, ar_invoice_lines",Quarterly,sql/09_control_checks.sql
+X-01,2300 Income Tax Payable,Tax payment coding,"Estimated tax payments reduce the payable, not expense",journal_entries,Quarterly,sql/09_control_checks.sql
+I-01,1300 Inventory,Perpetual vs GL vs count,Perpetual subledger equals GL; physical count equals perpetual,"inventory_movements, inventory_count_2026-10-31, trial_balance_monthly",Monthly / year-end,sql/09_control_checks.sql
+IV-01,1500 / 1800 Investments,"Classification, impairment, broker tie-out",Maturities within 12 months are current; FV well below cost flagged; T-bills tie to broker,"investment_statements, trial_balance_monthly",Monthly,sql/09_control_checks.sql
+AC-03,2100 Accrued Legal,Legal accrual vs firm estimate,Accrual equals the law firm's month-end estimate,"legal_fee_estimates, trial_balance_monthly",Monthly,sql/09_control_checks.sql
+AC-04,2110 Accrued Wages,Wage accrual every month,A wage accrual exists at every month-end,trial_balance_monthly,Monthly,sql/09_control_checks.sql
+AC-05,2130 Accrued Compute,Compute accrual vs usage,Accrual by vendor equals month-end usage dashboards; no stale prior-month accruals,"journal_entries, compute_usage",Monthly,sql/09_control_checks.sql
+TX-02,2600 Deferred Tax,DTL vs provision,GL deferred tax equals the provision workpaper,"tax_provision_workpaper, trial_balance_monthly",Quarterly,sql/09_control_checks.sql
+AP-09,5xxx COGS coding,Vendor coding consistency,Cost-of-revenue vendors coded to COGS (or prepaid/prepayment),ap_bills,Monthly,sql/09_control_checks.sql
+FX-01,P&L,Flux review,Month-over-month moves > 25% and > $25K explained (legitimate vs error),trial_balance_monthly,Monthly,sql/09_control_checks.sql
+C-05,1000 Cash - Operating,Timing items,Deposits in transit / outstanding payments at period-end clear in early November,"bank_statement, journal_entries",Monthly,sql/09_control_checks.sql

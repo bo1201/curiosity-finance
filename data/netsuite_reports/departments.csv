@@ -1,0 +1,18 @@
+department_id,department_name,department_category,parent_category,netsuite_fullname
+110,Engineering - Platform,R&D,R&D,R&D : Engineering - Platform
+120,Engineering - ML & AI,R&D,R&D,R&D : Engineering - ML & AI
+131,Product - Clinical Documentation,R&D,R&D,R&D : Product - Clinical Documentation
+132,Product - Legal Transcription,R&D,R&D,R&D : Product - Legal Transcription
+133,Product - Sales Call Intelligence,R&D,R&D,R&D : Product - Sales Call Intelligence
+134,Product - Platform & API,R&D,R&D,R&D : Product - Platform & API
+210,Sales,S&M,S&M,S&M : Sales
+220,Marketing,S&M,S&M,S&M : Marketing
+230,Customer Success,S&M,S&M,S&M : Customer Success
+310,Finance (FP&A & Treasury),G&A,G&A,G&A : Finance (FP&A & Treasury)
+315,Accounting,G&A,G&A,G&A : Accounting
+320,Legal,G&A,G&A,G&A : Legal
+330,Human Resources,G&A,G&A,G&A : Human Resources
+335,Workplace & Facilities,G&A,G&A,G&A : Workplace & Facilities
+340,IT & Security,G&A,G&A,G&A : IT & Security
+350,Executive,G&A,G&A,G&A : Executive
+360,Supply Chain & Fulfillment,G&A,G&A,G&A : Supply Chain & Fulfillment

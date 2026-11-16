@@ -1,0 +1,62 @@
+statement_date,custodian,holding_id,description,purchase_date,maturity_date,face_value,original_cost,amortized_cost,fair_value
+2025-01-31,Treasury Direct / First Harbor Securities,TB-202501,US Treasury Bill 26-week,2025-01-30,2025-07-31,3000000.0,2934783.33,2935141.66,2934626.71
+2025-01-31,Lumen Robotics investor update,EQI-0001,Lumen Robotics Series A Preferred (no readily determinable FV),2024-11-15,,,500000.0,500000.0,500000.0
+2025-02-28,Treasury Direct / First Harbor Securities,TB-202501,US Treasury Bill 26-week,2025-01-30,2025-07-31,3000000.0,2934783.33,2945175.0,2944397.07
+2025-02-28,Lumen Robotics investor update,EQI-0001,Lumen Robotics Series A Preferred (no readily determinable FV),2024-11-15,,,500000.0,500000.0,500000.0
+2025-03-31,Treasury Direct / First Harbor Securities,TB-202501,US Treasury Bill 26-week,2025-01-30,2025-07-31,3000000.0,2934783.33,2956283.33,2955726.22
+2025-03-31,Lumen Robotics investor update,EQI-0001,Lumen Robotics Series A Preferred (no readily determinable FV),2024-11-15,,,500000.0,500000.0,500000.0
+2025-04-30,Treasury Direct / First Harbor Securities,TB-202501,US Treasury Bill 26-week,2025-01-30,2025-07-31,3000000.0,2934783.33,2967033.33,2967043.28
+2025-04-30,Lumen Robotics investor update,EQI-0001,Lumen Robotics Series A Preferred (no readily determinable FV),2024-11-15,,,500000.0,500000.0,500000.0
+2025-05-31,Treasury Direct / First Harbor Securities,TB-202501,US Treasury Bill 26-week,2025-01-30,2025-07-31,3000000.0,2934783.33,2978141.67,2979120.86
+2025-05-31,Lumen Robotics investor update,EQI-0001,Lumen Robotics Series A Preferred (no readily determinable FV),2024-11-15,,,500000.0,500000.0,500000.0
+2025-06-30,Treasury Direct / First Harbor Securities,TB-202501,US Treasury Bill 26-week,2025-01-30,2025-07-31,3000000.0,2934783.33,2988891.67,2989776.13
+2025-06-30,First Harbor Bank,CD-0001,Certificate of Deposit 24-month 4.50%,2025-06-15,2027-06-15,2000000.0,2000000.0,2000000.0,2000000.0
+2025-06-30,Lumen Robotics investor update,EQI-0001,Lumen Robotics Series A Preferred (no readily determinable FV),2024-11-15,,,500000.0,500000.0,500000.0
+2025-07-31,Treasury Direct / First Harbor Securities,TB-202507,US Treasury Bill 26-week,2025-07-31,2026-01-29,3000000.0,2934783.33,2934783.33,2934474.29
+2025-07-31,First Harbor Bank,CD-0001,Certificate of Deposit 24-month 4.50%,2025-06-15,2027-06-15,2000000.0,2000000.0,2000000.0,2000000.0
+2025-07-31,Lumen Robotics investor update,EQI-0001,Lumen Robotics Series A Preferred (no readily determinable FV),2024-11-15,,,500000.0,500000.0,500000.0
+2025-08-31,Treasury Direct / First Harbor Securities,TB-202507,US Treasury Bill 26-week,2025-07-31,2026-01-29,3000000.0,2934783.33,2945891.66,2945557.12
+2025-08-31,First Harbor Bank,CD-0001,Certificate of Deposit 24-month 4.50%,2025-06-15,2027-06-15,2000000.0,2000000.0,2000000.0,2000000.0
+2025-08-31,Lumen Robotics investor update,EQI-0001,Lumen Robotics Series A Preferred (no readily determinable FV),2024-11-15,,,500000.0,500000.0,500000.0
+2025-09-30,Treasury Direct / First Harbor Securities,TB-202507,US Treasury Bill 26-week,2025-07-31,2026-01-29,3000000.0,2934783.33,2956641.66,2957286.86
+2025-09-30,First Harbor Bank,CD-0001,Certificate of Deposit 24-month 4.50%,2025-06-15,2027-06-15,2000000.0,2000000.0,2000000.0,2000000.0
+2025-09-30,Lumen Robotics investor update,EQI-0001,Lumen Robotics Series A Preferred (no readily determinable FV),2024-11-15,,,500000.0,500000.0,500000.0
+2025-10-31,Treasury Direct / First Harbor Securities,TB-202507,US Treasury Bill 26-week,2025-07-31,2026-01-29,3000000.0,2934783.33,2967750.0,2967730.25
+2025-10-31,First Harbor Bank,CD-0001,Certificate of Deposit 24-month 4.50%,2025-06-15,2027-06-15,2000000.0,2000000.0,2000000.0,2000000.0
+2025-10-31,Lumen Robotics investor update,EQI-0001,Lumen Robotics Series A Preferred (no readily determinable FV),2024-11-15,,,500000.0,500000.0,500000.0
+2025-11-30,Treasury Direct / First Harbor Securities,TB-202507,US Treasury Bill 26-week,2025-07-31,2026-01-29,3000000.0,2934783.33,2978500.0,2978003.1
+2025-11-30,First Harbor Bank,CD-0001,Certificate of Deposit 24-month 4.50%,2025-06-15,2027-06-15,2000000.0,2000000.0,2000000.0,2000000.0
+2025-11-30,Lumen Robotics investor update,EQI-0001,Lumen Robotics Series A Preferred (no readily determinable FV),2024-11-15,,,500000.0,500000.0,500000.0
+2025-12-31,Treasury Direct / First Harbor Securities,TB-202507,US Treasury Bill 26-week,2025-07-31,2026-01-29,3000000.0,2934783.33,2989608.33,2989124.45
+2025-12-31,First Harbor Bank,CD-0001,Certificate of Deposit 24-month 4.50%,2025-06-15,2027-06-15,2000000.0,2000000.0,2000000.0,2000000.0
+2025-12-31,Lumen Robotics investor update,EQI-0001,Lumen Robotics Series A Preferred (no readily determinable FV),2024-11-15,,,500000.0,500000.0,500000.0
+2026-01-31,Treasury Direct / First Harbor Securities,TB-202601,US Treasury Bill 26-week,2026-01-29,2026-07-30,3000000.0,2934783.33,2935500.0,2936486.13
+2026-01-31,First Harbor Bank,CD-0001,Certificate of Deposit 24-month 4.50%,2025-06-15,2027-06-15,2000000.0,2000000.0,2000000.0,2000000.0
+2026-01-31,Lumen Robotics investor update,EQI-0001,Lumen Robotics Series A Preferred (no readily determinable FV),2024-11-15,,,500000.0,500000.0,500000.0
+2026-02-28,Treasury Direct / First Harbor Securities,TB-202601,US Treasury Bill 26-week,2026-01-29,2026-07-30,3000000.0,2934783.33,2945533.33,2945163.43
+2026-02-28,First Harbor Bank,CD-0001,Certificate of Deposit 24-month 4.50%,2025-06-15,2027-06-15,2000000.0,2000000.0,2000000.0,2000000.0
+2026-02-28,Lumen Robotics investor update,EQI-0001,Lumen Robotics Series A Preferred (no readily determinable FV),2024-11-15,,,500000.0,500000.0,500000.0
+2026-03-31,Treasury Direct / First Harbor Securities,TB-202601,US Treasury Bill 26-week,2026-01-29,2026-07-30,3000000.0,2934783.33,2956641.66,2956130.86
+2026-03-31,First Harbor Bank,CD-0001,Certificate of Deposit 24-month 4.50%,2025-06-15,2027-06-15,2000000.0,2000000.0,2000000.0,2000000.0
+2026-03-31,Lumen Robotics investor update,EQI-0001,Lumen Robotics Series A Preferred (no readily determinable FV),2024-11-15,,,500000.0,500000.0,500000.0
+2026-04-30,Treasury Direct / First Harbor Securities,TB-202601,US Treasury Bill 26-week,2026-01-29,2026-07-30,3000000.0,2934783.33,2967391.67,2967276.88
+2026-04-30,First Harbor Bank,CD-0001,Certificate of Deposit 24-month 4.50%,2025-06-15,2027-06-15,2000000.0,2000000.0,2000000.0,2000000.0
+2026-04-30,Lumen Robotics investor update,EQI-0001,Lumen Robotics Series A Preferred (no readily determinable FV),2024-11-15,,,500000.0,500000.0,500000.0
+2026-05-31,Treasury Direct / First Harbor Securities,TB-202601,US Treasury Bill 26-week,2026-01-29,2026-07-30,3000000.0,2934783.33,2978500.0,2979609.82
+2026-05-31,First Harbor Bank,CD-0001,Certificate of Deposit 24-month 4.50%,2025-06-15,2027-06-15,2000000.0,2000000.0,2000000.0,2000000.0
+2026-05-31,Lumen Robotics investor update,EQI-0001,Lumen Robotics Series A Preferred (no readily determinable FV),2024-11-15,,,500000.0,500000.0,500000.0
+2026-06-30,Treasury Direct / First Harbor Securities,TB-202601,US Treasury Bill 26-week,2026-01-29,2026-07-30,3000000.0,2934783.33,2989250.0,2989308.12
+2026-06-30,First Harbor Bank,CD-0001,Certificate of Deposit 24-month 4.50%,2025-06-15,2027-06-15,2000000.0,2000000.0,2000000.0,2000000.0
+2026-06-30,Lumen Robotics investor update,EQI-0001,Lumen Robotics Series A Preferred (no readily determinable FV),2024-11-15,,,500000.0,500000.0,500000.0
+2026-07-31,Treasury Direct / First Harbor Securities,TB-202607,US Treasury Bill 26-week,2026-07-30,2027-01-28,3000000.0,2934783.33,2935141.66,2934624.77
+2026-07-31,First Harbor Bank,CD-0001,Certificate of Deposit 24-month 4.50%,2025-06-15,2027-06-15,2000000.0,2000000.0,2000000.0,2000000.0
+2026-07-31,Lumen Robotics investor update,EQI-0001,Lumen Robotics Series A Preferred (no readily determinable FV),2024-11-15,,,500000.0,500000.0,500000.0
+2026-08-31,Treasury Direct / First Harbor Securities,TB-202607,US Treasury Bill 26-week,2026-07-30,2027-01-28,3000000.0,2934783.33,2946250.0,2947040.46
+2026-08-31,First Harbor Bank,CD-0001,Certificate of Deposit 24-month 4.50%,2025-06-15,2027-06-15,2000000.0,2000000.0,2000000.0,2000000.0
+2026-08-31,Lumen Robotics investor update,EQI-0001,Lumen Robotics Series A Preferred (no readily determinable FV),2024-11-15,,,500000.0,500000.0,500000.0
+2026-09-30,Treasury Direct / First Harbor Securities,TB-202607,US Treasury Bill 26-week,2026-07-30,2027-01-28,3000000.0,2934783.33,2957000.0,2956840.3
+2026-09-30,First Harbor Bank,CD-0001,Certificate of Deposit 24-month 4.50%,2025-06-15,2027-06-15,2000000.0,2000000.0,2000000.0,2000000.0
+2026-09-30,Lumen Robotics investor update,EQI-0001,Lumen Robotics Series A Preferred (no readily determinable FV),2024-11-15,,,500000.0,500000.0,150000.0
+2026-10-31,Treasury Direct / First Harbor Securities,TB-202607,US Treasury Bill 26-week,2026-07-30,2027-01-28,3000000.0,2934783.33,2968108.33,2967688.48
+2026-10-31,First Harbor Bank,CD-0001,Certificate of Deposit 24-month 4.50%,2025-06-15,2027-06-15,2000000.0,2000000.0,2000000.0,2000000.0
+2026-10-31,Lumen Robotics investor update,EQI-0001,Lumen Robotics Series A Preferred (no readily determinable FV),2024-11-15,,,500000.0,500000.0,150000.0

@@ -1,0 +1,10 @@
+{
+  "recommendations": [
+    "ms-python.python",
+    "innoverio.vscode-dbt-power-user",
+    "mtxr.sqltools",
+    "evidence-dev.sqltools-duckdb-driver",
+    "github.vscode-github-actions",
+    "mechatroner.rainbow-csv"
+  ]
+}

@@ -1,0 +1,14 @@
+deposit_id,customer_id,customer_name,received_date,amount,applied_invoice_id,applied_date,status,swept_to_operating
+DEP-001,C0125,Kingston Pediatrics,2024-02-19,205489.26,INV-00012,2024-03-01,Applied,2024-03-01
+DEP-002,C0300,Juniper Women's Health Center,2024-04-18,58714.53,INV-00046,2024-05-01,Applied,2024-05-01
+DEP-003,C0240,Golden State Women's Health Center,2024-07-11,214903.03,INV-00101,2024-08-01,Applied,2024-08-01
+DEP-004,C0037,Kensington Eye Care Center,2024-10-18,110856.81,INV-00185,2024-11-01,Applied,2024-11-01
+DEP-005,C0467,Sacramento Cardiology Associates,2025-01-10,181525.0,INV-00333,2025-02-01,Applied,2025-02-01
+DEP-006,C0008,Hampton Help Desk Outsourcing,2025-05-08,326259.63,INV-00524,2025-06-01,Applied,2025-06-01
+DEP-007,C0196,Fairview Legal Associates,2025-08-13,271700.04,INV-00764,2025-09-01,Applied,2025-09-01
+DEP-008,C0011,Cedar Law Group,2025-11-13,207900.0,INV-01002,2025-12-01,Applied,2025-12-01
+DEP-009,C0112,Maplewood Family Clinic,2026-01-19,572746.24,INV-01219,2026-02-01,Applied,2026-02-01
+DEP-010,C0347,Rosewood Estate Planning Attorneys,2026-02-16,134600.0,INV-01391,2026-03-01,Applied,2026-03-01
+DEP-011,C0349,Liberty Dermatology,2026-04-13,314994.96,INV-01660,2026-05-01,Applied,2026-05-01
+DEP-012,C0290,Fairview Realty Group,2026-06-03,430679.24,INV-01910,2026-07-01,Applied,2026-07-01
+DEP-901,C0058,Tahoe Realty Group,2026-06-20,48000.0,,,Unapplied,

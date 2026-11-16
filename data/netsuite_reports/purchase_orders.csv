@@ -1,0 +1,29 @@
+po_number,vendor,category,description,po_amount,created_date,status,approval_stage,days_in_stage,billed_to_date,remaining
+PO-26001,Cigna Healthcare,Key Supplier,FY2026 services - Cigna Healthcare,5896000.0,2026-01-06,Open - approved,Approved,0,5237802.56,658197.44
+PO-26002,Principal Financial Group (401k),Key Supplier,FY2026 services - Principal Financial Group (401k),3060000.0,2026-01-06,Open - approved,Approved,0,2357456.8,702543.2
+PO-26003,Harbor & Pike Law Firm LLP,Key Supplier,FY2026 services - Harbor & Pike Law Firm LLP,436000.0,2026-01-06,Open - approved,Approved,0,359491.57,76508.43
+PO-26004,Northbeam Accounting Systems Consulting,Key Supplier,FY2026 services - Northbeam Accounting Systems Consulting,303000.0,2026-01-06,Open - approved,Approved,0,285500.0,17500.0
+PO-26005,Dell Technologies Servers,Key Supplier,FY2026 services - Dell Technologies Servers,150000.0,2026-01-06,Open - approved,Approved,0,130500.0,19500.0
+PO-26006,Meridian EHR Systems,Key Supplier,FY2026 services - Meridian EHR Systems,155000.0,2026-01-06,Open - approved,Approved,0,127030.94,27969.06
+PO-26007,Summit Health Records,Key Supplier,FY2026 services - Summit Health Records,129000.0,2026-01-06,Open - approved,Approved,0,115228.44,13771.56
+PO-26008,Signal & Story PR Agency,Key Supplier,FY2026 services - Signal & Story PR Agency,86000.0,2026-01-06,Open - approved,Approved,0,114518.4,-28518.4
+PO-26009,Pixelridge Digital Ads Agency,Key Supplier,FY2026 services - Pixelridge Digital Ads Agency,94000.0,2026-01-06,Open - approved,Approved,0,81380.91,12619.09
+PO-26010,Adwise Search Marketing Agency,Key Supplier,FY2026 services - Adwise Search Marketing Agency,83000.0,2026-01-06,Open - approved,Approved,0,78779.11,4220.89
+PO-26011,Rippling,Key Supplier,FY2026 services - Rippling,88000.0,2026-01-06,Open - approved,Approved,0,68625.0,19375.0
+PO-26012,Apple Business Store,Key Supplier,FY2026 services - Apple Business Store,72000.0,2026-01-06,Open - approved,Approved,0,68350.0,3650.0
+PO-26013,Oracle NetSuite,Key Supplier,FY2026 services - Oracle NetSuite,70000.0,2026-01-06,Open - approved,Approved,0,66000.0,4000.0
+PO-26014,Brightpath Event Productions,Key Supplier,FY2026 services - Brightpath Event Productions,65000.0,2026-01-06,Open - approved,Approved,0,60093.45,4906.55
+PO-26015,SkyDial Communications,Key Supplier,FY2026 services - SkyDial Communications,67000.0,2026-01-06,Open - approved,Approved,0,60000.0,7000.0
+PO-26016,Salesforce,Key Supplier,FY2026 services - Salesforce,51000.0,2026-01-06,Open - approved,Approved,0,48000.0,3000.0
+PO-26017,Hartwell Business Insurance,Key Supplier,FY2026 services - Hartwell Business Insurance,51000.0,2026-01-06,Open - approved,Approved,0,44500.0,6500.0
+PO-26018,Datadog,Key Supplier,FY2026 services - Datadog,42000.0,2026-01-06,Open - approved,Approved,0,36000.0,6000.0
+PO-26019,Bluegrass Health Network,Key Supplier,FY2026 services - Bluegrass Health Network,42000.0,2026-01-06,Open - approved,Approved,0,33794.05,8205.95
+PO-26020,Ridgeline Revenue Process Consulting,Key Supplier,FY2026 services - Ridgeline Revenue Process Consulting,35000.0,2026-01-06,Open - approved,Approved,0,28000.0,7000.0
+PO-26021,Steelcase Office Furniture,Key Supplier,FY2026 services - Steelcase Office Furniture,29000.0,2026-01-06,Open - approved,Approved,0,25000.0,4000.0
+PO-26022,Riverside Job Board,Recruiting & Staffing,FY2026 services - Riverside Job Board,29000.0,2026-01-06,Open - approved,Approved,0,23900.97,5099.03
+PO-26023,Maplewood Trade Show Services,Events & Conferences,FY2026 services - Maplewood Trade Show Services,24000.0,2026-01-06,Open - approved,Approved,0,21899.16,2100.84
+PO-26901,Foothill Expense Software,Software Subscriptions,New SaaS vendor,36000.0,2026-07-15,Pending,Pending security review,108,0.0,36000.0
+PO-26902,Golden State Video Conferencing,Software Subscriptions,New SaaS vendor,48000.0,2026-08-02,Pending,Pending security review,90,0.0,48000.0
+PO-26903,Harbor Password Manager,Software Subscriptions,New SaaS vendor,24000.0,2026-09-04,Pending,Pending finance approval,57,0.0,24000.0
+PO-26904,Pixelridge Digital Ads Agency,Key Supplier,Standby services (no work started),48000.0,2026-01-06,Open - approved,Approved,0,0.0,48000.0
+PO-26905,Northbeam Accounting Systems Consulting,Key Supplier,Standby services (no work started),36000.0,2026-01-06,Open - approved,Approved,0,0.0,36000.0

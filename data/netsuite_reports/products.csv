@@ -1,0 +1,6 @@
+product_id,product_name,product_type,pricing_unit,list_price
+P1,Curiosity Clinical Notes,SaaS,per seat per month,150.0
+P2,Curiosity Legal Transcribe,SaaS,per seat per month,120.0
+P3,Curiosity Sales Call Intelligence,SaaS,per seat per month,90.0
+P4,Edge Recorder Kit,Hardware,each,1200.0
+P5,Mic Array Add-on,Hardware,each,300.0

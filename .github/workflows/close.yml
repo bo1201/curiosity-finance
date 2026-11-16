@@ -1,0 +1,65 @@
+# Runs on every push / pull request: rebuild the warehouse in DuckDB, confirm the data ties,
+# build every dbt model, run all 56 control checks, and publish a close report on the run page.
+name: close
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      close_date:
+        description: "Month-end being closed (YYYY-MM-DD)"
+        default: "2026-10-31"
+
+env:
+  CLOSE_DATE: ${{ inputs.close_date || '2026-10-31' }}
+
+jobs:
+  close:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Load warehouse (DuckDB)
+        run: python load/load.py
+
+      - name: Data integrity - planted items tie to the answer key
+        run: python answer_key/verify_ties.py
+
+      - name: dbt build (models + control checks)
+        working-directory: dbt
+        run: |
+          dbt build --profiles-dir . --vars "{close_date: '${CLOSE_DATE}'}"
+
+      - name: Close report
+        if: always()
+        run: python ci/control_check_report.py
+
+      - name: Export control-check exceptions to CSV
+        if: always()
+        run: |
+          mkdir -p ci/out
+          python - <<'PY'
+          import duckdb
+          con = duckdb.connect("warehouse/curiosity.duckdb", read_only=True)
+          for (t,) in con.sql("select table_name from information_schema.tables where table_schema = 'control_check_results'").fetchall():
+              con.sql(f"select * from control_check_results.{t}").df().to_csv(f"ci/out/{t}.csv", index=False)
+          PY
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: close-${{ env.CLOSE_DATE }}
+          path: |
+            ci/out/
+            dbt/target/run_results.json
+            warehouse/curiosity.duckdb
+          retention-days: 14

@@ -1,0 +1,4 @@
+grant_id,customer_id,customer_name,grant_date,amount,purpose,funding_method,distinct_good_or_service_received,required_accounting,gl_account_booked,approved_by
+RG-001,C0002,Westlake Community Hospital,2026-04-16,30000.0,Clinical documentation accuracy research collaboration,Credit memo against customer AR,No,Reduction of transaction price / revenue (ASC 606-10-32-25) - contra revenue 4090,4090,cfo.l.wong
+RG-002,C0020,San Mateo Community Hospital,2026-07-10,45000.0,Clinical documentation accuracy research collaboration,Credit memo against customer AR,No,Reduction of transaction price / revenue (ASC 606-10-32-25) - contra revenue 4090,4090,cfo.l.wong
+RG-003,C0040,Del Mar Community Hospital,2026-09-20,75000.0,Clinical documentation accuracy research collaboration,Credit memo against customer AR,No,Reduction of transaction price / revenue (ASC 606-10-32-25) - contra revenue 4090,6200,cfo.l.wong

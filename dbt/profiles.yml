@@ -1,0 +1,22 @@
+# Credentials come from environment variables (locally: export them; in GitHub Actions: repository secrets).
+curiosity:
+  target: "{{ env_var('DBT_TARGET', 'dev') }}"
+  outputs:
+    dev:                      # local DuckDB file built by `python load/load.py`
+      type: duckdb
+      path: "{{ env_var('DUCKDB_PATH', '../warehouse/curiosity.duckdb') }}"
+      threads: 4
+    motherduck:               # hosted DuckDB; needs MOTHERDUCK_TOKEN
+      type: duckdb
+      path: "md:{{ env_var('MOTHERDUCK_DATABASE', 'curiosity') }}"
+      threads: 4
+    snowflake:
+      type: snowflake
+      account: "{{ env_var('SNOWFLAKE_ACCOUNT', '') }}"
+      user: "{{ env_var('SNOWFLAKE_USER', '') }}"
+      password: "{{ env_var('SNOWFLAKE_PASSWORD', '') }}"
+      role: "{{ env_var('SNOWFLAKE_ROLE', 'ACCOUNTADMIN') }}"
+      warehouse: "{{ env_var('SNOWFLAKE_WAREHOUSE', 'COMPUTE_WH') }}"
+      database: "{{ env_var('SNOWFLAKE_DATABASE', 'CURIOSITY') }}"
+      schema: analytics
+      threads: 4

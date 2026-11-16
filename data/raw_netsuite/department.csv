@@ -1,0 +1,21 @@
+id,name,fullname,parent,isinactive
+1,G&A,G&A,,F
+2,R&D,R&D,,F
+3,S&M,S&M,,F
+10,Engineering - Platform,R&D : Engineering - Platform,2,F
+11,Engineering - ML & AI,R&D : Engineering - ML & AI,2,F
+12,Product - Clinical Documentation,R&D : Product - Clinical Documentation,2,F
+13,Product - Legal Transcription,R&D : Product - Legal Transcription,2,F
+14,Product - Sales Call Intelligence,R&D : Product - Sales Call Intelligence,2,F
+15,Product - Platform & API,R&D : Product - Platform & API,2,F
+16,Sales,S&M : Sales,3,F
+17,Marketing,S&M : Marketing,3,F
+18,Customer Success,S&M : Customer Success,3,F
+19,Finance (FP&A & Treasury),G&A : Finance (FP&A & Treasury),1,F
+20,Accounting,G&A : Accounting,1,F
+21,Legal,G&A : Legal,1,F
+22,Human Resources,G&A : Human Resources,1,F
+23,Workplace & Facilities,G&A : Workplace & Facilities,1,F
+24,IT & Security,G&A : IT & Security,1,F
+25,Executive,G&A : Executive,1,F
+26,Supply Chain & Fulfillment,G&A : Supply Chain & Fulfillment,1,F

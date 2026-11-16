@@ -1,0 +1,501 @@
+customer_id,customer_name,ehr_system,acquisition_channel,first_contract_start,partner_id,on_partner_include_list
+C0001,Kensington Realty Group,n/a,Direct,2026-01-01,,False
+C0002,Westlake Community Hospital,Other EHR,Direct,2026-02-01,,False
+C0003,Juniper Eye Care Center,Meridian EHR,Direct,2026-09-01,PTR-01,False
+C0004,Lakeview Mortgage Company,n/a,Direct,2026-05-01,,False
+C0005,Maplewood Dermatology,Other EHR,Direct,2025-11-01,,False
+C0006,Berkeley Cardiology Associates,Meridian EHR,Direct,2026-06-01,,False
+C0007,Orchard Immigration Law Office,n/a,Direct,2025-07-01,,False
+C0008,Hampton Help Desk Outsourcing,n/a,Direct,2025-06-01,,False
+C0009,Maplewood Employment Law Firm,n/a,Direct,2025-09-01,,False
+C0010,Kensington Orthopedics,Meridian EHR,Direct,2025-10-01,PTR-01,False
+C0011,Cedar Law Group,n/a,Direct,2025-12-01,,False
+C0012,Hillcrest Physical Therapy,Other EHR,Direct,2025-06-01,,False
+C0013,Hampton Employment Law Firm,n/a,Direct,2026-07-01,,False
+C0014,Glenwood Immigration Law Office,n/a,Direct,2025-04-01,,False
+C0015,Silver Lake Legal Associates,n/a,Direct,2025-04-01,,False
+C0016,Summit Orthopedics,Summit Health Records,Direct,2025-11-01,,False
+C0017,Marina Realty Group,n/a,Direct,2024-09-01,,False
+C0018,Juniper Family Clinic,Meridian EHR,Direct,2026-09-01,,False
+C0019,Union Square Realty Group,n/a,Direct,2024-05-01,,False
+C0020,San Mateo Community Hospital,Meridian EHR,Direct,2025-12-01,,False
+C0021,Sacramento Court Reporting Services,n/a,Direct,2024-10-01,,False
+C0022,Sunset Estate Planning Attorneys,n/a,Direct,2025-01-01,,False
+C0023,Coastal Physical Therapy,Other EHR,Direct,2025-12-01,,False
+C0024,Rosewood Court Reporting Services,n/a,Direct,2026-07-01,,False
+C0025,Tahoe Dental Group,Meridian EHR,Direct,2026-03-01,,False
+C0026,Union Square Medical Group,Other EHR,Direct,2024-08-01,,False
+C0027,Sierra Orthopedics,Other EHR,Direct,2025-10-01,PTR-05,False
+C0028,Canyon Mortgage Company,n/a,Direct,2024-01-01,,False
+C0029,Mesa Appointment Scheduling Service,n/a,Direct,2025-11-01,,False
+C0030,Glenwood Estate Planning Attorneys,n/a,Direct,2025-10-01,,False
+C0031,San Mateo Realty Group,n/a,Direct,2026-01-01,PTR-03,False
+C0032,Pinecrest Dermatology,Other EHR,Direct,2024-10-01,PTR-02,False
+C0033,Jefferson Pediatrics,Meridian EHR,Direct,2026-04-01,PTR-01,False
+C0034,San Mateo Customer Support Center,n/a,Direct,2024-06-01,,False
+C0035,Riverside Auto Group,n/a,Direct,2026-04-01,,False
+C0036,Summit Telesales Group,n/a,Direct,2024-01-01,,False
+C0037,Kensington Eye Care Center,Other EHR,Direct,2024-11-01,PTR-02,False
+C0038,Rosewood Customer Care Center,n/a,Direct,2026-08-01,,False
+C0039,Northgate Legal Associates,n/a,Direct,2025-11-01,,False
+C0040,Del Mar Community Hospital,Other EHR,Direct,2026-07-01,PTR-05,False
+C0041,Sunset Legal Associates,n/a,Direct,2025-02-01,,False
+C0042,Fremont Telesales Group,n/a,Direct,2024-12-01,,False
+C0043,Mission Family Law Firm,n/a,Direct,2024-12-01,,False
+C0044,Redwood Dermatology,Meridian EHR,Direct (hardware),2026-06-01,PTR-01,False
+C0045,Fremont Community Hospital,Meridian EHR,Direct (hardware),2026-01-01,PTR-02,False
+C0046,Del Mar Immigration Law Office,n/a,Direct (hardware),2025-03-01,,False
+C0047,Glenwood Women's Health Center,Summit Health Records,Direct (hardware),2026-09-01,PTR-04,False
+C0048,Birchwood Medical Group,Other EHR,Pilot - converted,2026-04-01,PTR-05,False
+C0049,Ocean Pediatrics,Meridian EHR,Pilot - not converted,2025-08-01,PTR-01,False
+C0050,Cedar Telesales Group,n/a,Direct,2024-01-01,,False
+C0051,Harbor Physical Therapy,Other EHR,Pilot - not converted,2026-06-01,,False
+C0052,Vista Answering Service,n/a,Direct,2026-08-01,,False
+C0053,Northgate Estate Planning Attorneys,n/a,Direct,2026-04-01,,False
+C0054,Ocean Physical Therapy,Summit Health Records,Pilot - converted,2025-05-01,,False
+C0055,Foothill Home Security Sales,n/a,Direct,2024-10-01,,False
+C0056,Canyon Primary Care,Meridian EHR,Direct,2025-11-01,,False
+C0057,Orchard Women's Health Center,Other EHR,Pilot - converted,2024-12-01,PTR-05,False
+C0058,Tahoe Realty Group,n/a,Pilot - in progress at year-end,2026-09-01,,False
+C0059,Liberty Dental Group,Other EHR,Direct,2025-01-01,,False
+C0060,San Mateo Solar Installers,n/a,Pilot - converted,2024-04-01,,False
+C0061,Sierra Realty Group,n/a,Pilot - not converted,2025-02-01,,False
+C0062,Ocean Medical Group,Summit Health Records,Pilot - in progress at year-end,2025-11-01,PTR-04,False
+C0063,Mesa Urgent Care,Meridian EHR,Direct,2026-04-01,PTR-01,False
+C0064,Liberty Appointment Scheduling Service,n/a,Pilot - not converted,2026-01-01,,False
+C0065,Hillcrest Dermatology,Summit Health Records,Direct (hardware),2026-07-01,PTR-04,False
+C0066,Sierra Collections Agency,n/a,Pilot - in progress at year-end,2026-04-01,,False
+C0067,Pacific Appointment Scheduling Service,n/a,Pilot - not converted,2025-07-01,,False
+C0068,Noe Valley Employment Law Firm,n/a,Pilot - converted,2025-04-01,,False
+C0069,Orchard Solar Installers,n/a,Direct,2025-05-01,,False
+C0070,Sacramento Community Hospital,Meridian EHR,Direct,2026-03-01,PTR-02,False
+C0071,Alder Community Hospital,Summit Health Records,Direct,2025-05-01,PTR-04,False
+C0072,Coastal Cardiology Associates,Meridian EHR,Direct (hardware),2026-06-01,PTR-01,False
+C0073,Meadowbrook Employment Law Firm,n/a,Pilot - not converted,2025-08-01,PTR-03,False
+C0074,Foothill Eye Care Center,Other EHR,Direct,2025-02-01,,False
+C0075,Eastside Staffing Agency,n/a,Pilot - in progress at year-end,2026-07-01,,False
+C0076,Presidio Employment Law Firm,n/a,Direct,2026-07-01,,False
+C0077,Seaside Medical Group,Meridian EHR,Pilot - not converted,2025-11-01,PTR-01,False
+C0078,Golden State Family Clinic,Other EHR,Pilot - converted,2024-09-01,,False
+C0079,Parkside Insurance Agency,n/a,Pilot - in progress at year-end,2026-08-01,,False
+C0080,Ocean Family Law Firm,n/a,Pilot - converted,2024-09-01,,False
+C0081,Highland Estate Planning Attorneys,n/a,Direct,2025-03-01,,False
+C0082,Lakeview Primary Care,Summit Health Records,Direct,2025-02-01,PTR-04,False
+C0083,Coastal Estate Planning Attorneys,n/a,Direct,2024-05-01,,False
+C0084,Summit Legal Associates,n/a,Direct,2026-08-01,,False
+C0085,Vista Medical Group,Other EHR,Direct (hardware),2026-08-01,,False
+C0086,Willow Creek Wealth Advisors,n/a,Direct,2026-01-01,,False
+C0087,Kensington Insurance Agency,n/a,Direct,2025-05-01,,False
+C0088,Willow Creek Help Desk Outsourcing,n/a,Pilot - converted,2024-12-01,,False
+C0089,Noe Valley Appointment Scheduling Service,n/a,Pilot - converted,2025-09-01,,False
+C0090,Westlake Call Center,n/a,Pilot - converted,2024-05-01,,False
+C0091,Glenwood Family Clinic,Other EHR,Direct,2024-05-01,,False
+C0092,Alder Dermatology,Other EHR,Direct,2025-02-01,,False
+C0093,Fremont Physical Therapy,Meridian EHR,Pilot - in progress at year-end,2025-11-01,PTR-01,False
+C0094,Eastside Dental Group,Meridian EHR,Direct,2026-08-01,PTR-01,False
+C0095,Cedar Behavioral Health,Meridian EHR,Pilot - converted,2026-08-01,,False
+C0096,Highland Urgent Care,Summit Health Records,Pilot - not converted,2026-03-01,PTR-04,False
+C0097,Glenwood Staffing Agency,n/a,Pilot - converted,2026-07-01,,False
+C0098,Coastal Legal Associates,n/a,Pilot - converted,2025-08-01,PTR-03,True
+C0099,Silver Lake Law Group,n/a,Pilot - not converted,2025-07-01,,False
+C0100,Ironwood Home Security Sales,n/a,Direct,2025-11-01,,False
+C0101,Riverside Call Center,n/a,Pilot - not converted,2025-04-01,,False
+C0102,Kensington Urgent Care,Other EHR,Pilot - converted,2025-05-01,,False
+C0103,Eastside Auto Group,n/a,Pilot - not converted,2025-02-01,,False
+C0104,Glenwood Help Desk Outsourcing,n/a,Pilot - converted,2026-06-01,,False
+C0105,Jefferson Women's Health Center,Meridian EHR,Pilot - converted,2025-03-01,PTR-02,False
+C0106,Juniper Customer Support Center,n/a,Direct,2026-01-01,,False
+C0107,Mesa Estate Planning Attorneys,n/a,Direct,2025-07-01,,False
+C0108,Foothill Law Group,n/a,Direct,2026-09-01,,False
+C0109,Mission Estate Planning Attorneys,n/a,Direct,2025-07-01,,False
+C0110,Summit Women's Health Center,Summit Health Records,Pilot - converted,2025-12-01,PTR-04,False
+C0111,Highland Customer Care Center,n/a,Direct,2026-07-01,,False
+C0112,Maplewood Family Clinic,Meridian EHR,Direct,2026-02-01,PTR-01,False
+C0113,Union Square Legal Associates,n/a,Direct,2024-02-01,,False
+C0114,Seaside Employment Law Firm,n/a,Pilot - converted,2025-02-01,,False
+C0115,Pacific Dermatology,Summit Health Records,Pilot - in progress at year-end,2026-09-01,PTR-04,False
+C0116,Berkeley Estate Planning Attorneys,n/a,Pilot - in progress at year-end,2026-09-01,,False
+C0117,Parkside Medical Group,Meridian EHR,Pilot - converted,2024-12-01,PTR-01,False
+C0118,Bayview Behavioral Health,Meridian EHR,Pilot - not converted,2026-01-01,PTR-01,False
+C0119,Laurel Mortgage Company,n/a,Pilot - converted,2025-06-01,,False
+C0120,Union Square Physical Therapy,Meridian EHR,Direct,2026-07-01,PTR-01,False
+C0121,Liberty Cardiology Associates,Other EHR,Pilot - in progress at year-end,2026-05-01,,False
+C0122,Maplewood Women's Health Center,Other EHR,Direct,2025-02-01,,False
+C0123,Marina Injury Lawyers,n/a,Pilot - converted,2024-09-01,,False
+C0124,Bayview Women's Health Center,Meridian EHR,Pilot - not converted,2026-05-01,PTR-01,False
+C0125,Kingston Pediatrics,Meridian EHR,Direct,2024-03-01,PTR-01,False
+C0126,Tahoe Pediatrics,Meridian EHR,Direct,2026-02-01,PTR-01,False
+C0127,Birchwood Answering Service,n/a,Direct,2026-02-01,,False
+C0128,Del Mar Eye Care Center,Summit Health Records,Pilot - converted,2026-03-01,PTR-04,False
+C0129,Liberty Legal Associates,n/a,Pilot - not converted,2025-09-01,,False
+C0130,Golden State Community Hospital,Other EHR,Pilot - converted,2026-04-01,,False
+C0131,Eastside Behavioral Health,Meridian EHR,Pilot - in progress at year-end,2026-01-01,PTR-01,False
+C0132,Union Square Women's Health Center,Other EHR,Pilot - not converted,2026-05-01,,False
+C0133,Meadowbrook Wealth Advisors,n/a,Pilot - in progress at year-end,2026-09-01,,False
+C0134,Maplewood Auto Group,n/a,Direct,2025-04-01,,False
+C0135,Sierra Physical Therapy,Summit Health Records,Pilot - converted,2024-04-01,PTR-04,False
+C0136,Hampton Realty Group,n/a,Direct,2024-09-01,,False
+C0137,Clearwater Physical Therapy,Other EHR,Pilot - converted,2024-05-01,,False
+C0138,Tahoe Home Security Sales,n/a,Direct,2024-09-01,,False
+C0139,Noe Valley Orthopedics,Other EHR,Direct,2024-10-01,,False
+C0140,Highland Staffing Agency,n/a,Pilot - converted,2025-02-01,,False
+C0141,Canyon Home Security Sales,n/a,Direct,2026-09-01,,False
+C0142,Foothill Help Desk Outsourcing,n/a,Pilot - not converted,2026-04-01,,False
+C0143,Rosewood Mortgage Company,n/a,Pilot - not converted,2025-09-01,PTR-03,False
+C0144,Bayview Legal Associates,n/a,Pilot - converted,2025-08-01,,False
+C0145,Parkside Wealth Advisors,n/a,Direct,2024-10-01,,False
+C0146,Redwood Mortgage Company,n/a,Direct,2026-08-01,,False
+C0147,Maplewood Medical Group,Meridian EHR,Pilot - converted,2026-03-01,PTR-01,False
+C0148,Maplewood Eye Care Center,Other EHR,Direct,2026-01-01,,False
+C0149,Cedar Family Law Firm,n/a,Direct,2025-09-01,,False
+C0150,Oakland Estate Planning Attorneys,n/a,Direct,2026-03-01,,False
+C0151,Oakland Eye Care Center,Other EHR,Pilot - in progress at year-end,2025-12-01,,False
+C0152,Pinecrest Collections Agency,n/a,Direct,2024-08-01,,False
+C0153,Oakland Women's Health Center,Meridian EHR,Direct,2026-04-01,PTR-01,False
+C0154,Lakeview Customer Support Center,n/a,Pilot - not converted,2026-06-01,,False
+C0155,Ocean Wealth Advisors,n/a,Pilot - converted,2025-11-01,,False
+C0156,Valley Call Center,n/a,Pilot - converted,2024-12-01,,False
+C0157,Vista Primary Care,Other EHR,Pilot - not converted,2025-10-01,,False
+C0158,Golden State Orthopedics,Meridian EHR,Direct,2026-09-01,PTR-02,False
+C0159,San Mateo Family Law Firm,n/a,Pilot - converted,2024-02-01,,False
+C0160,Liberty Realty Group,n/a,Pilot - converted,2024-03-01,,False
+C0161,Del Mar Customer Support Center,n/a,Pilot - converted,2026-01-01,,False
+C0162,Hillcrest Insurance Agency,n/a,Pilot - converted,2025-12-01,,False
+C0163,Pacific Law Group,n/a,Direct,2025-09-01,,False
+C0164,Coastal Mortgage Company,n/a,Pilot - converted,2025-11-01,,False
+C0165,Sacramento Primary Care,Meridian EHR,Direct,2026-06-01,,False
+C0166,Valley Customer Care Center,n/a,Pilot - converted,2025-11-01,,False
+C0167,Mission Medical Group,Summit Health Records,Pilot - not converted,2025-06-01,,False
+C0168,Berkeley Physical Therapy,Other EHR,Direct,2026-05-01,,False
+C0169,Rosewood Collections Agency,n/a,Pilot - converted,2025-01-01,,False
+C0170,Pacific Behavioral Health,Summit Health Records,Pilot - not converted,2025-04-01,PTR-04,False
+C0171,Valley Physical Therapy,Other EHR,Pilot - in progress at year-end,2026-09-01,,False
+C0172,Jefferson Physical Therapy,Meridian EHR,Direct,2025-09-01,,False
+C0173,Ironwood Immigration Law Office,n/a,Pilot - in progress at year-end,2026-05-01,,False
+C0174,Sacramento Eye Care Center,Summit Health Records,Pilot - converted,2024-08-01,,False
+C0175,Silver Lake Customer Support Center,n/a,Pilot - not converted,2026-03-01,,False
+C0176,Maplewood Pediatrics,Meridian EHR,Direct,2024-05-01,PTR-01,False
+C0177,San Mateo Customer Care Center,n/a,Pilot - converted,2024-05-01,,False
+C0178,Del Mar Urgent Care,Meridian EHR,Pilot - not converted,2025-05-01,PTR-02,False
+C0179,Berkeley Law Group,n/a,Pilot - converted,2025-10-01,,False
+C0180,Ocean Cardiology Associates,Other EHR,Pilot - converted,2026-02-01,,False
+C0181,Cedar Help Desk Outsourcing,n/a,Direct,2026-04-01,,False
+C0182,Berkeley Wealth Advisors,n/a,Pilot - not converted,2026-07-01,,False
+C0183,Westlake Wealth Advisors,n/a,Pilot - in progress at year-end,2026-09-01,,False
+C0184,Fremont Staffing Agency,n/a,Pilot - converted,2026-01-01,,False
+C0185,Brookside Orthopedics,Meridian EHR,Pilot - in progress at year-end,2026-08-01,,False
+C0186,Foothill Realty Group,n/a,Direct,2026-02-01,,False
+C0187,Kensington Appointment Scheduling Service,n/a,Pilot - converted,2024-03-01,,False
+C0188,Kensington Primary Care,Meridian EHR,Pilot - not converted,2024-12-01,PTR-01,False
+C0189,Westlake Physical Therapy,Other EHR,Pilot - not converted,2026-04-01,,False
+C0190,Golden State Primary Care,Other EHR,Pilot - converted,2024-10-01,,False
+C0191,Glenwood Court Reporting Services,n/a,Pilot - converted,2026-01-01,,False
+C0192,Parkside Eye Care Center,Other EHR,Pilot - converted,2025-04-01,PTR-02,False
+C0193,Hampton Staffing Agency,n/a,Direct,2025-12-01,,False
+C0194,Riverside Behavioral Health,Summit Health Records,Pilot - converted,2025-09-01,,False
+C0195,Birchwood Auto Group,n/a,Direct,2024-08-01,,False
+C0196,Fairview Legal Associates,n/a,Direct,2025-09-01,,False
+C0197,Laurel Court Reporting Services,n/a,Pilot - converted,2025-12-01,,False
+C0198,Clearwater Women's Health Center,Meridian EHR,Pilot - converted,2025-10-01,,False
+C0199,Union Square Primary Care,Other EHR,Pilot - converted,2025-02-01,,False
+C0200,Ironwood Family Law Firm,n/a,Pilot - not converted,2025-03-01,,False
+C0201,Meadowbrook Solar Installers,n/a,Pilot - in progress at year-end,2026-07-01,,False
+C0202,San Mateo Insurance Agency,n/a,Pilot - in progress at year-end,2026-09-01,,False
+C0203,Canyon Immigration Law Office,n/a,Pilot - not converted,2025-11-01,,False
+C0204,Seaside Call Center,n/a,Direct,2026-02-01,,False
+C0205,Lakeview Estate Planning Attorneys,n/a,Pilot - converted,2026-01-01,,False
+C0206,Del Mar Law Group,n/a,Pilot - not converted,2024-12-01,,False
+C0207,Brookside Legal Associates,n/a,Pilot - in progress at year-end,2026-02-01,,False
+C0208,Clearwater Cardiology Associates,Summit Health Records,Pilot - not converted,2026-02-01,PTR-04,False
+C0209,Presidio Staffing Agency,n/a,Pilot - converted,2026-04-01,,False
+C0210,Fairview Court Reporting Services,n/a,Pilot - in progress at year-end,2026-01-01,,False
+C0211,Jefferson Immigration Law Office,n/a,Direct,2026-08-01,,False
+C0212,Silver Lake Staffing Agency,n/a,Direct,2024-07-01,,False
+C0213,Fairview Family Law Firm,n/a,Direct,2026-04-01,,False
+C0214,Westlake Family Law Firm,n/a,Direct,2026-06-01,,False
+C0215,Presidio Mortgage Company,n/a,Direct,2025-12-01,,False
+C0216,Harbor Court Reporting Services,n/a,Pilot - in progress at year-end,2026-08-01,,False
+C0217,Mission Injury Lawyers,n/a,Pilot - in progress at year-end,2026-08-01,,False
+C0218,Hampton Mortgage Company,n/a,Pilot - in progress at year-end,2026-09-01,,False
+C0219,Summit Wealth Advisors,n/a,Direct,2024-08-01,,False
+C0220,Del Mar Behavioral Health,Other EHR,Direct,2024-08-01,,False
+C0221,Alder Medical Group,Meridian EHR,Direct,2026-06-01,PTR-02,False
+C0222,Westlake Appointment Scheduling Service,n/a,Pilot - converted,2024-04-01,,False
+C0223,Jefferson Estate Planning Attorneys,n/a,Pilot - not converted,2025-10-01,,False
+C0224,Valley Solar Installers,n/a,Pilot - not converted,2026-07-01,,False
+C0225,Cedar Orthopedics,Meridian EHR,Direct,2025-08-01,PTR-01,False
+C0226,Tahoe Urgent Care,Summit Health Records,Pilot - not converted,2025-11-01,PTR-04,False
+C0227,Orchard Primary Care,Other EHR,Direct,2026-05-01,,False
+C0228,Brookside Cardiology Associates,Meridian EHR,Direct,2025-01-01,PTR-01,False
+C0229,Coastal Dental Group,Meridian EHR,Pilot - converted,2025-06-01,,False
+C0230,Northgate Customer Care Center,n/a,Direct,2025-02-01,,False
+C0231,Eastside Collections Agency,n/a,Pilot - converted,2025-11-01,,False
+C0232,Lakeview Insurance Agency,n/a,Pilot - converted,2026-06-01,,False
+C0233,Sierra Answering Service,n/a,Pilot - converted,2026-07-01,,False
+C0234,Harbor Legal Associates,n/a,Pilot - not converted,2024-10-01,,False
+C0235,Northgate Eye Care Center,Meridian EHR,Pilot - not converted,2026-02-01,PTR-02,False
+C0236,Pacific Mortgage Company,n/a,Direct,2024-03-01,,False
+C0237,Vista Mortgage Company,n/a,Direct,2024-06-01,,False
+C0238,Laurel Urgent Care,Summit Health Records,Direct,2025-11-01,,False
+C0239,Hampton Wealth Advisors,n/a,Pilot - in progress at year-end,2026-05-01,,False
+C0240,Golden State Women's Health Center,Summit Health Records,Direct,2024-08-01,PTR-04,False
+C0241,Juniper Mortgage Company,n/a,Pilot - not converted,2026-02-01,,False
+C0242,Hillcrest Behavioral Health,Summit Health Records,Pilot - in progress at year-end,2026-08-01,PTR-04,False
+C0243,Pinecrest Behavioral Health,Meridian EHR,Direct,2026-03-01,PTR-02,False
+C0244,Northgate Dental Group,Meridian EHR,Direct,2026-03-01,PTR-01,False
+C0245,Westlake Cardiology Associates,Other EHR,Pilot - not converted,2026-06-01,,False
+C0246,Noe Valley Estate Planning Attorneys,n/a,Pilot - converted,2024-12-01,,False
+C0247,Harbor Primary Care,Meridian EHR,Direct,2026-05-01,,False
+C0248,Liberty Urgent Care,Other EHR,Direct,2026-06-01,,False
+C0249,Mesa Family Clinic,Meridian EHR,Direct,2026-09-01,,False
+C0250,Fremont Women's Health Center,Meridian EHR,Direct,2026-09-01,PTR-01,False
+C0251,Sunset Urgent Care,Other EHR,Pilot - not converted,2025-08-01,,False
+C0252,Silver Lake Mortgage Company,n/a,Pilot - converted,2026-07-01,,False
+C0253,Northgate Telesales Group,n/a,Pilot - converted,2025-03-01,,False
+C0254,Hampton Court Reporting Services,n/a,Pilot - in progress at year-end,2026-09-01,,False
+C0255,Mission Auto Group,n/a,Pilot - not converted,2026-04-01,,False
+C0256,Sierra Dental Group,Meridian EHR,Direct,2024-03-01,PTR-01,False
+C0257,Sacramento Dermatology,Meridian EHR,Pilot - not converted,2024-10-01,PTR-01,False
+C0258,Sierra Call Center,n/a,Pilot - converted,2026-03-01,,False
+C0259,Canyon Orthopedics,Other EHR,Pilot - not converted,2024-07-01,,False
+C0260,Kensington Law Group,n/a,Pilot - converted,2025-07-01,,False
+C0261,Pacific Legal Associates,n/a,Direct (hardware),2024-06-01,,False
+C0262,Glenwood Dental Group,Summit Health Records,Pilot - converted,2026-04-01,PTR-04,False
+C0263,Jefferson Medical Group,Meridian EHR,Pilot - not converted,2025-12-01,,False
+C0264,Vista Realty Group,n/a,Direct,2024-12-01,,False
+C0265,Redwood Customer Care Center,n/a,Pilot - converted,2025-05-01,,False
+C0266,Brookside Law Group,n/a,Pilot - not converted,2026-04-01,,False
+C0267,Fremont Immigration Law Office,n/a,Direct (hardware),2026-05-01,,False
+C0268,Sacramento Realty Group,n/a,Pilot - converted,2024-04-01,,False
+C0269,Sunset Customer Care Center,n/a,Pilot - converted,2025-02-01,,False
+C0270,Northgate Urgent Care,Meridian EHR,Pilot - converted,2025-05-01,PTR-01,False
+C0271,Liberty Eye Care Center,Summit Health Records,Direct,2025-05-01,PTR-04,False
+C0272,Sacramento Customer Care Center,n/a,Direct,2024-07-01,,False
+C0273,Del Mar Estate Planning Attorneys,n/a,Pilot - not converted,2025-10-01,,False
+C0274,Mesa Solar Installers,n/a,Direct,2026-01-01,,False
+C0275,Silver Lake Physical Therapy,Summit Health Records,Pilot - converted,2024-07-01,PTR-04,False
+C0276,Mesa Women's Health Center,Meridian EHR,Pilot - converted,2025-06-01,PTR-01,False
+C0277,Parkside Mortgage Company,n/a,Direct,2025-11-01,,False
+C0278,San Mateo Help Desk Outsourcing,n/a,Direct,2024-05-01,,False
+C0279,Laurel Pediatrics,Meridian EHR,Pilot - converted,2024-06-01,,False
+C0280,Newport Orthopedics,Summit Health Records,Direct,2024-11-01,PTR-04,False
+C0281,Fremont Cardiology Associates,Meridian EHR,Pilot - converted,2025-02-01,PTR-02,False
+C0282,Riverside Answering Service,n/a,Direct,2025-08-01,,False
+C0283,Birchwood Telesales Group,n/a,Direct,2024-04-01,,False
+C0284,Bayview Collections Agency,n/a,Pilot - converted,2024-12-01,,False
+C0285,Summit Eye Care Center,Meridian EHR,Pilot - converted,2025-02-01,PTR-01,False
+C0286,Harbor Pediatrics,Other EHR,Pilot - not converted,2024-12-01,,False
+C0287,Sunset Staffing Agency,n/a,Pilot - converted,2026-03-01,,False
+C0288,Sierra Dermatology,Other EHR,Pilot - converted,2025-01-01,,False
+C0289,Del Mar Answering Service,n/a,Pilot - converted,2026-02-01,,False
+C0290,Fairview Realty Group,n/a,Direct,2026-07-01,,False
+C0291,Kingston Insurance Agency,n/a,Direct,2024-06-01,,False
+C0292,Maplewood Law Group,n/a,Pilot - not converted,2025-06-01,,False
+C0293,Pacific Court Reporting Services,n/a,Pilot - not converted,2025-12-01,,False
+C0294,Bayview Dermatology,Summit Health Records,Direct,2024-08-01,,False
+C0295,Jefferson Solar Installers,n/a,Pilot - converted,2026-02-01,,False
+C0296,Orchard Dental Group,Other EHR,Direct,2024-05-01,,False
+C0297,Alder Court Reporting Services,n/a,Direct,2026-06-01,,False
+C0298,Birchwood Women's Health Center,Summit Health Records,Pilot - converted,2024-04-01,PTR-04,False
+C0299,Redwood Estate Planning Attorneys,n/a,Direct,2026-02-01,,False
+C0300,Juniper Women's Health Center,Meridian EHR,Direct,2024-05-01,PTR-01,False
+C0301,Hillcrest Mortgage Company,n/a,Pilot - not converted,2024-11-01,,False
+C0302,Brookside Primary Care,Meridian EHR,Pilot - converted,2025-12-01,PTR-01,False
+C0303,Juniper Auto Group,n/a,Direct,2024-05-01,,False
+C0304,Mission Court Reporting Services,n/a,Pilot - converted,2026-05-01,,False
+C0305,Silver Lake Urgent Care,Other EHR,Pilot - not converted,2026-06-01,,False
+C0306,Rosewood Dermatology,Meridian EHR,Direct,2025-12-01,PTR-02,False
+C0307,Alder Family Clinic,Meridian EHR,Pilot - not converted,2025-10-01,,False
+C0308,Highland Legal Associates,n/a,Direct,2024-04-01,,False
+C0309,Noe Valley Home Security Sales,n/a,Pilot - not converted,2024-12-01,,False
+C0310,Harbor Dental Group,Summit Health Records,Pilot - in progress at year-end,2026-08-01,PTR-04,False
+C0311,Laurel Law Group,n/a,Pilot - converted,2026-07-01,,False
+C0312,Liberty Community Hospital,Summit Health Records,Direct,2025-07-01,PTR-04,False
+C0313,Kensington Dental Group,Other EHR,Pilot - in progress at year-end,2026-07-01,,False
+C0314,Juniper Physical Therapy,Other EHR,Direct,2025-09-01,,False
+C0315,Newport Women's Health Center,Other EHR,Pilot - not converted,2026-03-01,,False
+C0316,Silver Lake Dermatology,Summit Health Records,Pilot - converted,2025-06-01,,False
+C0317,Fairview Mortgage Company,n/a,Pilot - converted,2025-08-01,,False
+C0318,Del Mar Employment Law Firm,n/a,Pilot - not converted,2025-01-01,,False
+C0319,Canyon Family Clinic,Other EHR,Direct,2026-03-01,,False
+C0320,Riverside Orthopedics,Summit Health Records,Direct,2025-10-01,,False
+C0321,Orchard Appointment Scheduling Service,n/a,Pilot - converted,2024-04-01,,False
+C0322,Elmwood Injury Lawyers,n/a,Pilot - not converted,2025-11-01,,False
+C0323,Willow Creek Court Reporting Services,n/a,Pilot - converted,2026-04-01,,False
+C0324,Glenwood Legal Associates,n/a,Pilot - not converted,2024-10-01,,False
+C0325,Elmwood Family Law Firm,n/a,Pilot - converted,2025-05-01,,False
+C0326,Meadowbrook Dental Group,Other EHR,Direct,2025-07-01,,False
+C0327,Orchard Realty Group,n/a,Pilot - in progress at year-end,2026-08-01,,False
+C0328,Kensington Estate Planning Attorneys,n/a,Direct,2024-02-01,,False
+C0329,Canyon Dermatology,Other EHR,Direct,2024-10-01,,False
+C0330,Willow Creek Physical Therapy,Meridian EHR,Pilot - converted,2026-07-01,,False
+C0331,Golden State Solar Installers,n/a,Pilot - not converted,2025-05-01,,False
+C0332,Jefferson Eye Care Center,Other EHR,Direct,2026-07-01,PTR-02,False
+C0333,Rosewood Call Center,n/a,Pilot - in progress at year-end,2025-12-01,,False
+C0334,Birchwood Orthopedics,Meridian EHR,Pilot - converted,2025-08-01,PTR-01,False
+C0335,Golden State Home Security Sales,n/a,Pilot - not converted,2026-06-01,,False
+C0336,Meadowbrook Urgent Care,Other EHR,Direct,2026-08-01,,False
+C0337,Juniper Cardiology Associates,Other EHR,Pilot - converted,2026-02-01,,False
+C0338,Sacramento Call Center,n/a,Direct,2026-03-01,,False
+C0339,Pacific Cardiology Associates,Other EHR,Pilot - converted,2025-01-01,,False
+C0340,Parkside Estate Planning Attorneys,n/a,Pilot - in progress at year-end,2026-09-01,,False
+C0341,Willow Creek Pediatrics,Meridian EHR,Direct,2025-07-01,PTR-02,False
+C0342,Parkside Primary Care,Meridian EHR,Direct (hardware),2025-05-01,PTR-01,False
+C0343,Hampton Insurance Agency,n/a,Direct,2026-04-01,,False
+C0344,Valley Auto Group,n/a,Direct,2024-09-01,,False
+C0345,Valley Insurance Agency,n/a,Pilot - converted,2025-01-01,,False
+C0346,Meadowbrook Customer Support Center,n/a,Pilot - not converted,2025-12-01,,False
+C0347,Rosewood Estate Planning Attorneys,n/a,Direct,2026-03-01,,False
+C0348,Juniper Legal Associates,n/a,Pilot - not converted,2026-02-01,,False
+C0349,Liberty Dermatology,Meridian EHR,Direct,2026-05-01,PTR-01,False
+C0350,Rosewood Cardiology Associates,Other EHR,Pilot - converted,2024-10-01,,False
+C0351,Canyon Dental Group,Meridian EHR,Pilot - converted,2026-04-01,PTR-02,False
+C0352,Silver Lake Family Clinic,Other EHR,Pilot - converted,2025-05-01,,False
+C0353,Hampton Women's Health Center,Other EHR,Direct,2024-06-01,,False
+C0354,Redwood Medical Group,Other EHR,Pilot - converted,2024-10-01,,False
+C0355,Liberty Mortgage Company,n/a,Direct,2024-08-01,,False
+C0356,Meadowbrook Customer Care Center,n/a,Direct,2024-07-01,,False
+C0357,Mission Women's Health Center,Other EHR,Pilot - converted,2024-09-01,,False
+C0358,Glenwood Pediatrics,Other EHR,Direct,2024-05-01,,False
+C0359,Vista Customer Support Center,n/a,Direct,2026-01-01,,False
+C0360,Jefferson Mortgage Company,n/a,Direct,2026-01-01,,False
+C0361,Maplewood Primary Care,Other EHR,Pilot - converted,2024-04-01,,False
+C0362,Redwood Realty Group,n/a,Direct,2024-10-01,,False
+C0363,Fremont Call Center,n/a,Pilot - in progress at year-end,2026-05-01,,False
+C0364,Jefferson Urgent Care,Other EHR,Direct,2024-08-01,,False
+C0365,Presidio Call Center,n/a,Direct,2025-07-01,,False
+C0366,Pinecrest Appointment Scheduling Service,n/a,Direct,2026-06-01,,False
+C0367,Kensington Immigration Law Office,n/a,Pilot - converted,2026-02-01,,False
+C0368,Kensington Staffing Agency,n/a,Pilot - converted,2024-11-01,,False
+C0369,Rosewood Customer Support Center,n/a,Pilot - not converted,2025-03-01,,False
+C0370,Alder Home Security Sales,n/a,Direct,2026-09-01,,False
+C0371,Juniper Answering Service,n/a,Direct,2026-02-01,,False
+C0372,Eastside Employment Law Firm,n/a,Pilot - converted,2025-01-01,,False
+C0373,Union Square Collections Agency,n/a,Pilot - not converted,2026-02-01,,False
+C0374,Sierra Women's Health Center,Meridian EHR,Pilot - not converted,2024-08-01,,False
+C0375,Canyon Family Law Firm,n/a,Direct,2026-02-01,,False
+C0376,Lakeview Cardiology Associates,Other EHR,Pilot - converted,2025-10-01,,False
+C0377,Pacific Family Clinic,Meridian EHR,Pilot - converted,2026-04-01,PTR-01,False
+C0378,Sunset Solar Installers,n/a,Pilot - not converted,2024-08-01,,False
+C0379,Silver Lake Wealth Advisors,n/a,Pilot - converted,2024-02-01,,False
+C0380,Kingston Dermatology,Other EHR,Pilot - converted,2024-11-01,,False
+C0381,Fairview Urgent Care,Other EHR,Pilot - not converted,2025-03-01,,False
+C0382,Willow Creek Auto Group,n/a,Pilot - converted,2025-12-01,,False
+C0383,Valley Pediatrics,Meridian EHR,Direct,2024-02-01,PTR-01,False
+C0384,Pacific Wealth Advisors,n/a,Pilot - converted,2025-11-01,,False
+C0385,Juniper Dental Group,Other EHR,Direct,2026-02-01,PTR-02,False
+C0386,Clearwater Medical Group,Other EHR,Pilot - converted,2025-11-01,,False
+C0387,Sacramento Injury Lawyers,n/a,Pilot - not converted,2024-05-01,,False
+C0388,Del Mar Legal Associates,n/a,Pilot - converted,2025-04-01,PTR-03,True
+C0389,Bayview Insurance Agency,n/a,Pilot - converted,2026-02-01,,False
+C0390,Eastside Customer Support Center,n/a,Pilot - converted,2024-10-01,,False
+C0391,Elmwood Orthopedics,Other EHR,Pilot - converted,2024-03-01,,False
+C0392,Parkside Answering Service,n/a,Direct,2026-01-01,,False
+C0393,Sunset Employment Law Firm,n/a,Pilot - in progress at year-end,2026-09-01,,False
+C0394,Foothill Call Center,n/a,Direct,2026-09-01,,False
+C0395,Marina Immigration Law Office,n/a,Direct,2025-05-01,,False
+C0396,Westlake Auto Group,n/a,Pilot - not converted,2024-07-01,,False
+C0397,Sacramento Family Clinic,Other EHR,Direct,2025-05-01,PTR-02,False
+C0398,Birchwood Physical Therapy,Other EHR,Pilot - converted,2025-12-01,,False
+C0399,Clearwater Orthopedics,Meridian EHR,Direct,2026-04-01,PTR-02,False
+C0400,Meadowbrook Family Clinic,Other EHR,Direct,2025-04-01,,False
+C0401,Sierra Community Hospital,Meridian EHR,Pilot - converted,2024-04-01,PTR-01,False
+C0402,Ocean Orthopedics,Meridian EHR,Direct,2026-04-01,PTR-02,False
+C0403,Noe Valley Insurance Agency,n/a,Direct,2026-05-01,,False
+C0404,Mesa Primary Care,Meridian EHR,Direct,2026-03-01,,False
+C0405,Bayview Telesales Group,n/a,Pilot - not converted,2025-12-01,,False
+C0406,Marina Urgent Care,Other EHR,Pilot - not converted,2025-07-01,,False
+C0407,Kensington Dermatology,Other EHR,Direct,2024-10-01,,False
+C0408,Cedar Pediatrics,Meridian EHR,Direct,2025-01-01,PTR-02,False
+C0409,Redwood Law Group,n/a,Direct (hardware),2026-08-01,,False
+C0410,Union Square Eye Care Center,Meridian EHR,Direct,2025-06-01,PTR-01,False
+C0411,Cedar Solar Installers,n/a,Pilot - not converted,2025-08-01,,False
+C0412,Oakland Law Group,n/a,Pilot - not converted,2024-08-01,,False
+C0413,Clearwater Help Desk Outsourcing,n/a,Direct,2025-12-01,,False
+C0414,Rosewood Immigration Law Office,n/a,Pilot - converted,2026-04-01,,False
+C0415,Lakeview Community Hospital,Meridian EHR,Direct (hardware),2026-07-01,PTR-01,False
+C0416,Hillcrest Pediatrics,Meridian EHR,Pilot - converted,2026-02-01,PTR-02,False
+C0417,Valley Mortgage Company,n/a,Direct,2024-09-01,,False
+C0418,Willow Creek Family Clinic,Other EHR,Direct,2025-02-01,,False
+C0419,Brookside Customer Care Center,n/a,Pilot - not converted,2025-04-01,,False
+C0420,Presidio Community Hospital,Meridian EHR,Direct,2025-05-01,,False
+C0421,Ocean Urgent Care,Other EHR,Pilot - converted,2025-09-01,PTR-02,False
+C0422,Pinecrest Law Group,n/a,Pilot - converted,2025-09-01,,False
+C0423,Jefferson Orthopedics,Meridian EHR,Direct,2026-05-01,PTR-02,False
+C0424,Willow Creek Solar Installers,n/a,Direct,2025-09-01,,False
+C0425,Marina Customer Care Center,n/a,Pilot - in progress at year-end,2026-05-01,,False
+C0426,Foothill Dermatology,Summit Health Records,Pilot - in progress at year-end,2026-09-01,,False
+C0427,Glenwood Appointment Scheduling Service,n/a,Pilot - converted,2025-06-01,,False
+C0428,Bayview Family Clinic,Meridian EHR,Pilot - converted,2025-11-01,PTR-02,False
+C0429,Alder Appointment Scheduling Service,n/a,Direct,2025-05-01,,False
+C0430,Union Square Family Law Firm,n/a,Pilot - not converted,2025-12-01,,False
+C0431,Pinecrest Customer Care Center,n/a,Direct,2024-01-01,,False
+C0432,Tahoe Orthopedics,Meridian EHR,Direct,2025-09-01,PTR-01,False
+C0433,Willow Creek Eye Care Center,Summit Health Records,Pilot - not converted,2025-04-01,PTR-04,False
+C0434,San Mateo Estate Planning Attorneys,n/a,Pilot - converted,2025-08-01,,False
+C0435,Lakeview Legal Associates,n/a,Direct,2026-09-01,,False
+C0436,Canyon Insurance Agency,n/a,Pilot - converted,2026-07-01,,False
+C0437,Berkeley Realty Group,n/a,Pilot - in progress at year-end,2026-05-01,,False
+C0438,Juniper Employment Law Firm,n/a,Direct (hardware),2024-04-01,,False
+C0439,Valley Law Group,n/a,Direct,2026-07-01,,False
+C0440,Golden State Behavioral Health,Summit Health Records,Direct (hardware),2024-08-01,PTR-04,False
+C0441,Meadowbrook Dermatology,Summit Health Records,Pilot - converted,2024-10-01,PTR-04,False
+C0442,Elmwood Physical Therapy,Meridian EHR,Pilot - not converted,2026-01-01,PTR-02,False
+C0443,Marina Physical Therapy,Meridian EHR,Direct,2026-08-01,PTR-01,False
+C0444,Liberty Behavioral Health,Summit Health Records,Pilot - converted,2025-04-01,PTR-04,False
+C0445,Kingston Community Hospital,Other EHR,Pilot - converted,2025-01-01,,False
+C0446,Fremont Collections Agency,n/a,Direct,2026-03-01,,False
+C0447,Union Square Court Reporting Services,n/a,Direct,2024-05-01,,False
+C0448,Orchard Eye Care Center,Other EHR,Pilot - converted,2026-05-01,,False
+C0449,Del Mar Women's Health Center,Other EHR,Pilot - converted,2025-05-01,,False
+C0450,Newport Dental Group,Meridian EHR,Pilot - converted,2026-04-01,,False
+C0451,Parkside Call Center,n/a,Pilot - not converted,2026-04-01,,False
+C0452,Sacramento Urgent Care,Meridian EHR,Direct (hardware),2026-03-01,PTR-01,False
+C0453,Harbor Law Group,n/a,Pilot - converted,2024-10-01,,False
+C0454,Mission Employment Law Firm,n/a,Direct,2026-01-01,,False
+C0455,Hillcrest Customer Care Center,n/a,Pilot - not converted,2024-10-01,,False
+C0456,Fairview Customer Support Center,n/a,Pilot - not converted,2025-10-01,,False
+C0457,Silver Lake Immigration Law Office,n/a,Pilot - converted,2025-07-01,,False
+C0458,Sunset Physical Therapy,Other EHR,Direct (hardware),2025-02-01,,False
+C0459,Newport Pediatrics,Meridian EHR,Pilot - in progress at year-end,2026-08-01,PTR-01,False
+C0460,Cedar Eye Care Center,Summit Health Records,Pilot - converted,2025-06-01,PTR-04,False
+C0461,Birchwood Customer Support Center,n/a,Direct,2024-04-01,,False
+C0462,Northgate Dermatology,Other EHR,Direct (hardware),2025-11-01,,False
+C0463,Fremont Orthopedics,Other EHR,Pilot - not converted,2025-03-01,,False
+C0464,Valley Family Law Firm,n/a,Pilot - not converted,2025-08-01,,False
+C0465,Willow Creek Orthopedics,Meridian EHR,Direct,2024-05-01,PTR-02,False
+C0466,Silver Lake Injury Lawyers,n/a,Pilot - converted,2025-08-01,,False
+C0467,Sacramento Cardiology Associates,Meridian EHR,Direct,2025-02-01,PTR-01,False
+C0468,Canyon Auto Group,n/a,Direct,2025-08-01,,False
+C0469,Highland Collections Agency,n/a,Pilot - converted,2025-06-01,,False
+C0470,Riverside Primary Care,Meridian EHR,Direct,2025-04-01,PTR-02,False
+C0471,Alder Urgent Care,Summit Health Records,Direct,2024-10-01,,False
+C0472,Orchard Call Center,n/a,Pilot - converted,2026-03-01,,False
+C0473,Meadowbrook Cardiology Associates,Meridian EHR,Direct,2026-03-01,PTR-01,False
+C0474,Cedar Injury Lawyers,n/a,Direct,2025-09-01,,False
+C0475,Hampton Eye Care Center,Summit Health Records,Direct,2024-03-01,PTR-04,False
+C0476,Fairview Solar Installers,n/a,Pilot - in progress at year-end,2026-08-01,,False
+C0477,Golden State Physical Therapy,Meridian EHR,Direct,2026-05-01,PTR-02,False
+C0478,Brookside Family Law Firm,n/a,Direct,2025-02-01,,False
+C0479,Ironwood Collections Agency,n/a,Pilot - in progress at year-end,2026-02-01,,False
+C0480,Clearwater Law Group,n/a,Pilot - converted,2026-04-01,,False
+C0481,Redwood Court Reporting Services,n/a,Direct,2025-10-01,,False
+C0482,Jefferson Auto Group,n/a,Pilot - not converted,2024-01-01,,False
+C0483,Laurel Telesales Group,n/a,Direct,2025-08-01,,False
+C0484,Hampton Medical Group,Meridian EHR,Pilot - converted,2025-12-01,PTR-01,False
+C0485,Meadowbrook Realty Group,n/a,Direct,2026-06-01,,False
+C0486,Orchard Estate Planning Attorneys,n/a,Pilot - not converted,2025-07-01,,False
+C0487,Mesa Court Reporting Services,n/a,Pilot - not converted,2025-08-01,,False
+C0488,Golden State Family Law Firm,n/a,Direct,2024-02-01,,False
+C0489,Foothill Behavioral Health,Summit Health Records,Pilot - converted,2024-07-01,,False
+C0490,Seaside Primary Care,Meridian EHR,Direct,2025-03-01,,False
+C0491,Cedar Call Center,n/a,Pilot - not converted,2026-08-01,,False
+C0492,Canyon Appointment Scheduling Service,n/a,Pilot - converted,2025-01-01,,False
+C0493,Cedar Physical Therapy,Meridian EHR,Pilot - not converted,2026-02-01,,False
+C0494,Laurel Medical Group,Meridian EHR,Pilot - not converted,2025-07-01,PTR-01,False
+C0495,Noe Valley Dental Group,Other EHR,Direct,2026-08-01,,False
+C0496,Canyon Call Center,n/a,Direct,2026-07-01,,False
+C0497,Clearwater Telesales Group,n/a,Pilot - converted,2025-07-01,,False
+C0498,Valley Women's Health Center,Summit Health Records,Direct,2026-02-01,,False
+C0499,Eastside Community Hospital,Summit Health Records,Direct,2025-02-01,,False
+C0500,Granite Legal Group,n/a,Direct,2026-02-01,,False

@@ -1,0 +1,574 @@
+id,entityid,companyname,category,subsidiary
+5000,V0001,ADP Payroll Services,Payroll,1
+5001,V0002,Adwise Search Marketing Agency,Key Supplier,1
+5002,V0003,Alder Branding Studio,Marketing Services,1
+5003,V0004,Alder Coding Bootcamp,Training & Education,1
+5004,V0005,Alder Language School,Training & Education,1
+5005,V0006,Alder Password Manager,Software Subscriptions,1
+5006,V0007,Alder Print & Copy Center,Office Supplies & Printing,1
+5007,V0008,Alder Security Guard Services,Facilities & Maintenance,1
+5008,V0009,Alder Swag & Promo Products,Marketing Services,1
+5009,V0010,Alder Tax Advisors,Professional Services,1
+5010,V0011,Amazon Web Services,Cloud & AI Compute,1
+5011,V0012,Anthropic,Cloud & AI Compute,1
+5012,V0013,Apple Business Store,Key Supplier,1
+5013,V0014,Baseten,Cloud & AI Compute,1
+5014,V0015,Bayview Catering Co.,Catering & Meals,1
+5015,V0016,Bayview Electric Utility,Utilities & Telecom,1
+5016,V0017,Bayview Electronics Wholesale,Computer & IT Equipment,1
+5017,V0018,Bayview Job Board,Recruiting & Staffing,1
+5018,V0019,Bayview Language School,Training & Education,1
+5019,V0020,Bayview Print & Copy Center,Office Supplies & Printing,1
+5020,V0021,Bayview Tech Staffing,Recruiting & Staffing,1
+5021,V0022,Berkeley Business Travel Services,Travel & Lodging,1
+5022,V0023,Berkeley Conference Center,Events & Conferences,1
+5023,V0024,Berkeley Hotel & Suites,Travel & Lodging,1
+5024,V0025,Berkeley Janitorial Services,Facilities & Maintenance,1
+5025,V0026,Berkeley Office Coffee Service,Catering & Meals,1
+5026,V0027,Berkeley Photography Studio,Marketing Services,1
+5027,V0028,Berkeley Trade Show Services,Events & Conferences,1
+5028,V0029,Birchwood HR Consulting,Professional Services,1
+5029,V0030,Birchwood HVAC Services,Facilities & Maintenance,1
+5030,V0031,Birchwood Hotel & Suites,Travel & Lodging,1
+5031,V0032,Birchwood Laptop Outlet,Computer & IT Equipment,1
+5032,V0033,Birchwood Photography Studio,Marketing Services,1
+5033,V0034,Birchwood Recruiting Partners,Recruiting & Staffing,1
+5034,V0035,Bluegrass Health Network,Key Supplier,1
+5035,V0036,Brightpath Event Productions,Key Supplier,1
+5036,V0037,Brookside Internet & Fiber,Utilities & Telecom,1
+5037,V0038,Brookside Monitor & Peripherals,Computer & IT Equipment,1
+5038,V0039,Brookside Password Manager,Software Subscriptions,1
+5039,V0040,Brookside Shipping & Logistics,Shipping & Logistics,1
+5040,V0041,Brookside Survey Software,Software Subscriptions,1
+5041,V0042,Brookside Travel Agency,Travel & Lodging,1
+5042,V0043,Canyon Background Check Services,Recruiting & Staffing,1
+5043,V0044,Canyon Coding Bootcamp,Training & Education,1
+5044,V0045,Canyon Office Supply,Office Supplies & Printing,1
+5045,V0046,Canyon Photography Studio,Marketing Services,1
+5046,V0047,Canyon Video Conferencing,Software Subscriptions,1
+5047,V0048,Cedar Airport Shuttle,Travel & Lodging,1
+5048,V0049,Cedar Background Check Services,Recruiting & Staffing,1
+5049,V0050,Cedar Branding Studio,Marketing Services,1
+5050,V0051,Cedar Business Travel Services,Travel & Lodging,1
+5051,V0052,Cedar CPE Seminars,Training & Education,1
+5052,V0053,Cedar Expo Booth Builders,Events & Conferences,1
+5053,V0054,Cedar HVAC Services,Facilities & Maintenance,1
+5054,V0055,Cedar Language School,Training & Education,1
+5055,V0056,Cedar Monitor & Peripherals,Computer & IT Equipment,1
+5056,V0057,Cedar Office Coffee Service,Catering & Meals,1
+5057,V0058,Cedar Packaging Supply,Shipping & Logistics,1
+5058,V0059,Cedar SEO Agency,Marketing Services,1
+5059,V0060,Cedar Tech Staffing,Recruiting & Staffing,1
+5060,V0061,Cedar Water Utility,Utilities & Telecom,1
+5061,V0062,Cigna Healthcare,Key Supplier,1
+5062,V0063,Clearwater Event Rentals,Events & Conferences,1
+5063,V0064,Clearwater IT Hardware Depot,Computer & IT Equipment,1
+5064,V0065,Clearwater Internet & Fiber,Utilities & Telecom,1
+5065,V0066,Clearwater Office Supply,Office Supplies & Printing,1
+5066,V0067,Clearwater SEO Agency,Marketing Services,1
+5067,V0068,Coastal Bakery,Catering & Meals,1
+5068,V0069,Coastal Content Writers,Marketing Services,1
+5069,V0070,Coastal Deli & Catering,Catering & Meals,1
+5070,V0071,Coastal Expo Booth Builders,Events & Conferences,1
+5071,V0072,Coastal Job Board,Recruiting & Staffing,1
+5072,V0073,Coastal Mobile Wireless,Utilities & Telecom,1
+5073,V0074,Coastal Moving & Storage,Facilities & Maintenance,1
+5074,V0075,Coastal Office Supply,Office Supplies & Printing,1
+5075,V0076,Coastal Password Manager,Software Subscriptions,1
+5076,V0077,Coastal Pest Control,Facilities & Maintenance,1
+5077,V0078,Coastal Print & Copy Center,Office Supplies & Printing,1
+5078,V0079,Coastal Stationery Co.,Office Supplies & Printing,1
+5079,V0080,Coastal Swag & Promo Products,Marketing Services,1
+5080,V0081,Coastal Tax Advisors,Professional Services,1
+5081,V0082,CoreWeave,Key Supplier,1
+5082,V0083,Datadog,Key Supplier,1
+5083,V0084,Del Mar Airport Shuttle,Travel & Lodging,1
+5084,V0085,Del Mar Coding Bootcamp,Training & Education,1
+5085,V0086,Del Mar Design Software,Software Subscriptions,1
+5086,V0087,Del Mar Executive Search,Recruiting & Staffing,1
+5087,V0088,Del Mar Internet & Fiber,Utilities & Telecom,1
+5088,V0089,Del Mar Mobile Wireless,Utilities & Telecom,1
+5089,V0090,Del Mar Packaging Supply,Shipping & Logistics,1
+5090,V0091,Del Mar Pest Control,Facilities & Maintenance,1
+5091,V0092,Dell Technologies Servers,Key Supplier,1
+5092,V0093,Eastside Car Rental,Travel & Lodging,1
+5093,V0094,Eastside Catering Co.,Catering & Meals,1
+5094,V0095,Eastside Electric Utility,Utilities & Telecom,1
+5095,V0096,Eastside Lunch Delivery,Catering & Meals,1
+5096,V0097,Eastside Sign & Banner Shop,Office Supplies & Printing,1
+5097,V0098,Eastside Survey Software,Software Subscriptions,1
+5098,V0099,Eastside Training Institute,Training & Education,1
+5099,V0100,Elmwood Conference Center,Events & Conferences,1
+5100,V0101,Elmwood Courier Services,Shipping & Logistics,1
+5101,V0102,Elmwood Electric Utility,Utilities & Telecom,1
+5102,V0103,Elmwood Trade Show Services,Events & Conferences,1
+5103,V0104,Elmwood Water Utility,Utilities & Telecom,1
+5104,V0105,Fairview Content Writers,Marketing Services,1
+5105,V0106,Fairview E-signature Software,Software Subscriptions,1
+5106,V0107,Fairview Insurance Brokers,Professional Services,1
+5107,V0108,Fairview Internet & Fiber,Utilities & Telecom,1
+5108,V0109,Fairview Travel Agency,Travel & Lodging,1
+5109,V0110,First Harbor Bank,Banking,1
+5110,V0111,Foothill Expense Software,Software Subscriptions,1
+5111,V0112,Foothill Plumbing & Repair,Facilities & Maintenance,1
+5112,V0113,Foothill Recruiting Partners,Recruiting & Staffing,1
+5113,V0114,Foothill Sign & Banner Shop,Office Supplies & Printing,1
+5114,V0115,Foothill Trade Show Services,Events & Conferences,1
+5115,V0116,Foothill Video Production,Marketing Services,1
+5116,V0117,Fremont Branding Studio,Marketing Services,1
+5117,V0118,Fremont Business Travel Services,Travel & Lodging,1
+5118,V0119,Fremont Conference Center,Events & Conferences,1
+5119,V0120,Fremont Executive Search,Recruiting & Staffing,1
+5120,V0121,Fremont Hotel & Suites,Travel & Lodging,1
+5121,V0122,Glenwood Tech Staffing,Recruiting & Staffing,1
+5122,V0123,Glenwood Travel Agency,Travel & Lodging,1
+5123,V0124,Golden State Catering Co.,Catering & Meals,1
+5124,V0125,Golden State Computer Supply,Computer & IT Equipment,1
+5125,V0126,Golden State Event Productions,Events & Conferences,1
+5126,V0127,Golden State Event Rentals,Events & Conferences,1
+5127,V0128,Golden State IT Hardware Depot,Computer & IT Equipment,1
+5128,V0129,Golden State Mobile Wireless,Utilities & Telecom,1
+5129,V0130,Golden State Video Conferencing,Software Subscriptions,1
+5130,V0131,Google Cloud,Cloud & AI Compute,1
+5131,V0132,Hampton Bakery,Catering & Meals,1
+5132,V0133,Hampton Car Rental,Travel & Lodging,1
+5133,V0134,Hampton Courier Services,Shipping & Logistics,1
+5134,V0135,Hampton Event Productions,Events & Conferences,1
+5135,V0136,Hampton Expo Booth Builders,Events & Conferences,1
+5136,V0137,Hampton IT Hardware Depot,Computer & IT Equipment,1
+5137,V0138,Hampton Job Board,Recruiting & Staffing,1
+5138,V0139,Hampton Security Guard Services,Facilities & Maintenance,1
+5139,V0140,Hampton Valuation Advisors,Professional Services,1
+5140,V0141,Harbor & Pike Law Firm LLP,Key Supplier,1
+5141,V0142,Harbor Expo Booth Builders,Events & Conferences,1
+5142,V0143,Harbor Lunch Delivery,Catering & Meals,1
+5143,V0144,Harbor Password Manager,Software Subscriptions,1
+5144,V0145,Harbor Security Guard Services,Facilities & Maintenance,1
+5145,V0146,Harbor Translation Services,Professional Services,1
+5146,V0147,Harbor Video Production,Marketing Services,1
+5147,V0148,Hartwell Business Insurance,Key Supplier,1
+5148,V0149,Highland Customs Brokers,Shipping & Logistics,1
+5149,V0150,Highland Internet & Fiber,Utilities & Telecom,1
+5150,V0151,Highland Notary Services,Professional Services,1
+5151,V0152,Highland Packaging Supply,Shipping & Logistics,1
+5152,V0153,Highland Photography Studio,Marketing Services,1
+5153,V0154,Hillcrest Airport Shuttle,Travel & Lodging,1
+5154,V0155,Hillcrest Bakery,Catering & Meals,1
+5155,V0156,Hillcrest Coding Bootcamp,Training & Education,1
+5156,V0157,Hillcrest Event Productions,Events & Conferences,1
+5157,V0158,Hillcrest Executive Search,Recruiting & Staffing,1
+5158,V0159,Hillcrest Expo Booth Builders,Events & Conferences,1
+5159,V0160,Hillcrest HVAC Services,Facilities & Maintenance,1
+5160,V0161,Hillcrest Janitorial Services,Facilities & Maintenance,1
+5161,V0162,Hillcrest Laptop Outlet,Computer & IT Equipment,1
+5162,V0163,Hillcrest Leadership Coaching,Training & Education,1
+5163,V0164,Hillcrest Mobile Wireless,Utilities & Telecom,1
+5164,V0165,Hillcrest Tax Advisors,Professional Services,1
+5165,V0166,Hillcrest Water Utility,Utilities & Telecom,1
+5166,V0167,IRS & CA Franchise Tax Board,Taxes,1
+5167,V0168,Ironwood Coding Bootcamp,Training & Education,1
+5168,V0169,Ironwood Content Writers,Marketing Services,1
+5169,V0170,Ironwood Electric Utility,Utilities & Telecom,1
+5170,V0171,Ironwood Event Rentals,Events & Conferences,1
+5171,V0172,Ironwood Executive Search,Recruiting & Staffing,1
+5172,V0173,Ironwood Internet & Fiber,Utilities & Telecom,1
+5173,V0174,Ironwood Janitorial Services,Facilities & Maintenance,1
+5174,V0175,Ironwood Notary Services,Professional Services,1
+5175,V0176,Ironwood Sign & Banner Shop,Office Supplies & Printing,1
+5176,V0177,Ironwood Tech Staffing,Recruiting & Staffing,1
+5177,V0178,Jefferson Background Check Services,Recruiting & Staffing,1
+5178,V0179,Jefferson Catering Co.,Catering & Meals,1
+5179,V0180,Jefferson Customs Brokers,Shipping & Logistics,1
+5180,V0181,Jefferson Event Rentals,Events & Conferences,1
+5181,V0182,Jefferson Leadership Coaching,Training & Education,1
+5182,V0183,Jefferson Office Supply,Office Supplies & Printing,1
+5183,V0184,Jefferson Password Manager,Software Subscriptions,1
+5184,V0185,Jefferson Water Utility,Utilities & Telecom,1
+5185,V0186,Juniper Event Productions,Events & Conferences,1
+5186,V0187,Juniper Internet & Fiber,Utilities & Telecom,1
+5187,V0188,Juniper Job Board,Recruiting & Staffing,1
+5188,V0189,Juniper Office Supply,Office Supplies & Printing,1
+5189,V0190,Juniper SEO Agency,Marketing Services,1
+5190,V0191,Kensington Coding Bootcamp,Training & Education,1
+5191,V0192,Kensington Content Writers,Marketing Services,1
+5192,V0193,Kensington Job Board,Recruiting & Staffing,1
+5193,V0194,Kensington Sign & Banner Shop,Office Supplies & Printing,1
+5194,V0195,Kensington Travel Agency,Travel & Lodging,1
+5195,V0196,Kingston Business Travel Services,Travel & Lodging,1
+5196,V0197,Kingston CPE Seminars,Training & Education,1
+5197,V0198,Kingston Content Writers,Marketing Services,1
+5198,V0199,Kingston Design Software,Software Subscriptions,1
+5199,V0200,Kingston Executive Search,Recruiting & Staffing,1
+5200,V0201,Kingston Internet & Fiber,Utilities & Telecom,1
+5201,V0202,Kingston Lunch Delivery,Catering & Meals,1
+5202,V0203,Kingston Mobile Wireless,Utilities & Telecom,1
+5203,V0204,Kingston Packaging Supply,Shipping & Logistics,1
+5204,V0205,Kingston Stationery Co.,Office Supplies & Printing,1
+5205,V0206,Kingston Survey Software,Software Subscriptions,1
+5206,V0207,Kingston Trade Show Services,Events & Conferences,1
+5207,V0208,Kingston Water Utility,Utilities & Telecom,1
+5208,V0209,Lakeview Airport Shuttle,Travel & Lodging,1
+5209,V0210,Lakeview Branding Studio,Marketing Services,1
+5210,V0211,Lakeview Conference Center,Events & Conferences,1
+5211,V0212,Lakeview Content Writers,Marketing Services,1
+5212,V0213,Lakeview Job Board,Recruiting & Staffing,1
+5213,V0214,Lakeview Moving & Storage,Facilities & Maintenance,1
+5214,V0215,Lakeview Office Supply,Office Supplies & Printing,1
+5215,V0216,Lakeview Shipping & Logistics,Shipping & Logistics,1
+5216,V0217,Laurel Background Check Services,Recruiting & Staffing,1
+5217,V0218,Laurel CPA Firm,Professional Services,1
+5218,V0219,Laurel Courier Services,Shipping & Logistics,1
+5219,V0220,Laurel Design Software,Software Subscriptions,1
+5220,V0221,Laurel Internet & Fiber,Utilities & Telecom,1
+5221,V0222,Laurel Sign & Banner Shop,Office Supplies & Printing,1
+5222,V0223,Laurel Travel Agency,Travel & Lodging,1
+5223,V0224,Liberty Coding Bootcamp,Training & Education,1
+5224,V0225,Liberty Customs Brokers,Shipping & Logistics,1
+5225,V0226,Liberty Hotel & Suites,Travel & Lodging,1
+5226,V0227,Liberty Plumbing & Repair,Facilities & Maintenance,1
+5227,V0228,Liberty Stationery Co.,Office Supplies & Printing,1
+5228,V0229,Liberty Training Institute,Training & Education,1
+5229,V0230,Lone Star University Health,Key Supplier,1
+5230,V0231,Maplewood Packaging Supply,Shipping & Logistics,1
+5231,V0232,Maplewood Tech Staffing,Recruiting & Staffing,1
+5232,V0233,Maplewood Trade Show Services,Events & Conferences,1
+5233,V0234,Marina Business Travel Services,Travel & Lodging,1
+5234,V0235,Marina Expo Booth Builders,Events & Conferences,1
+5235,V0236,Marina Office Coffee Service,Catering & Meals,1
+5236,V0237,Marina Print & Copy Center,Office Supplies & Printing,1
+5237,V0238,Meadowbrook Bakery,Catering & Meals,1
+5238,V0239,Meadowbrook Conference Center,Events & Conferences,1
+5239,V0240,Meadowbrook Content Writers,Marketing Services,1
+5240,V0241,Meadowbrook Janitorial Services,Facilities & Maintenance,1
+5241,V0242,Meadowbrook Mobile Wireless,Utilities & Telecom,1
+5242,V0243,Meadowbrook Project Management Software,Software Subscriptions,1
+5243,V0244,Meadowbrook Recruiting Partners,Recruiting & Staffing,1
+5244,V0245,Meadowbrook Water Utility,Utilities & Telecom,1
+5245,V0246,Meridian EHR Systems,Key Supplier,1
+5246,V0247,Mesa Catering Co.,Catering & Meals,1
+5247,V0248,Mesa Courier Services,Shipping & Logistics,1
+5248,V0249,Mesa E-signature Software,Software Subscriptions,1
+5249,V0250,Mesa Electronics Wholesale,Computer & IT Equipment,1
+5250,V0251,Mesa Lunch Delivery,Catering & Meals,1
+5251,V0252,Mesa Packaging Supply,Shipping & Logistics,1
+5252,V0253,Mesa Photography Studio,Marketing Services,1
+5253,V0254,Mission Bay Office Leasing,Key Supplier,1
+5254,V0255,Mission CPE Seminars,Training & Education,1
+5255,V0256,Mission Conference Center,Events & Conferences,1
+5256,V0257,Mission Design Software,Software Subscriptions,1
+5257,V0258,Mission Freight Lines,Shipping & Logistics,1
+5258,V0259,Mission Hotel & Suites,Travel & Lodging,1
+5259,V0260,Mission Laptop Outlet,Computer & IT Equipment,1
+5260,V0261,Mission Mobile Wireless,Utilities & Telecom,1
+5261,V0262,Mission Shipping & Logistics,Shipping & Logistics,1
+5262,V0263,Mission Stationery Co.,Office Supplies & Printing,1
+5263,V0264,Mission Trade Show Services,Events & Conferences,1
+5264,V0265,Mission Training Institute,Training & Education,1
+5265,V0266,Newport Catering Co.,Catering & Meals,1
+5266,V0267,Newport Electric Utility,Utilities & Telecom,1
+5267,V0268,Newport Executive Search,Recruiting & Staffing,1
+5268,V0269,Newport HVAC Services,Facilities & Maintenance,1
+5269,V0270,Newport Laptop Outlet,Computer & IT Equipment,1
+5270,V0271,Newport Leadership Coaching,Training & Education,1
+5271,V0272,Newport Swag & Promo Products,Marketing Services,1
+5272,V0273,Noe Valley Courier Services,Shipping & Logistics,1
+5273,V0274,Noe Valley Insurance Brokers,Professional Services,1
+5274,V0275,Noe Valley Job Board,Recruiting & Staffing,1
+5275,V0276,Noe Valley Mobile Wireless,Utilities & Telecom,1
+5276,V0277,Noe Valley Notary Services,Professional Services,1
+5277,V0278,Noe Valley Shipping & Logistics,Shipping & Logistics,1
+5278,V0279,Noe Valley Survey Software,Software Subscriptions,1
+5279,V0280,Noe Valley Travel Agency,Travel & Lodging,1
+5280,V0281,Northbeam Accounting Systems Consulting,Key Supplier,1
+5281,V0282,Northgate Courier Services,Shipping & Logistics,1
+5282,V0283,Northgate Electronics Wholesale,Computer & IT Equipment,1
+5283,V0284,Northgate Expo Booth Builders,Events & Conferences,1
+5284,V0285,Northgate Hotel & Suites,Travel & Lodging,1
+5285,V0286,Northgate Insurance Brokers,Professional Services,1
+5286,V0287,Northgate Project Management Software,Software Subscriptions,1
+5287,V0288,Northgate Recruiting Partners,Recruiting & Staffing,1
+5288,V0289,Northgate Tax Advisors,Professional Services,1
+5289,V0290,Northgate Valuation Advisors,Professional Services,1
+5290,V0291,Oakland Bakery,Catering & Meals,1
+5291,V0292,Oakland Computer Supply,Computer & IT Equipment,1
+5292,V0293,Oakland Design Software,Software Subscriptions,1
+5293,V0294,Oakland Electricians,Facilities & Maintenance,1
+5294,V0295,Oakland Hotel & Suites,Travel & Lodging,1
+5295,V0296,Oakland Laptop Outlet,Computer & IT Equipment,1
+5296,V0297,Oakland Office Coffee Service,Catering & Meals,1
+5297,V0298,Oakland Stationery Co.,Office Supplies & Printing,1
+5298,V0299,Oakland Translation Services,Professional Services,1
+5299,V0300,Oakland Water Utility,Utilities & Telecom,1
+5300,V0301,Ocean Branding Studio,Marketing Services,1
+5301,V0302,Ocean Coding Bootcamp,Training & Education,1
+5302,V0303,Ocean Conference Center,Events & Conferences,1
+5303,V0304,Ocean Content Writers,Marketing Services,1
+5304,V0305,Ocean Electric Utility,Utilities & Telecom,1
+5305,V0306,Ocean Packaging Supply,Shipping & Logistics,1
+5306,V0307,OpenAI,Cloud & AI Compute,1
+5307,V0308,Oracle NetSuite,Key Supplier,1
+5308,V0309,Orchard Catering Co.,Catering & Meals,1
+5309,V0310,Orchard Content Writers,Marketing Services,1
+5310,V0311,Orchard Design Software,Software Subscriptions,1
+5311,V0312,Orchard Laptop Outlet,Computer & IT Equipment,1
+5312,V0313,Orchard Photography Studio,Marketing Services,1
+5313,V0314,Orchard Shipping & Logistics,Shipping & Logistics,1
+5314,V0315,Pacific Catering Co.,Catering & Meals,1
+5315,V0316,Pacific Customs Brokers,Shipping & Logistics,1
+5316,V0317,Pacific Deli & Catering,Catering & Meals,1
+5317,V0318,Pacific Freight Lines,Shipping & Logistics,1
+5318,V0319,Pacific Language School,Training & Education,1
+5319,V0320,Pacific Notary Services,Professional Services,1
+5320,V0321,Pacific Stationery Co.,Office Supplies & Printing,1
+5321,V0322,Pacific Survey Software,Software Subscriptions,1
+5322,V0323,Pacific Tech Staffing,Recruiting & Staffing,1
+5323,V0324,Parkside Conference Center,Events & Conferences,1
+5324,V0325,Parkside Deli & Catering,Catering & Meals,1
+5325,V0326,Parkside E-signature Software,Software Subscriptions,1
+5326,V0327,Parkside Executive Search,Recruiting & Staffing,1
+5327,V0328,Parkside IT Hardware Depot,Computer & IT Equipment,1
+5328,V0329,Parkside Leadership Coaching,Training & Education,1
+5329,V0330,Parkside Lunch Delivery,Catering & Meals,1
+5330,V0331,Parkside Notary Services,Professional Services,1
+5331,V0332,Parkside SEO Agency,Marketing Services,1
+5332,V0333,Parkside Swag & Promo Products,Marketing Services,1
+5333,V0334,Pinecrest Branding Studio,Marketing Services,1
+5334,V0335,Pinecrest Conference Center,Events & Conferences,1
+5335,V0336,Pinecrest Event Productions,Events & Conferences,1
+5336,V0337,Pinecrest Internet & Fiber,Utilities & Telecom,1
+5337,V0338,Pinecrest Leadership Coaching,Training & Education,1
+5338,V0339,Pinecrest Lunch Delivery,Catering & Meals,1
+5339,V0340,Pinecrest Monitor & Peripherals,Computer & IT Equipment,1
+5340,V0341,Pinecrest Office Coffee Service,Catering & Meals,1
+5341,V0342,Pinecrest Password Manager,Software Subscriptions,1
+5342,V0343,Pinecrest Print & Copy Center,Office Supplies & Printing,1
+5343,V0344,Pinecrest Shipping & Logistics,Shipping & Logistics,1
+5344,V0345,Pinecrest Stationery Co.,Office Supplies & Printing,1
+5345,V0346,Pixelridge Digital Ads Agency,Key Supplier,1
+5346,V0347,Presidio Branding Studio,Marketing Services,1
+5347,V0348,Presidio Courier Services,Shipping & Logistics,1
+5348,V0349,Presidio Job Board,Recruiting & Staffing,1
+5349,V0350,Presidio Office Supply,Office Supplies & Printing,1
+5350,V0351,Presidio Security Guard Services,Facilities & Maintenance,1
+5351,V0352,Presidio Trade Show Services,Events & Conferences,1
+5352,V0353,Presidio Water Utility,Utilities & Telecom,1
+5353,V0354,Principal Financial Group (401k),Key Supplier,1
+5354,V0355,Redwood Background Check Services,Recruiting & Staffing,1
+5355,V0356,Redwood Deli & Catering,Catering & Meals,1
+5356,V0357,Redwood Freight Lines,Shipping & Logistics,1
+5357,V0358,Redwood Internet & Fiber,Utilities & Telecom,1
+5358,V0359,Redwood Language School,Training & Education,1
+5359,V0360,Redwood Mobile Wireless,Utilities & Telecom,1
+5360,V0361,Redwood Notary Services,Professional Services,1
+5361,V0362,Redwood Sign & Banner Shop,Office Supplies & Printing,1
+5362,V0363,Redwood Tax Advisors,Professional Services,1
+5363,V0364,Redwood Tech Staffing,Recruiting & Staffing,1
+5364,V0365,Redwood Valuation Advisors,Professional Services,1
+5365,V0366,Ridgeline Revenue Process Consulting,Key Supplier,1
+5366,V0367,Rippling,Key Supplier,1
+5367,V0368,Riverside Conference Center,Events & Conferences,1
+5368,V0369,Riverside Electric Utility,Utilities & Telecom,1
+5369,V0370,Riverside Job Board,Recruiting & Staffing,1
+5370,V0371,Riverside Lunch Delivery,Catering & Meals,1
+5371,V0372,Riverside Photography Studio,Marketing Services,1
+5372,V0373,Riverside Travel Agency,Travel & Lodging,1
+5373,V0374,Rosewood Courier Services,Shipping & Logistics,1
+5374,V0375,Rosewood Electric Utility,Utilities & Telecom,1
+5375,V0376,Rosewood Event Rentals,Events & Conferences,1
+5376,V0377,Rosewood Office Coffee Service,Catering & Meals,1
+5377,V0378,Rosewood Office Supply,Office Supplies & Printing,1
+5378,V0379,Rosewood Packaging Supply,Shipping & Logistics,1
+5379,V0380,Rosewood Tax Advisors,Professional Services,1
+5380,V0381,Rosewood Trade Show Services,Events & Conferences,1
+5381,V0382,Sacramento Business Travel Services,Travel & Lodging,1
+5382,V0383,Sacramento CPE Seminars,Training & Education,1
+5383,V0384,Sacramento Car Rental,Travel & Lodging,1
+5384,V0385,Sacramento Catering Co.,Catering & Meals,1
+5385,V0386,Sacramento Conference Center,Events & Conferences,1
+5386,V0387,Sacramento Print & Copy Center,Office Supplies & Printing,1
+5387,V0388,Sacramento Security Guard Services,Facilities & Maintenance,1
+5388,V0389,Sacramento Survey Software,Software Subscriptions,1
+5389,V0390,Sacramento Valuation Advisors,Professional Services,1
+5390,V0391,Salesforce,Key Supplier,1
+5391,V0392,San Mateo Deli & Catering,Catering & Meals,1
+5392,V0393,San Mateo Event Rentals,Events & Conferences,1
+5393,V0394,San Mateo HVAC Services,Facilities & Maintenance,1
+5394,V0395,San Mateo Internet & Fiber,Utilities & Telecom,1
+5395,V0396,San Mateo Job Board,Recruiting & Staffing,1
+5396,V0397,San Mateo Mobile Wireless,Utilities & Telecom,1
+5397,V0398,San Mateo Photography Studio,Marketing Services,1
+5398,V0399,San Mateo Print & Copy Center,Office Supplies & Printing,1
+5399,V0400,Seaside Coding Bootcamp,Training & Education,1
+5400,V0401,Seaside Courier Services,Shipping & Logistics,1
+5401,V0402,Seaside Electric Utility,Utilities & Telecom,1
+5402,V0403,Seaside Janitorial Services,Facilities & Maintenance,1
+5403,V0404,Seaside Language School,Training & Education,1
+5404,V0405,Seaside Password Manager,Software Subscriptions,1
+5405,V0406,Seaside Stationery Co.,Office Supplies & Printing,1
+5406,V0407,Seaside Training Institute,Training & Education,1
+5407,V0408,Seaside Video Conferencing,Software Subscriptions,1
+5408,V0409,Shenzhen Audio Device Manufacturing,Key Supplier,1
+5409,V0410,Sierra Branding Studio,Marketing Services,1
+5410,V0411,Sierra CPA Firm,Professional Services,1
+5411,V0412,Sierra Content Writers,Marketing Services,1
+5412,V0413,Sierra Event Productions,Events & Conferences,1
+5413,V0414,Sierra HR Consulting,Professional Services,1
+5414,V0415,Sierra Insurance Brokers,Professional Services,1
+5415,V0416,Sierra Internet & Fiber,Utilities & Telecom,1
+5416,V0417,Sierra Packaging Supply,Shipping & Logistics,1
+5417,V0418,Sierra Trade Show Services,Events & Conferences,1
+5418,V0419,Sierra Training Institute,Training & Education,1
+5419,V0420,Signal & Story PR Agency,Key Supplier,1
+5420,V0421,Silver Lake Car Rental,Travel & Lodging,1
+5421,V0422,Silver Lake Conference Center,Events & Conferences,1
+5422,V0423,Silver Lake Deli & Catering,Catering & Meals,1
+5423,V0424,Silver Lake Electronics Wholesale,Computer & IT Equipment,1
+5424,V0425,Silver Lake IT Hardware Depot,Computer & IT Equipment,1
+5425,V0426,Silver Lake Janitorial Services,Facilities & Maintenance,1
+5426,V0427,Silver Lake Language School,Training & Education,1
+5427,V0428,Silver Lake Print & Copy Center,Office Supplies & Printing,1
+5428,V0429,Silver Lake Security Guard Services,Facilities & Maintenance,1
+5429,V0430,SkyDial Communications,Key Supplier,1
+5430,V0431,Slack,Key Supplier,1
+5431,V0432,Steelcase Office Furniture,Key Supplier,1
+5432,V0433,Summit Car Rental,Travel & Lodging,1
+5433,V0434,Summit Customs Brokers,Shipping & Logistics,1
+5434,V0435,Summit Event Rentals,Events & Conferences,1
+5435,V0436,Summit Expense Software,Software Subscriptions,1
+5436,V0437,Summit Health Records,Key Supplier,1
+5437,V0438,Summit Laptop Outlet,Computer & IT Equipment,1
+5438,V0439,Summit Mobile Wireless,Utilities & Telecom,1
+5439,V0440,Summit Office Coffee Service,Catering & Meals,1
+5440,V0441,Summit Sign & Banner Shop,Office Supplies & Printing,1
+5441,V0442,Summit Stationery Co.,Office Supplies & Printing,1
+5442,V0443,Summit Water Utility,Utilities & Telecom,1
+5443,V0444,Sunset CPE Seminars,Training & Education,1
+5444,V0445,Sunset Courier Services,Shipping & Logistics,1
+5445,V0446,Sunset Deli & Catering,Catering & Meals,1
+5446,V0447,Sunset HVAC Services,Facilities & Maintenance,1
+5447,V0448,Sunset Monitor & Peripherals,Computer & IT Equipment,1
+5448,V0449,Sunset Packaging Supply,Shipping & Logistics,1
+5449,V0450,Tahoe Electronics Wholesale,Computer & IT Equipment,1
+5450,V0451,Tahoe Job Board,Recruiting & Staffing,1
+5451,V0452,Tahoe Language School,Training & Education,1
+5452,V0453,Tahoe Lunch Delivery,Catering & Meals,1
+5453,V0454,Tahoe Mobile Wireless,Utilities & Telecom,1
+5454,V0455,Tahoe Project Management Software,Software Subscriptions,1
+5455,V0456,Tahoe Swag & Promo Products,Marketing Services,1
+5456,V0457,Union Square Background Check Services,Recruiting & Staffing,1
+5457,V0458,Union Square CPE Seminars,Training & Education,1
+5458,V0459,Union Square Coding Bootcamp,Training & Education,1
+5459,V0460,Union Square Content Writers,Marketing Services,1
+5460,V0461,Union Square Hotel & Suites,Travel & Lodging,1
+5461,V0462,Union Square Job Board,Recruiting & Staffing,1
+5462,V0463,Union Square Language School,Training & Education,1
+5463,V0464,Union Square SEO Agency,Marketing Services,1
+5464,V0465,Union Square Sign & Banner Shop,Office Supplies & Printing,1
+5465,V0466,Valley Background Check Services,Recruiting & Staffing,1
+5466,V0467,Valley Bakery,Catering & Meals,1
+5467,V0468,Valley CPA Firm,Professional Services,1
+5468,V0469,Valley Courier Services,Shipping & Logistics,1
+5469,V0470,Valley Deli & Catering,Catering & Meals,1
+5470,V0471,Valley Electric Utility,Utilities & Telecom,1
+5471,V0472,Valley Freight Lines,Shipping & Logistics,1
+5472,V0473,Valley Print & Copy Center,Office Supplies & Printing,1
+5473,V0474,Valley Tech Staffing,Recruiting & Staffing,1
+5474,V0475,Valley Video Production,Marketing Services,1
+5475,V0476,Vista Computer Supply,Computer & IT Equipment,1
+5476,V0477,Vista Customs Brokers,Shipping & Logistics,1
+5477,V0478,Vista Design Software,Software Subscriptions,1
+5478,V0479,Vista E-signature Software,Software Subscriptions,1
+5479,V0480,Vista HR Consulting,Professional Services,1
+5480,V0481,Vista Hotel & Suites,Travel & Lodging,1
+5481,V0482,Vista Laptop Outlet,Computer & IT Equipment,1
+5482,V0483,Vista Office Supply,Office Supplies & Printing,1
+5483,V0484,Vista Sign & Banner Shop,Office Supplies & Printing,1
+5484,V0485,Vista Trade Show Services,Events & Conferences,1
+5485,V0486,Westlake Airport Shuttle,Travel & Lodging,1
+5486,V0487,Westlake Car Rental,Travel & Lodging,1
+5487,V0488,Westlake Event Rentals,Events & Conferences,1
+5488,V0489,Westlake Executive Search,Recruiting & Staffing,1
+5489,V0490,Westlake Recruiting Partners,Recruiting & Staffing,1
+5490,V0491,Westlake Survey Software,Software Subscriptions,1
+5491,V0492,Willow Creek Airport Shuttle,Travel & Lodging,1
+5492,V0493,Willow Creek Conference Center,Events & Conferences,1
+5493,V0494,Willow Creek Electric Utility,Utilities & Telecom,1
+5494,V0495,Willow Creek Hotel & Suites,Travel & Lodging,1
+5495,V0496,Willow Creek Recruiting Partners,Recruiting & Staffing,1
+5496,V0497,Willow Creek Stationery Co.,Office Supplies & Printing,1
+5497,V0498,Willow Creek Swag & Promo Products,Marketing Services,1
+5498,V0499,Willow Creek Training Institute,Training & Education,1
+5499,V0500,Willow Creek Valuation Advisors,Professional Services,1
+5500,OTH-5500,Aisha Kowalski,Other counterparty,1
+5501,OTH-5501,Amara Gupta,Other counterparty,1
+5502,OTH-5502,Amara Hughes,Other counterparty,1
+5503,OTH-5503,Arjun Abara,Other counterparty,1
+5504,OTH-5504,Arjun Moreau,Other counterparty,1
+5505,OTH-5505,Avery Novotny,Other counterparty,1
+5506,OTH-5506,Avery Singh,Other counterparty,1
+5507,OTH-5507,Benefit providers,Other counterparty,1
+5508,OTH-5508,CDTFA,Other counterparty,1
+5509,OTH-5509,Carta,Other counterparty,1
+5510,OTH-5510,Chen Larsen,Other counterparty,1
+5511,OTH-5511,Daniel Murphy,Other counterparty,1
+5512,OTH-5512,Daniel Patel,Other counterparty,1
+5513,OTH-5513,Elena Haddad,Other counterparty,1
+5514,OTH-5514,Elena Murphy,Other counterparty,1
+5515,OTH-5515,Ethan Hughes,Other counterparty,1
+5516,OTH-5516,Ethan Lopez,Other counterparty,1
+5517,OTH-5517,Gabriel Delgado,Other counterparty,1
+5518,OTH-5518,Gabriel Shah,Other counterparty,1
+5519,OTH-5519,Gabriel Torres,Other counterparty,1
+5520,OTH-5520,Grace Castillo,Other counterparty,1
+5521,OTH-5521,Ingrid Becker,Other counterparty,1
+5522,OTH-5522,Ingrid Costa,Other counterparty,1
+5523,OTH-5523,Ingrid Ortiz,Other counterparty,1
+5524,OTH-5524,Isaac Costa,Other counterparty,1
+5525,OTH-5525,Isaac Shah,Other counterparty,1
+5526,OTH-5526,Jordan Gupta,Other counterparty,1
+5527,OTH-5527,Jordan Torres,Other counterparty,1
+5528,OTH-5528,Kenji Torres,Other counterparty,1
+5529,OTH-5529,Kestrel Labs,Other counterparty,1
+5530,OTH-5530,Kofi Kowalski,Other counterparty,1
+5531,OTH-5531,Kofi Osei,Other counterparty,1
+5532,OTH-5532,Leila Ali,Other counterparty,1
+5533,OTH-5533,Leila Iyer,Other counterparty,1
+5534,OTH-5534,Leila Kim,Other counterparty,1
+5535,OTH-5535,Leila Patel,Other counterparty,1
+5536,OTH-5536,Lucas Delgado,Other counterparty,1
+5537,OTH-5537,Lucas Park,Other counterparty,1
+5538,OTH-5538,Marcus Kaur,Other counterparty,1
+5539,OTH-5539,Marcus Osei,Other counterparty,1
+5540,OTH-5540,Mateo Becker,Other counterparty,1
+5541,OTH-5541,Mateo Costa,Other counterparty,1
+5542,OTH-5542,Mateo Larsen,Other counterparty,1
+5543,OTH-5543,Mateo Lopez,Other counterparty,1
+5544,OTH-5544,Mateo Mensah,Other counterparty,1
+5545,OTH-5545,Mei Okafor,Other counterparty,1
+5546,OTH-5546,Noah Adeyemi,Other counterparty,1
+5547,OTH-5547,Nora Sato,Other counterparty,1
+5548,OTH-5548,Northfield Clinic,Other counterparty,1
+5549,OTH-5549,Olivia Delgado,Other counterparty,1
+5550,OTH-5550,Olivia Novak,Other counterparty,1
+5551,OTH-5551,Olivia Park,Other counterparty,1
+5552,OTH-5552,Omar Becker,Other counterparty,1
+5553,OTH-5553,Omar Larsen,Other counterparty,1
+5554,OTH-5554,Omar Wang,Other counterparty,1
+5555,OTH-5555,Partners,Other counterparty,1
+5556,OTH-5556,Priya Cohen,Other counterparty,1
+5557,OTH-5557,Priya Petrov,Other counterparty,1
+5558,OTH-5558,Priya Reyes,Other counterparty,1
+5559,OTH-5559,Ramp,Other counterparty,1
+5560,OTH-5560,Ravi Herrera,Other counterparty,1
+5561,OTH-5561,Ravi Novotny,Other counterparty,1
+5562,OTH-5562,Rosa Delgado,Other counterparty,1
+5563,OTH-5563,Rosa Ortiz,Other counterparty,1
+5564,OTH-5564,Samuel Nguyen,Other counterparty,1
+5565,OTH-5565,Sienna Kaur,Other counterparty,1
+5566,OTH-5566,Sofia Mensah,Other counterparty,1
+5567,OTH-5567,Tariq Larsen,Other counterparty,1
+5568,OTH-5568,Theo Johansson,Other counterparty,1
+5569,OTH-5569,Theo Kim,Other counterparty,1
+5570,OTH-5570,Treasury,Other counterparty,1
+5571,OTH-5571,WA Dept of Revenue,Other counterparty,1
+5572,OTH-5572,WA Employment Security Dept,Other counterparty,1

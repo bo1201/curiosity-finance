@@ -1,0 +1,13 @@
+{
+  "files.associations": { "*.sql": "jinja-sql" },
+  "dbt.profilesDirOverride": "${workspaceFolder}/dbt",
+  "sqltools.connections": [
+    {
+      "name": "curiosity (local DuckDB)",
+      "driver": "DuckDB",
+      "databaseFilePath": "${workspaceFolder}/warehouse/curiosity.duckdb",
+      "readOnly": false
+    }
+  ],
+  "python.terminal.activateEnvironment": true
+}

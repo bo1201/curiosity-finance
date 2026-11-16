@@ -1,0 +1,17 @@
+# local warehouse + dbt build output
+warehouse/*.duckdb
+warehouse/*.duckdb.wal
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+logs/
+# generator scratch + Drive package build output (rebuild with generate/build_drive_package.py)
+generate/_out/
+drive_package/
+ci/out/
+# python / editors / secrets
+__pycache__/
+.venv/
+.env
+*.pyc
+.DS_Store

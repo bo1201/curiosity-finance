@@ -1,0 +1,12 @@
+partner_id,quarter,customers_reported,revenue_reported,fee_rate,fee_due,submitted_on,submitted_by,dashboard_filter,status
+PTR-04,2024-Q1,0,0.0,0.04,0.0,2024-04-20,s.kim,ehr_system = 'Summit Health Records' AND partner = PTR-04,Submitted
+PTR-04,2024-Q2,1,76336.48,0.04,3053.46,2024-07-20,s.kim,ehr_system = 'Summit Health Records' AND partner = PTR-04,Submitted
+PTR-04,2024-Q3,3,219633.3,0.04,8785.32,2024-10-20,s.kim,ehr_system = 'Summit Health Records' AND partner = PTR-04,Submitted
+PTR-04,2024-Q4,2,198033.3,0.04,7921.32,2025-01-20,s.kim,ehr_system = 'Summit Health Records' AND partner = PTR-04,Submitted
+PTR-04,2025-Q1,4,331372.25,0.04,13254.87,2025-04-20,s.kim,ehr_system = 'Summit Health Records' AND partner = PTR-04,Submitted
+PTR-04,2025-Q2,6,374013.28,0.04,14960.51,2025-07-20,s.kim,ehr_system = 'Summit Health Records' AND partner = PTR-04,Submitted
+PTR-04,2025-Q3,7,474008.24,0.04,18960.32,2025-10-20,s.kim,ehr_system = 'Summit Health Records' AND partner = PTR-04,Submitted
+PTR-04,2025-Q4,8,620064.03,0.04,24802.53,2026-01-20,s.kim,ehr_system = 'Summit Health Records' AND partner = PTR-04,Submitted
+PTR-04,2026-Q1,11,708533.47,0.04,28341.31,2026-04-20,s.kim,ehr_system = 'Summit Health Records' AND partner = PTR-04,Submitted
+PTR-04,2026-Q2,11,717224.9,0.04,28688.97,2026-07-20,s.kim,ehr_system = 'Summit Health Records' AND partner = PTR-04 AND customer_status = 'Active at quarter start',Submitted
+PTR-04,2026-Q3,12,834890.64,0.04,33395.63,2026-10-20,s.kim,ehr_system = 'Summit Health Records' AND partner = PTR-04 AND customer_status = 'Active at quarter start',Submitted

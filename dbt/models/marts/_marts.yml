@@ -1,0 +1,11 @@
+version: 2
+models:
+  - name: gl_detail
+    description: GL detail lines (NetSuite saved search) with amount = debit - credit.
+    columns:
+      - name: je_id
+        data_tests: [not_null]
+  - name: trial_balance_close
+    description: Trial balance at var('close_date').
+  - name: gl_balance_by_party
+    description: Balance sheet balances by account and party at the close date.

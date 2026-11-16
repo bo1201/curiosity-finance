@@ -1,0 +1,9 @@
+stakeholder_id,stakeholder_name,stakeholder_type,employee_id,share_class,shares,issue_date,price_per_share
+SH-001,Lucas Silva,Founder,E001,Common,7000000,2024-01-01,0.0001
+SH-002,Gabriel Rossi,Founder,E002,Common,6000000,2024-01-01,0.0001
+SH-003,Ridgeway Ventures Fund III,Investor,,Series A Preferred,6000000,2024-01-01,2.5
+SH-004,Lattice Point Capital,Investor,,Series A Preferred,3200000,2024-01-01,2.5
+SH-005,Angel syndicate (Bay Health Angels),Investor,,Series A Preferred,800000,2024-01-01,2.5
+SH-006,Harborline Growth Partners,Investor,,Series B Preferred,6500000,2024-06-17,8.0
+SH-007,Ridgeway Ventures Fund III,Investor,,Series B Preferred,2500000,2024-06-17,8.0
+SH-008,Lattice Point Capital,Investor,,Series B Preferred,1000000,2024-06-17,8.0

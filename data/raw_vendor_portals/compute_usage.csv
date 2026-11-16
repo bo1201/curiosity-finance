@@ -1,0 +1,171 @@
+vendor,usage_month,product,usage_units,unit,usage_cost,source
+Anthropic,2024-01,Claude API (tokens),2224.8,M tokens,20022.75,Vendor usage dashboard export at month-end
+OpenAI,2024-01,OpenAI API (tokens),1703.7,M tokens,12777.9,Vendor usage dashboard export at month-end
+Google Cloud,2024-01,Vertex AI / Compute Engine,8018.1,GPU/compute hours,16838.03,Vendor usage dashboard export at month-end
+Amazon Web Services,2024-01,EC2 / S3 / RDS,6998.4,GPU/compute hours,9797.72,Vendor usage dashboard export at month-end
+Baseten,2024-01,Dedicated GPU inference,2224.9,GPU/compute hours,7119.81,Vendor usage dashboard export at month-end
+Anthropic,2024-02,Claude API (tokens),4981.0,M tokens,44828.81,Vendor usage dashboard export at month-end
+OpenAI,2024-02,OpenAI API (tokens),4190.8,M tokens,31431.2,Vendor usage dashboard export at month-end
+Google Cloud,2024-02,Vertex AI / Compute Engine,18081.0,GPU/compute hours,37970.08,Vendor usage dashboard export at month-end
+Amazon Web Services,2024-02,EC2 / S3 / RDS,15943.4,GPU/compute hours,22320.69,Vendor usage dashboard export at month-end
+Baseten,2024-02,Dedicated GPU inference,4318.1,GPU/compute hours,13817.95,Vendor usage dashboard export at month-end
+Anthropic,2024-03,Claude API (tokens),6610.6,M tokens,59495.55,Vendor usage dashboard export at month-end
+OpenAI,2024-03,OpenAI API (tokens),5393.2,M tokens,40448.71,Vendor usage dashboard export at month-end
+Google Cloud,2024-03,Vertex AI / Compute Engine,23559.3,GPU/compute hours,49474.55,Vendor usage dashboard export at month-end
+Amazon Web Services,2024-03,EC2 / S3 / RDS,18247.8,GPU/compute hours,25546.9,Vendor usage dashboard export at month-end
+Baseten,2024-03,Dedicated GPU inference,6219.5,GPU/compute hours,19902.31,Vendor usage dashboard export at month-end
+Anthropic,2024-04,Claude API (tokens),8151.3,M tokens,73362.09,Vendor usage dashboard export at month-end
+OpenAI,2024-04,OpenAI API (tokens),6433.7,M tokens,48252.7,Vendor usage dashboard export at month-end
+Google Cloud,2024-04,Vertex AI / Compute Engine,28000.9,GPU/compute hours,58801.82,Vendor usage dashboard export at month-end
+Amazon Web Services,2024-04,EC2 / S3 / RDS,23764.8,GPU/compute hours,33270.68,Vendor usage dashboard export at month-end
+Baseten,2024-04,Dedicated GPU inference,7149.5,GPU/compute hours,22878.52,Vendor usage dashboard export at month-end
+Anthropic,2024-05,Claude API (tokens),16026.0,M tokens,144233.66,Vendor usage dashboard export at month-end
+OpenAI,2024-05,OpenAI API (tokens),11316.2,M tokens,84871.47,Vendor usage dashboard export at month-end
+Google Cloud,2024-05,Vertex AI / Compute Engine,49615.4,GPU/compute hours,104192.33,Vendor usage dashboard export at month-end
+Amazon Web Services,2024-05,EC2 / S3 / RDS,52308.7,GPU/compute hours,73232.15,Vendor usage dashboard export at month-end
+Baseten,2024-05,Dedicated GPU inference,14718.4,GPU/compute hours,47098.86,Vendor usage dashboard export at month-end
+Anthropic,2024-06,Claude API (tokens),20015.8,M tokens,180142.08,Vendor usage dashboard export at month-end
+OpenAI,2024-06,OpenAI API (tokens),15937.3,M tokens,119529.65,Vendor usage dashboard export at month-end
+Google Cloud,2024-06,Vertex AI / Compute Engine,79468.2,GPU/compute hours,166883.29,Vendor usage dashboard export at month-end
+Amazon Web Services,2024-06,EC2 / S3 / RDS,64401.5,GPU/compute hours,90162.04,Vendor usage dashboard export at month-end
+Baseten,2024-06,Dedicated GPU inference,21616.7,GPU/compute hours,69173.57,Vendor usage dashboard export at month-end
+Anthropic,2024-07,Claude API (tokens),22933.3,M tokens,206399.46,Vendor usage dashboard export at month-end
+OpenAI,2024-07,OpenAI API (tokens),16962.6,M tokens,127219.29,Vendor usage dashboard export at month-end
+Google Cloud,2024-07,Vertex AI / Compute Engine,76939.0,GPU/compute hours,161571.98,Vendor usage dashboard export at month-end
+Amazon Web Services,2024-07,EC2 / S3 / RDS,69424.7,GPU/compute hours,97194.61,Vendor usage dashboard export at month-end
+Baseten,2024-07,Dedicated GPU inference,18987.0,GPU/compute hours,60758.42,Vendor usage dashboard export at month-end
+Anthropic,2024-08,Claude API (tokens),26985.4,M tokens,242868.24,Vendor usage dashboard export at month-end
+OpenAI,2024-08,OpenAI API (tokens),20113.6,M tokens,150851.7,Vendor usage dashboard export at month-end
+Google Cloud,2024-08,Vertex AI / Compute Engine,84270.4,GPU/compute hours,176967.82,Vendor usage dashboard export at month-end
+Amazon Web Services,2024-08,EC2 / S3 / RDS,81130.5,GPU/compute hours,113582.66,Vendor usage dashboard export at month-end
+Baseten,2024-08,Dedicated GPU inference,25626.0,GPU/compute hours,82003.25,Vendor usage dashboard export at month-end
+Anthropic,2024-09,Claude API (tokens),29608.7,M tokens,266478.33,Vendor usage dashboard export at month-end
+OpenAI,2024-09,OpenAI API (tokens),25057.1,M tokens,187928.17,Vendor usage dashboard export at month-end
+Google Cloud,2024-09,Vertex AI / Compute Engine,96930.8,GPU/compute hours,203554.65,Vendor usage dashboard export at month-end
+Amazon Web Services,2024-09,EC2 / S3 / RDS,91944.8,GPU/compute hours,128722.72,Vendor usage dashboard export at month-end
+Baseten,2024-09,Dedicated GPU inference,27269.0,GPU/compute hours,87260.8,Vendor usage dashboard export at month-end
+Anthropic,2024-10,Claude API (tokens),33075.1,M tokens,297675.55,Vendor usage dashboard export at month-end
+OpenAI,2024-10,OpenAI API (tokens),27679.1,M tokens,207593.15,Vendor usage dashboard export at month-end
+Google Cloud,2024-10,Vertex AI / Compute Engine,114883.5,GPU/compute hours,241255.39,Vendor usage dashboard export at month-end
+Amazon Web Services,2024-10,EC2 / S3 / RDS,111314.9,GPU/compute hours,155840.84,Vendor usage dashboard export at month-end
+Baseten,2024-10,Dedicated GPU inference,30362.2,GPU/compute hours,97159.05,Vendor usage dashboard export at month-end
+Anthropic,2024-11,Claude API (tokens),36563.4,M tokens,329070.69,Vendor usage dashboard export at month-end
+OpenAI,2024-11,OpenAI API (tokens),29962.9,M tokens,224721.88,Vendor usage dashboard export at month-end
+Google Cloud,2024-11,Vertex AI / Compute Engine,140307.0,GPU/compute hours,294644.68,Vendor usage dashboard export at month-end
+Amazon Web Services,2024-11,EC2 / S3 / RDS,109804.2,GPU/compute hours,153725.92,Vendor usage dashboard export at month-end
+Baseten,2024-11,Dedicated GPU inference,38254.3,GPU/compute hours,122413.78,Vendor usage dashboard export at month-end
+Anthropic,2024-12,Claude API (tokens),36129.5,M tokens,325165.85,Vendor usage dashboard export at month-end
+OpenAI,2024-12,OpenAI API (tokens),27391.1,M tokens,205433.52,Vendor usage dashboard export at month-end
+Google Cloud,2024-12,Vertex AI / Compute Engine,121784.4,GPU/compute hours,255747.24,Vendor usage dashboard export at month-end
+Amazon Web Services,2024-12,EC2 / S3 / RDS,118536.5,GPU/compute hours,165951.16,Vendor usage dashboard export at month-end
+Baseten,2024-12,Dedicated GPU inference,36977.7,GPU/compute hours,118328.51,Vendor usage dashboard export at month-end
+Anthropic,2025-01,Claude API (tokens),41644.7,M tokens,374801.94,Vendor usage dashboard export at month-end
+OpenAI,2025-01,OpenAI API (tokens),33761.5,M tokens,253211.06,Vendor usage dashboard export at month-end
+Google Cloud,2025-01,Vertex AI / Compute Engine,137829.9,GPU/compute hours,289442.78,Vendor usage dashboard export at month-end
+Amazon Web Services,2025-01,EC2 / S3 / RDS,116107.6,GPU/compute hours,162550.69,Vendor usage dashboard export at month-end
+Baseten,2025-01,Dedicated GPU inference,39267.4,GPU/compute hours,125655.64,Vendor usage dashboard export at month-end
+Anthropic,2025-02,Claude API (tokens),40116.0,M tokens,361044.26,Vendor usage dashboard export at month-end
+OpenAI,2025-02,OpenAI API (tokens),29816.7,M tokens,223625.14,Vendor usage dashboard export at month-end
+Google Cloud,2025-02,Vertex AI / Compute Engine,152356.3,GPU/compute hours,319948.28,Vendor usage dashboard export at month-end
+Amazon Web Services,2025-02,EC2 / S3 / RDS,134189.6,GPU/compute hours,187865.37,Vendor usage dashboard export at month-end
+Baseten,2025-02,Dedicated GPU inference,37334.4,GPU/compute hours,119470.18,Vendor usage dashboard export at month-end
+Anthropic,2025-03,Claude API (tokens),48739.9,M tokens,438659.3,Vendor usage dashboard export at month-end
+OpenAI,2025-03,OpenAI API (tokens),38580.2,M tokens,289351.46,Vendor usage dashboard export at month-end
+Google Cloud,2025-03,Vertex AI / Compute Engine,173763.2,GPU/compute hours,364902.7,Vendor usage dashboard export at month-end
+Amazon Web Services,2025-03,EC2 / S3 / RDS,162926.6,GPU/compute hours,228097.18,Vendor usage dashboard export at month-end
+Baseten,2025-03,Dedicated GPU inference,43180.6,GPU/compute hours,138177.8,Vendor usage dashboard export at month-end
+Anthropic,2025-04,Claude API (tokens),51557.5,M tokens,464017.06,Vendor usage dashboard export at month-end
+OpenAI,2025-04,OpenAI API (tokens),43894.9,M tokens,329211.78,Vendor usage dashboard export at month-end
+Google Cloud,2025-04,Vertex AI / Compute Engine,190830.8,GPU/compute hours,400744.65,Vendor usage dashboard export at month-end
+Amazon Web Services,2025-04,EC2 / S3 / RDS,179210.2,GPU/compute hours,250894.33,Vendor usage dashboard export at month-end
+Baseten,2025-04,Dedicated GPU inference,50275.3,GPU/compute hours,160880.94,Vendor usage dashboard export at month-end
+Anthropic,2025-05,Claude API (tokens),48624.4,M tokens,437619.45,Vendor usage dashboard export at month-end
+OpenAI,2025-05,OpenAI API (tokens),38552.6,M tokens,289144.15,Vendor usage dashboard export at month-end
+Google Cloud,2025-05,Vertex AI / Compute Engine,202699.4,GPU/compute hours,425668.75,Vendor usage dashboard export at month-end
+Amazon Web Services,2025-05,EC2 / S3 / RDS,168553.2,GPU/compute hours,235974.44,Vendor usage dashboard export at month-end
+Baseten,2025-05,Dedicated GPU inference,54367.7,GPU/compute hours,173976.65,Vendor usage dashboard export at month-end
+Anthropic,2025-06,Claude API (tokens),50841.0,M tokens,457568.73,Vendor usage dashboard export at month-end
+OpenAI,2025-06,OpenAI API (tokens),46424.4,M tokens,348183.37,Vendor usage dashboard export at month-end
+Google Cloud,2025-06,Vertex AI / Compute Engine,190464.9,GPU/compute hours,399976.21,Vendor usage dashboard export at month-end
+Amazon Web Services,2025-06,EC2 / S3 / RDS,182228.4,GPU/compute hours,255119.73,Vendor usage dashboard export at month-end
+Baseten,2025-06,Dedicated GPU inference,47091.5,GPU/compute hours,150692.93,Vendor usage dashboard export at month-end
+Anthropic,2025-07,Claude API (tokens),60459.0,M tokens,544130.8,Vendor usage dashboard export at month-end
+OpenAI,2025-07,OpenAI API (tokens),50275.7,M tokens,377068.0,Vendor usage dashboard export at month-end
+Google Cloud,2025-07,Vertex AI / Compute Engine,226615.5,GPU/compute hours,475892.62,Vendor usage dashboard export at month-end
+Amazon Web Services,2025-07,EC2 / S3 / RDS,208709.4,GPU/compute hours,292193.22,Vendor usage dashboard export at month-end
+Baseten,2025-07,Dedicated GPU inference,65764.8,GPU/compute hours,210447.39,Vendor usage dashboard export at month-end
+Anthropic,2025-08,Claude API (tokens),64411.2,M tokens,579700.72,Vendor usage dashboard export at month-end
+OpenAI,2025-08,OpenAI API (tokens),51491.5,M tokens,386186.45,Vendor usage dashboard export at month-end
+Google Cloud,2025-08,Vertex AI / Compute Engine,247070.1,GPU/compute hours,518847.17,Vendor usage dashboard export at month-end
+Amazon Web Services,2025-08,EC2 / S3 / RDS,205087.6,GPU/compute hours,287122.63,Vendor usage dashboard export at month-end
+Baseten,2025-08,Dedicated GPU inference,58564.9,GPU/compute hours,187407.67,Vendor usage dashboard export at month-end
+Anthropic,2025-09,Claude API (tokens),77126.6,M tokens,694139.25,Vendor usage dashboard export at month-end
+OpenAI,2025-09,OpenAI API (tokens),57703.5,M tokens,432776.27,Vendor usage dashboard export at month-end
+Google Cloud,2025-09,Vertex AI / Compute Engine,246793.0,GPU/compute hours,518265.25,Vendor usage dashboard export at month-end
+Amazon Web Services,2025-09,EC2 / S3 / RDS,236100.8,GPU/compute hours,330541.11,Vendor usage dashboard export at month-end
+Baseten,2025-09,Dedicated GPU inference,67805.5,GPU/compute hours,216977.62,Vendor usage dashboard export at month-end
+Anthropic,2025-10,Claude API (tokens),70847.7,M tokens,637629.46,Vendor usage dashboard export at month-end
+OpenAI,2025-10,OpenAI API (tokens),52117.5,M tokens,390881.62,Vendor usage dashboard export at month-end
+Google Cloud,2025-10,Vertex AI / Compute Engine,237343.9,GPU/compute hours,498422.15,Vendor usage dashboard export at month-end
+Amazon Web Services,2025-10,EC2 / S3 / RDS,226645.0,GPU/compute hours,317302.93,Vendor usage dashboard export at month-end
+Baseten,2025-10,Dedicated GPU inference,64184.2,GPU/compute hours,205389.58,Vendor usage dashboard export at month-end
+Anthropic,2025-11,Claude API (tokens),80266.7,M tokens,722400.19,Vendor usage dashboard export at month-end
+OpenAI,2025-11,OpenAI API (tokens),56838.7,M tokens,426289.99,Vendor usage dashboard export at month-end
+Google Cloud,2025-11,Vertex AI / Compute Engine,291492.1,GPU/compute hours,612133.38,Vendor usage dashboard export at month-end
+Amazon Web Services,2025-11,EC2 / S3 / RDS,272456.3,GPU/compute hours,381438.87,Vendor usage dashboard export at month-end
+Baseten,2025-11,Dedicated GPU inference,78770.9,GPU/compute hours,252066.74,Vendor usage dashboard export at month-end
+Anthropic,2025-12,Claude API (tokens),80164.4,M tokens,721479.26,Vendor usage dashboard export at month-end
+OpenAI,2025-12,OpenAI API (tokens),67838.7,M tokens,508790.38,Vendor usage dashboard export at month-end
+Google Cloud,2025-12,Vertex AI / Compute Engine,289628.8,GPU/compute hours,608220.53,Vendor usage dashboard export at month-end
+Amazon Web Services,2025-12,EC2 / S3 / RDS,261042.1,GPU/compute hours,365458.87,Vendor usage dashboard export at month-end
+Baseten,2025-12,Dedicated GPU inference,77302.3,GPU/compute hours,247367.26,Vendor usage dashboard export at month-end
+Anthropic,2026-01,Claude API (tokens),89808.0,M tokens,808272.07,Vendor usage dashboard export at month-end
+OpenAI,2026-01,OpenAI API (tokens),67398.5,M tokens,505488.74,Vendor usage dashboard export at month-end
+Google Cloud,2026-01,Vertex AI / Compute Engine,284766.2,GPU/compute hours,598008.99,Vendor usage dashboard export at month-end
+Amazon Web Services,2026-01,EC2 / S3 / RDS,252317.7,GPU/compute hours,353244.81,Vendor usage dashboard export at month-end
+Baseten,2026-01,Dedicated GPU inference,69840.4,GPU/compute hours,223489.14,Vendor usage dashboard export at month-end
+Anthropic,2026-02,Claude API (tokens),91431.3,M tokens,822881.81,Vendor usage dashboard export at month-end
+OpenAI,2026-02,OpenAI API (tokens),70767.3,M tokens,530754.94,Vendor usage dashboard export at month-end
+Google Cloud,2026-02,Vertex AI / Compute Engine,305675.0,GPU/compute hours,641917.53,Vendor usage dashboard export at month-end
+Amazon Web Services,2026-02,EC2 / S3 / RDS,283693.0,GPU/compute hours,397170.17,Vendor usage dashboard export at month-end
+Baseten,2026-02,Dedicated GPU inference,81172.4,GPU/compute hours,259751.78,Vendor usage dashboard export at month-end
+Anthropic,2026-03,Claude API (tokens),111510.6,M tokens,1003595.6,Vendor usage dashboard export at month-end
+OpenAI,2026-03,OpenAI API (tokens),86874.5,M tokens,651559.03,Vendor usage dashboard export at month-end
+Google Cloud,2026-03,Vertex AI / Compute Engine,355015.1,GPU/compute hours,745531.79,Vendor usage dashboard export at month-end
+Amazon Web Services,2026-03,EC2 / S3 / RDS,358057.9,GPU/compute hours,501281.08,Vendor usage dashboard export at month-end
+Baseten,2026-03,Dedicated GPU inference,111082.4,GPU/compute hours,355463.57,Vendor usage dashboard export at month-end
+Anthropic,2026-04,Claude API (tokens),105654.2,M tokens,950887.73,Vendor usage dashboard export at month-end
+OpenAI,2026-04,OpenAI API (tokens),91798.0,M tokens,688484.97,Vendor usage dashboard export at month-end
+Google Cloud,2026-04,Vertex AI / Compute Engine,363459.7,GPU/compute hours,763265.31,Vendor usage dashboard export at month-end
+Amazon Web Services,2026-04,EC2 / S3 / RDS,356777.6,GPU/compute hours,499488.65,Vendor usage dashboard export at month-end
+Baseten,2026-04,Dedicated GPU inference,104759.9,GPU/compute hours,335231.59,Vendor usage dashboard export at month-end
+Anthropic,2026-05,Claude API (tokens),137127.6,M tokens,1234148.56,Vendor usage dashboard export at month-end
+OpenAI,2026-05,OpenAI API (tokens),108642.3,M tokens,814817.44,Vendor usage dashboard export at month-end
+Google Cloud,2026-05,Vertex AI / Compute Engine,425493.2,GPU/compute hours,893535.73,Vendor usage dashboard export at month-end
+Amazon Web Services,2026-05,EC2 / S3 / RDS,431123.4,GPU/compute hours,603572.75,Vendor usage dashboard export at month-end
+Baseten,2026-05,Dedicated GPU inference,121533.3,GPU/compute hours,388906.44,Vendor usage dashboard export at month-end
+Anthropic,2026-06,Claude API (tokens),117130.0,M tokens,1054170.3,Vendor usage dashboard export at month-end
+OpenAI,2026-06,OpenAI API (tokens),104913.5,M tokens,786851.0,Vendor usage dashboard export at month-end
+Google Cloud,2026-06,Vertex AI / Compute Engine,453358.8,GPU/compute hours,952053.55,Vendor usage dashboard export at month-end
+Amazon Web Services,2026-06,EC2 / S3 / RDS,430552.5,GPU/compute hours,602773.54,Vendor usage dashboard export at month-end
+Baseten,2026-06,Dedicated GPU inference,368755.5,GPU/compute hours,1180017.54,Vendor usage dashboard export at month-end
+Anthropic,2026-07,Claude API (tokens),136509.4,M tokens,1228584.93,Vendor usage dashboard export at month-end
+OpenAI,2026-07,OpenAI API (tokens),97289.4,M tokens,729670.29,Vendor usage dashboard export at month-end
+Google Cloud,2026-07,Vertex AI / Compute Engine,433896.3,GPU/compute hours,911182.14,Vendor usage dashboard export at month-end
+Amazon Web Services,2026-07,EC2 / S3 / RDS,435709.8,GPU/compute hours,609993.77,Vendor usage dashboard export at month-end
+Baseten,2026-07,Dedicated GPU inference,133040.2,GPU/compute hours,425728.79,Vendor usage dashboard export at month-end
+Anthropic,2026-08,Claude API (tokens),165241.5,M tokens,1487173.34,Vendor usage dashboard export at month-end
+OpenAI,2026-08,OpenAI API (tokens),112851.5,M tokens,846386.18,Vendor usage dashboard export at month-end
+Google Cloud,2026-08,Vertex AI / Compute Engine,497855.3,GPU/compute hours,1045496.21,Vendor usage dashboard export at month-end
+Amazon Web Services,2026-08,EC2 / S3 / RDS,485709.1,GPU/compute hours,679992.73,Vendor usage dashboard export at month-end
+Baseten,2026-08,Dedicated GPU inference,135544.5,GPU/compute hours,433742.29,Vendor usage dashboard export at month-end
+Anthropic,2026-09,Claude API (tokens),140193.0,M tokens,1261737.14,Vendor usage dashboard export at month-end
+OpenAI,2026-09,OpenAI API (tokens),114732.8,M tokens,860495.87,Vendor usage dashboard export at month-end
+Google Cloud,2026-09,Vertex AI / Compute Engine,559580.2,GPU/compute hours,1175118.46,Vendor usage dashboard export at month-end
+Amazon Web Services,2026-09,EC2 / S3 / RDS,471565.4,GPU/compute hours,660191.49,Vendor usage dashboard export at month-end
+Baseten,2026-09,Dedicated GPU inference,140167.2,GPU/compute hours,448535.09,Vendor usage dashboard export at month-end
+Anthropic,2026-10,Claude API (tokens),247623.3,M tokens,2228609.49,Vendor usage dashboard export at month-end
+OpenAI,2026-10,OpenAI API (tokens),125253.9,M tokens,939404.07,Vendor usage dashboard export at month-end
+Google Cloud,2026-10,Vertex AI / Compute Engine,521945.6,GPU/compute hours,1096085.73,Vendor usage dashboard export at month-end
+Amazon Web Services,2026-10,EC2 / S3 / RDS,489142.4,GPU/compute hours,684799.41,Vendor usage dashboard export at month-end
+Baseten,2026-10,Dedicated GPU inference,134344.4,GPU/compute hours,429902.21,Vendor usage dashboard export at month-end

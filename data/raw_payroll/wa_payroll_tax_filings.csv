@@ -1,0 +1,12 @@
+agency,quarter,wa_wages,rate,amount_paid,paid_date,synced_to_gl
+WA ESD + Paid Family & Medical Leave,2024-Q1,1096668.68,0.014,15353.36,2024-04-30,Yes
+WA ESD + Paid Family & Medical Leave,2024-Q2,1607199.21,0.014,22500.79,2024-07-31,Yes
+WA ESD + Paid Family & Medical Leave,2024-Q3,2281198.33,0.014,31936.78,2024-10-31,Yes
+WA ESD + Paid Family & Medical Leave,2024-Q4,2328020.02,0.014,32592.28,2025-01-31,Yes
+WA ESD + Paid Family & Medical Leave,2025-Q1,3055056.57,0.014,42770.79,2025-04-30,Yes
+WA ESD + Paid Family & Medical Leave,2025-Q2,2853174.26,0.014,39944.44,2025-07-31,Yes
+WA ESD + Paid Family & Medical Leave,2025-Q3,3712646.93,0.014,51977.06,2025-10-31,Yes
+WA ESD + Paid Family & Medical Leave,2025-Q4,3429859.08,0.014,48018.03,2026-01-31,Yes
+WA ESD + Paid Family & Medical Leave,2026-Q1,4648495.95,0.014,65078.94,2026-04-30,Yes
+WA ESD + Paid Family & Medical Leave,2026-Q2,4390461.42,0.014,61466.46,2026-07-31,No - payroll tax sync failed
+WA ESD + Paid Family & Medical Leave,2026-Q3,5530111.7,0.014,77421.56,2026-10-31,No - payroll tax sync failed

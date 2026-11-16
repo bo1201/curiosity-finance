@@ -1,0 +1,869 @@
+customer_id,customer_name,month,contract_id,movement,plan_id,arr_change,arr_after
+C0001,Kensington Realty Group,2026-01,CT-0001-01,New - Direct,P3-UB,790938.56,790938.56
+C0002,Westlake Community Hospital,2026-02,CT-0002-01,New - Direct,P1-UB,88133.92,88133.92
+C0003,Juniper Eye Care Center,2026-09,CT-0003-01,New - Direct,P1-T3,656208.0,656208.0
+C0004,Lakeview Mortgage Company,2026-05,CT-0004-01,New - Direct,P3-UB,1563811.91,1563811.91
+C0005,Maplewood Dermatology,2025-11,CT-0005-01,New - Direct,P1-UB,174641.0,174641.0
+C0006,Berkeley Cardiology Associates,2026-06,CT-0006-01,New - Direct,P1-UB,811881.07,811881.07
+C0007,Orchard Immigration Law Office,2025-07,CT-0007-01,New - Direct,P2-UB,34483.6,34483.6
+C0007,Orchard Immigration Law Office,2026-07,CT-0007-02,Renewal,P2-UB,15797.14,50280.74
+C0008,Hampton Help Desk Outsourcing,2025-06,CT-0008-01,New - Direct,P3-UB,886838.48,886838.48
+C0008,Hampton Help Desk Outsourcing,2026-06,CT-0008-02,Renewal,P3-UB,-84667.58,802170.9
+C0009,Maplewood Employment Law Firm,2025-09,CT-0009-01,New - Direct,P2-T3,613305.0,613305.0
+C0009,Maplewood Employment Law Firm,2026-09,CT-0009-02,Renewal,P2-T3,382536.0,995841.0
+C0010,Kensington Orthopedics,2025-10,CT-0010-01,New - Direct,P1-UB,1114274.38,1114274.38
+C0010,Kensington Orthopedics,2026-10,CT-0010-02,Renewal,P1-UB,384202.93,1498477.31
+C0011,Cedar Law Group,2025-12,CT-0011-01,New - Direct,P2-T3,434511.0,434511.0
+C0012,Hillcrest Physical Therapy,2025-06,CT-0012-01,New - Direct,P1-UB,494245.31,494245.31
+C0012,Hillcrest Physical Therapy,2026-06,CT-0012-02,Renewal,P1-UB,45617.47,539862.78
+C0013,Hampton Employment Law Firm,2026-07,CT-0013-01,New - Direct,P2-UB,157809.47,157809.47
+C0014,Glenwood Immigration Law Office,2025-04,CT-0014-01,New - Direct,P2-UB,274071.01,274071.01
+C0015,Silver Lake Legal Associates,2025-04,CT-0015-01,New - Direct,P2-UB,446753.0,446753.0
+C0016,Summit Orthopedics,2025-11,CT-0016-01,New - Direct,P1-T3,352674.0,352674.0
+C0017,Marina Realty Group,2024-09,CT-0017-01,New - Direct,P3-T3,216800.04,216800.04
+C0017,Marina Realty Group,2025-09,CT-0017-02,Renewal,P3-T3,26799.96,243600.0
+C0017,Marina Realty Group,2026-09,CT-0017-03,Renewal,P3-T3,48342.0,291942.0
+C0018,Juniper Family Clinic,2026-09,CT-0018-01,New - Direct,P1-UB,2919570.46,2919570.46
+C0019,Union Square Realty Group,2024-05,CT-0019-01,New - Direct,P3-UB,817021.11,817021.11
+C0019,Union Square Realty Group,2025-05,CT-0019-02,Renewal - Contraction,P3-UB,-3300.69,813720.42
+C0019,Union Square Realty Group,2026-05,CT-0019-03,Renewal - Contraction,P3-UB,-141212.41,672508.01
+C0020,San Mateo Community Hospital,2025-12,CT-0020-01,New - Direct,P1-T3,528360.0,528360.0
+C0021,Sacramento Court Reporting Services,2024-10,CT-0021-01,New - Direct,P2-UB,14666.57,14666.57
+C0021,Sacramento Court Reporting Services,2026-10,CT-0021-02,Renewal,P2-UB,89.06,14755.63
+C0022,Sunset Estate Planning Attorneys,2025-01,CT-0022-01,New - Direct,P2-UB,238518.64,238518.64
+C0023,Coastal Physical Therapy,2025-12,CT-0023-01,New - Direct,P1-UB,301862.81,301862.81
+C0024,Rosewood Court Reporting Services,2026-07,CT-0024-01,New - Direct,P2-T3,256953.06,256953.06
+C0025,Tahoe Dental Group,2026-03,CT-0025-01,New - Direct,P1-UB,133044.45,133044.45
+C0026,Union Square Medical Group,2024-08,CT-0026-01,New - Direct,P1-UB,189353.12,189353.12
+C0027,Sierra Orthopedics,2025-10,CT-0027-01,New - Direct,P1-T3,854420.04,854420.04
+C0028,Canyon Mortgage Company,2024-01,CT-0028-01,New - Direct,P3-T3,409963.5,409963.5
+C0028,Canyon Mortgage Company,2025-01,CT-0028-02,Renewal,P3-T3,223104.66,633068.16
+C0028,Canyon Mortgage Company,2026-01,CT-0028-03,Renewal - Contraction,P3-T3,-231303.96,401764.2
+C0029,Mesa Appointment Scheduling Service,2025-11,CT-0029-01,New - Direct,P3-UB,373503.01,373503.01
+C0030,Glenwood Estate Planning Attorneys,2025-10,CT-0030-01,New - Direct,P2-UB,233342.52,233342.52
+C0031,San Mateo Realty Group,2026-01,CT-0031-01,New - Direct,P3-T3,194901.96,194901.96
+C0032,Pinecrest Dermatology,2024-10,CT-0032-01,New - Direct,P1-UB,138202.27,138202.27
+C0033,Jefferson Pediatrics,2026-04,CT-0033-01,New - Direct,P1-T3,801297.0,801297.0
+C0034,San Mateo Customer Support Center,2024-06,CT-0034-01,New - Direct,P3-UB,123496.47,123496.47
+C0034,San Mateo Customer Support Center,2026-06,CT-0034-02,Renewal,P3-UB,40578.12,164074.59
+C0035,Riverside Auto Group,2026-04,CT-0035-01,New - Direct,P3-T3,319056.0,319056.0
+C0036,Summit Telesales Group,2024-01,CT-0036-01,New - Direct,P3-T3,286368.0,286368.0
+C0037,Kensington Eye Care Center,2024-11,CT-0037-01,New - Direct,P1-UB,307827.15,307827.15
+C0038,Rosewood Customer Care Center,2026-08,CT-0038-01,New - Direct,P3-T3,893700.0,893700.0
+C0039,Northgate Legal Associates,2025-11,CT-0039-01,New - Direct,P2-UB,108545.62,108545.62
+C0040,Del Mar Community Hospital,2026-07,CT-0040-01,New - Direct,P1-T3,1119689.55,1119689.55
+C0041,Sunset Legal Associates,2025-02,CT-0041-01,New - Direct,P2-T3,804870.0,804870.0
+C0042,Fremont Telesales Group,2024-12,CT-0042-01,New - Direct,P3-T3,165870.0,165870.0
+C0043,Mission Family Law Firm,2024-12,CT-0043-01,New - Direct,P2-UB,274284.97,274284.97
+C0048,Birchwood Medical Group,2026-04,CT-0048-01,Pilot started,P1-T2,0.0,0.0
+C0048,Birchwood Medical Group,2026-10,CT-0048-02,New - Pilot conversion,P1-T2,1506736.08,1506736.08
+C0049,Ocean Pediatrics,2025-08,CT-0049-01,Pilot started,P1-T2,0.0,0.0
+C0049,Ocean Pediatrics,2026-08,CT-0049-01,Pilot not converted,P1-T2,0.0,0.0
+C0050,Cedar Telesales Group,2024-01,CT-0050-01,New - Direct,P3-T3,350784.0,350784.0
+C0051,Harbor Physical Therapy,2026-06,CT-0051-01,Pilot started,P1-T2,0.0,0.0
+C0051,Harbor Physical Therapy,2026-09,CT-0051-01,Pilot not converted,P1-T2,0.0,0.0
+C0052,Vista Answering Service,2026-08,CT-0052-01,New - Direct,P3-T3,576257.49,576257.49
+C0053,Northgate Estate Planning Attorneys,2026-04,CT-0053-01,New - Direct,P2-UB,396882.46,396882.46
+C0054,Ocean Physical Therapy,2025-05,CT-0054-01,Pilot started,P1-T2,0.0,0.0
+C0054,Ocean Physical Therapy,2025-11,CT-0054-02,New - Pilot conversion,P1-T2,281487.0,281487.0
+C0054,Ocean Physical Therapy,2026-03,CT-0054-02,Upgrade (amendment),P1-T3,-104907.0,176580.0
+C0055,Foothill Home Security Sales,2024-10,CT-0055-01,New - Direct,P3-UB,130803.93,130803.93
+C0055,Foothill Home Security Sales,2025-10,CT-0055-02,Renewal,P3-UB,55548.45,186352.38
+C0055,Foothill Home Security Sales,2026-10,CT-0055-03,Renewal,P3-UB,7853.94,194206.32
+C0056,Canyon Primary Care,2025-11,CT-0056-01,New - Direct,P1-UB,86597.51,86597.51
+C0057,Orchard Women's Health Center,2024-12,CT-0057-01,Pilot started,P1-T2,0.0,0.0
+C0057,Orchard Women's Health Center,2025-12,CT-0057-02,New - Pilot conversion,P1-T1,338722.56,338722.56
+C0058,Tahoe Realty Group,2026-09,CT-0058-01,Pilot started,P3-T2,0.0,0.0
+C0059,Liberty Dental Group,2025-01,CT-0059-01,New - Direct,P1-UB,333316.32,333316.32
+C0059,Liberty Dental Group,2026-01,CT-0059-02,Renewal,P1-UB,60758.25,394074.57
+C0060,San Mateo Solar Installers,2024-04,CT-0060-01,Pilot started,P3-T2,0.0,0.0
+C0060,San Mateo Solar Installers,2024-10,CT-0060-02,New - Pilot conversion,P3-T3,540000.0,540000.0
+C0060,San Mateo Solar Installers,2025-10,CT-0060-03,Renewal,P3-T3,122760.0,662760.0
+C0060,San Mateo Solar Installers,2026-10,CT-0060-04,Renewal,P3-T3,146034.0,808794.0
+C0061,Sierra Realty Group,2025-02,CT-0061-01,Pilot started,P3-T2,0.0,0.0
+C0061,Sierra Realty Group,2025-05,CT-0061-01,Pilot not converted,P3-T2,0.0,0.0
+C0062,Ocean Medical Group,2025-11,CT-0062-01,Pilot started,P1-T2,0.0,0.0
+C0063,Mesa Urgent Care,2026-04,CT-0063-01,New - Direct,P1-UB,179705.38,179705.38
+C0064,Liberty Appointment Scheduling Service,2026-01,CT-0064-01,Pilot started,P3-T2,0.0,0.0
+C0064,Liberty Appointment Scheduling Service,2026-03,CT-0064-01,Pilot not converted,P3-T2,0.0,0.0
+C0066,Sierra Collections Agency,2026-04,CT-0066-01,Pilot started,P3-T2,0.0,0.0
+C0067,Pacific Appointment Scheduling Service,2025-07,CT-0067-01,Pilot started,P3-T2,0.0,0.0
+C0067,Pacific Appointment Scheduling Service,2026-01,CT-0067-01,Pilot not converted,P3-T2,0.0,0.0
+C0068,Noe Valley Employment Law Firm,2025-04,CT-0068-01,Pilot started,P2-T2,0.0,0.0
+C0068,Noe Valley Employment Law Firm,2025-06,CT-0068-02,New - Pilot conversion,P2-T2,198158.4,198158.4
+C0068,Noe Valley Employment Law Firm,2026-01,CT-0068-03,Expansion,P2-T2,22518.0,220676.4
+C0069,Orchard Solar Installers,2025-05,CT-0069-01,New - Direct,P3-T3,992736.0,992736.0
+C0069,Orchard Solar Installers,2026-05,CT-0069-02,Renewal - Downgrade,P3-T2,555187.68,1547923.68
+C0070,Sacramento Community Hospital,2026-03,CT-0070-01,New - Direct,P1-UB,133944.39,133944.39
+C0071,Alder Community Hospital,2025-05,CT-0071-01,New - Direct,P1-UB,164584.65,164584.65
+C0073,Meadowbrook Employment Law Firm,2025-08,CT-0073-01,Pilot started,P2-T2,0.0,0.0
+C0073,Meadowbrook Employment Law Firm,2025-10,CT-0073-01,Pilot not converted,P2-T2,0.0,0.0
+C0074,Foothill Eye Care Center,2025-02,CT-0074-01,New - Direct,P1-UB,88171.03,88171.03
+C0075,Eastside Staffing Agency,2026-07,CT-0075-01,Pilot started,P3-T2,0.0,0.0
+C0076,Presidio Employment Law Firm,2026-07,CT-0076-01,New - Direct,P2-UB,596667.81,596667.81
+C0077,Seaside Medical Group,2025-11,CT-0077-01,Pilot started,P1-T2,0.0,0.0
+C0077,Seaside Medical Group,2026-02,CT-0077-01,Pilot not converted,P1-T2,0.0,0.0
+C0078,Golden State Family Clinic,2024-09,CT-0078-01,Pilot started,P1-T2,0.0,0.0
+C0078,Golden State Family Clinic,2024-12,CT-0078-02,New - Pilot conversion,P1-T2,358716.0,358716.0
+C0078,Golden State Family Clinic,2025-12,CT-0078-03,Renewal - Upgrade,P1-T3,-113226.0,245490.0
+C0079,Parkside Insurance Agency,2026-08,CT-0079-01,Pilot started,P3-T2,0.0,0.0
+C0080,Ocean Family Law Firm,2024-09,CT-0080-01,Pilot started,P2-T2,0.0,0.0
+C0080,Ocean Family Law Firm,2024-11,CT-0080-02,New - Pilot conversion,P2-T1,180537.12,180537.12
+C0080,Ocean Family Law Firm,2025-08,CT-0080-03,Expansion,P2-T1,48077.88,228615.0
+C0081,Highland Estate Planning Attorneys,2025-03,CT-0081-01,New - Direct,P2-T3,175230.0,175230.0
+C0082,Lakeview Primary Care,2025-02,CT-0082-01,New - Direct,P1-T3,232050.0,232050.0
+C0083,Coastal Estate Planning Attorneys,2024-05,CT-0083-01,New - Direct,P2-UB,193290.06,193290.06
+C0083,Coastal Estate Planning Attorneys,2025-05,CT-0083-02,Renewal,P2-UB,15236.92,208526.98
+C0083,Coastal Estate Planning Attorneys,2026-05,CT-0083-03,Renewal,P2-UB,94845.39,303372.37
+C0084,Summit Legal Associates,2026-08,CT-0084-01,New - Direct,P2-T3,171565.56,171565.56
+C0086,Willow Creek Wealth Advisors,2026-01,CT-0086-01,New - Direct,P3-T3,234900.0,234900.0
+C0087,Kensington Insurance Agency,2025-05,CT-0087-01,New - Direct,P3-UB,214788.8,214788.8
+C0087,Kensington Insurance Agency,2026-05,CT-0087-02,Renewal,P3-UB,86721.1,301509.9
+C0088,Willow Creek Help Desk Outsourcing,2024-12,CT-0088-01,Pilot started,P3-T2,0.0,0.0
+C0088,Willow Creek Help Desk Outsourcing,2025-02,CT-0088-02,New - Pilot conversion,P3-T2,293816.16,293816.16
+C0088,Willow Creek Help Desk Outsourcing,2026-02,CT-0088-03,Renewal,P3-T2,45676.2,339492.36
+C0089,Noe Valley Appointment Scheduling Service,2025-09,CT-0089-01,Pilot started,P3-T2,0.0,0.0
+C0089,Noe Valley Appointment Scheduling Service,2026-03,CT-0089-02,New - Pilot conversion,P3-T2,217047.6,217047.6
+C0090,Westlake Call Center,2024-05,CT-0090-01,Pilot started,P3-T2,0.0,0.0
+C0090,Westlake Call Center,2025-05,CT-0090-02,New - Pilot conversion,P3-T2,635104.8,635104.8
+C0090,Westlake Call Center,2025-11,CT-0090-03,Expansion,P3-T2,335016.0,970120.8
+C0090,Westlake Call Center,2025-12,CT-0090-04,Expansion,P3-T2,159667.2,1129788.0
+C0090,Westlake Call Center,2026-05,CT-0090-05,Renewal,P3-T2,509295.6,1639083.6
+C0091,Glenwood Family Clinic,2024-05,CT-0091-01,New - Direct,P1-UB,190016.55,190016.55
+C0091,Glenwood Family Clinic,2026-05,CT-0091-02,Renewal,P1-UB,18262.05,208278.6
+C0092,Alder Dermatology,2025-02,CT-0092-01,New - Direct,P1-T3,188466.29,188466.29
+C0093,Fremont Physical Therapy,2025-11,CT-0093-01,Pilot started,P1-T2,0.0,0.0
+C0094,Eastside Dental Group,2026-08,CT-0094-01,New - Direct,P1-UB,138966.91,138966.91
+C0095,Cedar Behavioral Health,2026-08,CT-0095-01,Pilot started,P1-T2,0.0,0.0
+C0095,Cedar Behavioral Health,2026-10,CT-0095-02,New - Pilot conversion,P1-T1,195270.08,195270.08
+C0096,Highland Urgent Care,2026-03,CT-0096-01,Pilot started,P1-T2,0.0,0.0
+C0096,Highland Urgent Care,2026-06,CT-0096-01,Pilot not converted,P1-T2,0.0,0.0
+C0097,Glenwood Staffing Agency,2026-07,CT-0097-01,Pilot started,P3-T2,0.0,0.0
+C0097,Glenwood Staffing Agency,2026-10,CT-0097-02,New - Pilot conversion,P3-T1,276489.36,276489.36
+C0098,Coastal Legal Associates,2025-08,CT-0098-01,Pilot started,P2-T2,0.0,0.0
+C0098,Coastal Legal Associates,2025-11,CT-0098-02,New - Pilot conversion,P2-T2,1016312.4,1016312.4
+C0099,Silver Lake Law Group,2025-07,CT-0099-01,Pilot started,P2-T2,0.0,0.0
+C0099,Silver Lake Law Group,2025-10,CT-0099-01,Pilot not converted,P2-T2,0.0,0.0
+C0100,Ironwood Home Security Sales,2025-11,CT-0100-01,New - Direct,P3-UB,651655.78,651655.78
+C0101,Riverside Call Center,2025-04,CT-0101-01,Pilot started,P3-T2,0.0,0.0
+C0101,Riverside Call Center,2026-04,CT-0101-01,Pilot not converted,P3-T2,0.0,0.0
+C0102,Kensington Urgent Care,2025-05,CT-0102-01,Pilot started,P1-T2,0.0,0.0
+C0102,Kensington Urgent Care,2026-05,CT-0102-02,New - Pilot conversion,P1-T1,101039.4,101039.4
+C0103,Eastside Auto Group,2025-02,CT-0103-01,Pilot started,P3-T2,0.0,0.0
+C0103,Eastside Auto Group,2025-04,CT-0103-01,Pilot not converted,P3-T2,0.0,0.0
+C0104,Glenwood Help Desk Outsourcing,2026-06,CT-0104-01,Pilot started,P3-T2,0.0,0.0
+C0104,Glenwood Help Desk Outsourcing,2026-09,CT-0104-02,New - Pilot conversion,P3-T1,81276.32,81276.32
+C0105,Jefferson Women's Health Center,2025-03,CT-0105-01,Pilot started,P1-T2,0.0,0.0
+C0105,Jefferson Women's Health Center,2025-09,CT-0105-02,New - Pilot conversion,P1-T2,53700.0,53700.0
+C0105,Jefferson Women's Health Center,2026-09,CT-0105-03,Renewal,P1-T2,9451.2,63151.2
+C0106,Juniper Customer Support Center,2026-01,CT-0106-01,New - Direct,P3-UB,80419.62,80419.62
+C0107,Mesa Estate Planning Attorneys,2025-07,CT-0107-01,New - Direct,P2-UB,64083.96,64083.96
+C0107,Mesa Estate Planning Attorneys,2026-07,CT-0107-01,Churn,P2-UB,-64083.96,0.0
+C0108,Foothill Law Group,2026-09,CT-0108-01,New - Direct,P2-UB,212286.14,212286.14
+C0109,Mission Estate Planning Attorneys,2025-07,CT-0109-01,New - Direct,P2-UB,181775.77,181775.77
+C0110,Summit Women's Health Center,2025-12,CT-0110-01,Pilot started,P1-T2,0.0,0.0
+C0110,Summit Women's Health Center,2026-06,CT-0110-02,New - Pilot conversion,P1-T1,330062.04,330062.04
+C0111,Highland Customer Care Center,2026-07,CT-0111-01,New - Direct,P3-UB,147425.52,147425.52
+C0112,Maplewood Family Clinic,2026-02,CT-0112-01,New - Direct,P1-T3,561512.73,561512.73
+C0113,Union Square Legal Associates,2024-02,CT-0113-01,New - Direct,P2-UB,173956.75,173956.75
+C0114,Seaside Employment Law Firm,2025-02,CT-0114-01,Pilot started,P2-T2,0.0,0.0
+C0114,Seaside Employment Law Firm,2026-02,CT-0114-02,New - Pilot conversion,P2-T1,116515.14,116515.14
+C0115,Pacific Dermatology,2026-09,CT-0115-01,Pilot started,P1-T2,0.0,0.0
+C0116,Berkeley Estate Planning Attorneys,2026-09,CT-0116-01,Pilot started,P2-T2,0.0,0.0
+C0117,Parkside Medical Group,2024-12,CT-0117-01,Pilot started,P1-T2,0.0,0.0
+C0117,Parkside Medical Group,2025-06,CT-0117-02,New - Pilot conversion,P1-T3,637721.04,637721.04
+C0117,Parkside Medical Group,2026-06,CT-0117-03,Renewal,P1-T3,76430.76,714151.8
+C0118,Bayview Behavioral Health,2026-01,CT-0118-01,Pilot started,P1-T2,0.0,0.0
+C0118,Bayview Behavioral Health,2026-07,CT-0118-01,Pilot not converted,P1-T2,0.0,0.0
+C0119,Laurel Mortgage Company,2025-06,CT-0119-01,Pilot started,P3-T2,0.0,0.0
+C0119,Laurel Mortgage Company,2025-12,CT-0119-02,New - Pilot conversion,P3-T1,577269.0,577269.0
+C0120,Union Square Physical Therapy,2026-07,CT-0120-01,New - Direct,P1-T3,265488.96,265488.96
+C0121,Liberty Cardiology Associates,2026-05,CT-0121-01,Pilot started,P1-T2,0.0,0.0
+C0122,Maplewood Women's Health Center,2025-02,CT-0122-01,New - Direct,P1-UB,171805.22,171805.22
+C0123,Marina Injury Lawyers,2024-09,CT-0123-01,Pilot started,P2-T2,0.0,0.0
+C0123,Marina Injury Lawyers,2024-11,CT-0123-02,New - Pilot conversion,P2-T2,179693.64,179693.64
+C0123,Marina Injury Lawyers,2025-05,CT-0123-03,Expansion,P2-T2,36128.88,215822.52
+C0123,Marina Injury Lawyers,2025-11,CT-0123-04,Renewal,P2-T2,109622.64,325445.16
+C0124,Bayview Women's Health Center,2026-05,CT-0124-01,Pilot started,P1-T2,0.0,0.0
+C0124,Bayview Women's Health Center,2026-08,CT-0124-01,Pilot not converted,P1-T2,0.0,0.0
+C0125,Kingston Pediatrics,2024-03,CT-0125-01,New - Direct,P1-UB,821956.99,821956.99
+C0125,Kingston Pediatrics,2025-03,CT-0125-02,Renewal,P1-UB,156163.53,978120.52
+C0125,Kingston Pediatrics,2026-03,CT-0125-03,Renewal - Upgrade,P1-T3,-63805.12,914315.4
+C0126,Tahoe Pediatrics,2026-02,CT-0126-01,New - Direct,P1-UB,145668.52,145668.52
+C0127,Birchwood Answering Service,2026-02,CT-0127-01,New - Direct,P3-UB,373755.5,373755.5
+C0128,Del Mar Eye Care Center,2026-03,CT-0128-01,Pilot started,P1-T2,0.0,0.0
+C0128,Del Mar Eye Care Center,2026-09,CT-0128-02,New - Pilot conversion,P1-T3,836123.72,836123.72
+C0129,Liberty Legal Associates,2025-09,CT-0129-01,Pilot started,P2-T2,0.0,0.0
+C0129,Liberty Legal Associates,2026-09,CT-0129-01,Pilot not converted,P2-T2,0.0,0.0
+C0130,Golden State Community Hospital,2026-04,CT-0130-01,Pilot started,P1-T2,0.0,0.0
+C0130,Golden State Community Hospital,2026-07,CT-0130-02,New - Pilot conversion,P1-T2,341424.6,341424.6
+C0131,Eastside Behavioral Health,2026-01,CT-0131-01,Pilot started,P1-T2,0.0,0.0
+C0132,Union Square Women's Health Center,2026-05,CT-0132-01,Pilot started,P1-T2,0.0,0.0
+C0132,Union Square Women's Health Center,2026-07,CT-0132-01,Pilot not converted,P1-T2,0.0,0.0
+C0133,Meadowbrook Wealth Advisors,2026-09,CT-0133-01,Pilot started,P3-T2,0.0,0.0
+C0134,Maplewood Auto Group,2025-04,CT-0134-01,New - Direct,P3-T3,276624.0,276624.0
+C0135,Sierra Physical Therapy,2024-04,CT-0135-01,Pilot started,P1-T2,0.0,0.0
+C0135,Sierra Physical Therapy,2024-06,CT-0135-02,New - Pilot conversion,P1-T2,775599.84,775599.84
+C0135,Sierra Physical Therapy,2025-01,CT-0135-03,Expansion,P1-T2,177467.76,953067.6
+C0135,Sierra Physical Therapy,2025-06,CT-0135-04,Renewal - Upgrade,P1-T3,-300828.48,652239.12
+C0135,Sierra Physical Therapy,2026-06,CT-0135-05,Renewal,P1-T3,156987.0,809226.12
+C0136,Hampton Realty Group,2024-09,CT-0136-01,New - Direct,P3-UB,171403.5,171403.5
+C0137,Clearwater Physical Therapy,2024-05,CT-0137-01,Pilot started,P1-T2,0.0,0.0
+C0137,Clearwater Physical Therapy,2024-11,CT-0137-02,New - Pilot conversion,P1-T2,443524.44,443524.44
+C0137,Clearwater Physical Therapy,2025-01,CT-0137-03,Expansion,P1-T2,63360.6,506885.04
+C0137,Clearwater Physical Therapy,2025-11,CT-0137-04,Renewal,P1-T2,104193.0,611078.04
+C0138,Tahoe Home Security Sales,2024-09,CT-0138-01,New - Direct,P3-UB,902473.21,902473.21
+C0138,Tahoe Home Security Sales,2025-09,CT-0138-02,Renewal,P3-UB,371404.03,1273877.24
+C0138,Tahoe Home Security Sales,2026-09,CT-0138-03,Renewal - Upgrade,P3-T3,-340721.24,933156.0
+C0139,Noe Valley Orthopedics,2024-10,CT-0139-01,New - Direct,P1-T3,433188.0,433188.0
+C0139,Noe Valley Orthopedics,2025-10,CT-0139-02,Renewal,P1-T3,219315.6,652503.6
+C0139,Noe Valley Orthopedics,2026-10,CT-0139-03,Renewal,P1-T3,97637.52,750141.12
+C0140,Highland Staffing Agency,2025-02,CT-0140-01,Pilot started,P3-T2,0.0,0.0
+C0140,Highland Staffing Agency,2025-05,CT-0140-02,New - Pilot conversion,P3-T2,304128.0,304128.0
+C0140,Highland Staffing Agency,2025-09,CT-0140-03,Expansion,P3-T2,40392.0,344520.0
+C0140,Highland Staffing Agency,2026-05,CT-0140-04,Renewal,P3-T2,68369.4,412889.4
+C0141,Canyon Home Security Sales,2026-09,CT-0141-01,New - Direct,P3-T3,855168.0,855168.0
+C0142,Foothill Help Desk Outsourcing,2026-04,CT-0142-01,Pilot started,P3-T2,0.0,0.0
+C0142,Foothill Help Desk Outsourcing,2026-10,CT-0142-01,Pilot not converted,P3-T2,0.0,0.0
+C0143,Rosewood Mortgage Company,2025-09,CT-0143-01,Pilot started,P3-T2,0.0,0.0
+C0143,Rosewood Mortgage Company,2025-11,CT-0143-01,Pilot not converted,P3-T2,0.0,0.0
+C0144,Bayview Legal Associates,2025-08,CT-0144-01,Pilot started,P2-T2,0.0,0.0
+C0144,Bayview Legal Associates,2025-11,CT-0144-02,New - Pilot conversion,P2-T1,74569.68,74569.68
+C0145,Parkside Wealth Advisors,2024-10,CT-0145-01,New - Direct,P3-UB,318578.84,318578.84
+C0145,Parkside Wealth Advisors,2025-10,CT-0145-02,Renewal,P3-UB,-25783.8,292795.04
+C0145,Parkside Wealth Advisors,2026-10,CT-0145-03,Renewal - Contraction,P3-UB,7213.41,300008.45
+C0146,Redwood Mortgage Company,2026-08,CT-0146-01,New - Direct,P3-T3,312891.96,312891.96
+C0147,Maplewood Medical Group,2026-03,CT-0147-01,Pilot started,P1-T2,0.0,0.0
+C0147,Maplewood Medical Group,2026-06,CT-0147-02,New - Pilot conversion,P1-T1,262447.08,262447.08
+C0148,Maplewood Eye Care Center,2026-01,CT-0148-01,New - Direct,P1-UB,260092.41,260092.41
+C0149,Cedar Family Law Firm,2025-09,CT-0149-01,New - Direct,P2-UB,362972.69,362972.69
+C0150,Oakland Estate Planning Attorneys,2026-03,CT-0150-01,New - Direct,P2-UB,140299.7,140299.7
+C0151,Oakland Eye Care Center,2025-12,CT-0151-01,Pilot started,P1-T2,0.0,0.0
+C0152,Pinecrest Collections Agency,2024-08,CT-0152-01,New - Direct,P3-UB,1030169.36,1030169.36
+C0152,Pinecrest Collections Agency,2026-08,CT-0152-02,Renewal - Contraction,P3-UB,-215125.98,815043.38
+C0153,Oakland Women's Health Center,2026-04,CT-0153-01,New - Direct,P1-T3,393498.0,393498.0
+C0154,Lakeview Customer Support Center,2026-06,CT-0154-01,Pilot started,P3-T2,0.0,0.0
+C0154,Lakeview Customer Support Center,2026-09,CT-0154-01,Pilot not converted,P3-T2,0.0,0.0
+C0155,Ocean Wealth Advisors,2025-11,CT-0155-01,Pilot started,P3-T2,0.0,0.0
+C0155,Ocean Wealth Advisors,2026-02,CT-0155-02,New - Pilot conversion,P3-T2,479604.48,479604.48
+C0156,Valley Call Center,2024-12,CT-0156-01,Pilot started,P3-T2,0.0,0.0
+C0156,Valley Call Center,2025-06,CT-0156-02,New - Pilot conversion,P3-T1,121128.0,121128.0
+C0156,Valley Call Center,2026-06,CT-0156-03,Renewal - Contraction,P3-T1,-43335.6,77792.4
+C0157,Vista Primary Care,2025-10,CT-0157-01,Pilot started,P1-T2,0.0,0.0
+C0157,Vista Primary Care,2025-12,CT-0157-01,Pilot not converted,P1-T2,0.0,0.0
+C0158,Golden State Orthopedics,2026-09,CT-0158-01,New - Direct,P1-T3,1210944.0,1210944.0
+C0159,San Mateo Family Law Firm,2024-02,CT-0159-01,Pilot started,P2-T2,0.0,0.0
+C0159,San Mateo Family Law Firm,2024-08,CT-0159-02,New - Pilot conversion,P2-T2,93074.4,93074.4
+C0159,San Mateo Family Law Firm,2025-08,CT-0159-03,Expansion,P2-T2,36028.8,129103.2
+C0160,Liberty Realty Group,2024-03,CT-0160-01,Pilot started,P3-T2,0.0,0.0
+C0160,Liberty Realty Group,2024-05,CT-0160-02,New - Pilot conversion,P3-T1,182202.12,182202.12
+C0160,Liberty Realty Group,2026-05,CT-0160-03,Renewal - Upgrade,P3-T2,204326.64,386528.76
+C0161,Del Mar Customer Support Center,2026-01,CT-0161-01,Pilot started,P3-T2,0.0,0.0
+C0161,Del Mar Customer Support Center,2026-04,CT-0161-02,New - Pilot conversion,P3-T1,53184.6,53184.6
+C0162,Hillcrest Insurance Agency,2025-12,CT-0162-01,Pilot started,P3-T2,0.0,0.0
+C0162,Hillcrest Insurance Agency,2026-03,CT-0162-02,New - Pilot conversion,P3-T3,813024.0,813024.0
+C0163,Pacific Law Group,2025-09,CT-0163-01,New - Direct,P2-UB,166363.36,166363.36
+C0163,Pacific Law Group,2026-09,CT-0163-02,Renewal - Contraction,P2-UB,-42852.29,123511.07
+C0164,Coastal Mortgage Company,2025-11,CT-0164-01,Pilot started,P3-T2,0.0,0.0
+C0164,Coastal Mortgage Company,2026-02,CT-0164-02,New - Pilot conversion,P3-T1,167932.8,167932.8
+C0165,Sacramento Primary Care,2026-06,CT-0165-01,New - Direct,P1-T3,400970.4,400970.4
+C0166,Valley Customer Care Center,2025-11,CT-0166-01,Pilot started,P3-T2,0.0,0.0
+C0166,Valley Customer Care Center,2026-05,CT-0166-02,New - Pilot conversion,P3-T1,20391.84,20391.84
+C0167,Mission Medical Group,2025-06,CT-0167-01,Pilot started,P1-T2,0.0,0.0
+C0167,Mission Medical Group,2025-09,CT-0167-01,Pilot not converted,P1-T2,0.0,0.0
+C0168,Berkeley Physical Therapy,2026-05,CT-0168-01,New - Direct,P1-UB,2115113.28,2115113.28
+C0169,Rosewood Collections Agency,2025-01,CT-0169-01,Pilot started,P3-T2,0.0,0.0
+C0169,Rosewood Collections Agency,2025-07,CT-0169-02,New - Pilot conversion,P3-T1,501064.2,501064.2
+C0169,Rosewood Collections Agency,2026-06,CT-0169-03,Expansion,P3-T1,187577.88,688642.08
+C0169,Rosewood Collections Agency,2026-08,CT-0169-02,Upgrade (amendment),P3-T3,215900.8,904542.88
+C0170,Pacific Behavioral Health,2025-04,CT-0170-01,Pilot started,P1-T2,0.0,0.0
+C0170,Pacific Behavioral Health,2025-06,CT-0170-01,Pilot not converted,P1-T2,0.0,0.0
+C0171,Valley Physical Therapy,2026-09,CT-0171-01,Pilot started,P1-T2,0.0,0.0
+C0172,Jefferson Physical Therapy,2025-09,CT-0172-01,New - Direct,P1-T3,409181.4,409181.4
+C0172,Jefferson Physical Therapy,2026-09,CT-0172-02,Renewal,P1-T3,24769.92,433951.32
+C0173,Ironwood Immigration Law Office,2026-05,CT-0173-01,Pilot started,P2-T2,0.0,0.0
+C0174,Sacramento Eye Care Center,2024-08,CT-0174-01,Pilot started,P1-T2,0.0,0.0
+C0174,Sacramento Eye Care Center,2025-08,CT-0174-02,New - Pilot conversion,P1-T1,433026.0,433026.0
+C0174,Sacramento Eye Care Center,2025-12,CT-0174-03,Expansion,P1-T1,128304.0,561330.0
+C0174,Sacramento Eye Care Center,2026-08,CT-0174-04,Renewal,P1-T1,307608.96,868938.96
+C0174,Sacramento Eye Care Center,2026-10,CT-0174-05,Expansion,P1-T1,274827.12,1143766.08
+C0175,Silver Lake Customer Support Center,2026-03,CT-0175-01,Pilot started,P3-T2,0.0,0.0
+C0175,Silver Lake Customer Support Center,2026-06,CT-0175-01,Pilot not converted,P3-T2,0.0,0.0
+C0176,Maplewood Pediatrics,2024-05,CT-0176-01,New - Direct,P1-UB,283019.14,283019.14
+C0176,Maplewood Pediatrics,2025-05,CT-0176-02,Renewal,P1-UB,55168.05,338187.19
+C0176,Maplewood Pediatrics,2026-05,CT-0176-03,Renewal,P1-UB,45143.39,383330.58
+C0177,San Mateo Customer Care Center,2024-05,CT-0177-01,Pilot started,P3-T2,0.0,0.0
+C0177,San Mateo Customer Care Center,2024-08,CT-0177-02,New - Pilot conversion,P3-T2,265640.49,265640.49
+C0177,San Mateo Customer Care Center,2025-03,CT-0177-03,Expansion,P3-T2,138191.16,403831.65
+C0177,San Mateo Customer Care Center,2025-08,CT-0177-04,Renewal - Contraction,P3-T2,-79488.81,324342.84
+C0177,San Mateo Customer Care Center,2026-08,CT-0177-05,Renewal,P3-T2,62307.72,386650.56
+C0178,Del Mar Urgent Care,2025-05,CT-0178-01,Pilot started,P1-T2,0.0,0.0
+C0178,Del Mar Urgent Care,2025-08,CT-0178-01,Pilot not converted,P1-T2,0.0,0.0
+C0179,Berkeley Law Group,2025-10,CT-0179-01,Pilot started,P2-T2,0.0,0.0
+C0179,Berkeley Law Group,2026-01,CT-0179-02,New - Pilot conversion,P2-T2,136909.44,136909.44
+C0180,Ocean Cardiology Associates,2026-02,CT-0180-01,Pilot started,P1-T2,0.0,0.0
+C0180,Ocean Cardiology Associates,2026-04,CT-0180-02,New - Pilot conversion,P1-T2,157018.8,157018.8
+C0181,Cedar Help Desk Outsourcing,2026-04,CT-0181-01,New - Direct,P3-T3,404352.0,404352.0
+C0182,Berkeley Wealth Advisors,2026-07,CT-0182-01,Pilot started,P3-T2,0.0,0.0
+C0182,Berkeley Wealth Advisors,2026-10,CT-0182-01,Pilot not converted,P3-T2,0.0,0.0
+C0183,Westlake Wealth Advisors,2026-09,CT-0183-01,Pilot started,P3-T2,0.0,0.0
+C0184,Fremont Staffing Agency,2026-01,CT-0184-01,Pilot started,P3-T2,0.0,0.0
+C0184,Fremont Staffing Agency,2026-04,CT-0184-02,New - Pilot conversion,P3-T1,89655.32,89655.32
+C0185,Brookside Orthopedics,2026-08,CT-0185-01,Pilot started,P1-T2,0.0,0.0
+C0186,Foothill Realty Group,2026-02,CT-0186-01,New - Direct,P3-UB,352336.23,352336.23
+C0187,Kensington Appointment Scheduling Service,2024-03,CT-0187-01,Pilot started,P3-T2,0.0,0.0
+C0187,Kensington Appointment Scheduling Service,2024-09,CT-0187-02,New - Pilot conversion,P3-T1,276360.0,276360.0
+C0187,Kensington Appointment Scheduling Service,2024-11,CT-0187-03,Expansion,P3-T1,66444.0,342804.0
+C0187,Kensington Appointment Scheduling Service,2025-09,CT-0187-04,Renewal,P3-T1,25166.4,367970.4
+C0187,Kensington Appointment Scheduling Service,2026-09,CT-0187-05,Renewal,P3-T1,33308.76,401279.16
+C0188,Kensington Primary Care,2024-12,CT-0188-01,Pilot started,P1-T2,0.0,0.0
+C0188,Kensington Primary Care,2025-02,CT-0188-01,Pilot not converted,P1-T2,0.0,0.0
+C0189,Westlake Physical Therapy,2026-04,CT-0189-01,Pilot started,P1-T2,0.0,0.0
+C0189,Westlake Physical Therapy,2026-06,CT-0189-01,Pilot not converted,P1-T2,0.0,0.0
+C0190,Golden State Primary Care,2024-10,CT-0190-01,Pilot started,P1-T2,0.0,0.0
+C0190,Golden State Primary Care,2025-04,CT-0190-02,New - Pilot conversion,P1-T1,357847.88,357847.88
+C0191,Glenwood Court Reporting Services,2026-01,CT-0191-01,Pilot started,P2-T2,0.0,0.0
+C0191,Glenwood Court Reporting Services,2026-03,CT-0191-02,New - Pilot conversion,P2-T2,213921.0,213921.0
+C0192,Parkside Eye Care Center,2025-04,CT-0192-01,Pilot started,P1-T2,0.0,0.0
+C0192,Parkside Eye Care Center,2025-10,CT-0192-02,New - Pilot conversion,P1-T2,138989.03,138989.03
+C0193,Hampton Staffing Agency,2025-12,CT-0193-01,New - Direct,P3-T3,232602.51,232602.51
+C0194,Riverside Behavioral Health,2025-09,CT-0194-01,Pilot started,P1-T2,0.0,0.0
+C0194,Riverside Behavioral Health,2026-03,CT-0194-02,New - Pilot conversion,P1-T2,345828.0,345828.0
+C0195,Birchwood Auto Group,2024-08,CT-0195-01,New - Direct,P3-T3,208620.0,208620.0
+C0196,Fairview Legal Associates,2025-09,CT-0196-01,New - Direct,P2-T3,271700.04,271700.04
+C0196,Fairview Legal Associates,2026-09,CT-0196-02,Renewal,P2-T3,35529.96,307230.0
+C0197,Laurel Court Reporting Services,2025-12,CT-0197-01,Pilot started,P2-T2,0.0,0.0
+C0197,Laurel Court Reporting Services,2026-06,CT-0197-02,New - Pilot conversion,P2-T1,417512.59,417512.59
+C0198,Clearwater Women's Health Center,2025-10,CT-0198-01,Pilot started,P1-T2,0.0,0.0
+C0198,Clearwater Women's Health Center,2026-01,CT-0198-02,New - Pilot conversion,P1-T1,284174.55,284174.55
+C0199,Union Square Primary Care,2025-02,CT-0199-01,Pilot started,P1-T2,0.0,0.0
+C0199,Union Square Primary Care,2025-08,CT-0199-02,New - Pilot conversion,P1-T1,136643.76,136643.76
+C0199,Union Square Primary Care,2026-06,CT-0199-03,Expansion,P1-T1,62868.96,199512.72
+C0199,Union Square Primary Care,2026-08,CT-0199-02,Churn,P1-T1,-199512.72,0.0
+C0200,Ironwood Family Law Firm,2025-03,CT-0200-01,Pilot started,P2-T2,0.0,0.0
+C0200,Ironwood Family Law Firm,2025-06,CT-0200-01,Pilot not converted,P2-T2,0.0,0.0
+C0201,Meadowbrook Solar Installers,2026-07,CT-0201-01,Pilot started,P3-T2,0.0,0.0
+C0202,San Mateo Insurance Agency,2026-09,CT-0202-01,Pilot started,P3-T2,0.0,0.0
+C0203,Canyon Immigration Law Office,2025-11,CT-0203-01,Pilot started,P2-T2,0.0,0.0
+C0203,Canyon Immigration Law Office,2026-01,CT-0203-01,Pilot not converted,P2-T2,0.0,0.0
+C0204,Seaside Call Center,2026-02,CT-0204-01,New - Direct,P3-T3,140400.0,140400.0
+C0205,Lakeview Estate Planning Attorneys,2026-01,CT-0205-01,Pilot started,P2-T2,0.0,0.0
+C0205,Lakeview Estate Planning Attorneys,2026-03,CT-0205-02,New - Pilot conversion,P2-T2,214871.76,214871.76
+C0206,Del Mar Law Group,2024-12,CT-0206-01,Pilot started,P2-T2,0.0,0.0
+C0206,Del Mar Law Group,2025-12,CT-0206-01,Pilot not converted,P2-T2,0.0,0.0
+C0207,Brookside Legal Associates,2026-02,CT-0207-01,Pilot started,P2-T2,0.0,0.0
+C0208,Clearwater Cardiology Associates,2026-02,CT-0208-01,Pilot started,P1-T2,0.0,0.0
+C0208,Clearwater Cardiology Associates,2026-05,CT-0208-01,Pilot not converted,P1-T2,0.0,0.0
+C0209,Presidio Staffing Agency,2026-04,CT-0209-01,Pilot started,P3-T2,0.0,0.0
+C0209,Presidio Staffing Agency,2026-07,CT-0209-02,New - Pilot conversion,P3-T2,460468.8,460468.8
+C0210,Fairview Court Reporting Services,2026-01,CT-0210-01,Pilot started,P2-T2,0.0,0.0
+C0211,Jefferson Immigration Law Office,2026-08,CT-0211-01,New - Direct,P2-UB,300535.24,300535.24
+C0212,Silver Lake Staffing Agency,2024-07,CT-0212-01,New - Direct,P3-UB,475669.96,475669.96
+C0212,Silver Lake Staffing Agency,2025-07,CT-0212-02,Renewal - Contraction,P3-UB,-107369.27,368300.69
+C0212,Silver Lake Staffing Agency,2026-07,CT-0212-03,Renewal - Upgrade,P3-T3,-18711.17,349589.52
+C0213,Fairview Family Law Firm,2026-04,CT-0213-01,New - Direct,P2-T3,269492.48,269492.48
+C0214,Westlake Family Law Firm,2026-06,CT-0214-01,New - Direct,P2-UB,219959.66,219959.66
+C0215,Presidio Mortgage Company,2025-12,CT-0215-01,New - Direct,P3-T3,386640.0,386640.0
+C0216,Harbor Court Reporting Services,2026-08,CT-0216-01,Pilot started,P2-T2,0.0,0.0
+C0217,Mission Injury Lawyers,2026-08,CT-0217-01,Pilot started,P2-T2,0.0,0.0
+C0218,Hampton Mortgage Company,2026-09,CT-0218-01,Pilot started,P3-T2,0.0,0.0
+C0219,Summit Wealth Advisors,2024-08,CT-0219-01,New - Direct,P3-T3,201960.0,201960.0
+C0219,Summit Wealth Advisors,2025-08,CT-0219-02,Renewal,P3-T3,40086.0,242046.0
+C0219,Summit Wealth Advisors,2026-08,CT-0219-03,Renewal - Downgrade,P3-T2,135364.2,377410.2
+C0220,Del Mar Behavioral Health,2024-08,CT-0220-01,New - Direct,P1-UB,108017.2,108017.2
+C0220,Del Mar Behavioral Health,2026-08,CT-0220-02,Renewal,P1-UB,3678.5,111695.69
+C0221,Alder Medical Group,2026-06,CT-0221-01,New - Direct,P1-T3,265167.0,265167.0
+C0222,Westlake Appointment Scheduling Service,2024-04,CT-0222-01,Pilot started,P3-T2,0.0,0.0
+C0222,Westlake Appointment Scheduling Service,2025-04,CT-0222-02,New - Pilot conversion,P3-T2,433667.52,433667.52
+C0222,Westlake Appointment Scheduling Service,2026-04,CT-0222-03,Renewal - Downgrade,P3-T1,-208291.8,225375.72
+C0223,Jefferson Estate Planning Attorneys,2025-10,CT-0223-01,Pilot started,P2-T2,0.0,0.0
+C0223,Jefferson Estate Planning Attorneys,2025-12,CT-0223-01,Pilot not converted,P2-T2,0.0,0.0
+C0224,Valley Solar Installers,2026-07,CT-0224-01,Pilot started,P3-T2,0.0,0.0
+C0224,Valley Solar Installers,2026-09,CT-0224-01,Pilot not converted,P3-T2,0.0,0.0
+C0225,Cedar Orthopedics,2025-08,CT-0225-01,New - Direct,P1-T3,369684.0,369684.0
+C0225,Cedar Orthopedics,2026-08,CT-0225-02,Renewal,P1-T3,225666.0,595350.0
+C0226,Tahoe Urgent Care,2025-11,CT-0226-01,Pilot started,P1-T2,0.0,0.0
+C0226,Tahoe Urgent Care,2026-01,CT-0226-01,Pilot not converted,P1-T2,0.0,0.0
+C0227,Orchard Primary Care,2026-05,CT-0227-01,New - Direct,P1-UB,324835.68,324835.68
+C0228,Brookside Cardiology Associates,2025-01,CT-0228-01,New - Direct,P1-UB,379058.75,379058.75
+C0229,Coastal Dental Group,2025-06,CT-0229-01,Pilot started,P1-T2,0.0,0.0
+C0229,Coastal Dental Group,2025-08,CT-0229-02,New - Pilot conversion,P1-T1,522268.56,522268.56
+C0230,Northgate Customer Care Center,2025-02,CT-0230-01,New - Direct,P3-T3,339456.0,339456.0
+C0230,Northgate Customer Care Center,2026-02,CT-0230-02,Renewal,P3-T3,82089.6,421545.6
+C0231,Eastside Collections Agency,2025-11,CT-0231-01,Pilot started,P3-T2,0.0,0.0
+C0231,Eastside Collections Agency,2026-02,CT-0231-02,New - Pilot conversion,P3-T1,332220.0,332220.0
+C0232,Lakeview Insurance Agency,2026-06,CT-0232-01,Pilot started,P3-T2,0.0,0.0
+C0232,Lakeview Insurance Agency,2026-08,CT-0232-02,New - Pilot conversion,P3-T1,109924.74,109924.74
+C0233,Sierra Answering Service,2026-07,CT-0233-01,Pilot started,P3-T2,0.0,0.0
+C0233,Sierra Answering Service,2026-10,CT-0233-02,New - Pilot conversion,P3-T2,2227500.0,2227500.0
+C0234,Harbor Legal Associates,2024-10,CT-0234-01,Pilot started,P2-T2,0.0,0.0
+C0234,Harbor Legal Associates,2025-10,CT-0234-01,Pilot not converted,P2-T2,0.0,0.0
+C0235,Northgate Eye Care Center,2026-02,CT-0235-01,Pilot started,P1-T2,0.0,0.0
+C0235,Northgate Eye Care Center,2026-04,CT-0235-01,Pilot not converted,P1-T2,0.0,0.0
+C0236,Pacific Mortgage Company,2024-03,CT-0236-01,New - Direct,P3-UB,120130.44,120130.44
+C0237,Vista Mortgage Company,2024-06,CT-0237-01,New - Direct,P3-T3,342912.0,342912.0
+C0237,Vista Mortgage Company,2026-06,CT-0237-02,Renewal,P3-T3,44916.0,387828.0
+C0238,Laurel Urgent Care,2025-11,CT-0238-01,New - Direct,P1-T3,319872.0,319872.0
+C0239,Hampton Wealth Advisors,2026-05,CT-0239-01,Pilot started,P3-T2,0.0,0.0
+C0240,Golden State Women's Health Center,2024-08,CT-0240-01,New - Direct,P1-UB,199603.03,199603.03
+C0240,Golden State Women's Health Center,2025-08,CT-0240-02,Renewal,P1-UB,97026.3,296629.33
+C0240,Golden State Women's Health Center,2026-08,CT-0240-02,Churn,P1-UB,-296629.33,0.0
+C0241,Juniper Mortgage Company,2026-02,CT-0241-01,Pilot started,P3-T2,0.0,0.0
+C0241,Juniper Mortgage Company,2026-04,CT-0241-01,Pilot not converted,P3-T2,0.0,0.0
+C0242,Hillcrest Behavioral Health,2026-08,CT-0242-01,Pilot started,P1-T2,0.0,0.0
+C0243,Pinecrest Behavioral Health,2026-03,CT-0243-01,New - Direct,P1-T3,252000.0,252000.0
+C0244,Northgate Dental Group,2026-03,CT-0244-01,New - Direct,P1-T3,1038800.04,1038800.04
+C0245,Westlake Cardiology Associates,2026-06,CT-0245-01,Pilot started,P1-T2,0.0,0.0
+C0245,Westlake Cardiology Associates,2026-09,CT-0245-01,Pilot not converted,P1-T2,0.0,0.0
+C0246,Noe Valley Estate Planning Attorneys,2024-12,CT-0246-01,Pilot started,P2-T2,0.0,0.0
+C0246,Noe Valley Estate Planning Attorneys,2025-12,CT-0246-02,New - Pilot conversion,P2-T1,164539.62,164539.62
+C0247,Harbor Primary Care,2026-05,CT-0247-01,New - Direct,P1-UB,338921.99,338921.99
+C0248,Liberty Urgent Care,2026-06,CT-0248-01,New - Direct,P1-T3,504805.44,504805.44
+C0249,Mesa Family Clinic,2026-09,CT-0249-01,New - Direct,P1-T3,568324.13,568324.13
+C0250,Fremont Women's Health Center,2026-09,CT-0250-01,New - Direct,P1-T3,202986.0,202986.0
+C0251,Sunset Urgent Care,2025-08,CT-0251-01,Pilot started,P1-T2,0.0,0.0
+C0251,Sunset Urgent Care,2025-11,CT-0251-01,Pilot not converted,P1-T2,0.0,0.0
+C0252,Silver Lake Mortgage Company,2026-07,CT-0252-01,Pilot started,P3-T2,0.0,0.0
+C0252,Silver Lake Mortgage Company,2026-10,CT-0252-02,New - Pilot conversion,P3-T3,950640.0,950640.0
+C0253,Northgate Telesales Group,2025-03,CT-0253-01,Pilot started,P3-T2,0.0,0.0
+C0253,Northgate Telesales Group,2025-05,CT-0253-02,New - Pilot conversion,P3-T2,647647.08,647647.08
+C0254,Hampton Court Reporting Services,2026-09,CT-0254-01,Pilot started,P2-T2,0.0,0.0
+C0255,Mission Auto Group,2026-04,CT-0255-01,Pilot started,P3-T2,0.0,0.0
+C0255,Mission Auto Group,2026-06,CT-0255-01,Pilot not converted,P3-T2,0.0,0.0
+C0256,Sierra Dental Group,2024-03,CT-0256-01,New - Direct,P1-T3,359520.0,359520.0
+C0257,Sacramento Dermatology,2024-10,CT-0257-01,Pilot started,P1-T2,0.0,0.0
+C0257,Sacramento Dermatology,2025-04,CT-0257-01,Pilot not converted,P1-T2,0.0,0.0
+C0258,Sierra Call Center,2026-03,CT-0258-01,Pilot started,P3-T2,0.0,0.0
+C0258,Sierra Call Center,2026-05,CT-0258-02,New - Pilot conversion,P3-T3,589152.0,589152.0
+C0259,Canyon Orthopedics,2024-07,CT-0259-01,Pilot started,P1-T2,0.0,0.0
+C0259,Canyon Orthopedics,2024-10,CT-0259-01,Pilot not converted,P1-T2,0.0,0.0
+C0260,Kensington Law Group,2025-07,CT-0260-01,Pilot started,P2-T2,0.0,0.0
+C0260,Kensington Law Group,2025-10,CT-0260-02,New - Pilot conversion,P2-T1,317902.32,317902.32
+C0262,Glenwood Dental Group,2026-04,CT-0262-01,Pilot started,P1-T2,0.0,0.0
+C0262,Glenwood Dental Group,2026-06,CT-0262-02,New - Pilot conversion,P1-T2,208129.83,208129.83
+C0263,Jefferson Medical Group,2025-12,CT-0263-01,Pilot started,P1-T2,0.0,0.0
+C0263,Jefferson Medical Group,2026-06,CT-0263-01,Pilot not converted,P1-T2,0.0,0.0
+C0264,Vista Realty Group,2024-12,CT-0264-01,New - Direct,P3-T3,776016.0,776016.0
+C0264,Vista Realty Group,2025-12,CT-0264-02,Renewal,P3-T3,103060.8,879076.8
+C0265,Redwood Customer Care Center,2025-05,CT-0265-01,Pilot started,P3-T2,0.0,0.0
+C0265,Redwood Customer Care Center,2025-11,CT-0265-02,New - Pilot conversion,P3-T2,1181198.76,1181198.76
+C0266,Brookside Law Group,2026-04,CT-0266-01,Pilot started,P2-T2,0.0,0.0
+C0266,Brookside Law Group,2026-07,CT-0266-01,Pilot not converted,P2-T2,0.0,0.0
+C0268,Sacramento Realty Group,2024-04,CT-0268-01,Pilot started,P3-T2,0.0,0.0
+C0268,Sacramento Realty Group,2024-07,CT-0268-02,New - Pilot conversion,P3-T1,189030.24,189030.24
+C0268,Sacramento Realty Group,2025-04,CT-0268-03,Expansion,P3-T1,36867.6,225897.84
+C0268,Sacramento Realty Group,2026-07,CT-0268-04,Renewal - Upgrade,P3-T2,253328.28,479226.12
+C0269,Sunset Customer Care Center,2025-02,CT-0269-01,Pilot started,P3-T2,0.0,0.0
+C0269,Sunset Customer Care Center,2026-02,CT-0269-02,New - Pilot conversion,P3-T1,246677.76,246677.76
+C0269,Sunset Customer Care Center,2026-05,CT-0269-03,Expansion,P3-T1,46922.4,293600.16
+C0270,Northgate Urgent Care,2025-05,CT-0270-01,Pilot started,P1-T2,0.0,0.0
+C0270,Northgate Urgent Care,2026-05,CT-0270-02,New - Pilot conversion,P1-T2,340146.6,340146.6
+C0271,Liberty Eye Care Center,2025-05,CT-0271-01,New - Direct,P1-UB,426021.27,426021.27
+C0272,Sacramento Customer Care Center,2024-07,CT-0272-01,New - Direct,P3-T3,266016.0,266016.0
+C0273,Del Mar Estate Planning Attorneys,2025-10,CT-0273-01,Pilot started,P2-T2,0.0,0.0
+C0273,Del Mar Estate Planning Attorneys,2025-12,CT-0273-01,Pilot not converted,P2-T2,0.0,0.0
+C0274,Mesa Solar Installers,2026-01,CT-0274-01,New - Direct,P3-UB,1079333.11,1079333.11
+C0275,Silver Lake Physical Therapy,2024-07,CT-0275-01,Pilot started,P1-T2,0.0,0.0
+C0275,Silver Lake Physical Therapy,2024-10,CT-0275-02,New - Pilot conversion,P1-T1,136954.13,136954.13
+C0275,Silver Lake Physical Therapy,2025-01,CT-0275-02,Upgrade (amendment),P1-T2,126480.0,263434.13
+C0275,Silver Lake Physical Therapy,2026-10,CT-0275-03,Renewal,P1-T2,49051.52,312485.64
+C0276,Mesa Women's Health Center,2025-06,CT-0276-01,Pilot started,P1-T2,0.0,0.0
+C0276,Mesa Women's Health Center,2025-08,CT-0276-02,New - Pilot conversion,P1-T1,67572.45,67572.45
+C0276,Mesa Women's Health Center,2026-09,CT-0276-03,Expansion,P1-T1,21205.8,88778.25
+C0277,Parkside Mortgage Company,2025-11,CT-0277-01,New - Direct,P3-T3,963360.0,963360.0
+C0278,San Mateo Help Desk Outsourcing,2024-05,CT-0278-01,New - Direct,P3-UB,381178.58,381178.58
+C0278,San Mateo Help Desk Outsourcing,2026-05,CT-0278-02,Renewal - Contraction,P3-UB,-118413.32,262765.26
+C0279,Laurel Pediatrics,2024-06,CT-0279-01,Pilot started,P1-T2,0.0,0.0
+C0279,Laurel Pediatrics,2024-12,CT-0279-02,New - Pilot conversion,P1-T2,981550.08,981550.08
+C0279,Laurel Pediatrics,2025-02,CT-0279-03,Expansion,P1-T2,271679.04,1253229.12
+C0279,Laurel Pediatrics,2025-09,CT-0279-04,Expansion,P1-T2,341789.76,1595018.88
+C0279,Laurel Pediatrics,2025-12,CT-0279-02,Churn,P1-T2,-1595018.88,0.0
+C0280,Newport Orthopedics,2024-11,CT-0280-01,New - Direct,P1-UB,501943.97,501943.97
+C0280,Newport Orthopedics,2025-11,CT-0280-02,Renewal - Upgrade,P1-T3,-136795.97,365148.0
+C0281,Fremont Cardiology Associates,2025-02,CT-0281-01,Pilot started,P1-T2,0.0,0.0
+C0281,Fremont Cardiology Associates,2026-02,CT-0281-02,New - Pilot conversion,P1-T1,109699.92,109699.92
+C0281,Fremont Cardiology Associates,2026-08,CT-0281-03,Expansion,P1-T1,46189.44,155889.36
+C0282,Riverside Answering Service,2025-08,CT-0282-01,New - Direct,P3-T3,256359.99,256359.99
+C0283,Birchwood Telesales Group,2024-04,CT-0283-01,New - Direct,P3-UB,402219.89,402219.89
+C0283,Birchwood Telesales Group,2026-04,CT-0283-02,Renewal - Contraction,P3-UB,-146365.58,255854.3
+C0284,Bayview Collections Agency,2024-12,CT-0284-01,Pilot started,P3-T2,0.0,0.0
+C0284,Bayview Collections Agency,2025-06,CT-0284-02,New - Pilot conversion,P3-T1,26989.2,26989.2
+C0285,Summit Eye Care Center,2025-02,CT-0285-01,Pilot started,P1-T2,0.0,0.0
+C0285,Summit Eye Care Center,2025-05,CT-0285-02,New - Pilot conversion,P1-T2,462297.96,462297.96
+C0285,Summit Eye Care Center,2026-05,CT-0285-02,Churn,P1-T2,-462297.96,0.0
+C0286,Harbor Pediatrics,2024-12,CT-0286-01,Pilot started,P1-T2,0.0,0.0
+C0286,Harbor Pediatrics,2025-06,CT-0286-01,Pilot not converted,P1-T2,0.0,0.0
+C0287,Sunset Staffing Agency,2026-03,CT-0287-01,Pilot started,P3-T2,0.0,0.0
+C0287,Sunset Staffing Agency,2026-06,CT-0287-02,New - Pilot conversion,P3-T1,179716.32,179716.32
+C0288,Sierra Dermatology,2025-01,CT-0288-01,Pilot started,P1-T2,0.0,0.0
+C0288,Sierra Dermatology,2025-04,CT-0288-02,New - Pilot conversion,P1-T1,57736.8,57736.8
+C0288,Sierra Dermatology,2026-04,CT-0288-03,Renewal,P1-T1,37913.88,95650.68
+C0289,Del Mar Answering Service,2026-02,CT-0289-01,Pilot started,P3-T2,0.0,0.0
+C0289,Del Mar Answering Service,2026-04,CT-0289-02,New - Pilot conversion,P3-T1,629748.0,629748.0
+C0290,Fairview Realty Group,2026-07,CT-0290-01,New - Direct,P3-UB,371129.24,371129.24
+C0291,Kingston Insurance Agency,2024-06,CT-0291-01,New - Direct,P3-UB,2741511.76,2741511.76
+C0291,Kingston Insurance Agency,2025-06,CT-0291-02,Renewal - Upgrade,P3-T3,-625014.16,2116497.6
+C0291,Kingston Insurance Agency,2026-06,CT-0291-03,Renewal,P3-T3,310625.28,2427122.88
+C0292,Maplewood Law Group,2025-06,CT-0292-01,Pilot started,P2-T2,0.0,0.0
+C0292,Maplewood Law Group,2026-06,CT-0292-01,Pilot not converted,P2-T2,0.0,0.0
+C0293,Pacific Court Reporting Services,2025-12,CT-0293-01,Pilot started,P2-T2,0.0,0.0
+C0293,Pacific Court Reporting Services,2026-02,CT-0293-01,Pilot not converted,P2-T2,0.0,0.0
+C0294,Bayview Dermatology,2024-08,CT-0294-01,New - Direct,P1-UB,207737.51,207737.51
+C0294,Bayview Dermatology,2025-08,CT-0294-02,Renewal,P1-UB,49186.28,256923.79
+C0294,Bayview Dermatology,2026-08,CT-0294-03,Renewal,P1-UB,77801.77,334725.56
+C0295,Jefferson Solar Installers,2026-02,CT-0295-01,Pilot started,P3-T2,0.0,0.0
+C0295,Jefferson Solar Installers,2026-08,CT-0295-02,New - Pilot conversion,P3-T1,140343.84,140343.84
+C0296,Orchard Dental Group,2024-05,CT-0296-01,New - Direct,P1-T3,312018.0,312018.0
+C0297,Alder Court Reporting Services,2026-06,CT-0297-01,New - Direct,P2-UB,266563.95,266563.95
+C0298,Birchwood Women's Health Center,2024-04,CT-0298-01,Pilot started,P1-T2,0.0,0.0
+C0298,Birchwood Women's Health Center,2024-07,CT-0298-02,New - Pilot conversion,P1-T1,212984.64,212984.64
+C0298,Birchwood Women's Health Center,2025-07,CT-0298-03,Renewal,P1-T1,16038.0,229022.64
+C0298,Birchwood Women's Health Center,2026-07,CT-0298-04,Renewal,P1-T1,21353.04,250375.68
+C0298,Birchwood Women's Health Center,2026-09,CT-0298-05,Expansion,P1-T1,93360.36,343736.04
+C0299,Redwood Estate Planning Attorneys,2026-02,CT-0299-01,New - Direct,P2-UB,266784.61,266784.61
+C0300,Juniper Women's Health Center,2024-05,CT-0300-01,New - Direct,P1-UB,234858.06,234858.06
+C0300,Juniper Women's Health Center,2025-05,CT-0300-02,Renewal,P1-UB,95712.32,330570.38
+C0300,Juniper Women's Health Center,2026-05,CT-0300-03,Renewal,P1-UB,54604.88,385175.26
+C0301,Hillcrest Mortgage Company,2024-11,CT-0301-01,Pilot started,P3-T2,0.0,0.0
+C0301,Hillcrest Mortgage Company,2025-05,CT-0301-01,Pilot not converted,P3-T2,0.0,0.0
+C0302,Brookside Primary Care,2025-12,CT-0302-01,Pilot started,P1-T2,0.0,0.0
+C0302,Brookside Primary Care,2026-03,CT-0302-02,New - Pilot conversion,P1-T2,254191.29,254191.29
+C0303,Juniper Auto Group,2024-05,CT-0303-01,New - Direct,P3-UB,2121071.38,2121071.38
+C0304,Mission Court Reporting Services,2026-05,CT-0304-01,Pilot started,P2-T2,0.0,0.0
+C0304,Mission Court Reporting Services,2026-08,CT-0304-02,New - Pilot conversion,P2-T1,239844.0,239844.0
+C0305,Silver Lake Urgent Care,2026-06,CT-0305-01,Pilot started,P1-T2,0.0,0.0
+C0305,Silver Lake Urgent Care,2026-09,CT-0305-01,Pilot not converted,P1-T2,0.0,0.0
+C0306,Rosewood Dermatology,2025-12,CT-0306-01,New - Direct,P1-T3,655200.0,655200.0
+C0307,Alder Family Clinic,2025-10,CT-0307-01,Pilot started,P1-T2,0.0,0.0
+C0307,Alder Family Clinic,2026-04,CT-0307-01,Pilot not converted,P1-T2,0.0,0.0
+C0308,Highland Legal Associates,2024-04,CT-0308-01,New - Direct,P2-T3,166932.54,166932.54
+C0308,Highland Legal Associates,2025-04,CT-0308-02,Renewal,P2-T3,67902.06,234834.6
+C0308,Highland Legal Associates,2026-04,CT-0308-03,Renewal - Contraction,P2-T3,-60571.56,174263.04
+C0309,Noe Valley Home Security Sales,2024-12,CT-0309-01,Pilot started,P3-T2,0.0,0.0
+C0309,Noe Valley Home Security Sales,2025-02,CT-0309-01,Pilot not converted,P3-T2,0.0,0.0
+C0310,Harbor Dental Group,2026-08,CT-0310-01,Pilot started,P1-T2,0.0,0.0
+C0311,Laurel Law Group,2026-07,CT-0311-01,Pilot started,P2-T2,0.0,0.0
+C0311,Laurel Law Group,2026-10,CT-0311-02,New - Pilot conversion,P2-T1,161254.8,161254.8
+C0312,Liberty Community Hospital,2025-07,CT-0312-01,New - Direct,P1-T3,461909.04,461909.04
+C0312,Liberty Community Hospital,2026-07,CT-0312-02,Renewal,P1-T3,32731.32,494640.36
+C0313,Kensington Dental Group,2026-07,CT-0313-01,Pilot started,P1-T2,0.0,0.0
+C0314,Juniper Physical Therapy,2025-09,CT-0314-01,New - Direct,P1-T3,263436.29,263436.29
+C0315,Newport Women's Health Center,2026-03,CT-0315-01,Pilot started,P1-T2,0.0,0.0
+C0315,Newport Women's Health Center,2026-05,CT-0315-01,Pilot not converted,P1-T2,0.0,0.0
+C0316,Silver Lake Dermatology,2025-06,CT-0316-01,Pilot started,P1-T2,0.0,0.0
+C0316,Silver Lake Dermatology,2026-06,CT-0316-02,New - Pilot conversion,P1-T2,1553712.84,1553712.84
+C0317,Fairview Mortgage Company,2025-08,CT-0317-01,Pilot started,P3-T2,0.0,0.0
+C0317,Fairview Mortgage Company,2025-11,CT-0317-02,New - Pilot conversion,P3-T1,150539.76,150539.76
+C0318,Del Mar Employment Law Firm,2025-01,CT-0318-01,Pilot started,P2-T2,0.0,0.0
+C0318,Del Mar Employment Law Firm,2025-04,CT-0318-01,Pilot not converted,P2-T2,0.0,0.0
+C0319,Canyon Family Clinic,2026-03,CT-0319-01,New - Direct,P1-UB,92187.91,92187.91
+C0320,Riverside Orthopedics,2025-10,CT-0320-01,New - Direct,P1-T3,312375.0,312375.0
+C0321,Orchard Appointment Scheduling Service,2024-04,CT-0321-01,Pilot started,P3-T2,0.0,0.0
+C0321,Orchard Appointment Scheduling Service,2025-04,CT-0321-02,New - Pilot conversion,P3-T1,177942.0,177942.0
+C0322,Elmwood Injury Lawyers,2025-11,CT-0322-01,Pilot started,P2-T2,0.0,0.0
+C0322,Elmwood Injury Lawyers,2026-05,CT-0322-01,Pilot not converted,P2-T2,0.0,0.0
+C0323,Willow Creek Court Reporting Services,2026-04,CT-0323-01,Pilot started,P2-T2,0.0,0.0
+C0323,Willow Creek Court Reporting Services,2026-07,CT-0323-02,New - Pilot conversion,P2-T1,172687.68,172687.68
+C0324,Glenwood Legal Associates,2024-10,CT-0324-01,Pilot started,P2-T2,0.0,0.0
+C0324,Glenwood Legal Associates,2025-04,CT-0324-01,Pilot not converted,P2-T2,0.0,0.0
+C0325,Elmwood Family Law Firm,2025-05,CT-0325-01,Pilot started,P2-T2,0.0,0.0
+C0325,Elmwood Family Law Firm,2025-07,CT-0325-02,New - Pilot conversion,P2-T1,113475.6,113475.6
+C0325,Elmwood Family Law Firm,2026-07,CT-0325-03,Renewal - Contraction,P2-T1,28368.84,141844.44
+C0326,Meadowbrook Dental Group,2025-07,CT-0326-01,New - Direct,P1-T3,376488.0,376488.0
+C0326,Meadowbrook Dental Group,2026-07,CT-0326-02,Renewal,P1-T3,90266.4,466754.4
+C0327,Orchard Realty Group,2026-08,CT-0327-01,Pilot started,P3-T2,0.0,0.0
+C0328,Kensington Estate Planning Attorneys,2024-02,CT-0328-01,New - Direct,P2-UB,878776.47,878776.47
+C0328,Kensington Estate Planning Attorneys,2025-02,CT-0328-02,Renewal,P2-UB,468808.61,1347585.08
+C0328,Kensington Estate Planning Attorneys,2026-02,CT-0328-03,Renewal,P2-UB,69977.88,1417562.96
+C0329,Canyon Dermatology,2024-10,CT-0329-01,New - Direct,P1-UB,290481.4,290481.4
+C0329,Canyon Dermatology,2026-10,CT-0329-02,Renewal,P1-UB,-52640.04,237841.36
+C0330,Willow Creek Physical Therapy,2026-07,CT-0330-01,Pilot started,P1-T2,0.0,0.0
+C0330,Willow Creek Physical Therapy,2026-10,CT-0330-02,New - Pilot conversion,P1-T3,707616.0,707616.0
+C0331,Golden State Solar Installers,2025-05,CT-0331-01,Pilot started,P3-T2,0.0,0.0
+C0331,Golden State Solar Installers,2025-11,CT-0331-01,Pilot not converted,P3-T2,0.0,0.0
+C0332,Jefferson Eye Care Center,2026-07,CT-0332-01,New - Direct,P1-T3,618030.0,618030.0
+C0333,Rosewood Call Center,2025-12,CT-0333-01,Pilot started,P3-T2,0.0,0.0
+C0334,Birchwood Orthopedics,2025-08,CT-0334-01,Pilot started,P1-T2,0.0,0.0
+C0334,Birchwood Orthopedics,2026-02,CT-0334-02,New - Pilot conversion,P1-T2,591365.88,591365.88
+C0335,Golden State Home Security Sales,2026-06,CT-0335-01,Pilot started,P3-T2,0.0,0.0
+C0335,Golden State Home Security Sales,2026-09,CT-0335-01,Pilot not converted,P3-T2,0.0,0.0
+C0336,Meadowbrook Urgent Care,2026-08,CT-0336-01,New - Direct,P1-T3,1373359.13,1373359.13
+C0337,Juniper Cardiology Associates,2026-02,CT-0337-01,Pilot started,P1-T2,0.0,0.0
+C0337,Juniper Cardiology Associates,2026-05,CT-0337-02,New - Pilot conversion,P1-T2,466545.6,466545.6
+C0338,Sacramento Call Center,2026-03,CT-0338-01,New - Direct,P3-UB,276638.92,276638.92
+C0339,Pacific Cardiology Associates,2025-01,CT-0339-01,Pilot started,P1-T2,0.0,0.0
+C0339,Pacific Cardiology Associates,2025-07,CT-0339-02,New - Pilot conversion,P1-T1,582820.92,582820.92
+C0339,Pacific Cardiology Associates,2026-08,CT-0339-03,Expansion,P1-T1,201651.12,784472.04
+C0340,Parkside Estate Planning Attorneys,2026-09,CT-0340-01,Pilot started,P2-T2,0.0,0.0
+C0341,Willow Creek Pediatrics,2025-07,CT-0341-01,New - Direct,P1-UB,118500.14,118500.14
+C0343,Hampton Insurance Agency,2026-04,CT-0343-01,New - Direct,P3-UB,415777.21,415777.21
+C0344,Valley Auto Group,2024-09,CT-0344-01,New - Direct,P3-T3,582336.0,582336.0
+C0345,Valley Insurance Agency,2025-01,CT-0345-01,Pilot started,P3-T2,0.0,0.0
+C0345,Valley Insurance Agency,2026-01,CT-0345-02,New - Pilot conversion,P3-T1,22226.4,22226.4
+C0346,Meadowbrook Customer Support Center,2025-12,CT-0346-01,Pilot started,P3-T2,0.0,0.0
+C0346,Meadowbrook Customer Support Center,2026-03,CT-0346-01,Pilot not converted,P3-T2,0.0,0.0
+C0347,Rosewood Estate Planning Attorneys,2026-03,CT-0347-01,New - Direct,P2-T3,281209.5,281209.5
+C0348,Juniper Legal Associates,2026-02,CT-0348-01,Pilot started,P2-T2,0.0,0.0
+C0348,Juniper Legal Associates,2026-05,CT-0348-01,Pilot not converted,P2-T2,0.0,0.0
+C0349,Liberty Dermatology,2026-05,CT-0349-01,New - Direct,P1-UB,265794.96,265794.96
+C0350,Rosewood Cardiology Associates,2024-10,CT-0350-01,Pilot started,P1-T2,0.0,0.0
+C0350,Rosewood Cardiology Associates,2025-10,CT-0350-02,New - Pilot conversion,P1-T1,86034.96,86034.96
+C0351,Canyon Dental Group,2026-04,CT-0351-01,Pilot started,P1-T2,0.0,0.0
+C0351,Canyon Dental Group,2026-07,CT-0351-02,New - Pilot conversion,P1-T1,183902.4,183902.4
+C0352,Silver Lake Family Clinic,2025-05,CT-0352-01,Pilot started,P1-T2,0.0,0.0
+C0352,Silver Lake Family Clinic,2025-11,CT-0352-02,New - Pilot conversion,P1-T1,322833.12,322833.12
+C0353,Hampton Women's Health Center,2024-06,CT-0353-01,New - Direct,P1-T3,1203685.04,1203685.04
+C0353,Hampton Women's Health Center,2026-06,CT-0353-02,Renewal,P1-T3,464397.53,1668082.56
+C0354,Redwood Medical Group,2024-10,CT-0354-01,Pilot started,P1-T2,0.0,0.0
+C0354,Redwood Medical Group,2024-12,CT-0354-02,New - Pilot conversion,P1-T1,342490.5,342490.5
+C0355,Liberty Mortgage Company,2024-08,CT-0355-01,New - Direct,P3-UB,90969.83,90969.83
+C0355,Liberty Mortgage Company,2025-08,CT-0355-01,Churn,P3-UB,-90969.83,0.0
+C0356,Meadowbrook Customer Care Center,2024-07,CT-0356-01,New - Direct,P3-T3,197856.0,197856.0
+C0356,Meadowbrook Customer Care Center,2025-07,CT-0356-02,Renewal - Contraction,P3-T3,-32745.6,165110.4
+C0356,Meadowbrook Customer Care Center,2026-07,CT-0356-03,Renewal,P3-T3,13970.88,179081.28
+C0357,Mission Women's Health Center,2024-09,CT-0357-01,Pilot started,P1-T2,0.0,0.0
+C0357,Mission Women's Health Center,2024-12,CT-0357-02,New - Pilot conversion,P1-T1,273908.25,273908.25
+C0357,Mission Women's Health Center,2025-09,CT-0357-02,Upgrade (amendment),P1-T3,55862.0,329770.25
+C0358,Glenwood Pediatrics,2024-05,CT-0358-01,New - Direct,P1-UB,648947.83,648947.83
+C0358,Glenwood Pediatrics,2025-05,CT-0358-02,Renewal - Upgrade,P1-T3,-83762.23,565185.6
+C0358,Glenwood Pediatrics,2026-05,CT-0358-03,Renewal,P1-T3,99939.48,665125.08
+C0359,Vista Customer Support Center,2026-01,CT-0359-01,New - Direct,P3-T3,219504.0,219504.0
+C0360,Jefferson Mortgage Company,2026-01,CT-0360-01,New - Direct,P3-UB,190505.27,190505.27
+C0361,Maplewood Primary Care,2024-04,CT-0361-01,Pilot started,P1-T2,0.0,0.0
+C0361,Maplewood Primary Care,2024-10,CT-0361-02,New - Pilot conversion,P1-T2,176372.28,176372.28
+C0361,Maplewood Primary Care,2025-10,CT-0361-03,Renewal - Downgrade,P1-T1,-73948.32,102423.96
+C0361,Maplewood Primary Care,2026-10,CT-0361-04,Renewal - Contraction,P1-T1,-37128.72,65295.24
+C0362,Redwood Realty Group,2024-10,CT-0362-01,New - Direct,P3-UB,402120.13,402120.13
+C0363,Fremont Call Center,2026-05,CT-0363-01,Pilot started,P3-T2,0.0,0.0
+C0364,Jefferson Urgent Care,2024-08,CT-0364-01,New - Direct,P1-T3,426020.04,426020.04
+C0365,Presidio Call Center,2025-07,CT-0365-01,New - Direct,P3-T3,946080.0,946080.0
+C0366,Pinecrest Appointment Scheduling Service,2026-06,CT-0366-01,New - Direct,P3-T3,442680.0,442680.0
+C0367,Kensington Immigration Law Office,2026-02,CT-0367-01,Pilot started,P2-T2,0.0,0.0
+C0367,Kensington Immigration Law Office,2026-04,CT-0367-02,New - Pilot conversion,P2-T1,109020.0,109020.0
+C0368,Kensington Staffing Agency,2024-11,CT-0368-01,Pilot started,P3-T2,0.0,0.0
+C0368,Kensington Staffing Agency,2025-11,CT-0368-02,New - Pilot conversion,P3-T1,169932.0,169932.0
+C0369,Rosewood Customer Support Center,2025-03,CT-0369-01,Pilot started,P3-T2,0.0,0.0
+C0369,Rosewood Customer Support Center,2025-05,CT-0369-01,Pilot not converted,P3-T2,0.0,0.0
+C0370,Alder Home Security Sales,2026-09,CT-0370-01,New - Direct,P3-UB,444004.54,444004.54
+C0371,Juniper Answering Service,2026-02,CT-0371-01,New - Direct,P3-UB,823563.79,823563.79
+C0372,Eastside Employment Law Firm,2025-01,CT-0372-01,Pilot started,P2-T2,0.0,0.0
+C0372,Eastside Employment Law Firm,2026-01,CT-0372-02,New - Pilot conversion,P2-T2,690251.76,690251.76
+C0372,Eastside Employment Law Firm,2026-03,CT-0372-03,Expansion,P2-T2,163530.72,853782.48
+C0373,Union Square Collections Agency,2026-02,CT-0373-01,Pilot started,P3-T2,0.0,0.0
+C0373,Union Square Collections Agency,2026-04,CT-0373-01,Pilot not converted,P3-T2,0.0,0.0
+C0374,Sierra Women's Health Center,2024-08,CT-0374-01,Pilot started,P1-T2,0.0,0.0
+C0374,Sierra Women's Health Center,2024-10,CT-0374-01,Pilot not converted,P1-T2,0.0,0.0
+C0375,Canyon Family Law Firm,2026-02,CT-0375-01,New - Direct,P2-UB,141807.87,141807.87
+C0376,Lakeview Cardiology Associates,2025-10,CT-0376-01,Pilot started,P1-T2,0.0,0.0
+C0376,Lakeview Cardiology Associates,2026-04,CT-0376-02,New - Pilot conversion,P1-T2,260482.56,260482.56
+C0376,Lakeview Cardiology Associates,2026-07,CT-0376-03,Expansion,P1-T2,39893.76,300376.32
+C0376,Lakeview Cardiology Associates,2026-10,CT-0376-04,Expansion,P1-T2,112641.12,413017.44
+C0377,Pacific Family Clinic,2026-04,CT-0377-01,Pilot started,P1-T2,0.0,0.0
+C0377,Pacific Family Clinic,2026-06,CT-0377-02,New - Pilot conversion,P1-T2,556761.6,556761.6
+C0378,Sunset Solar Installers,2024-08,CT-0378-01,Pilot started,P3-T2,0.0,0.0
+C0378,Sunset Solar Installers,2025-08,CT-0378-01,Pilot not converted,P3-T2,0.0,0.0
+C0379,Silver Lake Wealth Advisors,2024-02,CT-0379-01,Pilot started,P3-T2,0.0,0.0
+C0379,Silver Lake Wealth Advisors,2024-08,CT-0379-02,New - Pilot conversion,P3-T1,267540.0,267540.0
+C0379,Silver Lake Wealth Advisors,2025-08,CT-0379-03,Renewal,P3-T1,26959.8,294499.8
+C0379,Silver Lake Wealth Advisors,2026-08,CT-0379-04,Renewal - Contraction,P3-T1,-100667.04,193832.76
+C0380,Kingston Dermatology,2024-11,CT-0380-01,Pilot started,P1-T2,0.0,0.0
+C0380,Kingston Dermatology,2025-05,CT-0380-02,New - Pilot conversion,P1-T2,332295.6,332295.6
+C0381,Fairview Urgent Care,2025-03,CT-0381-01,Pilot started,P1-T2,0.0,0.0
+C0381,Fairview Urgent Care,2025-06,CT-0381-01,Pilot not converted,P1-T2,0.0,0.0
+C0382,Willow Creek Auto Group,2025-12,CT-0382-01,Pilot started,P3-T2,0.0,0.0
+C0382,Willow Creek Auto Group,2026-06,CT-0382-02,New - Pilot conversion,P3-T2,121888.8,121888.8
+C0383,Valley Pediatrics,2024-02,CT-0383-01,New - Direct,P1-T3,288426.29,288426.29
+C0383,Valley Pediatrics,2026-02,CT-0383-02,Renewal,P1-T3,117661.28,406087.56
+C0384,Pacific Wealth Advisors,2025-11,CT-0384-01,Pilot started,P3-T2,0.0,0.0
+C0384,Pacific Wealth Advisors,2026-05,CT-0384-02,New - Pilot conversion,P3-T3,416898.0,416898.0
+C0385,Juniper Dental Group,2026-02,CT-0385-01,New - Direct,P1-T3,551862.47,551862.47
+C0386,Clearwater Medical Group,2025-11,CT-0386-01,Pilot started,P1-T2,0.0,0.0
+C0386,Clearwater Medical Group,2026-01,CT-0386-02,New - Pilot conversion,P1-T1,92093.76,92093.76
+C0387,Sacramento Injury Lawyers,2024-05,CT-0387-01,Pilot started,P2-T2,0.0,0.0
+C0387,Sacramento Injury Lawyers,2024-07,CT-0387-01,Pilot not converted,P2-T2,0.0,0.0
+C0388,Del Mar Legal Associates,2025-04,CT-0388-01,Pilot started,P2-T2,0.0,0.0
+C0388,Del Mar Legal Associates,2025-10,CT-0388-02,New - Pilot conversion,P2-T2,255204.0,255204.0
+C0388,Del Mar Legal Associates,2026-10,CT-0388-03,Renewal,P2-T2,19765.8,274969.8
+C0389,Bayview Insurance Agency,2026-02,CT-0389-01,Pilot started,P3-T2,0.0,0.0
+C0389,Bayview Insurance Agency,2026-04,CT-0389-02,New - Pilot conversion,P3-T2,177219.9,177219.9
+C0390,Eastside Customer Support Center,2024-10,CT-0390-01,Pilot started,P3-T2,0.0,0.0
+C0390,Eastside Customer Support Center,2025-01,CT-0390-02,New - Pilot conversion,P3-T2,557053.2,557053.2
+C0390,Eastside Customer Support Center,2026-01,CT-0390-03,Renewal,P3-T2,252758.88,809812.08
+C0391,Elmwood Orthopedics,2024-03,CT-0391-01,Pilot started,P1-T2,0.0,0.0
+C0391,Elmwood Orthopedics,2025-03,CT-0391-02,New - Pilot conversion,P1-T1,244419.12,244419.12
+C0391,Elmwood Orthopedics,2026-03,CT-0391-03,Renewal,P1-T1,138183.36,382602.48
+C0392,Parkside Answering Service,2026-01,CT-0392-01,New - Direct,P3-T3,354246.03,354246.03
+C0393,Sunset Employment Law Firm,2026-09,CT-0393-01,Pilot started,P2-T2,0.0,0.0
+C0394,Foothill Call Center,2026-09,CT-0394-01,New - Direct,P3-UB,324146.39,324146.39
+C0395,Marina Immigration Law Office,2025-05,CT-0395-01,New - Direct,P2-UB,221149.3,221149.3
+C0396,Westlake Auto Group,2024-07,CT-0396-01,Pilot started,P3-T2,0.0,0.0
+C0396,Westlake Auto Group,2025-01,CT-0396-01,Pilot not converted,P3-T2,0.0,0.0
+C0397,Sacramento Family Clinic,2025-05,CT-0397-01,New - Direct,P1-UB,387920.44,387920.44
+C0397,Sacramento Family Clinic,2026-05,CT-0397-02,Renewal,P1-UB,105162.98,493083.42
+C0398,Birchwood Physical Therapy,2025-12,CT-0398-01,Pilot started,P1-T2,0.0,0.0
+C0398,Birchwood Physical Therapy,2026-06,CT-0398-02,New - Pilot conversion,P1-T1,181427.4,181427.4
+C0399,Clearwater Orthopedics,2026-04,CT-0399-01,New - Direct,P1-UB,259406.53,259406.53
+C0400,Meadowbrook Family Clinic,2025-04,CT-0400-01,New - Direct,P1-T3,285600.0,285600.0
+C0401,Sierra Community Hospital,2024-04,CT-0401-01,Pilot started,P1-T2,0.0,0.0
+C0401,Sierra Community Hospital,2024-07,CT-0401-02,New - Pilot conversion,P1-T1,81152.28,81152.28
+C0401,Sierra Community Hospital,2026-07,CT-0401-03,Expansion,P1-T1,18443.76,99596.04
+C0402,Ocean Orthopedics,2026-04,CT-0402-01,New - Direct,P1-T3,574869.13,574869.13
+C0403,Noe Valley Insurance Agency,2026-05,CT-0403-01,New - Direct,P3-T3,209520.0,209520.0
+C0404,Mesa Primary Care,2026-03,CT-0404-01,New - Direct,P1-UB,654040.54,654040.54
+C0405,Bayview Telesales Group,2025-12,CT-0405-01,Pilot started,P3-T2,0.0,0.0
+C0405,Bayview Telesales Group,2026-06,CT-0405-01,Pilot not converted,P3-T2,0.0,0.0
+C0406,Marina Urgent Care,2025-07,CT-0406-01,Pilot started,P1-T2,0.0,0.0
+C0406,Marina Urgent Care,2025-10,CT-0406-01,Pilot not converted,P1-T2,0.0,0.0
+C0407,Kensington Dermatology,2024-10,CT-0407-01,New - Direct,P1-UB,1181013.79,1181013.79
+C0407,Kensington Dermatology,2026-10,CT-0407-02,Renewal,P1-UB,66055.66,1247069.45
+C0408,Cedar Pediatrics,2025-01,CT-0408-01,New - Direct,P1-UB,708811.2,708811.2
+C0408,Cedar Pediatrics,2026-01,CT-0408-02,Renewal,P1-UB,193698.14,902509.34
+C0410,Union Square Eye Care Center,2025-06,CT-0410-01,New - Direct,P1-UB,148425.73,148425.73
+C0411,Cedar Solar Installers,2025-08,CT-0411-01,Pilot started,P3-T2,0.0,0.0
+C0411,Cedar Solar Installers,2025-10,CT-0411-01,Pilot not converted,P3-T2,0.0,0.0
+C0412,Oakland Law Group,2024-08,CT-0412-01,Pilot started,P2-T2,0.0,0.0
+C0412,Oakland Law Group,2024-10,CT-0412-01,Pilot not converted,P2-T2,0.0,0.0
+C0413,Clearwater Help Desk Outsourcing,2025-12,CT-0413-01,New - Direct,P3-UB,516601.96,516601.96
+C0414,Rosewood Immigration Law Office,2026-04,CT-0414-01,Pilot started,P2-T2,0.0,0.0
+C0414,Rosewood Immigration Law Office,2026-07,CT-0414-02,New - Pilot conversion,P2-T1,185883.84,185883.84
+C0416,Hillcrest Pediatrics,2026-02,CT-0416-01,Pilot started,P1-T2,0.0,0.0
+C0416,Hillcrest Pediatrics,2026-08,CT-0416-02,New - Pilot conversion,P1-T1,287187.12,287187.12
+C0417,Valley Mortgage Company,2024-09,CT-0417-01,New - Direct,P3-T3,376992.0,376992.0
+C0417,Valley Mortgage Company,2026-09,CT-0417-02,Renewal,P3-T3,67687.2,444679.2
+C0418,Willow Creek Family Clinic,2025-02,CT-0418-01,New - Direct,P1-UB,481704.67,481704.67
+C0418,Willow Creek Family Clinic,2026-02,CT-0418-02,Renewal,P1-UB,43387.26,525091.93
+C0419,Brookside Customer Care Center,2025-04,CT-0419-01,Pilot started,P3-T2,0.0,0.0
+C0419,Brookside Customer Care Center,2025-10,CT-0419-01,Pilot not converted,P3-T2,0.0,0.0
+C0420,Presidio Community Hospital,2025-05,CT-0420-01,New - Direct,P1-UB,199202.96,199202.96
+C0421,Ocean Urgent Care,2025-09,CT-0421-01,Pilot started,P1-T2,0.0,0.0
+C0421,Ocean Urgent Care,2025-11,CT-0421-02,New - Pilot conversion,P1-T2,583445.85,583445.85
+C0422,Pinecrest Law Group,2025-09,CT-0422-01,Pilot started,P2-T2,0.0,0.0
+C0422,Pinecrest Law Group,2026-03,CT-0422-02,New - Pilot conversion,P2-T2,559347.12,559347.12
+C0423,Jefferson Orthopedics,2026-05,CT-0423-01,New - Direct,P1-UB,221777.22,221777.22
+C0424,Willow Creek Solar Installers,2025-09,CT-0424-01,New - Direct,P3-T3,310080.0,310080.0
+C0425,Marina Customer Care Center,2026-05,CT-0425-01,Pilot started,P3-T2,0.0,0.0
+C0426,Foothill Dermatology,2026-09,CT-0426-01,Pilot started,P1-T2,0.0,0.0
+C0427,Glenwood Appointment Scheduling Service,2025-06,CT-0427-01,Pilot started,P3-T2,0.0,0.0
+C0427,Glenwood Appointment Scheduling Service,2026-06,CT-0427-02,New - Pilot conversion,P3-T1,169873.2,169873.2
+C0428,Bayview Family Clinic,2025-11,CT-0428-01,Pilot started,P1-T2,0.0,0.0
+C0428,Bayview Family Clinic,2026-05,CT-0428-02,New - Pilot conversion,P1-T2,675073.44,675073.44
+C0429,Alder Appointment Scheduling Service,2025-05,CT-0429-01,New - Direct,P3-UB,229396.8,229396.8
+C0430,Union Square Family Law Firm,2025-12,CT-0430-01,Pilot started,P2-T2,0.0,0.0
+C0430,Union Square Family Law Firm,2026-03,CT-0430-01,Pilot not converted,P2-T2,0.0,0.0
+C0431,Pinecrest Customer Care Center,2024-01,CT-0431-01,New - Direct,P3-T3,240464.97,240464.97
+C0431,Pinecrest Customer Care Center,2025-01,CT-0431-02,Renewal,P3-T3,146273.19,386738.16
+C0431,Pinecrest Customer Care Center,2026-01,CT-0431-03,Renewal,P3-T3,77101.2,463839.36
+C0432,Tahoe Orthopedics,2025-09,CT-0432-01,New - Direct,P1-UB,363813.18,363813.18
+C0432,Tahoe Orthopedics,2026-09,CT-0432-02,Renewal - Contraction,P1-UB,-6433.43,357379.75
+C0433,Willow Creek Eye Care Center,2025-04,CT-0433-01,Pilot started,P1-T2,0.0,0.0
+C0433,Willow Creek Eye Care Center,2025-10,CT-0433-01,Pilot not converted,P1-T2,0.0,0.0
+C0434,San Mateo Estate Planning Attorneys,2025-08,CT-0434-01,Pilot started,P2-T2,0.0,0.0
+C0434,San Mateo Estate Planning Attorneys,2025-11,CT-0434-02,New - Pilot conversion,P2-T1,40527.0,40527.0
+C0435,Lakeview Legal Associates,2026-09,CT-0435-01,New - Direct,P2-T3,403788.0,403788.0
+C0436,Canyon Insurance Agency,2026-07,CT-0436-01,Pilot started,P3-T2,0.0,0.0
+C0436,Canyon Insurance Agency,2026-10,CT-0436-02,New - Pilot conversion,P3-T2,246985.2,246985.2
+C0437,Berkeley Realty Group,2026-05,CT-0437-01,Pilot started,P3-T2,0.0,0.0
+C0439,Valley Law Group,2026-07,CT-0439-01,New - Direct,P2-UB,480810.77,480810.77
+C0441,Meadowbrook Dermatology,2024-10,CT-0441-01,Pilot started,P1-T2,0.0,0.0
+C0441,Meadowbrook Dermatology,2025-10,CT-0441-02,New - Pilot conversion,P1-T1,210290.85,210290.85
+C0442,Elmwood Physical Therapy,2026-01,CT-0442-01,Pilot started,P1-T2,0.0,0.0
+C0442,Elmwood Physical Therapy,2026-07,CT-0442-01,Pilot not converted,P1-T2,0.0,0.0
+C0443,Marina Physical Therapy,2026-08,CT-0443-01,New - Direct,P1-UB,481550.65,481550.65
+C0444,Liberty Behavioral Health,2025-04,CT-0444-01,Pilot started,P1-T2,0.0,0.0
+C0444,Liberty Behavioral Health,2025-10,CT-0444-02,New - Pilot conversion,P1-T1,185598.24,185598.24
+C0444,Liberty Behavioral Health,2026-10,CT-0444-03,Renewal,P1-T1,20182.2,205780.44
+C0445,Kingston Community Hospital,2025-01,CT-0445-01,Pilot started,P1-T2,0.0,0.0
+C0445,Kingston Community Hospital,2025-04,CT-0445-02,New - Pilot conversion,P1-T1,141401.76,141401.76
+C0445,Kingston Community Hospital,2025-06,CT-0445-03,Expansion,P1-T1,19673.28,161075.04
+C0446,Fremont Collections Agency,2026-03,CT-0446-01,New - Direct,P3-UB,1237340.84,1237340.84
+C0447,Union Square Court Reporting Services,2024-05,CT-0447-01,New - Direct,P2-UB,905446.03,905446.03
+C0447,Union Square Court Reporting Services,2026-05,CT-0447-02,Renewal,P2-UB,181428.45,1086874.48
+C0448,Orchard Eye Care Center,2026-05,CT-0448-01,Pilot started,P1-T2,0.0,0.0
+C0448,Orchard Eye Care Center,2026-08,CT-0448-02,New - Pilot conversion,P1-T3,567000.0,567000.0
+C0449,Del Mar Women's Health Center,2025-05,CT-0449-01,Pilot started,P1-T2,0.0,0.0
+C0449,Del Mar Women's Health Center,2025-11,CT-0449-02,New - Pilot conversion,P1-T1,220641.36,220641.36
+C0450,Newport Dental Group,2026-04,CT-0450-01,Pilot started,P1-T2,0.0,0.0
+C0450,Newport Dental Group,2026-07,CT-0450-02,New - Pilot conversion,P1-T1,96267.6,96267.6
+C0451,Parkside Call Center,2026-04,CT-0451-01,Pilot started,P3-T2,0.0,0.0
+C0451,Parkside Call Center,2026-06,CT-0451-01,Pilot not converted,P3-T2,0.0,0.0
+C0453,Harbor Law Group,2024-10,CT-0453-01,Pilot started,P2-T2,0.0,0.0
+C0453,Harbor Law Group,2025-04,CT-0453-02,New - Pilot conversion,P2-T1,53088.0,53088.0
+C0453,Harbor Law Group,2025-07,CT-0453-03,Expansion,P2-T1,11376.0,64464.0
+C0453,Harbor Law Group,2026-04,CT-0453-04,Renewal,P2-T1,4218.6,68682.6
+C0454,Mission Employment Law Firm,2026-01,CT-0454-01,New - Direct,P2-UB,396328.34,396328.34
+C0455,Hillcrest Customer Care Center,2024-10,CT-0455-01,Pilot started,P3-T2,0.0,0.0
+C0455,Hillcrest Customer Care Center,2025-04,CT-0455-01,Pilot not converted,P3-T2,0.0,0.0
+C0456,Fairview Customer Support Center,2025-10,CT-0456-01,Pilot started,P3-T2,0.0,0.0
+C0456,Fairview Customer Support Center,2025-12,CT-0456-01,Pilot not converted,P3-T2,0.0,0.0
+C0457,Silver Lake Immigration Law Office,2025-07,CT-0457-01,Pilot started,P2-T2,0.0,0.0
+C0457,Silver Lake Immigration Law Office,2025-10,CT-0457-02,New - Pilot conversion,P2-T2,654298.08,654298.08
+C0459,Newport Pediatrics,2026-08,CT-0459-01,Pilot started,P1-T2,0.0,0.0
+C0460,Cedar Eye Care Center,2025-06,CT-0460-01,Pilot started,P1-T2,0.0,0.0
+C0460,Cedar Eye Care Center,2025-09,CT-0460-02,New - Pilot conversion,P1-T2,539615.16,539615.16
+C0460,Cedar Eye Care Center,2026-09,CT-0460-03,Renewal,P1-T2,132804.24,672419.4
+C0461,Birchwood Customer Support Center,2024-04,CT-0461-01,New - Direct,P3-T3,254016.0,254016.0
+C0463,Fremont Orthopedics,2025-03,CT-0463-01,Pilot started,P1-T2,0.0,0.0
+C0463,Fremont Orthopedics,2025-09,CT-0463-01,Pilot not converted,P1-T2,0.0,0.0
+C0464,Valley Family Law Firm,2025-08,CT-0464-01,Pilot started,P2-T2,0.0,0.0
+C0464,Valley Family Law Firm,2026-02,CT-0464-01,Pilot not converted,P2-T2,0.0,0.0
+C0465,Willow Creek Orthopedics,2024-05,CT-0465-01,New - Direct,P1-UB,332908.61,332908.61
+C0466,Silver Lake Injury Lawyers,2025-08,CT-0466-01,Pilot started,P2-T2,0.0,0.0
+C0466,Silver Lake Injury Lawyers,2026-08,CT-0466-02,New - Pilot conversion,P2-T1,69109.2,69109.2
+C0467,Sacramento Cardiology Associates,2025-02,CT-0467-01,New - Direct,P1-T3,321300.0,321300.0
+C0468,Canyon Auto Group,2025-08,CT-0468-01,New - Direct,P3-UB,165336.23,165336.23
+C0469,Highland Collections Agency,2025-06,CT-0469-01,Pilot started,P3-T2,0.0,0.0
+C0469,Highland Collections Agency,2025-09,CT-0469-02,New - Pilot conversion,P3-T1,310075.92,310075.92
+C0469,Highland Collections Agency,2026-08,CT-0469-02,Upgrade (amendment),P3-T3,93163.4,403239.32
+C0470,Riverside Primary Care,2025-04,CT-0470-01,New - Direct,P1-UB,188085.98,188085.98
+C0470,Riverside Primary Care,2026-04,CT-0470-02,Renewal,P1-UB,21957.09,210043.07
+C0471,Alder Urgent Care,2024-10,CT-0471-01,New - Direct,P1-T3,466658.4,466658.4
+C0472,Orchard Call Center,2026-03,CT-0472-01,Pilot started,P3-T2,0.0,0.0
+C0472,Orchard Call Center,2026-06,CT-0472-02,New - Pilot conversion,P3-T3,852000.0,852000.0
+C0473,Meadowbrook Cardiology Associates,2026-03,CT-0473-01,New - Direct,P1-T3,504000.0,504000.0
+C0474,Cedar Injury Lawyers,2025-09,CT-0474-01,New - Direct,P2-UB,211631.05,211631.05
+C0475,Hampton Eye Care Center,2024-03,CT-0475-01,New - Direct,P1-UB,276463.53,276463.53
+C0475,Hampton Eye Care Center,2025-03,CT-0475-02,Renewal,P1-UB,91456.29,367919.82
+C0475,Hampton Eye Care Center,2026-03,CT-0475-03,Renewal,P1-UB,55400.21,423320.03
+C0476,Fairview Solar Installers,2026-08,CT-0476-01,Pilot started,P3-T2,0.0,0.0
+C0477,Golden State Physical Therapy,2026-05,CT-0477-01,New - Direct,P1-T3,565488.0,565488.0
+C0478,Brookside Family Law Firm,2025-02,CT-0478-01,New - Direct,P2-UB,152062.79,152062.79
+C0479,Ironwood Collections Agency,2026-02,CT-0479-01,Pilot started,P3-T2,0.0,0.0
+C0480,Clearwater Law Group,2026-04,CT-0480-01,Pilot started,P2-T2,0.0,0.0
+C0480,Clearwater Law Group,2026-10,CT-0480-02,New - Pilot conversion,P2-T1,73375.2,73375.2
+C0481,Redwood Court Reporting Services,2025-10,CT-0481-01,New - Direct,P2-UB,175133.63,175133.63
+C0481,Redwood Court Reporting Services,2026-10,CT-0481-02,Renewal,P2-UB,-4883.56,170250.07
+C0482,Jefferson Auto Group,2024-01,CT-0482-01,Pilot started,P3-T2,0.0,0.0
+C0482,Jefferson Auto Group,2024-03,CT-0482-01,Pilot not converted,P3-T2,0.0,0.0
+C0483,Laurel Telesales Group,2025-08,CT-0483-01,New - Direct,P3-UB,61036.51,61036.51
+C0484,Hampton Medical Group,2025-12,CT-0484-01,Pilot started,P1-T2,0.0,0.0
+C0484,Hampton Medical Group,2026-02,CT-0484-02,New - Pilot conversion,P1-T1,263608.32,263608.32
+C0484,Hampton Medical Group,2026-07,CT-0484-03,Expansion,P1-T1,65031.12,328639.44
+C0485,Meadowbrook Realty Group,2026-06,CT-0485-01,New - Direct,P3-UB,2211483.42,2211483.42
+C0486,Orchard Estate Planning Attorneys,2025-07,CT-0486-01,Pilot started,P2-T2,0.0,0.0
+C0486,Orchard Estate Planning Attorneys,2026-01,CT-0486-01,Pilot not converted,P2-T2,0.0,0.0
+C0487,Mesa Court Reporting Services,2025-08,CT-0487-01,Pilot started,P2-T2,0.0,0.0
+C0487,Mesa Court Reporting Services,2025-11,CT-0487-01,Pilot not converted,P2-T2,0.0,0.0
+C0488,Golden State Family Law Firm,2024-02,CT-0488-01,New - Direct,P2-T3,636421.56,636421.56
+C0489,Foothill Behavioral Health,2024-07,CT-0489-01,Pilot started,P1-T2,0.0,0.0
+C0489,Foothill Behavioral Health,2025-01,CT-0489-02,New - Pilot conversion,P1-T1,50490.0,50490.0
+C0490,Seaside Primary Care,2025-03,CT-0490-01,New - Direct,P1-UB,158392.99,158392.99
+C0490,Seaside Primary Care,2026-03,CT-0490-01,Churn,P1-UB,-158392.99,0.0
+C0491,Cedar Call Center,2026-08,CT-0491-01,Pilot started,P3-T2,0.0,0.0
+C0491,Cedar Call Center,2026-10,CT-0491-01,Pilot not converted,P3-T2,0.0,0.0
+C0492,Canyon Appointment Scheduling Service,2025-01,CT-0492-01,Pilot started,P3-T2,0.0,0.0
+C0492,Canyon Appointment Scheduling Service,2025-04,CT-0492-02,New - Pilot conversion,P3-T1,553014.0,553014.0
+C0492,Canyon Appointment Scheduling Service,2025-06,CT-0492-02,Upgrade (amendment),P3-T2,470250.0,1023264.0
+C0492,Canyon Appointment Scheduling Service,2025-12,CT-0492-02,Upgrade (amendment),P3-T3,-304095.0,719169.0
+C0493,Cedar Physical Therapy,2026-02,CT-0493-01,Pilot started,P1-T2,0.0,0.0
+C0493,Cedar Physical Therapy,2026-04,CT-0493-01,Pilot not converted,P1-T2,0.0,0.0
+C0494,Laurel Medical Group,2025-07,CT-0494-01,Pilot started,P1-T2,0.0,0.0
+C0494,Laurel Medical Group,2025-10,CT-0494-01,Pilot not converted,P1-T2,0.0,0.0
+C0495,Noe Valley Dental Group,2026-08,CT-0495-01,New - Direct,P1-T3,741726.96,741726.96
+C0496,Canyon Call Center,2026-07,CT-0496-01,New - Direct,P3-UB,509333.22,509333.22
+C0497,Clearwater Telesales Group,2025-07,CT-0497-01,Pilot started,P3-T2,0.0,0.0
+C0497,Clearwater Telesales Group,2025-09,CT-0497-02,New - Pilot conversion,P3-T1,441964.32,441964.32
+C0497,Clearwater Telesales Group,2025-11,CT-0497-03,Expansion,P3-T1,70662.96,512627.28
+C0497,Clearwater Telesales Group,2026-04,CT-0497-02,Upgrade (amendment),P3-T2,454860.0,967487.28
+C0498,Valley Women's Health Center,2026-02,CT-0498-01,New - Direct,P1-T3,530978.04,530978.04
+C0499,Eastside Community Hospital,2025-02,CT-0499-01,New - Direct,P1-T3,337959.96,337959.96
+C0500,Granite Legal Group,2026-02,CT-0500-01,New,P2-T2,266880.0,266880.0

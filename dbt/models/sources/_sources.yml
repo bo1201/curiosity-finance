@@ -1,0 +1,134 @@
+version: 2
+
+sources:
+  - name: raw_netsuite
+    schema: raw_netsuite
+    description: "NetSuite SuiteAnalytics Connect replica (transaction, transactionline, transactionaccountingline, ...)"
+    tables:
+      - name: account
+      - name: accountingperiod
+      - name: classification
+      - name: customer
+      - name: department
+      - name: employee
+      - name: entity
+      - name: subsidiary
+      - name: transaction
+      - name: transactionaccountingline
+      - name: transactionline
+      - name: vendor
+  - name: netsuite_reports
+    schema: netsuite_reports
+    description: "Saved searches and subledger reports exported from NetSuite"
+    tables:
+      - name: journal_entries
+      - name: trial_balance_monthly
+      - name: chart_of_accounts
+      - name: departments
+      - name: customers
+      - name: vendors
+      - name: products
+      - name: price_book
+      - name: ar_invoices
+      - name: ar_invoice_lines
+      - name: ar_receipts
+      - name: customer_deposits
+      - name: research_grants
+      - name: ap_bills
+      - name: purchase_orders
+      - name: vendor_deposits
+      - name: revenue_schedule
+      - name: billing_schedule
+      - name: unbilled_schedule
+      - name: prepaid_schedule
+      - name: fixed_asset_register
+      - name: inventory_movements
+      - name: hardware_shipments
+      - name: sales_tax_returns
+      - name: tax_payments
+  - name: raw_salesforce
+    schema: raw_salesforce
+    description: "CRM / CPQ: contracts, order lines, amendments, ARR movements"
+    tables:
+      - name: contracts
+      - name: contract_lines
+      - name: contract_amendments
+      - name: contract_templates
+      - name: arr_movements
+  - name: raw_product
+    schema: raw_product
+    description: "Product usage platform: encounter usage by customer"
+    tables:
+      - name: usage_statements
+  - name: raw_ramp
+    schema: raw_ramp
+    description: "Ramp card program: transactions, statements, funds"
+    tables:
+      - name: ramp_transactions
+      - name: ramp_statements
+      - name: ramp_funds
+  - name: raw_payroll
+    schema: raw_payroll
+    description: "Rippling payroll and benefits"
+    tables:
+      - name: employees
+      - name: salary_bands
+      - name: payroll_register
+      - name: payroll_register_by_employee
+      - name: payroll_tax_benefit_rates
+      - name: benefit_census
+      - name: benefit_provider_invoices
+      - name: wa_payroll_tax_filings
+  - name: raw_carta
+    schema: raw_carta
+    description: "Carta: cap table, grants, vesting, 409A, ASC 718 expense"
+    tables:
+      - name: equity_share_classes
+      - name: equity_stakeholders
+      - name: equity_option_grants
+      - name: equity_vesting_schedule
+      - name: equity_409a_valuations
+      - name: equity_black_scholes_assumptions
+      - name: equity_sbc_expense
+      - name: equity_sbc_cost_table
+      - name: equity_exercises
+  - name: raw_bank
+    schema: raw_bank
+    description: "Bank and investment custodian feeds"
+    tables:
+      - name: bank_statement
+      - name: bank_statement_month_end_balances
+      - name: bank_statement_customer_deposits
+      - name: investment_statements
+  - name: raw_vendor_portals
+    schema: raw_vendor_portals
+    description: "Vendor dashboards and statements"
+    tables:
+      - name: compute_usage
+      - name: gcp_commitment_statement
+      - name: vendor_drawdown_reports
+      - name: vendor_statements_skydial
+      - name: legal_fee_estimates
+      - name: consulting_timesheets
+      - name: partner_portal_submissions
+  - name: raw_partners
+    schema: raw_partners
+    description: "Partner agreements, rate schedule, include list, attribution and the fee calculation"
+    tables:
+      - name: partner_agreements
+      - name: partner_rate_schedule
+      - name: partner_include_list
+      - name: customer_partner_attribution
+      - name: partner_fee_calculation
+  - name: close_support
+    schema: close_support
+    description: "Spreadsheets accounting maintains for the close"
+    tables:
+      - name: lease_terms
+      - name: lease_schedule
+      - name: loan_amortization_schedule
+      - name: tax_provision_workpaper
+      - name: inventory_count_2026_10_31
+      - name: fixed_asset_additions_proposal
+      - name: recurring_vendor_expectations
+      - name: control_checks_catalog

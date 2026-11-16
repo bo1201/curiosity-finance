@@ -1,0 +1,51 @@
+# Manual: load the warehouse into MotherDuck or Snowflake and build dbt there.
+# Needs repository secrets (Settings > Secrets and variables > Actions):
+#   MotherDuck: MOTHERDUCK_TOKEN
+#   Snowflake:  SNOWFLAKE_ACCOUNT, SNOWFLAKE_USER, SNOWFLAKE_PASSWORD (optional: SNOWFLAKE_ROLE, SNOWFLAKE_WAREHOUSE)
+name: deploy
+
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "Warehouse"
+        type: choice
+        options: [motherduck, snowflake]
+        default: motherduck
+      close_date:
+        description: "Month-end being closed (YYYY-MM-DD)"
+        default: "2026-10-31"
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      DBT_TARGET: ${{ inputs.target }}
+      CLOSE_DATE: ${{ inputs.close_date }}
+      MOTHERDUCK_TOKEN: ${{ secrets.MOTHERDUCK_TOKEN }}
+      MOTHERDUCK_DATABASE: curiosity
+      SNOWFLAKE_ACCOUNT: ${{ secrets.SNOWFLAKE_ACCOUNT }}
+      SNOWFLAKE_USER: ${{ secrets.SNOWFLAKE_USER }}
+      SNOWFLAKE_PASSWORD: ${{ secrets.SNOWFLAKE_PASSWORD }}
+      SNOWFLAKE_ROLE: ${{ secrets.SNOWFLAKE_ROLE || 'ACCOUNTADMIN' }}
+      SNOWFLAKE_WAREHOUSE: ${{ secrets.SNOWFLAKE_WAREHOUSE || 'COMPUTE_WH' }}
+      SNOWFLAKE_DATABASE: CURIOSITY
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          if [ "${{ inputs.target }}" = "snowflake" ]; then pip install -r requirements-snowflake.txt; fi
+      - name: Load ${{ inputs.target }}
+        run: python load/load.py --target ${{ inputs.target }}
+      - name: dbt build on ${{ inputs.target }}
+        working-directory: dbt
+        run: |
+          dbt build --profiles-dir . --target ${{ inputs.target }} --vars "{close_date: '${CLOSE_DATE}'}"
+      - name: Close report
+        if: always()
+        run: python ci/control_check_report.py

@@ -1,0 +1,2 @@
+lease_id,lessor,premises,classification,commencement_date,term_months,base_monthly_rent,annual_escalation,payment_timing,incremental_borrowing_rate,initial_lease_liability,initial_rou_asset,straight_line_monthly_cost
+LEASE-001,Mission Bay Office Leasing,"HQ - 4th floor, Mission Bay, San Francisco",Operating lease (ASC 842),2024-01-01,60,28000.0,0.03,Monthly in advance,0.07,1504029.97,1504029.97,29731.16
