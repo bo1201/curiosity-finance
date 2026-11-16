@@ -162,13 +162,14 @@ def build_tb(wb, con, period):
 
 AGING = [("Current", "Current"), ("1-30", "1-30 Days"), ("31-60", "31-60 Days"),
          ("61-90", "61-90 Days"), ("91-120", "91-120 Days"), ("Over 120", "Over 120 Days")]
+BREAKS = ("In GL, not in support", "In support, not in GL", "GL and support differ")
 ROLL_LABELS = {
     "Billing": "Invoices billed", "CashReceipts": "Cash receipts", "AP": "Vendor bills", "AP Payment": "Vendor payments",
     "Accrual": "Accruals and reversals", "RevRec": "Revenue recognition", "Recurring": "Recurring entries (amortization / depreciation)",
     "Manual": "Manual journal entries", "Payroll": "Payroll", "Bank": "Bank entries", "Investments": "Investment activity",
     "Inventory": "Inventory relief (shipments)", "Ramp": "Ramp card sync", "Opening Balance": "Opening balance entry",
 }
-BREAKS = ("In GL, not in support", "In support, not in GL", "GL and support differ")
+PASS, FAIL = "✅ Pass", "❌ Fail"
 
 
 def _val(v):
@@ -179,31 +180,43 @@ def _val(v):
     return v.date() if hasattr(v, "date") and callable(v.date) and not isinstance(v, date) else v
 
 
-def _data_tab(wb, name, heading, labels, widths, rows, money_cols, date_cols=()):
-    ws = wb.create_sheet(name)
-    title(ws, heading, len(labels), "Source data - the only typed-in values in this reconciliation; the recon tab is all formulas.")
-    header(ws, 3, labels, widths)
-    for i, row in enumerate(rows, start=4):
-        for c, v in enumerate(row, start=1):
-            ws.cell(row=i, column=c, value=v)
-    last = max(3 + len(rows), 4)
-    fmt(ws, 4, last, money_cols, MONEY)
-    fmt(ws, 4, last, date_cols, DATE)
-    ws.freeze_panes = "A4"
-    ws.auto_filter.ref = f"A3:{get_column_letter(len(labels))}{last}"
-    return ws, last
+def checks_for(con, accts):
+    """Control checks whose catalog 'account' covers any of these accounts (e.g. '1100 / 2200', '2100-2130', 'All')."""
+    import re
+    out = []
+    for cid, acct, control, what in con.sql("select check_id, account, control, what_it_tests from close_support.control_checks_catalog order by check_id").fetchall():
+        nums = set(re.findall(r"\d{4}", acct or ""))
+        for lo, hi in re.findall(r"(\d{4})-(\d{4})", acct or ""):
+            nums |= {a for a in accts if lo <= a <= hi}
+        if (acct or "").strip() == "All" or nums & set(accts):
+            out.append((cid, acct, control, what))
+    return out
+
+
+def check_rows(con, cid):
+    """Exception rows of one check (dbt store_failures tables cc_<id>, cc_<id>_2 ...). None = not run."""
+    have = {t for (t,) in con.sql("select table_name from information_schema.tables where table_schema = 'control_check_results'").fetchall()}
+    base = "cc_" + cid.lower().replace("-", "_")
+    tables = sorted(t for t in have if t == base or t.startswith(base + "_"))
+    if not tables:
+        return None, None
+    cols, rows = None, []
+    for t in tables:
+        df = con.sql(f"select * from control_check_results.{t}").df()
+        cols = cols or list(df.columns)
+        rows += [[_val(x) for x in r] for r in df.itertuples(index=False)]
+    return cols, rows
 
 
 def build_recon_tab(wb, con, model, tab, accounts):
-    """Formula-driven account reconciliation.
+    """Account reconciliation workbook tabs:
 
-    Data tabs (source extracts, the only typed-in values):
-      '<code> Invoice Summary' (AR) or '<code> Support Detail'   subledger / support rows
-      '<code> GL Data'                                           trial balance + GL balance by vendor / customer
-    Recon tab (formulas): face (GL vs schedule), reconciling items, unexplained, status, and the supporting schedule
-    - AR: aging by customer (SUMIFS by bucket on the invoice summary), others: one row per vendor (SUMIFS) - with the
-    GL by vendor and the difference wherever the recon matches GL to support by vendor.
-    Returns ({account: summary row}, [(item row, account)]) for the Close Summary / proposed AJEs.
+      <tab> (face)            roll-forward, control checks (pass / fail), reconciliation (GL vs schedule, reconciling
+                              items, unexplained, status), reviewer notes
+      <code> AR Aging         (AR) customer subtotals + invoices; days past due and aging buckets are formulas
+      <code> Schedule         (others) vendor subtotals + support lines, GL by vendor and difference
+      <code> Control Checks   exception detail behind every check on the face
+    Returns ({account: summary row}, [(item row, account)]).
     """
     code = tab.split(" ")[0]
     ar = model == "recon_1100_accounts_receivable"
@@ -212,60 +225,157 @@ def build_recon_tab(wb, con, model, tab, accounts):
     names = dict(con.sql("select account, account_name from netsuite_reports.chart_of_accounts").fetchall())
     gl_tb = dict(con.sql("select account, gl_balance from recon.recon_status").fetchall())
     accts = sorted(set(rows.account) | set(accounts))
-    ws = wb.create_sheet(tab)
-    T = q(tab)
-    CLOSE = f"{T}!$H$2"
-
-    # ---------------- data tabs
-    src = rows[rows.section == "SOURCE"]
-    sup_name = f"{code} Invoice Summary" if ar else f"{code} Support Detail"
-    S = q(sup_name)
-    if ar:
-        inv = con.sql(f"""
-            with paid as (select invoice_id, sum(amount) as paid from netsuite_reports.ar_receipts
-                          where receipt_date <= date '{CLOSE_DATE_SQL}' and invoice_id is not null group by 1)
-            select '1100', i.customer_name, i.invoice_id, i.doc_type, i.invoice_date, i.due_date, i.amount, coalesce(p.paid, 0)
-            from netsuite_reports.ar_invoices i left join paid p using (invoice_id)
-            where i.invoice_date <= date '{CLOSE_DATE_SQL}' and abs(i.amount - coalesce(p.paid, 0)) > 0.005
-            union all
-            select '1100', customer_name, receipt_id, 'UNAPPLIED RECEIPT', receipt_date, receipt_date, -amount, 0
-            from netsuite_reports.ar_receipts where receipt_date <= date '{CLOSE_DATE_SQL}' and invoice_id is null
-            order by 2, 5, 3""").fetchall()
-        sws, s_last = _data_tab(wb, sup_name, f"Invoice Summary - open AR at the close (NetSuite AR subledger)",
-                                ["Account", "Customer", "Invoice", "Type", "Invoice Date", "Due Date", "Invoice Amount",
-                                 "Paid to Date", "Open Amount", "Days Past Due", "Aging Bucket"],
-                                [10, 38, 13, 13, 13, 13, 16, 16, 16, 12, 13], [list(r) for r in inv], [7, 8, 9], [5, 6])
-        for i in range(4, 4 + len(inv)):
-            sws[f"I{i}"] = f"=G{i}-H{i}"
-            sws[f"J{i}"] = f"={CLOSE}-F{i}"
-            sws[f"K{i}"] = (f'=IF(J{i}<=0,"Current",IF(J{i}<=30,"1-30",IF(J{i}<=60,"31-60",'
-                            f'IF(J{i}<=90,"61-90",IF(J{i}<=120,"91-120","Over 120")))))')
-        AMT, KEYC = "I", "B"
-    else:
-        data = [[r.account, _val(r.key), _val(r.reference), _val(r.item_date), _val(r.description), _val(r.detail), _val(r.amount)]
-                for r in src.itertuples(index=False)]
-        _data_tab(wb, sup_name, f"Support Detail - {tab} (balance per source)",
-                  ["Account", "Vendor / Party", "Reference", "Date", "Description", "Detail", "Amount"],
-                  [10, 34, 22, 12, 60, 36, 18], data, [7], [4])
-        AMT, KEYC = "G", "B"
-    glr = rows[rows.section == "GL"]
-    gl_rows = [[a, "Trial balance", "", float(gl_tb.get(a) or 0)] for a in accts]
-    # roll-forward: beginning balance (prior month-end) + this month's GL activity by source
-    acct_list = ",".join(f"'{x}'" for x in accts)
     period = CLOSE_DATE_SQL[:7]
-    gl_rows += [[x, "Beginning balance", "", float(b)] for x, b in con.sql(
-        f"select account, beginning_balance from netsuite_reports.trial_balance_monthly where period = '{period}' and account in ({acct_list})").fetchall()]
+    acct_list = ",".join(f"'{x}'" for x in accts)
+    begin = dict(con.sql(f"select account, beginning_balance from netsuite_reports.trial_balance_monthly where period = '{period}' and account in ({acct_list})").fetchall())
     activity = con.sql(f"""select account, source, round(sum(debit - credit), 2) from netsuite_reports.journal_entries
                            where period = '{period}' and account in ({acct_list}) group by 1, 2 order by 1, 2""").fetchall()
-    gl_rows += [[x, "Activity", src_name, float(amt)] for x, src_name, amt in activity]
-    gl_rows += [[r.account, "By vendor", _val(r.key), _val(r.amount)] for r in glr.itertuples(index=False)]
-    G = q(f"{code} GL Data")
-    _data_tab(wb, f"{code} GL Data", f"GL Data - {tab} (NetSuite trial balance and GL balance by vendor / customer)",
-              ["Account", "Basis", "Vendor / Party", "Amount"], [10, 16, 40, 18], gl_rows, [4])
+    src = rows[rows.section == "SOURCE"]
+    glr = rows[rows.section == "GL"]
 
-    # ---------------- recon tab
-    title(ws, f"{tab} - Account Reconciliation", 10, head)
-    for c, w in zip("ABCDEFGHIJ", [40, 26, 16, 44, 16, 18, 30, 16, 16, 16]):
+    face = wb.create_sheet(tab)
+    F = q(tab)
+    sched_name = f"{code} AR Aging" if ar else f"{code} Schedule"
+    sched = wb.create_sheet(sched_name)
+    SCH = q(sched_name)
+    chk_name = f"{code} Control Checks"
+    chk = wb.create_sheet(chk_name)
+    CHK = q(chk_name)
+
+    # ================= supporting schedule tab (one block per account)
+    title(sched, f"{sched_name} - {CLOSE_DATE_SQL}", 14 if ar else 8,
+          "Subtotal per customer / vendor (bold) with its lines below; subtotals, totals and differences are formulas.")
+    sched_tot, vendor_diff = {}, {}
+    r = 3
+    for a in accts:
+        s_a = src[src.account == a]
+        gl_by = {k: float(v) for k, v in zip(glr[glr.account == a].key, glr[glr.account == a].amount)}
+        matched = bool(gl_by) and model != "recon_1250_2200_contract_balances"
+        keys = sorted(set(s_a.key.dropna()) | (set(gl_by) if matched else set()))
+        r += 1
+        sched.cell(row=r, column=1, value=f"Account {a} - {names.get(a, '')}").font = Font(bold=True, size=12, color=NAVY)
+        r += 1
+        if ar:
+            labels = ["Customer / Invoice", "Invoice Date", "Due Date", "Type", "Days Past Due", "Total"] + [l for _, l in AGING] + ["Per GL", "Difference"]
+            header(sched, r, labels, [42, 13, 13, 14, 11, 16, 15, 15, 15, 15, 15, 15, 16, 16])
+            amt_col, ncol = "F", 14
+        else:
+            labels = ["Vendor / Party", "Reference", "Date", "Description", "Detail", "Amount"] + (["Per GL", "Difference"] if matched else [])
+            header(sched, r, labels, [38, 24, 12, 56, 34, 17, 17, 17])
+            amt_col, ncol = "F", len(labels)
+        first = r + 1
+        group_rows = []
+        for k in keys:
+            lines = s_a[s_a.key == k]
+            r += 1
+            gr = r
+            sched.cell(row=gr, column=1, value=k).font = Font(bold=True)
+            for c in range(1, ncol + 1):
+                sched.cell(row=gr, column=c).fill = PatternFill("solid", fgColor=LIGHT)
+            for _, d in lines.iterrows():
+                r += 1
+                sched.row_dimensions[r].outline_level = 1
+                if ar:
+                    import re
+                    sched.cell(row=r, column=1, value=_val(d.reference)).alignment = Alignment(indent=2)
+                    sched.cell(row=r, column=2, value=_val(d.item_date)).number_format = DATE
+                    m = re.search(r"due (\d{4}-\d{2}-\d{2})", d.description or "")
+                    if m:
+                        sched.cell(row=r, column=3, value=date.fromisoformat(m.group(1))).number_format = DATE
+                    sched.cell(row=r, column=4, value=(d.description or "").split(" ")[0].replace("_", " ").title())
+                    sched[f"E{r}"] = f"={F}!$H$2-C{r}"
+                    sched[f"F{r}"] = _val(d.amount)
+                    bounds = [("Current", None, 0), ("1-30", 0, 30), ("31-60", 30, 60), ("61-90", 60, 90), ("91-120", 90, 120), ("Over 120", 120, None)]
+                    for col, (_, lo, hi) in zip("GHIJKL", bounds):
+                        cond = (f"E{r}<={hi}" if lo is None else f"E{r}>{lo}" if hi is None else f"AND(E{r}>{lo},E{r}<={hi})")
+                        sched[f"{col}{r}"] = f"=IF({cond},F{r},0)"
+                else:
+                    sched.cell(row=r, column=2, value=_val(d.reference)).alignment = Alignment(indent=1)
+                    sched.cell(row=r, column=3, value=_val(d.item_date)).number_format = DATE
+                    sched.cell(row=r, column=4, value=_val(d.description))
+                    sched.cell(row=r, column=5, value=_val(d.detail))
+                    sched[f"F{r}"] = _val(d.amount)
+            sum_cols = "FGHIJKL" if ar else "F"
+            for col in sum_cols:
+                c = sched[f"{col}{gr}"]
+                c.value, c.font = (f"=SUM({col}{gr + 1}:{col}{r})" if r > gr else 0), Font(bold=True)
+            if matched:
+                gcol, dcol = ("M", "N") if ar else ("G", "H")
+                sched[f"{gcol}{gr}"] = gl_by.get(k, 0.0)
+                sched[f"{dcol}{gr}"] = f"={gcol}{gr}-{amt_col}{gr}"
+                sched[f"{dcol}{gr}"].font = Font(bold=True)
+                vendor_diff[(a, k)] = f"{SCH}!{dcol}{gr}"
+            group_rows.append(gr)
+        last = r
+        r += 1
+        tot = r
+        sched.cell(row=tot, column=1, value="Total AR per aging" if ar else "Total per supporting schedule").font = Font(bold=True)
+        tcols = ("FGHIJKL" + ("MN" if matched else "")) if ar else ("F" + ("GH" if matched else ""))
+        for col in tcols:
+            c = sched[f"{col}{tot}"]
+            c.value = ("=" + "+".join(f"{col}{x}" for x in group_rows)) if group_rows else 0
+            c.font, c.border = Font(bold=True), Border(top=Side(style="thin"), bottom=Side(style="double"))
+        if ar:
+            r += 1
+            sched.cell(row=r, column=1, value="% of total").font = Font(italic=True)
+            for col in "GHIJKL":
+                sched[f"{col}{r}"] = f'=IF($F${tot}=0,"",{col}{tot}/$F${tot})'
+                sched[f"{col}{r}"].number_format = PCT
+        fmt(sched, first, tot, range(6, ncol + 1), MONEY)
+        if last >= first:
+            box(sched, first, last, ncol)
+        sched_tot[a] = f"{SCH}!{amt_col}{tot}"
+        r += 2
+    sched.sheet_properties.outlinePr.summaryBelow = False
+    sched.freeze_panes = "B4"
+
+    # ================= control check detail tab
+    checks = checks_for(con, accts)
+    title(chk, f"{chk_name} - exception detail ({CLOSE_DATE_SQL})", 8,
+          "Every exception returned by the close control checks for this account. Each needs a disposition.")
+    chk_ranges = {}
+    r = 3
+    for cid, acct, control, what in checks:
+        cols, exc = check_rows(con, cid)
+        r += 1
+        c = chk.cell(row=r, column=1, value=f"{cid}  {control}")
+        c.font = Font(bold=True, color="FFFFFF")
+        for cc in range(1, 9):
+            chk.cell(row=r, column=cc).fill = PatternFill("solid", fgColor=NAVY)
+        r += 1
+        chk.cell(row=r, column=1, value=what).alignment = Alignment(wrap_text=True)
+        chk.merge_cells(start_row=r, start_column=1, end_row=r, end_column=8)
+        chk.row_dimensions[r].height = 30
+        if cols is None:
+            r += 1
+            chk.cell(row=r, column=1, value="(check not run in this build)").font = Font(italic=True, color="595959")
+            chk_ranges[cid] = None
+        elif not exc:
+            r += 1
+            chk.cell(row=r, column=1, value="No exceptions").font = Font(italic=True, color=GREEN_FONT)
+            chk_ranges[cid] = (r + 1, r)          # empty range
+        else:
+            r += 1
+            header(chk, r, ["#"] + [str(x) for x in cols] + ["Disposition"])
+            e1 = r + 1
+            for n, row in enumerate(exc, start=1):
+                r += 1
+                chk.cell(row=r, column=1, value=n)
+                for ci, v in enumerate(row, start=2):
+                    chk.cell(row=r, column=ci, value=v)
+                chk.cell(row=r, column=len(cols) + 2).fill = PatternFill("solid", fgColor=INPUT)
+            box(chk, e1, r, len(cols) + 2)
+            chk_ranges[cid] = (e1, r)
+        r += 2
+    chk.column_dimensions["A"].width = 6
+    for i in range(2, 13):
+        chk.column_dimensions[get_column_letter(i)].width = 22
+    chk.freeze_panes = "A4"
+
+    # ================= face
+    ws = face
+    title(ws, f"{tab} - Account Reconciliation", 8, head)
+    for c, w in zip("ABCDEFGH", [44, 30, 16, 50, 14, 18, 30, 16]):
         ws.column_dimensions[c].width = w
     ws["G2"], ws["H2"] = "Close date", date.fromisoformat(CLOSE_DATE_SQL)
     ws["H2"].number_format = DATE
@@ -278,76 +388,110 @@ def build_recon_tab(wb, con, model, tab, accounts):
     summary_rows = {a: 5 + i for i, a in enumerate(accts)}
     last_sum = 4 + len(accts)
 
-    def label_row(r, text, value=None, bold=False, top=False):
-        ws.cell(row=r, column=1, value=text).font = Font(bold=bold)
+    def money_row(r, text, value=None, bold=False, top=False, indent=0):
+        c = ws.cell(row=r, column=1, value=text)
+        c.font, c.alignment = Font(bold=bold), Alignment(indent=indent)
         if value is not None:
             c = ws.cell(row=r, column=6, value=value)
             c.number_format, c.font = MONEY, Font(bold=bold)
             if top:
                 c.border = Border(top=Side(style="thin"), bottom=Side(style="double"))
 
+    def section_title(r, text):
+        ws.cell(row=r, column=1, value=text).font = Font(bold=True, size=12, color=NAVY)
+        for cc in range(1, 9):
+            ws.cell(row=r, column=cc).border = Border(bottom=Side(style="medium", color=NAVY))
+
+    from datetime import timedelta
+    prior_end = date.fromisoformat(CLOSE_DATE_SQL).replace(day=1) - timedelta(days=1)
     item_refs = []
     r = last_sum + 2
     for a in accts:
+        sr = summary_rows[a]
         sub = rows[rows.account == a]
         items, notes = sub[sub.section == "ITEM"], sub[sub.section == "NOTE"]
-        sup_keys = sorted(k for k in src[src.account == a].key.dropna().unique())
-        gl_keys = sorted(k for k in glr[glr.account == a].key.dropna().unique())
-        matched = bool(gl_keys) and model != "recon_1250_2200_contract_balances"
-        keys = sorted(set(sup_keys) | (set(gl_keys) if matched else set()))
-        breaks = items[items.item_type.isin(BREAKS)] if matched else items.iloc[0:0]
-        others = items[~items.index.isin(breaks.index)]
-        sr = summary_rows[a]
-
         ws.merge_cells(start_row=r, start_column=1, end_row=r, end_column=8)
         c = ws.cell(row=r, column=1, value=f"Account {a} - {names.get(a, '')}")
         c.fill, c.font = PatternFill("solid", fgColor=NAVY), Font(bold=True, color="FFFFFF", size=12)
         r += 2
-        # ---- roll-forward (all formulas on the GL Data tab)
-        from datetime import timedelta
-        prior_end = date.fromisoformat(CLOSE_DATE_SQL).replace(day=1) - timedelta(days=1)
-        ws.cell(row=r, column=1, value="Roll-forward").font = Font(bold=True, color=NAVY)
+
+        # ---- 1. roll-forward
+        section_title(r, "1. Roll-forward")
         r += 1
         rf_begin = r
-        label_row(r, f"Beginning balance {prior_end:%m/%d/%Y}", f'=SUMIFS({G}!$D:$D,{G}!$A:$A,"{a}",{G}!$B:$B,"Beginning balance")', bold=True)
-        srcs = [x[1] for x in activity if x[0] == a]
-        for src_name in srcs:
+        money_row(r, f"Beginning balance {prior_end:%m/%d/%Y}", float(begin.get(a) or 0), bold=True)
+        srcs = [(s_, amt) for x, s_, amt in activity if x == a]
+        for s_, amt in srcs:
             r += 1
-            ws.cell(row=r, column=1, value=f"Add / (less): {ROLL_LABELS.get(src_name, src_name)}").alignment = Alignment(indent=2)
-            c = ws.cell(row=r, column=6, value=f'=SUMIFS({G}!$D:$D,{G}!$A:$A,"{a}",{G}!$B:$B,"Activity",{G}!$C:$C,"{src_name}")')
-            c.number_format = MONEY
+            money_row(r, f"Add / (less): {ROLL_LABELS.get(s_, s_)}", float(amt), indent=2)
         if not srcs:
             r += 1
-            ws.cell(row=r, column=1, value="No activity this month").alignment = Alignment(indent=2)
-            ws.cell(row=r, column=1).font = Font(italic=True, color="595959")
+            money_row(r, "No activity this month", indent=2)
         r += 1
         rf_end = r
-        label_row(r, f"Ending balance {date.fromisoformat(CLOSE_DATE_SQL):%m/%d/%Y} per roll-forward", f"=SUM(F{rf_begin}:F{r - 1})", bold=True, top=True)
-        r += 2
-        gl_row, sched_row, diff_row = r, r + 1, r + 2
-        label_row(gl_row, "Balance per general ledger (trial balance)", f'=SUMIFS({G}!$D:$D,{G}!$A:$A,"{a}",{G}!$B:$B,"Trial balance")')
-        chk = ws.cell(row=rf_end, column=7, value=f'=IF(ABS(F{rf_end}-F{gl_row})<0.01,"Ties to GL","Does not tie to GL")')
-        chk.font = Font(italic=True, color="595959")
-        label_row(sched_row, "Balance per supporting schedule (below)", "=0")
-        label_row(diff_row, "Difference (GL - schedule)", f"=F{gl_row}-F{sched_row}", bold=True, top=True)
-        r = diff_row + 2
-        ws.cell(row=r, column=1, value="Reconciling items").font = Font(bold=True, color=NAVY)
+        money_row(r, f"Ending balance {date.fromisoformat(CLOSE_DATE_SQL):%m/%d/%Y} per roll-forward", f"=SUM(F{rf_begin}:F{r - 1})", bold=True, top=True)
         r += 1
-        header(ws, r, ["Item", "Vendor / Party", "Reference", "Description", "", "Amount", "Proposed Adjustment / Owner"])
+        gl_row = r
+        money_row(r, "Balance per general ledger (trial balance)", float(gl_tb.get(a) or 0))
+        ws.cell(row=rf_end, column=7, value=f'=IF(ABS(F{rf_end}-F{gl_row})<0.01,"{PASS} - ties to GL","{FAIL} - does not tie to GL")').font = Font(bold=True)
+        r += 2
+
+        # ---- 2. control checks (pass / fail, counts linked to the detail tab)
+        section_title(r, "2. Control checks")
+        r += 1
+        header(ws, r, ["Check", "Control", "Accounts", "What it tests", "Exceptions", "Result", "", ""])
+        c1 = r + 1
+        for cid, acct, control, what in checks:
+            if not (set(__import__("re").findall(r"\d{4}", acct or "")) & {a} or (acct or "").strip() == "All"
+                    or any(lo <= a <= hi for lo, hi in __import__("re").findall(r"(\d{4})-(\d{4})", acct or ""))):
+                continue
+            r += 1
+            ws.cell(row=r, column=1, value=cid).font = Font(bold=True)
+            ws.cell(row=r, column=2, value=control)
+            ws.cell(row=r, column=3, value=acct)
+            ws.cell(row=r, column=4, value=what).alignment = Alignment(wrap_text=True, vertical="top")
+            rng = chk_ranges.get(cid)
+            if rng is None:
+                ws.cell(row=r, column=5, value="not run")
+                ws.cell(row=r, column=6, value="Not run")
+            else:
+                ws[f"E{r}"] = f"=COUNTA({CHK}!A{rng[0]}:A{rng[1]})" if rng[1] >= rng[0] else 0
+                ws[f"F{r}"] = f'=IF(E{r}=0,"{PASS}","{FAIL}")'
+            ws.cell(row=r, column=6).font = Font(bold=True)
+        c2 = r
+        if c2 >= c1:
+            box(ws, c1, c2, 6)
+            ws.conditional_formatting.add(f"F{c1}:F{c2}", FormulaRule(formula=[f'LEFT(F{c1},1)="✅"'], fill=PatternFill("solid", fgColor=GREEN), font=Font(color=GREEN_FONT, bold=True)))
+            ws.conditional_formatting.add(f"F{c1}:F{c2}", FormulaRule(formula=[f'LEFT(F{c1},1)="❌"'], fill=PatternFill("solid", fgColor=RED), font=Font(color=RED_FONT, bold=True)))
+            r += 1
+            ws.cell(row=r, column=1, value="Checks passed").font = Font(italic=True)
+            ws[f"F{r}"] = f'=COUNTIF(F{c1}:F{c2},"{PASS}")&" of "&COUNTA(A{c1}:A{c2})'
+        else:
+            r += 1
+            ws.cell(row=r, column=1, value="(no control checks mapped to this account)").font = Font(italic=True, color="595959")
+        r += 2
+
+        # ---- 3. reconciliation
+        section_title(r, "3. Reconciliation")
+        r += 1
+        gl_face, sched_row, diff_row = r, r + 1, r + 2
+        money_row(gl_face, "Balance per general ledger", f"=F{gl_row}")
+        money_row(sched_row, f"Balance per supporting schedule ({sched_name} tab)", f"={sched_tot[a]}")
+        money_row(diff_row, "Difference (GL - schedule)", f"=F{gl_face}-F{sched_row}", bold=True, top=True)
+        r = diff_row + 2
+        ws.cell(row=r, column=1, value="Reconciling items").font = Font(bold=True)
+        r += 1
+        header(ws, r, ["Item", "Vendor / Party", "Reference", "Description", "", "Amount", "Proposed Adjustment / Owner", ""])
         i1 = r + 1
-        break_rows = {}
-        for _, it in breaks.iterrows():
+        for _, it in items.iterrows():
             r += 1
+            k = _val(it.key)
+            linked = it.item_type in BREAKS and (a, k) in vendor_diff
             ws.cell(row=r, column=1, value=_val(it.item_type))
-            ws.cell(row=r, column=2, value=_val(it.key))
-            ws.cell(row=r, column=4, value="GL by vendor less support by vendor (schedule below)")
-            break_rows[_val(it.key)] = r
-            ws.cell(row=r, column=7).fill = PatternFill("solid", fgColor=INPUT)
-            item_refs.append((r, a))
-        for _, it in others.iterrows():
-            r += 1
-            for col, v in zip((1, 2, 3, 4, 6), (it.item_type, it.key, it.reference, it.description, it.amount)):
-                ws.cell(row=r, column=col, value=_val(v))
+            ws.cell(row=r, column=2, value=k)
+            ws.cell(row=r, column=3, value=f"{sched_name} tab" if linked else _val(it.reference))
+            ws.cell(row=r, column=4, value="GL by vendor less schedule (difference column)" if linked else _val(it.description))
+            ws[f"F{r}"] = f"={vendor_diff[(a, k)]}" if linked else _val(it.amount)
             ws.cell(row=r, column=7).fill = PatternFill("solid", fgColor=INPUT)
             item_refs.append((r, a))
         i2 = r
@@ -359,17 +503,17 @@ def build_recon_tab(wb, con, model, tab, accounts):
             fmt(ws, i1, i2, [6], MONEY)
         r += 1
         items_row = r
-        label_row(items_row, "Total reconciling items", f"=SUM(F{i1}:F{i2})" if i2 >= i1 else "=0", bold=True, top=True)
+        money_row(items_row, "Total reconciling items", f"=SUM(F{i1}:F{i2})" if i2 >= i1 else 0, bold=True, top=True)
         unexpl_row = r + 1
-        label_row(unexpl_row, "Unexplained difference (should be 0)", f"=F{diff_row}-F{items_row}", bold=True)
+        money_row(unexpl_row, "Unexplained difference (should be 0)", f"=F{diff_row}-F{items_row}", bold=True)
         ws.cell(row=unexpl_row, column=7, value=status_formula(f"F{diff_row}", f"F{unexpl_row}", TH)).font = Font(bold=True)
         status_colors(ws, f"G{unexpl_row}", f"G{unexpl_row}")
         r = unexpl_row + 2
 
         if not notes.empty:
-            ws.cell(row=r, column=1, value="Reviewer notes (do not change the balance)").font = Font(bold=True, color=NAVY)
+            ws.cell(row=r, column=1, value="Reviewer notes (do not change the balance)").font = Font(bold=True)
             r += 1
-            header(ws, r, ["Finding", "Vendor / Party", "Reference", "Description", "", "Amount", ""])
+            header(ws, r, ["Finding", "Vendor / Party", "Reference", "Description", "", "Amount", "", ""])
             n1 = r + 1
             for _, it in notes.iterrows():
                 r += 1
@@ -379,89 +523,20 @@ def build_recon_tab(wb, con, model, tab, accounts):
             fmt(ws, n1, r, [6], MONEY)
             r += 2
 
-        # ---------------- supporting schedule (formulas on the data tabs)
-        crit = f'{S}!$A:$A,"{a}"'
-        glcrit = f'{G}!$A:$A,"{a}",{G}!$B:$B,"By vendor"'
-        if ar:
-            ws.cell(row=r, column=1, value="AR aging schedule by customer (from the Invoice Summary)").font = Font(bold=True, color=NAVY)
-            r += 1
-            labels = ["Customer", "Total"] + [lab for _, lab in AGING] + (["Per GL", "Difference"] if matched else [])
-            header(ws, r, labels)
-            k1 = r + 1
-            for k in keys:
-                r += 1
-                ws.cell(row=r, column=1, value=k)
-                ws[f"B{r}"] = f"=SUMIFS({S}!${AMT}:${AMT},{crit},{S}!${KEYC}:${KEYC},$A{r})"
-                for col, (bucket, _) in zip("CDEFGH", AGING):
-                    ws[f"{col}{r}"] = f'=SUMIFS({S}!${AMT}:${AMT},{crit},{S}!${KEYC}:${KEYC},$A{r},{S}!$K:$K,"{bucket}")'
-                if matched:
-                    ws[f"I{r}"] = f"=SUMIFS({G}!$D:$D,{glcrit},{G}!$C:$C,$A{r})"
-                    ws[f"J{r}"] = f"=I{r}-B{r}"
-            k2 = r
-            r += 1
-            tot = r
-            ws.cell(row=tot, column=1, value="Total AR per aging").font = Font(bold=True)
-            for col in "BCDEFGH" + ("IJ" if matched else ""):
-                c = ws[f"{col}{tot}"]
-                c.value, c.font = f"=SUM({col}{k1}:{col}{k2})", Font(bold=True)
-                c.border = Border(top=Side(style="thin"), bottom=Side(style="double"))
-            r += 1
-            ws.cell(row=r, column=1, value="% of total").font = Font(italic=True)
-            for col in "CDEFGH":
-                ws[f"{col}{r}"] = f'=IF($B${tot}=0,"",{col}{tot}/$B${tot})'
-                ws[f"{col}{r}"].number_format = PCT
-            fmt(ws, k1, tot, range(2, 11), MONEY)
-            box(ws, k1, k2, len(labels))
-            ws.cell(row=sched_row, column=6, value=f"=B{tot}")
-            diff_col = "J"
-        else:
-            ws.cell(row=r, column=1, value="Supporting schedule by vendor / party (from the Support Detail)").font = Font(bold=True, color=NAVY)
-            r += 1
-            labels = ["Vendor / Party", "Lines", "Per Support"] + (["Per GL", "Difference"] if matched else [])
-            header(ws, r, labels)
-            k1 = r + 1
-            for k in keys:
-                r += 1
-                ws.cell(row=r, column=1, value=k)
-                ws[f"B{r}"] = f"=COUNTIFS({crit},{S}!${KEYC}:${KEYC},$A{r})"
-                ws[f"C{r}"] = f"=SUMIFS({S}!${AMT}:${AMT},{crit},{S}!${KEYC}:${KEYC},$A{r})"
-                if matched:
-                    ws[f"D{r}"] = f"=SUMIFS({G}!$D:$D,{glcrit},{G}!$C:$C,$A{r})"
-                    ws[f"E{r}"] = f"=D{r}-C{r}"
-            k2 = r
-            r += 1
-            tot = r
-            ws.cell(row=tot, column=1, value="Total per supporting schedule").font = Font(bold=True)
-            for col in "BC" + ("DE" if matched else ""):
-                c = ws[f"{col}{tot}"]
-                c.value, c.font = (f"=SUM({col}{k1}:{col}{k2})" if k2 >= k1 else 0), Font(bold=True)
-                c.border = Border(top=Side(style="thin"), bottom=Side(style="double"))
-            fmt(ws, k1, tot, range(3, 6), MONEY)
-            if k2 >= k1:
-                box(ws, k1, k2, len(labels))
-            ws.cell(row=sched_row, column=6, value=f"=C{tot}")
-            diff_col = "E"
-        # break items = the schedule's difference for that vendor
-        for k, br in break_rows.items():
-            if k in keys:
-                kr = k1 + keys.index(k)
-                ws[f"F{br}"] = f"={diff_col}{kr}"
-                ws[f"C{br}"] = "See schedule"
-
         ws[f"A{sr}"], ws[f"B{sr}"] = a, names.get(a, "")
-        ws[f"C{sr}"] = f"=F{gl_row}"
+        ws[f"C{sr}"] = f"=F{gl_face}"
         ws[f"D{sr}"] = f"=F{sched_row}"
         ws[f"E{sr}"] = f"=C{sr}-D{sr}"
         ws[f"F{sr}"] = f"=F{items_row}"
         ws[f"G{sr}"] = f"=E{sr}-F{sr}"
         ws[f"H{sr}"] = status_formula(f"E{sr}", f"G{sr}", TH)
-        r += 3
+        r += 2
 
     fmt(ws, 5, last_sum, range(3, 8), MONEY)
     box(ws, 5, last_sum, 8)
     status_colors(ws, f"H5:H{last_sum}", "H5")
     ws.freeze_panes = "A5"
-    wb.move_sheet(ws, offset=-2)                     # recon tab first, then its data tabs
+    wb.move_sheet(face, offset=-2)
     return summary_rows, item_refs
 
 

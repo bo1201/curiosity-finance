@@ -92,10 +92,10 @@ jobs:
         run: pip install -r requirements.txt google-api-python-client google-auth
       - name: Load warehouse (DuckDB)
         run: python load/load.py
-      - name: dbt - reconciliation models
+      - name: dbt build (reconciliation models + control checks)
         working-directory: dbt
         run: |
-          dbt run --profiles-dir . --select marts recon --vars "{{close_date: '${{CLOSE_DATE}}'}}"
+          dbt build --profiles-dir . --vars "{{close_date: '${{CLOSE_DATE}}'}}"
 {WORKBOOK.format(label="Reconciliation workbook -> Google Drive", account="${{ inputs.account }}", drive=DRIVE_ENV)}      - uses: actions/upload-artifact@v4
         with:
           name: reconciliation
