@@ -62,3 +62,5 @@ models:
     description: "3000 Common Stock & APIC: equity issued per Carta + option exercise proceeds + cumulative stock-based compensation."
   - name: recon_3100_retained_earnings
     description: "3100 Retained Earnings: FY2024 closing retained earnings (opening balance entry) plus prior fiscal years' net income."
+  - name: pl_by_department
+    description: "P&L by department: close-month and fiscal-YTD activity per P&L account and department (unmapped department ids kept and flagged)."

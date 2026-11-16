@@ -234,7 +234,7 @@ jobs:
       - name: dbt - P&L models
         working-directory: dbt
         run: |
-          dbt run --profiles-dir . --select marts pl_flux pl_tieout --vars "{{close_date: '${{CLOSE_DATE}}'}}"
+          dbt run --profiles-dir . --select marts pl_flux pl_tieout pl_by_department --vars "{{close_date: '${{CLOSE_DATE}}'}}"
 {WORKBOOK.format(label="P&L workbook -> Google Drive", account=f'"{PL}"', drive=DRIVE_ENV)}      - uses: actions/upload-artifact@v4
         with:
           name: pnl-workbook

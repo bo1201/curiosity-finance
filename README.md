@@ -93,6 +93,7 @@ For each account: GL balance − source − items = unexplained difference (inve
 | `recon_<account>` (26 models) | Support detail and reconciling items per account (cash, AR aging, unbilled, contract waterfall, inventory count, prepaids, prepayments, investments, loan, fixed assets, lease, AP, Ramp, every accrual, deposits, taxes, equity, retained earnings) |
 | `pl_flux` | Every P&L account: month vs prior month, same month last year, 3-month average, YTD; flags moves > 25% and > $25K |
 | `pl_tieout` | Close-month GL activity vs the independent source (revenue schedule, usage dashboards, Carta, lease, register ...) |
+| `pl_by_department` | Close-month and YTD activity per P&L account and department (unmapped department ids flagged) |
 
 `python ci/build_close_workbook.py` (or `make workbook`) turns them into a formula-driven workbook: Close Summary linked
 to one tab per reconciliation, Trial Balance, P&L Flux, P&L Tie-out and Control Checks.
@@ -102,7 +103,7 @@ to one tab per reconciliation, Trial Balance, P&L Flux, P&L Tie-out and Control 
 | Action | What it does | Saved to Google Drive: Curiosity AI / Account Recon / YYYY-MM / |
 |---|---|---|
 | **Close - Balance Sheet** | dbt build + control checks, every account recon as its own job (its own sheet), then **one Balance Sheet tab assembled from those recon runs**: assets / liabilities / equity, one line per account with GL, per recon, difference, reconciling items, unexplained, status and a link to the account's recon sheet | one sheet per account + `Balance Sheet - Consolidated YYYY-MM` |
-| **Close - P&L** | P&L flux + tie-out | `P&L - Consolidated YYYY-MM` |
+| **Close - P&L** | income statement with flux (statement layout), P&L by department (month and YTD, departments by id grouped R&D / S&M / G&A, tied to the TB), tie-out to source | `P&L - Consolidated YYYY-MM` |
 | **Recon &lt;account&gt;** (26, e.g. *Recon 1100 AR*) | that account's reconciliation only | `<account> - Reconciliation YYYY-MM` |
 | **Publish - Data Room & Recon Templates** | company data room and blank recon templates | `Curiosity AI / Curiosity AI /` and `Curiosity AI / Recon Template / YYYY-MM /` |
 

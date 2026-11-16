@@ -569,6 +569,197 @@ def build_summary(ws, close, links, tb_total_row, flux_last, tie_last, cc_last, 
 
 
 
+# ------------------------------------------------------------------ P&L statement (flux) and P&L by department
+
+PL_SECTIONS = [  # (heading, account_type, sign to show natural amounts, total label)
+    ("REVENUE", "Revenue", -1, "Total revenue"),
+    ("COST OF REVENUE", "Cost of Revenue", 1, "Total cost of revenue"),
+    ("GROSS PROFIT", None, None, None),
+    ("OPERATING EXPENSES", "Operating Expense", 1, "Total operating expenses"),
+    ("OPERATING INCOME (LOSS)", None, None, None),
+    ("OTHER INCOME", "Other Income", -1, "Total other income"),
+    ("INCOME (LOSS) BEFORE INCOME TAXES", None, None, None),
+    ("INCOME TAX EXPENSE", "Income Tax", 1, "Total income tax expense"),
+    ("NET INCOME (LOSS)", None, None, None),
+]
+COMPUTED = {  # computed line -> (plus totals, minus totals)
+    "GROSS PROFIT": (["REVENUE"], ["COST OF REVENUE"]),
+    "OPERATING INCOME (LOSS)": (["GROSS PROFIT"], ["OPERATING EXPENSES"]),
+    "INCOME (LOSS) BEFORE INCOME TAXES": (["OPERATING INCOME (LOSS)", "OTHER INCOME"], []),
+    "NET INCOME (LOSS)": (["INCOME (LOSS) BEFORE INCOME TAXES"], ["INCOME TAX EXPENSE"]),
+}
+
+
+def write_pl_statement(ws, r, accounts, num_cols, fill_line, ncols):
+    """Statement-style P&L rows from row r+1. accounts: [(account, name, account_type)].
+    num_cols: column letters that get totals; fill_line(row, account, sign) writes one account line.
+    Returns (last row, {line label: row}, [account rows])."""
+    def label(row, text, indent=0, bold=False):
+        c = ws.cell(row=row, column=2, value=text)
+        c.font, c.alignment = Font(bold=bold), Alignment(indent=indent)
+
+    def sum_row(row, rows, double=False):
+        for col in num_cols:
+            c = ws[f"{col}{row}"]
+            c.value = ("=" + "+".join(f"{col}{x}" for x in rows)) if rows else 0
+            c.font = Font(bold=True)
+            c.border = Border(top=Side(style="thin"), bottom=Side(style="double" if double else "thin"))
+
+    at, acct_rows = {}, []
+    for heading, atype, sign, total_label in PL_SECTIONS:
+        r += 1
+        if atype is None:                                   # computed subtotal line
+            plus, minus = COMPUTED[heading]
+            label(r, heading, bold=True)
+            for col in num_cols:
+                c = ws[f"{col}{r}"]
+                c.value = "=" + "+".join(f"{col}{at[p]}" for p in plus) + "".join(f"-{col}{at[m]}" for m in minus)
+                c.font = Font(bold=True)
+                c.border = Border(top=Side(style="thin"), bottom=Side(style="double" if heading.startswith("NET") else "thin"))
+            for c in range(1, ncols + 1):
+                ws.cell(row=r, column=c).fill = PatternFill("solid", fgColor=LIGHT)
+            at[heading] = r
+            r += 1
+            continue
+        label(r, heading, bold=True)
+        lines = []
+        for acct, name, t in accounts:
+            if t != atype:
+                continue
+            r += 1
+            ws.cell(row=r, column=1, value=acct)
+            label(r, name, indent=2)
+            fill_line(r, acct, sign)
+            lines.append(r)
+            acct_rows.append(r)
+        r += 1
+        label(r, total_label, indent=1, bold=True)
+        sum_row(r, lines)
+        at[heading] = r
+    return r, at, acct_rows
+
+
+def build_pl(wb, con, period):
+    """'P&L' tab: statement layout with flux columns (sorted by account within each section)."""
+    ws = wb.active
+    ws.title = "P&L"
+    df = {r[0]: r for r in con.sql("""select f.account, f.account_name, c.account_type, f.current_month, f.prior_month,
+                                              f.same_month_prior_year, f.ytd, f.prior_ytd
+                                       from recon.pl_flux f join netsuite_reports.chart_of_accounts c using (account)
+                                       order by f.account""").fetchall()}
+    accounts = [(a, v[1], v[2]) for a, v in df.items()]
+    title(ws, f"Curiosity AI, Inc. - Income Statement and Flux {period}", 12,
+          "Revenue and income shown positive, expenses positive. Flag = month-over-month change over both thresholds; explain every flag.")
+    for r, (lab, val, f) in enumerate([("Flux threshold - % change", 0.25, PCT), ("Flux threshold - $ change", 25000, MONEY)], start=3):
+        ws.cell(row=r, column=2, value=lab).font = Font(bold=True)
+        c = ws.cell(row=r, column=3, value=val)
+        c.number_format, c.fill = f, PatternFill("solid", fgColor=INPUT)
+    hdr = 6
+    header(ws, hdr, ["Account", "Description", "Current Month", "Prior Month", "MoM $", "MoM %", "Same Month PY",
+                     "YoY $", "YTD", "Prior YTD", "Flag", "Explanation"], [10, 46, 17, 17, 16, 10, 17, 16, 18, 18, 10, 50])
+
+    def fill(r, a, sign):
+        v = df[a]
+        for col, x in zip("CDGIJ", (v[3], v[4], v[5], v[6], v[7])):
+            ws[f"{col}{r}"] = sign * float(x or 0)
+        ws[f"K{r}"] = f'=IF(AND(ABS(E{r})>$C$4,OR(D{r}=0,ABS(E{r})>$C$3*ABS(D{r}))),"Explain","")'
+        ws.cell(row=r, column=12).fill = PatternFill("solid", fgColor=INPUT)
+
+    last, at, acct_rows = write_pl_statement(ws, hdr, accounts, list("CDGIJ"), fill, 12)
+    for r in range(hdr + 1, last + 1):                      # change columns on every line, totals included
+        if ws[f"C{r}"].value is not None:
+            ws[f"E{r}"] = f"=C{r}-D{r}"
+            ws[f"F{r}"] = f'=IF(D{r}=0,"",(C{r}-D{r})/ABS(D{r}))'
+            ws[f"H{r}"] = f"=C{r}-G{r}"
+            for col in "EFH":
+                ws[f"{col}{r}"].font = Font(bold=bool(ws[f"C{r}"].font.bold))
+    fmt(ws, hdr + 1, last, [3, 4, 5, 7, 8, 9, 10], MONEY)
+    fmt(ws, hdr + 1, last, [6], PCT)
+    for r in acct_rows:
+        for c in range(1, 13):
+            ws.cell(row=r, column=c).border = BOX
+    ws.conditional_formatting.add(f"K{hdr + 1}:K{last}", FormulaRule(formula=[f'K{hdr + 1}="Explain"'], fill=PatternFill("solid", fgColor=YELLOW), font=Font(bold=True)))
+    r = last + 2
+    tb_ni = -con.sql(f"select sum(ending_balance) from netsuite_reports.trial_balance_monthly where period = '{period}' and statement = 'PL'").fetchall()[0][0]
+    ws.cell(row=r, column=2, value="Check: YTD net income vs trial balance (must be 0)").font = Font(italic=True)
+    ws[f"I{r}"] = f"=I{at['NET INCOME (LOSS)']}-{round(tb_ni, 2)}"
+    ws[f"I{r}"].number_format, ws[f"I{r}"].font = MONEY, Font(bold=True)
+    ws.freeze_panes = f"C{hdr + 1}"
+
+
+def build_pl_by_department(wb, con, period, measure):
+    """Statement rows x departments (by department id, grouped R&D / S&M / G&A with subtotals), plus total and TB check."""
+    label_txt = "Current Month" if measure == "current_month" else "YTD"
+    ws = wb.create_sheet(f"P&L by Department - {'Month' if measure == 'current_month' else 'YTD'}")
+    data = con.sql(f"""select account, department_category, department_id, department, {measure} as amt
+                       from recon.pl_by_department""").fetchall()
+    accounts = con.sql("""select account, account_name, account_type from netsuite_reports.chart_of_accounts
+                          where statement = 'PL' order by account""").fetchall()
+    tb = dict(con.sql(f"""select account, {'ending_balance - beginning_balance' if measure == 'current_month' else 'ending_balance'}
+                          from netsuite_reports.trial_balance_monthly where period = '{period}' and statement = 'PL'""").fetchall())
+    depts = sorted({(cat, did, d) for _, cat, did, d, _ in data}, key=lambda x: (x[1] == "", x[1]))
+    order = ["R&D", "S&M", "G&A", "Unmapped", ""]
+    amounts = {}
+    for a, cat, did, d, amt in data:
+        amounts[(a, did)] = amounts.get((a, did), 0) + float(amt)
+
+    cols, col_of, cat_cols, c = [], {}, {}, 3            # build the column plan
+    for cat in order:
+        members = [x for x in depts if x[0] == cat]
+        if not members:
+            continue
+        first = c
+        for _, did, d in members:
+            cols.append((get_column_letter(c), f"{did} {d}".strip() if did else d, "dept", did))
+            col_of[did] = get_column_letter(c)
+            c += 1
+        if cat in ("R&D", "S&M", "G&A"):
+            cols.append((get_column_letter(c), f"Total {cat}", "cat", (get_column_letter(first), get_column_letter(c - 1))))
+            cat_cols[cat] = get_column_letter(c)
+            c += 1
+    total_col = get_column_letter(c)
+    tb_col = get_column_letter(c + 1)
+    chk_col = get_column_letter(c + 2)
+    ncols = c + 2
+
+    title(ws, f"Curiosity AI, Inc. - P&L by Department - {label_txt} {period}", min(ncols, 14),
+          "Departments in department-id order, grouped R&D / S&M / G&A. Revenue, other income and tax carry no department.")
+    hdr = 4
+    labels = ["Account", "Description"] + [h for _, h, _, _ in cols] + ["Total", "Per Trial Balance", "Check"]
+    header(ws, hdr, labels, [10, 44] + [15] * (len(cols) + 3))
+    for col, h, kind, _ in cols:
+        if kind == "cat":
+            ws[f"{col}{hdr}"].fill = PatternFill("solid", fgColor=NAVY)
+            ws[f"{col}{hdr}"].font = Font(bold=True, color="FFFFFF")
+    ws.row_dimensions[hdr].height = 60
+
+    def fill(r, a, sign):
+        for col, _, kind, ref in cols:
+            if kind == "dept":
+                v = amounts.get((a, ref))
+                if v:
+                    ws[f"{col}{r}"] = sign * v
+            else:
+                ws[f"{col}{r}"] = f"=SUM({ref[0]}{r}:{ref[1]}{r})"
+        dept_cols = [col for col, _, kind, _ in cols if kind == "dept"]
+        ws[f"{total_col}{r}"] = "=" + "+".join(f"{x}{r}" for x in dept_cols)
+        ws[f"{tb_col}{r}"] = sign * float(tb.get(a) or 0)
+        ws[f"{chk_col}{r}"] = f"={total_col}{r}-{tb_col}{r}"
+
+    num_cols = [col for col, _, _, _ in cols] + [total_col, tb_col, chk_col]
+    last, at, acct_rows = write_pl_statement(ws, hdr, accounts, num_cols, fill, ncols)
+    fmt(ws, hdr + 1, last, range(3, ncols + 1), MONEY)
+    for r in acct_rows:
+        for cc in range(1, ncols + 1):
+            ws.cell(row=r, column=cc).border = BOX
+    for cat, col in cat_cols.items():
+        for r in range(hdr + 1, last + 1):
+            ws[f"{col}{r}"].font = Font(bold=True)
+    ws.conditional_formatting.add(f"{chk_col}{hdr + 1}:{chk_col}{last}",
+                                  FormulaRule(formula=[f"ABS({chk_col}{hdr + 1})>=0.01"], fill=PatternFill("solid", fgColor=RED), font=Font(color=RED_FONT, bold=True)))
+    ws.freeze_panes = f"C{hdr + 1}"
+
+
 # ------------------------------------------------------------------ consolidation from the account recon runs
 
 CURRENT_ASSETS = {"1000", "1010", "1100", "1200", "1250", "1300", "1400", "1450", "1500", "1600"}
@@ -758,7 +949,15 @@ def main():
     os.makedirs(a.out, exist_ok=True)
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-    if bs:
+    if pl:
+        wb = Workbook()
+        build_pl(wb, con, period)
+        build_pl_by_department(wb, con, period, "current_month")
+        build_pl_by_department(wb, con, period, "ytd")
+        build_tb(wb, con, period)
+        build_tieout(wb, con)
+        name = f"P&L - Consolidated {period}"
+    elif bs:
         # Consolidate from the account recon runs (their faces); any account without a run is filled from the warehouse.
         import json
         faces = []
