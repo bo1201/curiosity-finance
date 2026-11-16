@@ -568,6 +568,146 @@ def build_summary(ws, close, links, tb_total_row, flux_last, tie_last, cc_last, 
     ws.freeze_panes = f"C{hdr + 1}"
 
 
+
+# ------------------------------------------------------------------ consolidation from the account recon runs
+
+CURRENT_ASSETS = {"1000", "1010", "1100", "1200", "1250", "1300", "1400", "1450", "1500", "1600"}
+CURRENT_LIABS = {"2000", "2010", "2100", "2110", "2115", "2120", "2130", "2150", "2200", "2250", "2300", "2350", "2400"}
+
+
+def face_path(out, tab):
+    import re
+    return os.path.join(out, "faces", re.sub(r"[^a-z0-9]+", "-", tab.lower()).strip("-") + ".json")
+
+
+def write_face(con, out, tab, model, close, link):
+    """What one account recon run hands to the Balance Sheet consolidation: the face of its recon + its sheet link."""
+    import json
+    accts = [r[0] for r in con.sql(f"select distinct account from recon.{model}").fetchall()]
+    rows = con.sql(f"""select s.account, s.account_name, c.account_type, s.gl_balance, s.balance_per_source, s.difference,
+                              s.reconciling_items, s.unexplained, s.status
+                       from recon.recon_status s join netsuite_reports.chart_of_accounts c using (account)
+                       where s.account in ({','.join("'" + x + "'" for x in accts)}) order by s.account""").fetchall()
+    keys = ["account", "name", "type", "gl", "per_recon", "difference", "items", "unexplained", "status"]
+    face = {"tab": tab, "close": close, "url": link, "accounts": [dict(zip(keys, r)) for r in rows]}
+    os.makedirs(os.path.dirname(face_path(out, tab)), exist_ok=True)
+    json.dump(face, open(face_path(out, tab), "w"), indent=1, default=float)
+
+
+def build_balance_sheet(ws, close, faces, net_income):
+    """Single-tab balance sheet: one line per account, taken from that account's recon run (its face + sheet link)."""
+    period = close[:7]
+    title(ws, f"Curiosity AI, Inc. - Balance Sheet Reconciliation {period}", 12,
+          "Each line comes from that account's reconciliation run (Recon <account>); open the account recon from the link. "
+          "Liabilities and equity shown as positive amounts.")
+    for r, (label, val, f) in enumerate([("Balance sheet date", date.fromisoformat(close), DATE),
+                                         ("Unexplained difference threshold", 1000, MONEY)], start=3):
+        ws.cell(row=r, column=1, value=label).font = Font(bold=True)
+        c = ws.cell(row=r, column=3, value=val)
+        c.number_format = f
+    for r, label in enumerate(["Prepared by", "Date prepared", "Reviewed by", "Date reviewed"], start=3):
+        ws.cell(row=r, column=8, value=label).font = Font(bold=True)
+        ws.cell(row=r, column=9).fill = PatternFill("solid", fgColor=INPUT)
+        ws.cell(row=r, column=9).border = BOX
+
+    lines = {}
+    for face in faces:
+        for acct in face["accounts"]:
+            lines[acct["account"]] = (acct, face["tab"], face.get("url"))
+    hdr = 9
+    header(ws, hdr, ["Account", "Account Name", "GL Balance", "Per Account Recon", "Difference", "Reconciling Items",
+                     "Unexplained", "Status", "Account Recon", "Preparer", "Reviewer", "Comments"],
+           [10, 44, 18, 18, 18, 18, 16, 34, 26, 14, 14, 40])
+    by_type = lambda t: sorted(a for a, (x, _, _) in lines.items() if x["type"] in t)  # noqa: E731
+    assets, liabs, equity = by_type(("Asset", "Contra-Asset")), by_type(("Liability",)), by_type(("Equity",))
+    layout = [
+        ("ASSETS", 1, [("Current assets", [a for a in assets if a in CURRENT_ASSETS]),
+                       ("Non-current assets", [a for a in assets if a not in CURRENT_ASSETS])], "TOTAL ASSETS"),
+        ("LIABILITIES", -1, [("Current liabilities", [a for a in liabs if a in CURRENT_LIABS]),
+                             ("Non-current liabilities", [a for a in liabs if a not in CURRENT_LIABS])], "TOTAL LIABILITIES"),
+        ("EQUITY", -1, [("Shareholders' equity", equity)], "TOTAL EQUITY"),
+    ]
+    account_rows, totals, r = [], {}, hdr
+
+    def total(r, label, rows, level):
+        ws.cell(row=r, column=1, value=label).font = Font(bold=True)
+        for col in "CDEFG":
+            c = ws[f"{col}{r}"]
+            c.value = ("=" + "+".join(f"{col}{x}" for x in rows)) if rows else 0
+            c.font = Font(bold=True)
+            c.border = Border(top=Side(style="thin"), bottom=Side(style="double" if level == 0 else "thin"))
+
+    for heading_text, sign, groups, total_label in layout:
+        r += 1
+        ws.cell(row=r, column=1, value=heading_text).font = Font(bold=True, color="FFFFFF")
+        for col in range(1, 13):
+            ws.cell(row=r, column=col).fill = PatternFill("solid", fgColor=NAVY)
+        group_totals = []
+        for group, accts in groups:
+            r += 1
+            ws.cell(row=r, column=1, value=group).font = Font(bold=True, italic=True)
+            rows = []
+            for a in accts:
+                r += 1
+                x, tab, url = lines[a]
+                ws.cell(row=r, column=1, value=a)
+                ws.cell(row=r, column=2, value=x["name"]).alignment = Alignment(indent=2)
+                for col, k in zip("CDEFG", ["gl", "per_recon", "difference", "items", "unexplained"]):
+                    ws[f"{col}{r}"] = sign * float(x[k])
+                ws[f"H{r}"] = x["status"]
+                if url:
+                    ws[f"I{r}"] = f'=HYPERLINK("{url}","{tab}")'
+                    ws[f"I{r}"].font = Font(color="0563C1", underline="single")
+                else:
+                    ws[f"I{r}"] = tab
+                for col in (10, 11, 12):
+                    ws.cell(row=r, column=col).fill = PatternFill("solid", fgColor=INPUT)
+                for col in range(1, 13):
+                    ws.cell(row=r, column=col).border = BOX
+                rows.append(r)
+                account_rows.append(r)
+            if heading_text == "EQUITY":
+                r += 1
+                ws.cell(row=r, column=2, value="Current-year net income (P&L year to date)").alignment = Alignment(indent=2)
+                ws[f"C{r}"] = net_income
+                ws[f"D{r}"] = f"=C{r}"
+                ws[f"E{r}"], ws[f"F{r}"], ws[f"G{r}"] = 0, 0, 0
+                ws[f"H{r}"] = "P&L year to date per trial balance (see P&L - Consolidated)"
+                rows.append(r)
+            r += 1
+            total(r, f"Total {group.lower()}", rows, 1)
+            group_totals.append(r)
+        r += 1
+        total(r, total_label, group_totals, 0)
+        totals[heading_text] = r
+        r += 1
+    r += 1
+    total(r, "TOTAL LIABILITIES & EQUITY", [totals["LIABILITIES"], totals["EQUITY"]], 0)
+    tle = r
+    r += 1
+    ws.cell(row=r, column=1, value="Check: total assets - total liabilities & equity (must be 0)").font = Font(italic=True)
+    ws[f"C{r}"] = f"=C{totals['ASSETS']}-C{tle}"
+    ws[f"C{r}"].font = Font(bold=True)
+    last = r
+    fmt(ws, hdr + 1, last, range(3, 8), MONEY)
+    status_colors(ws, f"H{hdr + 1}:H{last}", f"H{hdr + 1}")
+
+    r = last + 2
+    section(ws, r, "Close scorecard", 12)
+    for label, formula, nf in [
+        ("Accounts reconciled", f'=COUNTIF(H{hdr + 1}:H{last},"Reconciled")', "0"),
+        ("Accounts with reconciling items to review / adjust", f'=COUNTIF(H{hdr + 1}:H{last},"Reconciling*")', "0"),
+        ("Accounts with unexplained differences over threshold", f'=COUNTIF(H{hdr + 1}:H{last},"Unexplained*")', "0"),
+        ("Accounts with no recon run", f'=COUNTIF(H{hdr + 1}:H{last},"Missing*")', "0"),
+    ]:
+        r += 1
+        ws.cell(row=r, column=1, value=label)
+        ws.merge_cells(start_row=r, start_column=1, end_row=r, end_column=2)
+        c = ws.cell(row=r, column=3, value=formula)
+        c.font, c.number_format = Font(bold=True), nf
+    ws.freeze_panes = f"C{hdr + 1}"
+
+
 PL = "P&L"
 BS = "Balance Sheet"
 FULL = "All accounts"
@@ -608,46 +748,63 @@ def main():
     con = duckdb.connect(a.db, read_only=True)
 
     full, pl, bs = a.only == FULL, a.only == PL, a.only == BS
-    wb = Workbook()
-    summary = wb.active
-    summary.title = SUM
-    tb_total = build_tb(wb, con, period)
-    flux_last = build_flux(wb, con) if full or pl else None
-    tie_last = build_tieout(wb, con) if full or pl else None
-    links, item_refs = {}, []
-    for model, tab in RECONS:
-        if full or bs or a.only == tab:
-            rows, items = build_recon_tab(wb, con, model, tab, [])
-            for acct, row in rows.items():
-                links[acct] = (tab, row)
-            item_refs += [(tab, rr, acct) for rr, acct in items]
-    if full or bs:
-        build_ajes(wb, item_refs)
-    cc_last = build_checks(wb, con) if full or bs else None
-    heading = (None if full else f"Curiosity AI, Inc. - Balance Sheet Reconciliation {period}" if bs
-               else f"Curiosity AI, Inc. - {a.only} - {period}")
-    build_summary(summary, a.close, links, tb_total, flux_last, tie_last, cc_last, con, heading=heading,
-                  only_linked=not (full or bs))
-
     os.makedirs(a.out, exist_ok=True)
-    # Drive sorts names digits-first: account sheets (by number), then Balance Sheet, then P&L consolidated
-    name = f"Month-End Close - Consolidated {period}" if full else f"{a.only} - Reconciliation {period}"
-    if pl:
-        name = f"P&L - Consolidated {period}"
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
     if bs:
+        # Consolidate from the account recon runs (their faces); any account without a run is filled from the warehouse.
+        import json
+        faces = []
+        for model, tab in RECONS:
+            fp = face_path(a.out, tab)
+            if not os.path.exists(fp):
+                write_face(con, a.out, tab, model, a.close, None)
+                fp = face_path(a.out, tab)
+            faces.append(json.load(open(fp)))
+        wb = Workbook()
+        ni = -con.sql(f"select sum(ending_balance) from netsuite_reports.trial_balance_monthly where period = '{period}' and statement = 'PL'").fetchall()[0][0]
+        build_balance_sheet(wb.active, a.close, faces, round(ni, 2))
+        wb.active.title = "Balance Sheet"
         name = f"Balance Sheet - Consolidated {period}"
+    else:
+        wb = Workbook()
+        summary = wb.active
+        summary.title = SUM
+        tb_total = build_tb(wb, con, period)
+        flux_last = build_flux(wb, con) if full or pl else None
+        tie_last = build_tieout(wb, con) if full or pl else None
+        links, item_refs = {}, []
+        for model, tab in RECONS:
+            if full or a.only == tab:
+                rows, items = build_recon_tab(wb, con, model, tab, [])
+                for acct, row in rows.items():
+                    links[acct] = (tab, row)
+                item_refs += [(tab, rr, acct) for rr, acct in items]
+        if full:
+            build_ajes(wb, item_refs)
+        cc_last = build_checks(wb, con) if full else None
+        heading = None if full else f"Curiosity AI, Inc. - {a.only} - {period}"
+        build_summary(summary, a.close, links, tb_total, flux_last, tie_last, cc_last, con, heading=heading, only_linked=not full)
+        # Drive sorts names digits-first: account sheets (by number), then Balance Sheet, then P&L consolidated
+        name = f"Month-End Close - Consolidated {period}" if full else f"{a.only} - Reconciliation {period}"
+        if pl:
+            name = f"P&L - Consolidated {period}"
+
     path = os.path.join(a.out, name + ".xlsx")
     wb.save(path)
     print(f"Workbook: {path}")
 
+    link = None
     if a.upload:
-        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         from drive import RECON, upload
         link = upload(path, RECON + [period], name)
         print(f"Google Drive: {link}")
         if os.environ.get("GITHUB_STEP_SUMMARY"):
             with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
                 f.write(f"\n### {name}\n\n[Open in Google Sheets]({link})\n")
+    model = dict((t, m) for m, t in RECONS).get(a.only)
+    if model:
+        write_face(con, a.out, a.only, model, a.close, link)      # handed to the Balance Sheet consolidation
 
 
 if __name__ == "__main__":

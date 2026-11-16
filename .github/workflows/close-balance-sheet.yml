@@ -97,7 +97,7 @@ jobs:
           name: warehouse
           path: warehouse
       - run: echo "CLOSE_DATE=$(cat warehouse/close_date.txt)" >> "$GITHUB_ENV"
-      - name: Account workbook -> Google Drive
+      - name: Account recon -> Google Drive
         env:
           ACCOUNT: ${{ matrix.account }}
           GDRIVE_CLIENT_ID: ${{ secrets.GDRIVE_CLIENT_ID }}
@@ -112,9 +112,15 @@ jobs:
           name: recon-${{ strategy.job-index }}
           path: ci/out/*.xlsx
           retention-days: 30
+      - name: Hand the recon result to the Balance Sheet
+        uses: actions/upload-artifact@v4
+        with:
+          name: face-${{ strategy.job-index }}
+          path: ci/out/faces/*.json
+          retention-days: 1
 
   balance-sheet:
-    name: Balance Sheet workbook
+    name: Balance Sheet (from the account recons)
     needs: [build, account]
     if: always() && needs.build.result == 'success'
     runs-on: ubuntu-latest
@@ -130,8 +136,14 @@ jobs:
         with:
           name: warehouse
           path: warehouse
+      - name: Collect the account recon results
+        uses: actions/download-artifact@v4
+        with:
+          pattern: face-*
+          merge-multiple: true
+          path: ci/out/faces
       - run: echo "CLOSE_DATE=$(cat warehouse/close_date.txt)" >> "$GITHUB_ENV"
-      - name: Balance Sheet workbook -> Google Drive
+      - name: Balance Sheet (one tab, one line per account recon) -> Google Drive
         env:
           ACCOUNT: "Balance Sheet"
           GDRIVE_CLIENT_ID: ${{ secrets.GDRIVE_CLIENT_ID }}

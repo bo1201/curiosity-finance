@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Generate the GitHub Actions close workflows from the account list in ci/build_close_workbook.py.
 
-  Close - Balance Sheet     one click: every balance sheet recon (one job per account) -> B/S workbook
+  Close - Balance Sheet     one click: every account recon runs (one job each), then a single-tab balance sheet
+                            is assembled from their results (one line per account, linked to its recon sheet)
   Close - P&L               one click: P&L flux + tie-out -> P&L workbook
   Recon <account>           one workflow per account (26), each calls _recon_account.yml
   Publish - Data Room & Recon Templates   Curiosity AI data room + blank recon templates
@@ -174,14 +175,20 @@ jobs:
           name: warehouse
           path: warehouse
       - run: echo "CLOSE_DATE=$(cat warehouse/close_date.txt)" >> "$GITHUB_ENV"
-{WORKBOOK.format(label="Account workbook -> Google Drive", account="${{ matrix.account }}", drive=DRIVE_ENV)}      - uses: actions/upload-artifact@v4
+{WORKBOOK.format(label="Account recon -> Google Drive", account="${{ matrix.account }}", drive=DRIVE_ENV)}      - uses: actions/upload-artifact@v4
         with:
           name: recon-${{{{ strategy.job-index }}}}
           path: ci/out/*.xlsx
           retention-days: 30
+      - name: Hand the recon result to the Balance Sheet
+        uses: actions/upload-artifact@v4
+        with:
+          name: face-${{{{ strategy.job-index }}}}
+          path: ci/out/faces/*.json
+          retention-days: 1
 
   balance-sheet:
-    name: Balance Sheet workbook
+    name: Balance Sheet (from the account recons)
     needs: [build, account]
     if: always() && needs.build.result == 'success'
     runs-on: ubuntu-latest
@@ -197,8 +204,14 @@ jobs:
         with:
           name: warehouse
           path: warehouse
+      - name: Collect the account recon results
+        uses: actions/download-artifact@v4
+        with:
+          pattern: face-*
+          merge-multiple: true
+          path: ci/out/faces
       - run: echo "CLOSE_DATE=$(cat warehouse/close_date.txt)" >> "$GITHUB_ENV"
-{WORKBOOK.format(label="Balance Sheet workbook -> Google Drive", account=f'"{BS}"', drive=DRIVE_ENV)}      - uses: actions/upload-artifact@v4
+{WORKBOOK.format(label="Balance Sheet (one tab, one line per account recon) -> Google Drive", account=f'"{BS}"', drive=DRIVE_ENV)}      - uses: actions/upload-artifact@v4
         with:
           name: balance-sheet-workbook
           path: ci/out/*.xlsx

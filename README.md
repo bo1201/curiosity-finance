@@ -101,7 +101,7 @@ to one tab per reconciliation, Trial Balance, P&L Flux, P&L Tie-out and Control 
 
 | Action | What it does | Saved to Google Drive: Curiosity AI / Account Recon / YYYY-MM / |
 |---|---|---|
-| **Close - Balance Sheet** | dbt build + control checks, every account as its own job, then the B/S workbook (summary, trial balance, one tab per account, proposed AJEs, control checks) | `Balance Sheet - Consolidated YYYY-MM` + one sheet per account |
+| **Close - Balance Sheet** | dbt build + control checks, every account recon as its own job (its own sheet), then **one Balance Sheet tab assembled from those recon runs**: assets / liabilities / equity, one line per account with GL, per recon, difference, reconciling items, unexplained, status and a link to the account's recon sheet | one sheet per account + `Balance Sheet - Consolidated YYYY-MM` |
 | **Close - P&L** | P&L flux + tie-out | `P&L - Consolidated YYYY-MM` |
 | **Recon &lt;account&gt;** (26, e.g. *Recon 1100 AR*) | that account's reconciliation only | `<account> - Reconciliation YYYY-MM` |
 | **Publish - Data Room & Recon Templates** | company data room and blank recon templates | `Curiosity AI / Curiosity AI /` and `Curiosity AI / Recon Template / YYYY-MM /` |
