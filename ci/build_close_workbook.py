@@ -193,8 +193,10 @@ def checks_for(con, accts):
     return out
 
 
-def check_rows(con, cid):
-    """Exception rows of one check (dbt store_failures tables cc_<id>, cc_<id>_2 ...). None = not run."""
+def check_rows(con, cid, ledger_wide=False, accts=()):
+    """Exception rows of one check (dbt store_failures tables cc_<id>, cc_<id>_2 ...). None = not run.
+    Ledger-wide checks (catalog account 'All') keep only exceptions whose journal entry posts to these accounts;
+    returns ('skip', None) when the exceptions can't be tied to an account."""
     have = {t for (t,) in con.sql("select table_name from information_schema.tables where table_schema = 'control_check_results'").fetchall()}
     base = "cc_" + cid.lower().replace("-", "_")
     tables = sorted(t for t in have if t == base or t.startswith(base + "_"))
@@ -203,6 +205,12 @@ def check_rows(con, cid):
     cols, rows = None, []
     for t in tables:
         df = con.sql(f"select * from control_check_results.{t}").df()
+        if ledger_wide:
+            if "je_id" not in df.columns:
+                return "skip", None
+            touching = {j for (j,) in con.sql("select distinct je_id from netsuite_reports.journal_entries where account in ("
+                                              + ",".join(f"'{x}'" for x in accts) + ")").fetchall()}
+            df = df[df.je_id.isin(touching)]
         cols = cols or list(df.columns)
         rows += [[_val(x) for x in r] for r in df.itertuples(index=False)]
     return cols, rows
@@ -335,8 +343,14 @@ def build_recon_tab(wb, con, model, tab, accounts):
           "Every exception returned by the close control checks for this account. Each needs a disposition.")
     chk_ranges = {}
     r = 3
+    shown = []
     for cid, acct, control, what in checks:
-        cols, exc = check_rows(con, cid)
+        cols, exc = check_rows(con, cid, (acct or "").strip() == "All", accts)
+        if cols == "skip":
+            continue                      # ledger-wide check that can't be tied to this account
+        shown.append(cid)
+        if (acct or "").strip() == "All":
+            what = f"{what} (only entries that post to account {', '.join(accts)})"
         r += 1
         c = chk.cell(row=r, column=1, value=f"{cid}  {control}")
         c.font = Font(bold=True, color="FFFFFF")
@@ -442,6 +456,10 @@ def build_recon_tab(wb, con, model, tab, accounts):
         header(ws, r, ["Check", "Control", "Accounts", "What it tests", "Exceptions", "Result", "", ""])
         c1 = r + 1
         for cid, acct, control, what in checks:
+            if cid not in shown:
+                continue
+            if (acct or "").strip() == "All":
+                what = f"{what} - entries posting to this account only"
             if not (set(__import__("re").findall(r"\d{4}", acct or "")) & {a} or (acct or "").strip() == "All"
                     or any(lo <= a <= hi for lo, hi in __import__("re").findall(r"(\d{4})-(\d{4})", acct or ""))):
                 continue
