@@ -40,7 +40,7 @@ jobs:
           GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN }}
         run: |
           if [ -n "$GDRIVE_REFRESH_TOKEN" ]; then
-            python -c "import sys; sys.path.insert(0, 'ci'); from drive import ensure_folders; ensure_folders('Account Reconciliation', '${CLOSE_DATE:0:7}')"
+            python -c "import sys; sys.path.insert(0, 'ci'); from drive import RECON, ensure_path; ensure_path(RECON + ['${CLOSE_DATE:0:7}'])"
           fi
       - run: echo "$CLOSE_DATE" > warehouse/close_date.txt
       - uses: actions/upload-artifact@v4

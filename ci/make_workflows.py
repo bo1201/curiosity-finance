@@ -4,9 +4,10 @@
   Close - Balance Sheet     one click: every balance sheet recon (one job per account) -> B/S workbook
   Close - P&L               one click: P&L flux + tie-out -> P&L workbook
   Recon <account>           one workflow per account (26), each calls _recon_account.yml
+  Publish - Data Room & Recon Templates   Curiosity AI data room + blank recon templates
 
 Every workflow asks for the month-end (blank = last month-end) and saves to Google Drive:
-Account Reconciliation / <YYYY-MM> / ...   (needs GDRIVE_* secrets; otherwise the workbook is a run artifact)
+Curiosity AI / Account Recon / <YYYY-MM> / ...   (needs GDRIVE_* secrets; otherwise the workbook is a run artifact)
 
 Run after adding an account to RECONS:   python ci/make_workflows.py
 """
@@ -141,7 +142,7 @@ jobs:
         env:
 {DRIVE_ENV}        run: |
           if [ -n "$GDRIVE_REFRESH_TOKEN" ]; then
-            python -c "import sys; sys.path.insert(0, 'ci'); from drive import ensure_folders; ensure_folders('Account Reconciliation', '${{CLOSE_DATE:0:7}}')"
+            python -c "import sys; sys.path.insert(0, 'ci'); from drive import RECON, ensure_path; ensure_path(RECON + ['${{CLOSE_DATE:0:7}}'])"
           fi
       - run: echo "$CLOSE_DATE" > warehouse/close_date.txt
       - uses: actions/upload-artifact@v4
@@ -226,6 +227,21 @@ jobs:
           name: pnl-workbook
           path: ci/out/*.xlsx
           retention-days: 30
+""")
+    # ---- Publish the data room + recon templates
+    write("publish-reference.yml", f"""name: "Publish - Data Room & Recon Templates"
+on:
+{INPUT}
+jobs:
+  publish:
+    name: Curiosity AI data room + recon templates -> Google Drive
+    runs-on: ubuntu-latest
+    steps:
+{SETUP.format(close_expr="inputs.close_date")}      - name: Install
+        run: pip install -r requirements.txt google-api-python-client google-auth
+      - name: Build and upload
+        env:
+{DRIVE_ENV}        run: python ci/publish_reference.py --close "$CLOSE_DATE"
 """)
     print(f"wrote {len(RECONS)} account workflows + Close - Balance Sheet + Close - P&L + _recon_account.yml")
 

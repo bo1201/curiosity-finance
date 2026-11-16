@@ -1,17 +1,17 @@
 """
-Upload the reconciliation workbook to Google Drive as a Google Sheet.
+Google Drive uploads for the close: everything goes under one project folder.
 
-Folder layout (created on first run, reused afterwards):
-    My Drive / Account Reconciliation / Prepaid / Prepaid Recon 2026-10
+    Curiosity AI / Account Recon / <YYYY-MM> /   reconciliation workbooks (per account, B/S and P&L consolidated)
+    Curiosity AI / Curiosity AI /                 company data room (generate/build_drive_package.py)
+    Curiosity AI / Recon Template / <YYYY-MM> /   blank reconciliation templates + close checklist
 
-Auth: OAuth refresh token for your own Google account (works with a personal
-Gmail; service accounts have no Drive storage of their own). Uses the
-drive.file scope, so the app can only see files and folders it created.
+.xlsx files become Google Sheets (so formulas calculate) and .html files become Google Docs. Uploading a file with
+the same name into the same folder replaces the earlier copy (the old one goes to Drive's trash).
 
-Required environment variables (GitHub secrets):
-    GDRIVE_CLIENT_ID, GDRIVE_CLIENT_SECRET, GDRIVE_REFRESH_TOKEN
+Auth: OAuth refresh token for the Drive owner (works with a personal Gmail). drive.file scope: the app only sees
+files and folders it created. Environment variables / GitHub secrets: GDRIVE_CLIENT_ID, GDRIVE_CLIENT_SECRET,
+GDRIVE_REFRESH_TOKEN.
 """
-
 from __future__ import annotations
 
 import os
@@ -23,8 +23,14 @@ from googleapiclient.http import MediaFileUpload
 
 SCOPES = ["https://www.googleapis.com/auth/drive.file"]
 FOLDER = "application/vnd.google-apps.folder"
-SHEET = "application/vnd.google-apps.spreadsheet"
-XLSX = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+CONVERT = {
+    ".xlsx": ("application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", "application/vnd.google-apps.spreadsheet"),
+    ".html": ("text/html", "application/vnd.google-apps.document"),
+}
+PROJECT = "Curiosity AI"
+RECON = [PROJECT, "Account Recon"]
+DATA_ROOM = [PROJECT, "Curiosity AI"]
+TEMPLATES = [PROJECT, "Recon Template"]
 
 
 def _service():
@@ -40,7 +46,7 @@ def _service():
 
 
 def _find(service, name: str, parent: str, mime: str | None = None) -> str | None:
-    q = f"name = '{name}' and '{parent}' in parents and trashed = false"
+    q = f"name = '{name.replace(chr(39), chr(92) + chr(39))}' and '{parent}' in parents and trashed = false"
     if mime:
         q += f" and mimeType = '{mime}'"
     files = service.files().list(q=q, fields="files(id)", spaces="drive").execute()["files"]
@@ -53,40 +59,31 @@ def _folder(service, name: str, parent: str) -> str:
     ).execute()["id"]
 
 
-def upload_to_drive(xlsx_path: str | Path, root_folder: str, account_folder: str, sheet_name: str) -> str:
-    """Upload as a Google Sheet (so formulas calculate). Replaces an earlier run for the same period."""
-    service = _service()
-    root = _folder(service, root_folder, "root")
-    folder = _folder(service, account_folder, root)
+def ensure_path(parts: list[str], service=None) -> str:
+    """Create (or find) My Drive / parts[0] / parts[1] / ... and return the last folder's id."""
+    service = service or _service()
+    parent = "root"
+    for name in parts:
+        parent = _folder(service, name, parent)
+    return parent
 
-    existing = _find(service, sheet_name, folder)
+
+def upload(path: str | Path, folder: list[str], name: str | None = None, service=None) -> str:
+    """Upload one file into the folder path (converted to a Google Sheet / Doc); returns its link."""
+    service = service or _service()
+    path = Path(path)
+    name = name or path.stem
+    src_mime, google_mime = CONVERT[path.suffix.lower()]
+    parent = ensure_path(folder, service)
+    existing = _find(service, name, parent)
     if existing:
         service.files().update(fileId=existing, body={"trashed": True}).execute()
-
-    created = service.files().create(
-        body={"name": sheet_name, "parents": [folder], "mimeType": SHEET},
-        media_body=MediaFileUpload(str(xlsx_path), mimetype=XLSX),
+    return service.files().create(
+        body={"name": name, "parents": [parent], "mimeType": google_mime},
+        media_body=MediaFileUpload(str(path), mimetype=src_mime),
         fields="id, webViewLink",
-    ).execute()
-    return created["webViewLink"]
+    ).execute()["webViewLink"]
 
 
-def upload_doc(html_path: str | Path, root_folder: str, sub_folder: str, doc_name: str) -> str:
-    """Upload an HTML file as a Google Doc into root_folder / sub_folder. Replaces an earlier copy."""
-    service = _service()
-    folder = _folder(service, sub_folder, _folder(service, root_folder, "root"))
-    existing = _find(service, doc_name, folder)
-    if existing:
-        service.files().update(fileId=existing, body={"trashed": True}).execute()
-    created = service.files().create(
-        body={"name": doc_name, "parents": [folder], "mimeType": "application/vnd.google-apps.document"},
-        media_body=MediaFileUpload(str(html_path), mimetype="text/html"),
-        fields="id, webViewLink",
-    ).execute()
-    return created["webViewLink"]
-
-
-def ensure_folders(root_folder: str, sub_folder: str) -> str:
-    """Create root_folder / sub_folder once (before parallel uploads, so jobs don't race to create duplicates)."""
-    service = _service()
-    return _folder(service, sub_folder, _folder(service, root_folder, "root"))
+def folder_link(parts: list[str]) -> str:
+    return f"https://drive.google.com/drive/folders/{ensure_path(parts)}"

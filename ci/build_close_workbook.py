@@ -480,19 +480,20 @@ def main():
                   only_linked=not (full or bs))
 
     os.makedirs(a.out, exist_ok=True)
-    name = f"Curiosity AI - Month-End Close {period}" if full else f"{a.only} - Reconciliation {period}"
+    # Drive sorts names digits-first: account sheets (by number), then Balance Sheet, then P&L consolidated
+    name = f"Month-End Close - Consolidated {period}" if full else f"{a.only} - Reconciliation {period}"
     if pl:
-        name = f"P&L Flux and Tie-out {period}"
+        name = f"P&L - Consolidated {period}"
     if bs:
-        name = f"Balance Sheet Reconciliation {period}"
+        name = f"Balance Sheet - Consolidated {period}"
     path = os.path.join(a.out, name + ".xlsx")
     wb.save(path)
     print(f"Workbook: {path}")
 
     if a.upload:
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-        from drive import upload_to_drive
-        link = upload_to_drive(path, "Account Reconciliation", period, name)
+        from drive import RECON, upload
+        link = upload(path, RECON + [period], name)
         print(f"Google Drive: {link}")
         if os.environ.get("GITHUB_STEP_SUMMARY"):
             with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:

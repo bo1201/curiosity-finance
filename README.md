@@ -99,12 +99,14 @@ to one tab per reconciliation, Trial Balance, P&L Flux, P&L Tie-out and Control 
 
 **One click in GitHub Actions** (each asks only for the month-end; blank = last month-end):
 
-| Action | What it does | Saved to Google Drive: Account Reconciliation / YYYY-MM / |
+| Action | What it does | Saved to Google Drive: Curiosity AI / Account Recon / YYYY-MM / |
 |---|---|---|
-| **Close - Balance Sheet** | dbt build + control checks, every account as its own job, then the B/S workbook (summary, trial balance, one tab per account, proposed AJEs, control checks) | `Balance Sheet Reconciliation YYYY-MM` + one sheet per account |
-| **Close - P&L** | P&L flux + tie-out | `P&L Flux and Tie-out YYYY-MM` |
+| **Close - Balance Sheet** | dbt build + control checks, every account as its own job, then the B/S workbook (summary, trial balance, one tab per account, proposed AJEs, control checks) | `Balance Sheet - Consolidated YYYY-MM` + one sheet per account |
+| **Close - P&L** | P&L flux + tie-out | `P&L - Consolidated YYYY-MM` |
 | **Recon &lt;account&gt;** (26, e.g. *Recon 1100 AR*) | that account's reconciliation only | `<account> - Reconciliation YYYY-MM` |
+| **Publish - Data Room & Recon Templates** | company data room and blank recon templates | `Curiosity AI / Curiosity AI /` and `Curiosity AI / Recon Template / YYYY-MM /` |
 
+Drive layout: one project folder **Curiosity AI** with *Account Recon* (by month; account sheets sort by account number, then the B/S and P&L consolidated workbooks), *Curiosity AI* (data room) and *Recon Template*.
 The workflow files are generated: edit `RECONS` in `ci/build_close_workbook.py`, then run `python ci/make_workflows.py`.
 Drive upload needs the `GDRIVE_CLIENT_ID`, `GDRIVE_CLIENT_SECRET`, `GDRIVE_REFRESH_TOKEN` secrets; without them each
 workbook is a run artifact. Locally: `python ci/build_close_workbook.py --only "Balance Sheet"` (or `"P&L"`, `"1100 AR"`).
@@ -114,7 +116,7 @@ workbook is a run artifact. Locally: `python ci/build_close_workbook.py --only "
 | Workflow | When | What |
 |---|---|---|
 | `close.yml` | every push / PR, or manually with a close date | load DuckDB → `verify_ties.py` (data integrity) → `dbt build` → close report on the run page → artifact with every check's exceptions as CSV plus the warehouse file |
-| `close-balance-sheet.yml` / `close-pnl.yml` / `recon-*.yml` | manual (Run workflow, month-end) | B/S close, P&L close, or one account → workbook → Google Drive (Account Reconciliation / YYYY-MM) |
+| `close-balance-sheet.yml` / `close-pnl.yml` / `recon-*.yml` | manual (Run workflow, month-end) | B/S close, P&L close, or one account → workbook → Google Drive (Curiosity AI / Account Recon / YYYY-MM) |
 | `deploy.yml` | manual (Actions → deploy → Run workflow) | load **MotherDuck** or **Snowflake** and run `dbt build` there |
 
 Secrets for `deploy.yml` (Settings → Secrets and variables → Actions):
