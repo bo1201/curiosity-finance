@@ -430,49 +430,126 @@ def build_summary(ws, close, links, tb_total_row, flux_last, tie_last, cc_last, 
         ws.cell(row=r, column=8).border = BOX
 
     hdr = 10
-    section(ws, hdr - 1, "Balance sheet reconciliations", 12)
-    header(ws, hdr, ["Account", "Account Name", "GL Balance", "Balance per Source", "Difference", "Reconciling Items",
-                     "Unexplained", "Status", "Recon Tab", "Preparer", "Reviewer", "Comments"],
-           [10, 40, 18, 18, 18, 18, 16, 32, 24, 14, 14, 40])
     names = dict(con.sql("select account, account_name from netsuite_reports.chart_of_accounts").fetchall())
     bs = [a for (a,) in con.sql("select account from netsuite_reports.trial_balance_monthly where period = '" + close[:7] + "' and statement = 'BS' order by account").fetchall()]
     if only_linked:
         bs = [a for a in bs if a in links]
-    r = hdr
-    for a in bs:
-        r += 1
+    cols = ["Account", "Account Name", "GL Balance", "Per Account Recon", "Difference", "Reconciling Items",
+            "Unexplained", "Status", "Recon Tab", "Preparer", "Reviewer", "Comments"]
+    account_cells = []          # (row) of every account line, for the scorecard
+
+    def account_line(r, a, sign):
         ws.cell(row=r, column=1, value=a)
-        ws.cell(row=r, column=2, value=names.get(a, ""))
+        ws.cell(row=r, column=2, value=names.get(a, "")).alignment = Alignment(indent=2)
         if a in links:
             tab, row = links[a]
-            ref = lambda col: f"={q(tab)}!{col}{row}"  # noqa: E731
-            for col, src in zip("CDEFGH", "CDEFGH"):
-                ws[f"{col}{r}"] = ref(src)
+            neg = "-" if sign < 0 else ""
+            for col in "CDEFG":                         # straight from the face of the account recon tab
+                ws[f"{col}{r}"] = f"={neg}{q(tab)}!{col}{row}"
+            ws[f"H{r}"] = f"={q(tab)}!H{row}"
             ws.cell(row=r, column=9, value=tab)
         else:
-            ws[f"C{r}"] = f"=SUMIFS('{TB}'!$I:$I,'{TB}'!$A:$A,A{r})"
+            ws[f"C{r}"] = f"={'-' if sign < 0 else ''}SUMIFS('{TB}'!$I:$I,'{TB}'!$A:$A,A{r})"
             ws.cell(row=r, column=8, value="No reconciliation")
         for col in (10, 11, 12):
             ws.cell(row=r, column=col).fill = PatternFill("solid", fgColor=INPUT)
-    last = r
-    if last > hdr:
-        fmt(ws, hdr + 1, last, range(3, 8), MONEY)
-        box(ws, hdr + 1, last, 12)
-        status_colors(ws, f"H{hdr + 1}:H{last}", f"H{hdr + 1}")
-    else:
-        r += 1
-        ws.cell(row=r, column=1, value="(no balance sheet accounts in this workbook - see the P&L tabs)").font = Font(italic=True, color="595959")
+        account_cells.append(r)
+
+    def total_line(r, label, rows, level):
+        ws.cell(row=r, column=1, value=label).font = Font(bold=True)
+        if level == 1:
+            ws.cell(row=r, column=1).alignment = Alignment(indent=1)
+        for col in "CDEFG":
+            c = ws.cell(row=r, column=" CDEFG".index(col) + 2, value=("=" + "+".join(f"{col}{x}" for x in rows)) if rows else 0)
+            c.font = Font(bold=True)
+            c.border = Border(top=Side(style="thin"), bottom=Side(style="double" if level == 0 else "thin"))
+
+    if only_linked:
+        section(ws, hdr - 1, "Balance sheet reconciliations", 12)
+        header(ws, hdr, cols, [10, 40, 18, 18, 18, 18, 16, 32, 24, 14, 14, 40])
+        r = hdr
+        for a in bs:
+            r += 1
+            account_line(r, a, 1)
         last = r
+        if last == hdr:
+            r += 1
+            ws.cell(row=r, column=1, value="(no balance sheet accounts in this workbook - see the P&L tabs)").font = Font(italic=True, color="595959")
+            last = r
+    else:
+        # Balance sheet statement: every line straight from the face of its account recon tab.
+        # Liabilities and equity are shown as positive amounts (credit balances x -1).
+        current_assets = {"1000", "1010", "1100", "1200", "1250", "1300", "1400", "1450", "1500", "1600"}
+        current_liabs = {"2000", "2010", "2100", "2110", "2115", "2120", "2130", "2150", "2200", "2250", "2300", "2350", "2400"}
+        types = dict(con.sql("select account, account_type from netsuite_reports.chart_of_accounts").fetchall())
+        assets = [a for a in bs if types.get(a, "").endswith("Asset")]
+        liabs = [a for a in bs if types.get(a) == "Liability"]
+        equity = [a for a in bs if types.get(a) == "Equity"]
+        layout = [
+            ("ASSETS", 1, [("Current assets", [a for a in assets if a in current_assets]),
+                           ("Non-current assets", [a for a in assets if a not in current_assets])], "TOTAL ASSETS"),
+            ("LIABILITIES", -1, [("Current liabilities", [a for a in liabs if a in current_liabs]),
+                                 ("Non-current liabilities", [a for a in liabs if a not in current_liabs])], "TOTAL LIABILITIES"),
+            ("EQUITY", -1, [("Shareholders' equity", equity)], "TOTAL EQUITY"),
+        ]
+        ws.cell(row=hdr - 1, column=1, value=f"Balance Sheet Reconciliation as of {date.fromisoformat(close):%B %d, %Y}").font = Font(bold=True, size=13, color=NAVY)
+        header(ws, hdr, cols, [10, 44, 18, 18, 18, 18, 16, 32, 24, 14, 14, 40])
+        r = hdr
+        totals = {}
+        for heading_text, sign, groups, total_label in layout:
+            r += 1
+            c = ws.cell(row=r, column=1, value=heading_text)
+            c.font = Font(bold=True, color="FFFFFF")
+            for col in range(1, 13):
+                ws.cell(row=r, column=col).fill = PatternFill("solid", fgColor=NAVY)
+            group_totals = []
+            for group, accts in groups:
+                r += 1
+                ws.cell(row=r, column=1, value=group).font = Font(bold=True, italic=True)
+                lines = []
+                for a in accts:
+                    r += 1
+                    account_line(r, a, sign)
+                    lines.append(r)
+                if heading_text == "EQUITY":
+                    r += 1
+                    ws.cell(row=r, column=2, value="Current-year net income (P&L year to date)").alignment = Alignment(indent=2)
+                    ws[f"C{r}"] = f"=-SUMIFS('{TB}'!$I:$I,'{TB}'!$D:$D,\"PL\")"
+                    ws[f"D{r}"] = f"=C{r}"
+                    for col in "EFG":
+                        ws[f"{col}{r}"] = f"=C{r}-D{r}" if col == "E" else 0
+                    ws.cell(row=r, column=8, value="Per P&L (see P&L - Consolidated)")
+                    lines.append(r)
+                r += 1
+                total_line(r, f"Total {group.lower()}", lines, 1)
+                group_totals.append(r)
+            r += 1
+            total_line(r, total_label, group_totals, 0)
+            totals[heading_text] = r
+            r += 1
+        r += 1
+        total_line(r, "TOTAL LIABILITIES & EQUITY", [totals["LIABILITIES"], totals["EQUITY"]], 0)
+        tle = r
+        r += 1
+        ws.cell(row=r, column=1, value="Check: total assets - total liabilities & equity (must be 0)").font = Font(italic=True)
+        ws[f"C{r}"] = f"=C{totals['ASSETS']}-C{tle}"
+        ws[f"C{r}"].font = Font(bold=True)
+        last = r
+    fmt(ws, hdr + 1, last, range(3, 8), MONEY)
+    for x in account_cells:
+        for col in range(1, 13):
+            ws.cell(row=x, column=col).border = BOX
+    status_colors(ws, f"H{hdr + 1}:H{last}", f"H{hdr + 1}")
 
     r = last + 2
     section(ws, r, "Close scorecard", 12)
     score = []
-    if last > hdr:
+    if account_cells:
         score += [
             ("Accounts reconciled", f'=COUNTIF(H{hdr + 1}:H{last},"Reconciled")'),
             ("Accounts with reconciling items to review / adjust", f'=COUNTIF(H{hdr + 1}:H{last},"Reconciling*")'),
             ("Accounts with unexplained differences over threshold", f'=COUNTIF(H{hdr + 1}:H{last},"Unexplained*")'),
-            ("Total reconciling items (GL - source)", f"=SUM(F{hdr + 1}:F{last})"),
+            ("Total reconciling items (GL - source)", "=" + "+".join(f"F{x}" for x in account_cells) if account_cells else "=0"),
         ]
     if flux_last:
         score.append(("P&L accounts flagged for flux explanation", f"=COUNTIF('{FLUX}'!N4:N{flux_last},\"Explain\")"))
