@@ -211,6 +211,8 @@ def check_rows(con, cid, ledger_wide=False, accts=()):
             touching = {j for (j,) in con.sql("select distinct je_id from netsuite_reports.journal_entries where account in ("
                                               + ",".join(f"'{x}'" for x in accts) + ")").fetchall()}
             df = df[df.je_id.isin(touching)]
+            if df.empty:
+                return "skip", None       # nothing flagged posts to this account - not relevant to this recon
         cols = cols or list(df.columns)
         rows += [[_val(x) for x in r] for r in df.itertuples(index=False)]
     return cols, rows
