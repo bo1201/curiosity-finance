@@ -75,6 +75,12 @@ def with_edge_cases(t, df):
     je_path = os.path.join(EDGE, "journal_entries.csv")
     if t == "trial_balance_monthly" and os.path.exists(je_path):
         df = adjust_tb(df, read(je_path))
+    bank_path = os.path.join(EDGE, "bank_statement.csv")
+    if t == "bank_statement_month_end_balances" and os.path.exists(bank_path):
+        # edge-case bank activity rolls into every later month-end balance
+        df = df.copy()
+        for _, b in read(bank_path).iterrows():
+            df.loc[df.statement_month >= str(b.posted_date)[:7], "ending_balance"] += float(b.amount)
     return df
 
 

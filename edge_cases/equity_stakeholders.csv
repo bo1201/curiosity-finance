@@ -1,0 +1,8 @@
+stakeholder_id,stakeholder_name,stakeholder_type,employee_id,share_class,shares,issue_date,price_per_share
+SH-009,Lattice Point Capital,Investor,,Series B-2 Preferred,1250000,2025-04-10,8.0
+SH-010,Ridgeway Ventures Fund III,Secondary transfer (seller),,Series A Preferred,-300000,2026-07-14,2.5
+SH-011,Harborline Growth Partners,Secondary transfer (buyer),,Series A Preferred,300000,2026-07-14,2.5
+SH-012,Gabriel Rossi,Repurchase,E002,Common,-200000,2026-08-20,4.5
+SH-013,Northline Capital Partners,Investor,,Series C Preferred,4000000,2026-09-15,14.0
+SH-014,Harborline Growth Partners,Investor,,Series C Preferred,1000000,2026-09-15,14.0
+SH-015,Ridgeway Ventures Fund III,Investor,,Series C Preferred,1000000,2026-10-28,14.0

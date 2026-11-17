@@ -1,2 +1,3 @@
 bill_id,vendor,vendor_invoice_no,bill_date,gl_posting_date,due_date,amount,gl_account,description,service_period,paid_date,payment_id,po_number
 BILL-EC-0001,Mission Bay Office Leasing,MBOL-2026-10,2026-10-20,2026-10-20,2026-11-19,29705.2,6500,Office rent 2026-10,2026-10,,,
+BILL-EC-0002,Harbor & Pike Law Firm LLP,HPL-SERIESC-01,2026-09-30,2026-09-30,2026-10-30,850000.0,3000,Series C financing legal fees,2026-09,,,

@@ -835,28 +835,79 @@ def deferred_tax(ws, ctx, accts, sheet):
 
 
 def equity(ws, ctx, accts, sheet):
-    title(ws, f"Common Stock & APIC - equity roll-forward to {ctx.close:%m/%d/%Y}",
-          "Shares issued (Carta cap table) + option exercise proceeds + cumulative ASC 718 stock compensation.", 6)
-    header(ws, 3, ["Component", "Share Class / Detail", "Shares", "Price per Share", "Amount", "Source"], [44, 26, 14, 14, 18, 26])
-    r = 3
-    for name, cls, shares, price, d in ctx.q("select stakeholder_name, share_class, shares, price_per_share, issue_date from raw_carta.equity_stakeholders where issue_date <= date '{CLOSE}' order by issue_date, stakeholder_id"):
+    title(ws, f"Common Stock & APIC - equity roll-forward by financing round to {ctx.close:%m/%d/%Y}",
+          "Carta cap table by share class and round (issuances, repurchases, secondary transfers), option exercises and cumulative "
+          "ASC 718 stock compensation. Amount = shares x price per share.", 7)
+    header(ws, 3, ["Share Class / Stakeholder", "Date", "Transaction Type", "Shares", "Price per Share", "Amount", "Source"],
+           [44, 12, 30, 14, 14, 18, 22])
+    rows = ctx.q("""select share_class, stakeholder_name, issue_date, stakeholder_type, shares, price_per_share
+                    from raw_carta.equity_stakeholders where issue_date <= date '{CLOSE}' order by issue_date, stakeholder_id""")
+    order = []
+    for r_ in rows:
+        if r_[0] not in order:
+            order.append(r_[0])
+    r, class_rows = 3, []
+    for cls in order:
         r += 1
-        put(ws, r, "A", name); put(ws, r, "B", f"{cls} ({v(d):%m/%d/%Y})"); put(ws, r, "C", shares, QTY); put(ws, r, "D", float(price), "0.0000")
-        put(ws, r, "E", f"=C{r}*D{r}", MONEY); put(ws, r, "F", "Carta cap table")
-    s1 = r
-    n, sh, cash = ctx.q("select count(*), sum(shares_exercised), sum(cash_received) from raw_carta.equity_exercises where exercise_date <= date '{CLOSE}'")[0]
+        cr = r
+        put(ws, cr, "A", cls, bold=True)
+        for c in range(1, 8):
+            ws.cell(row=cr, column=c).fill = PatternFill("solid", fgColor=LIGHT)
+        for cls_, name, d, typ, sh, price in rows:
+            if cls_ != cls:
+                continue
+            r += 1
+            put(ws, r, "A", name, indent=2); put(ws, r, "B", v(d), DATE); put(ws, r, "C", typ)
+            put(ws, r, "D", sh, QTY); put(ws, r, "E", float(price), "0.0000"); put(ws, r, "F", f"=D{r}*E{r}", MONEY); put(ws, r, "G", "Carta cap table")
+            ws.row_dimensions[r].outline_level = 1
+        put(ws, cr, "D", f"=SUM(D{cr + 1}:D{r})", QTY, bold=True)
+        put(ws, cr, "F", f"=SUM(F{cr + 1}:F{r})", MONEY, bold=True)
+        class_rows.append(cr)
     r += 1
-    put(ws, r, "A", "Option exercises"); put(ws, r, "B", f"{n} exercises"); put(ws, r, "C", sh, QTY); put(ws, r, "E", float(cash or 0), MONEY); put(ws, r, "F", "Carta exercises")
+    er = r
+    put(ws, er, "A", "Option exercises", bold=True)
+    for c in range(1, 8):
+        ws.cell(row=er, column=c).fill = PatternFill("solid", fgColor=LIGHT)
+    for yr, n, sh, cash in ctx.q("select year(exercise_date), count(*), sum(shares_exercised), sum(cash_received) from raw_carta.equity_exercises where exercise_date <= date '{CLOSE}' group by 1 order by 1"):
+        r += 1
+        put(ws, r, "A", f"{yr}: {n} exercises", indent=2); put(ws, r, "C", "Option exercise"); put(ws, r, "D", sh, QTY)
+        put(ws, r, "F", float(cash), MONEY); put(ws, r, "G", "Carta exercises")
+        ws.row_dimensions[r].outline_level = 1
+    put(ws, er, "D", f"=SUM(D{er + 1}:D{r})", QTY, bold=True)
+    put(ws, er, "F", f"=SUM(F{er + 1}:F{r})", MONEY, bold=True)
+    r += 1
+    sr = r
+    put(ws, sr, "A", "Stock-based compensation (ASC 718)", bold=True)
+    for c in range(1, 8):
+        ws.cell(row=sr, column=c).fill = PatternFill("solid", fgColor=LIGHT)
     for yr, amt in ctx.q("select substr(month, 1, 4), sum(expense) from raw_carta.equity_sbc_expense where month <= '{PERIOD}' group by 1 order by 1"):
         r += 1
-        put(ws, r, "A", f"Stock-based compensation {yr}"); put(ws, r, "B", "ASC 718 expense"); put(ws, r, "E", float(amt), MONEY); put(ws, r, "F", "Carta ASC 718 report")
-    last = r
-    boxes(ws, 4, last, 6)
+        put(ws, r, "A", f"FY{yr}", indent=2); put(ws, r, "C", "Stock compensation expense"); put(ws, r, "F", float(amt), MONEY); put(ws, r, "G", "Carta ASC 718 report")
+        ws.row_dimensions[r].outline_level = 1
+    put(ws, sr, "F", f"=SUM(F{sr + 1}:F{r})", MONEY, bold=True)
+    boxes(ws, 4, r, 7)
     r += 1
-    total(ws, r, "Total paid-in capital", ["E"], 4, last)
+    put(ws, r, "A", "Total paid-in capital per Carta", bold=True)
+    c = put(ws, r, "F", "=" + "+".join(f"F{x}" for x in class_rows + [er, sr]), MONEY, bold=True)
+    c.border = TOTAL_BORDER
     tot = r
     r += 2
-    return {"3000": gl_sign_total(ws, r, "Balance per schedule (GL sign, credit)", f"E{tot}")}, {}
+    ref = gl_sign_total(ws, r, "Balance per schedule (GL sign, credit)", f"F{tot}")
+    # cap table summary by class (formulas)
+    r += 3
+    section(ws, r, "Cap table summary by share class")
+    r += 1
+    header(ws, r, ["Share Class", "", "", "Shares Outstanding", "", "Capital", ""])
+    s1 = r + 1
+    for cls, cr in zip(order, class_rows):
+        r += 1
+        put(ws, r, "A", cls); put(ws, r, "D", f"=D{cr}", QTY); put(ws, r, "F", f"=F{cr}", MONEY)
+    boxes(ws, s1, r, 7)
+    r += 1
+    put(ws, r, "A", "Total", bold=True)
+    put(ws, r, "D", f"=SUM(D{s1}:D{r - 1})", QTY, bold=True); put(ws, r, "F", f"=SUM(F{s1}:F{r - 1})", MONEY, bold=True)
+    ws.sheet_properties.outlinePr.summaryBelow = False
+    return {"3000": ref}, {}
 
 
 def retained_earnings(ws, ctx, accts, sheet):

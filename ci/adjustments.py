@@ -16,6 +16,7 @@ NEW_ACCOUNTS = {
     "1105": "Allowance for Doubtful Accounts (new)",
     "6950": "Bad Debt Expense (new)",
     "6860": "Impairment Loss on Investments (new)",
+    "1150": "Stock Subscription Receivable (new)",
 }
 PAIR_ACCOUNTS = {("1000", "2000"), ("1100", "2250"), ("1100", "2200"), ("1500", "1800"), ("2400", "2700")}
 COMPUTE_COGS = {"Baseten": "5000", "Anthropic": "5010", "OpenAI": "5020", "Google Cloud": "5030", "Amazon Web Services": "5040",
@@ -187,6 +188,18 @@ class Plan:
             return e("6900", f"Reclass income tax payment {k} from tax expense to income tax payable")
         if a == "2600":
             return e("6910", f"Record the {k} deferred tax provision")
+        if a == "3000":
+            if t.startswith("Shares issued in Carta"):
+                return e("1150", f"Record Series C second close ({k}) issued in Carta - cash received after the close: stock subscription "
+                                 "receivable (collected before issuance of the financial statements)")
+            if t.startswith("Share repurchase"):
+                return e("6200", f"Record the share repurchase ({k}) in equity - reverse the payment expensed to consulting")
+            if t.startswith("Equity issuance costs"):
+                return dict(kind="none", memo="Correct accounting - issuance costs reduce proceeds in equity (SAB Topic 5A); Carta shows gross. No entry")
+            if t.startswith("Option exercise"):
+                return e("1000", f"Record option exercise proceeds ({k}) recorded in Carta")
+            if t.startswith("Opening equity"):
+                return dict(kind="none", memo="Opening balance difference vs Carta (pre-2025) - investigate before proposing an entry")
         return dict(kind="none", memo="Investigate - no entry proposed until the cause is confirmed")
 
 
@@ -195,7 +208,7 @@ class Plan:
 COVERED = {"A-05", "A-06", "C-01", "C-02", "C-07", "U-01", "U-02", "I-02", "I-03", "I-01", "P-01", "P-02", "P-03", "P-04",
            "P-05", "P-06", "IV-03", "IV-04", "IV-01", "LN-01", "LN-02", "LN-03", "F-02", "F-03", "F-04", "F-05", "F-06", "F-07",
            "L-01", "L-02", "L-03", "AC-01", "AC-03", "AC-04", "AC-05", "AC-06", "AC-07", "AC-08", "X-01", "X-02", "X-03",
-           "TX-02", "TX-03", "E-01", "E-02", "C-04", "R-05", "T-03", "AP-02", "AP-03", "AP-08", "RE-01", "PB-02", "AP-07"}
+           "TX-02", "TX-03", "E-01", "E-02", "E-03", "E-04", "E-05", "E-06", "C-04", "R-05", "T-03", "AP-02", "AP-03", "AP-08", "RE-01", "PB-02", "AP-07"}
 NO_ENTRY = {
     "C-03": "Unapplied customer deposit - apply to the open invoice or refund the customer",
     "C-05": "Timing items - confirm they clear in the following month; no entry",
@@ -272,10 +285,6 @@ def check_entries(cid, cols, rows, con):
         for i, r in enumerate(rows):
             amt = float(val(r, "amount") or 0)
             one(f"Reverse direct posting to retained earnings ({val(r, 'je_id')}) - record through the P&L", [("6300", amt), ("3100", -amt)], [i])
-    elif cid == "E-03":
-        for i, r in enumerate(rows):
-            amt = float(val(r, "cash_received") or 0)
-            one(f"Record option exercise proceeds ({val(r, 'grant_id')} - {val(r, 'employee_name')})", [("1000", amt), ("3000", -amt)], [i])
     for i in range(len(rows)):
         if i not in per_row:
             if cid in COVERED:

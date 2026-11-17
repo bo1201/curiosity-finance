@@ -88,6 +88,9 @@ TX-03,2600 Deferred Tax,Deferred tax entries booked,Every quarter's deferred tax
 TX-04,2600 Deferred Tax,Book depreciation in the provision,Book depreciation in the tax workpaper agrees to GL depreciation by quarter,"tax_provision_workpaper, journal_entries",Quarterly,sql/10_added_controls.sql
 E-02,3000 Common Stock & APIC,SBC vs Carta,Stock compensation booked to APIC agrees to the Carta ASC 718 report by month,"equity_sbc_expense, journal_entries",Monthly,sql/10_added_controls.sql
 E-03,3000 Common Stock & APIC,Option exercises,Option exercise proceeds per Carta are recorded in APIC,"equity_exercises, journal_entries",Monthly,sql/10_added_controls.sql
+E-04,3000 Common Stock & APIC,Cap table vs equity book,Financing activity per Carta (issuances / repurchases) agrees to GL equity by transaction date,"equity_stakeholders, journal_entries",Monthly,sql/10_added_controls.sql
+E-05,3000 Common Stock & APIC,Subscriptions receivable,Shares issued in the month have the cash received by the close (else record a subscription receivable),"equity_stakeholders, bank_statement",Monthly,sql/10_added_controls.sql
+E-06,3000 Common Stock & APIC,Repurchases recorded in equity,Share repurchases are recorded against equity - not expensed,journal_entries,Monthly,sql/10_added_controls.sql
 RE-01,3100 Retained Earnings,Retained earnings roll-forward,Opening retained earnings plus prior-year net income agrees to the trial balance,"journal_entries, trial_balance_monthly",Annually,sql/10_added_controls.sql
 RE-02,3100 Retained Earnings,Direct postings to retained earnings,No current-year entries posted directly to retained earnings,journal_entries,Monthly,sql/10_added_controls.sql
 RE-03,3100 Retained Earnings,Post-close entries to a closed year,No entries dated in the closed fiscal year created after the year-end close,journal_entries,Annually,sql/10_added_controls.sql

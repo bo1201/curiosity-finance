@@ -241,6 +241,28 @@ SELECT e.grant_id, e.employee_name, e.exercise_date, e.cash_received, g.gl_apic
 FROM raw_carta.equity_exercises e LEFT JOIN g ON g.je_date = e.exercise_date AND g.party = e.employee_name
 WHERE e.exercise_date BETWEEN DATE '2025-01-01' AND DATE '2026-10-31' AND ABS(COALESCE(g.gl_apic, 0) - e.cash_received) > 0.005;
 
+-- E-04  Financing activity: Carta cap table vs GL equity by transaction date (2025+, excluding SBC and option exercises)
+WITH c AS (SELECT issue_date AS d, SUM(-shares * price_per_share) AS carta FROM raw_carta.equity_stakeholders
+           WHERE issue_date BETWEEN DATE '2025-01-01' AND DATE '2026-10-31' GROUP BY 1),
+     g AS (SELECT je_date AS d, SUM(debit - credit) AS gl FROM netsuite_reports.journal_entries
+           WHERE account = '3000' AND je_date BETWEEN DATE '2025-01-01' AND DATE '2026-10-31'
+             AND COALESCE(reference, '') NOT LIKE 'SBC-%' AND COALESCE(reference, '') NOT LIKE 'EX-%' GROUP BY 1)
+SELECT COALESCE(c.d, g.d) AS transaction_date, c.carta, g.gl, COALESCE(g.gl, 0) - COALESCE(c.carta, 0) AS difference
+FROM c FULL OUTER JOIN g ON c.d = g.d
+WHERE ABS(COALESCE(g.gl, 0) - COALESCE(c.carta, 0)) > 0.005;
+
+-- E-05  Shares issued in Carta in the close month with no cash received by the close (subscription receivable)
+SELECT s.stakeholder_name, s.share_class, s.issue_date, s.shares, s.shares * s.price_per_share AS amount
+FROM raw_carta.equity_stakeholders s
+WHERE s.stakeholder_type = 'Investor' AND s.issue_date BETWEEN DATE '2026-10-01' AND DATE '2026-10-31'
+  AND NOT EXISTS (SELECT 1 FROM raw_bank.bank_statement b WHERE b.amount > 0 AND b.posted_date BETWEEN s.issue_date AND DATE '2026-10-31'
+                  AND ABS(b.amount - s.shares * s.price_per_share) < 1);
+
+-- E-06  Share repurchases paid but recorded outside equity
+SELECT j.je_id, j.je_date, j.account, j.party, j.debit - j.credit AS amount, j.memo
+FROM netsuite_reports.journal_entries j
+WHERE j.je_date <= DATE '2026-10-31' AND LOWER(j.memo) LIKE '%repurchase%' AND j.account NOT IN ('1000', '3000') AND j.debit > 0;
+
 -- RE-01  Retained earnings roll-forward: opening RE + prior-year net income vs trial balance
 WITH v AS (SELECT (SELECT SUM(debit - credit) FROM netsuite_reports.journal_entries WHERE account = '3100' AND je_id = 'JE-OB-20241231')
                     + (SELECT SUM(ending_balance) FROM netsuite_reports.trial_balance_monthly WHERE statement = 'PL' AND period = '2025-12') AS roll_forward,
