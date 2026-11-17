@@ -326,6 +326,42 @@ def build_proposed_jes(wb, con, code, tab, F, accts, face_items, check_rows_info
     je.cell(row=r + 1, column=4, value="Check: debits = credits (must be 0)").font = Font(italic=True)
     je[f"E{r + 1}"] = f"=E{r}-F{r}"
     je[f"E{r + 1}"].number_format = MONEY
+
+    # ---- everything reviewed that needs no entry (or is booked elsewhere), with the reason
+    reviewed = []
+    for row, it in face_items:
+        d = plan.get(it) or {"kind": "none", "memo": "Investigate"}
+        if d["kind"] == "none" or (d["kind"] == "covered" and d["aje"] not in first_row):
+            why = d["memo"] if d["kind"] == "none" else f"Booked as {d['aje']} in the {d['owner']} reconciliation"
+            reviewed.append(("Reconciling item", f"{it['item_type']} - {it['key']}", it["amount"], why))
+    for cid, acct, cols, exc, sheet_rows, je_col in check_rows_info:
+        per_row, ids, owner = check_dec[cid]
+        for i in range(len(sheet_rows)):
+            d = per_row.get(i, {})
+            if d.get("kind") == "none":
+                reviewed.append((f"Control check {cid}", f"Exception {i + 1}", None, d["memo"]))
+            elif d.get("kind") == "entry" and not ids[d["entry"]]:
+                reviewed.append((f"Control check {cid}", f"Exception {i + 1}", None, f"Entry booked in the {owner} reconciliation"))
+    rr = r + 4
+    je.cell(row=rr, column=1, value="Items reviewed - no entry proposed here").font = Font(bold=True, size=12, color=NAVY)
+    rr += 1
+    for c_, lab in enumerate(["Source", "Item", "", "", "Amount", "", "Reason / Disposition", "", ""], start=1):
+        cell = je.cell(row=rr, column=c_, value=lab or None)
+        cell.fill, cell.font, cell.border = PatternFill("solid", fgColor=LIGHT), Font(bold=True), BOX
+    if not reviewed:
+        rr += 1
+        je.cell(row=rr, column=1, value="(none)").font = Font(italic=True, color="595959")
+    for src_, item_, amt_, why in reviewed:
+        rr += 1
+        je.cell(row=rr, column=1, value=src_)
+        je.merge_cells(start_row=rr, start_column=2, end_row=rr, end_column=4)
+        je.cell(row=rr, column=2, value=item_)
+        if amt_ is not None:
+            je.cell(row=rr, column=5, value=round(amt_, 2)).number_format = MONEY
+        je.merge_cells(start_row=rr, start_column=7, end_row=rr, end_column=9)
+        je.cell(row=rr, column=7, value=why).alignment = Alignment(wrap_text=True, vertical="top")
+        for c_ in range(1, 10):
+            je.cell(row=rr, column=c_).border = BOX
     je.freeze_panes = "A4"
 
     # ---- links: face reconciling items

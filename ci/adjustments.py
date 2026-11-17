@@ -210,9 +210,7 @@ COVERED = {"A-05", "A-06", "C-01", "C-02", "C-07", "U-01", "U-02", "I-02", "I-03
            "L-01", "L-02", "L-03", "AC-01", "AC-03", "AC-04", "AC-05", "AC-06", "AC-07", "AC-08", "X-01", "X-02", "X-03",
            "TX-02", "TX-03", "E-01", "E-02", "E-03", "E-04", "E-05", "E-06", "C-04", "R-05", "T-03", "AP-02", "AP-03", "AP-08", "RE-01", "PB-02", "AP-07"}
 NO_ENTRY = {
-    "C-03": "Unapplied customer deposit - apply to the open invoice or refund the customer",
     "C-05": "Timing items - confirm they clear in the following month; no entry",
-    "C-06": "Sweep the deposit to the operating account; no GL entry",
     "U-03": "Bill the customer for the usage; no GL entry (already accrued in unbilled)",
     "R-03": "Confirm the billing schedule and collectability of the contract asset; no entry unless impaired",
     "R-04": "Close out the ended contract's residual balance - review the contract waterfall",
@@ -281,6 +279,21 @@ def check_entries(cid, cols, rows, con):
             if bill:
                 amt, gl = float(bill[0][0]), str(bill[0][1])
                 one(f"Reverse duplicate bill for {val(r, 'vendor')} invoice {inv}", [("2000", amt), (gl, -amt)], [i])
+    elif cid == "C-06":
+        for i, r in enumerate(rows):
+            amt = float(val(r, "amount") or 0)
+            one(f"Sweep customer deposit {val(r, 'reference')} to the operating account (make the bank transfer and record it) - "
+                f"unswept since {val(r, 'posted_date')}", [("1000", amt), ("1010", -amt)], [i])
+    elif cid == "C-03":
+        for i, r in enumerate(rows):
+            cust, amt = str(val(r, "customer_name")), float(val(r, "amount") or 0)
+            open_ar = con.sql(f"select coalesce(sum(amount), 0) from recon.recon_1100_accounts_receivable where section = 'SOURCE' and key = '{cust.replace(chr(39), chr(39) * 2)}'").fetchall()[0][0]
+            if open_ar > 0.005:
+                app = min(amt, float(open_ar))
+                one(f"Apply {cust}'s deposit {val(r, 'deposit_id')} to its open invoices", [("2250", app), ("1100", -app)], [i])
+            else:
+                per_row[i] = dict(kind="none", memo=f"No open invoice for {cust} - confirm the order with the customer; if none, refund "
+                                                    f"(Dr 2250 / Cr 1000 {amt:,.2f} when paid)")
     elif cid == "RE-02":
         for i, r in enumerate(rows):
             amt = float(val(r, "amount") or 0)

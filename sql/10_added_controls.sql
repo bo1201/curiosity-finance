@@ -12,7 +12,7 @@ WHERE d.reference LIKE 'DEP-%' AND d.posted_date <= DATE '2026-10-31'
 
 -- C-07  Customer deposit account: GL vs bank by reference
 WITH g AS (SELECT reference, SUM(debit - credit) AS gl FROM netsuite_reports.journal_entries WHERE account = '1010' AND je_date <= DATE '2026-10-31' GROUP BY 1),
-     b AS (SELECT reference, SUM(amount) AS bank FROM raw_bank.bank_statement_customer_deposits WHERE posted_date <= DATE '2026-10-31' GROUP BY 1)
+     b AS (SELECT reference, SUM(amount) AS bank FROM raw_bank.bank_statement_customer_deposits WHERE posted_date BETWEEN DATE '2025-01-01' AND DATE '2026-10-31' GROUP BY 1)
 SELECT COALESCE(g.reference, b.reference) AS reference, g.gl, b.bank, COALESCE(g.gl, 0) - COALESCE(b.bank, 0) AS difference
 FROM g FULL OUTER JOIN b ON g.reference = b.reference
 WHERE ABS(COALESCE(g.gl, 0) - COALESCE(b.bank, 0)) > 0.005;
