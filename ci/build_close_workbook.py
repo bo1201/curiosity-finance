@@ -22,6 +22,7 @@ Tabs
 from __future__ import annotations
 
 import argparse
+import re
 import os
 import sys
 from datetime import date
@@ -182,7 +183,6 @@ def _val(v):
 
 def checks_for(con, accts):
     """Control checks whose catalog 'account' covers any of these accounts (e.g. '1100 / 2200', '2100-2130', 'All')."""
-    import re
     out = []
     for cid, acct, control, what in con.sql("select check_id, account, control, what_it_tests from close_support.control_checks_catalog order by check_id").fetchall():
         nums = set(re.findall(r"\d{4}", acct or ""))
@@ -217,6 +217,144 @@ def check_rows(con, cid, ledger_wide=False, accts=()):
         rows += [[_val(x) for x in r] for r in df.itertuples(index=False)]
     return cols, rows
 
+
+_PLAN = None
+
+
+def get_plan(con):
+    global _PLAN
+    if _PLAN is None:
+        import adjustments
+        _PLAN = adjustments.Plan(con, RECONS)
+    return _PLAN
+
+
+def _link(cell, sheet, row, text):
+    from openpyxl.worksheet.hyperlink import Hyperlink
+    cell.value = text
+    cell.hyperlink = Hyperlink(ref=cell.coordinate, location=f"{q(sheet)}!A{row}", display=text)
+    cell.font = Font(color="0563C1", underline="single", bold=True)
+
+
+def _note(cell, text):
+    cell.value = text
+    cell.font = Font(italic=True, color="595959")
+    cell.alignment = Alignment(wrap_text=True, vertical="top")
+
+
+def build_proposed_jes(wb, con, code, tab, F, accts, face_items, check_rows_info, chk, names):
+    """'<acct> Proposed JEs': one draft adjusting entry per reconciling item / control-check exception that needs one.
+    Item entries are formulas on the face's item amounts; reconciling items and exception rows link to their entry."""
+    import adjustments
+    plan = get_plan(con)
+    je_name = f"{code} Proposed JEs"
+    je = wb.create_sheet(je_name)
+    names = dict(names, **adjustments.NEW_ACCOUNTS)
+    title(je, f"{je_name} - proposed adjusting journal entries ({CLOSE_DATE_SQL})", 9,
+          "Draft entries for review and approval. Amounts for reconciling items are linked to the face; each reconciling item "
+          "and control-check exception links here.")
+    header(je, 3, ["AJE #", "Date", "Account", "Account Name", "Debit", "Credit", "Description", "Source", "Approved (Y/N)"],
+           [16, 12, 10, 40, 16, 16, 70, 44, 12])
+    close = date.fromisoformat(CLOSE_DATE_SQL)
+    state = {"r": 3}
+    first_row = {}
+
+    def entry(aje, lines, memo, source):
+        """lines: (account, debit, credit) - formulas or numbers."""
+        if aje in first_row:
+            return
+        r = state["r"] + 1
+        first_row[aje] = r
+        for acct, dr, cr in lines:
+            je.cell(row=r, column=1, value=aje).font = Font(bold=True)
+            je.cell(row=r, column=2, value=close).number_format = DATE
+            je.cell(row=r, column=3, value=acct)
+            je.cell(row=r, column=4, value=names.get(acct, ""))
+            je.cell(row=r, column=5, value=dr).number_format = MONEY
+            je.cell(row=r, column=6, value=cr).number_format = MONEY
+            je.cell(row=r, column=7, value=memo).alignment = Alignment(wrap_text=True, vertical="top")
+            je.cell(row=r, column=8, value=source).alignment = Alignment(wrap_text=True, vertical="top")
+            je.cell(row=r, column=9).fill = PatternFill("solid", fgColor=INPUT)
+            for c in range(1, 10):
+                je.cell(row=r, column=c).border = BOX
+            r += 1
+        state["r"] = r                      # leaves a blank row between entries
+
+    # ---- entries for reconciling items (amounts linked to the face)
+    by_aje = {}
+    for row, it in face_items:
+        d = plan.get(it)
+        if d and d["kind"] == "entry":
+            by_aje.setdefault(d["aje"], []).append((row, it, d))
+    for aje, members in sorted(by_aje.items()):
+        row, it, d = members[0]
+        x = "+".join(f"{F}!F{m[0]}" for m in members)
+        src = "Reconciling item: " + ", ".join(f"{m[1]['item_type']} - {m[1]['key']}" for m in members)[:240]
+        if d.get("lines"):
+            lines = [(acct, round(max(amt, 0), 2) or None, round(max(-amt, 0), 2) or None) for acct, amt in d["lines"] if abs(amt) >= 0.005]
+        else:
+            lines = [(it["account"], f"=MAX(-({x}),0)", f"=MAX({x},0)"), (d["offset"], f"=MAX({x},0)", f"=MAX(-({x}),0)")]
+        entry(aje, lines, d["memo"], src)
+
+    # ---- entries for control-check exceptions (owned by the first balance sheet account the check covers)
+    check_dec = {}
+    n = 0
+    for cid, acct, cols, exc, sheet_rows, je_col in check_rows_info:
+        ents, per_row = adjustments.check_entries(cid, cols, exc, con)
+        owner = min([x for x in re.findall(r"\d{4}", acct or "") if x < "4000"] or [accts[0]])
+        ids = []
+        for e in ents:
+            if owner in accts:
+                n += 1
+                aje = f"AJE-{owner}-C{n:02d}"
+                entry(aje, [(acct_, round(max(amt, 0), 2) or None, round(max(-amt, 0), 2) or None) for acct_, amt in e["lines"] if abs(amt) >= 0.005],
+                      e["memo"], f"Control check {cid}")
+                ids.append(aje)
+            else:
+                ids.append(None)
+        check_dec[cid] = (per_row, ids, owner)
+
+    if not first_row:
+        je.cell(row=4, column=1, value="No adjusting entries proposed for this reconciliation.").font = Font(italic=True, color="595959")
+        state["r"] = 5
+    r = state["r"] + 1
+    je.cell(row=r, column=4, value="Total").font = Font(bold=True)
+    for col in "EF":
+        c = je[f"{col}{r}"]
+        c.value, c.number_format, c.font = (f"=SUM({col}4:{col}{r - 1})" if first_row else 0), MONEY, Font(bold=True)
+        c.border = Border(top=Side(style="thin"), bottom=Side(style="double"))
+    je.cell(row=r + 1, column=4, value="Check: debits = credits (must be 0)").font = Font(italic=True)
+    je[f"E{r + 1}"] = f"=E{r}-F{r}"
+    je[f"E{r + 1}"].number_format = MONEY
+    je.freeze_panes = "A4"
+
+    # ---- links: face reconciling items
+    for row, it in face_items:
+        d = plan.get(it) or {"kind": "none", "memo": "Investigate - no entry proposed"}
+        cell = wb[tab].cell(row=row, column=7)
+        if d["kind"] in ("entry", "covered") and d["aje"] in first_row:
+            _link(cell, je_name, first_row[d["aje"]], d["aje"] + (" (same entry)" if d["kind"] == "covered" else ""))
+        elif d["kind"] == "covered":
+            _note(cell, f"{d['aje']} - booked in the {d['owner']} reconciliation")
+        else:
+            _note(cell, d["memo"])
+    wb[tab].column_dimensions["G"].width = 44
+
+    # ---- links: control-check exception rows
+    for cid, acct, cols, exc, sheet_rows, je_col in check_rows_info:
+        per_row, ids, owner = check_dec[cid]
+        for i, sr in enumerate(sheet_rows):
+            d = per_row.get(i, {"kind": "none", "memo": "Document the disposition"})
+            cell = chk.cell(row=sr, column=je_col)
+            if d["kind"] == "entry" and ids[d["entry"]]:
+                _link(cell, je_name, first_row[ids[d["entry"]]], ids[d["entry"]])
+            elif d["kind"] == "entry":
+                _note(cell, f"Booked in the {owner} reconciliation")
+            elif d["kind"] == "covered":
+                _link(cell, je_name, 4, "Covered - see Proposed JEs")
+            else:
+                _note(cell, d["memo"])
+            chk.column_dimensions[get_column_letter(je_col)].width = 46
 
 def build_recon_tab(wb, con, model, tab, accounts):
     """Account reconciliation workbook tabs:
@@ -267,7 +405,6 @@ def build_recon_tab(wb, con, model, tab, accounts):
         sched.freeze_panes = "A4"
     else:
         #   AR / AP age by due date (days past due); every other account by days since the transaction date.
-        import re
         by_due = model in ("recon_1100_accounts_receivable", "recon_2000_accounts_payable")
         days_label = "Days Past Due" if by_due else "Days Outstanding"
         title(sched, f"{sched_name} - {CLOSE_DATE_SQL}", 14,
@@ -350,12 +487,18 @@ def build_recon_tab(wb, con, model, tab, accounts):
     title(chk, f"{chk_name} - exception detail ({CLOSE_DATE_SQL})", 8,
           "Every exception returned by the close control checks for this account. Each needs a disposition.")
     chk_ranges = {}
+    check_rows_info = []
     r = 3
     shown = []
     for cid, acct, control, what in checks:
         cols, exc = check_rows(con, cid, (acct or "").strip() == "All", accts)
         if cols == "skip":
             continue                      # ledger-wide check that can't be tied to this account
+        # multi-account checks: keep only the exception rows for the accounts on this reconciliation
+        cat_accts = set(re.findall(r"\d{4}", acct or "")) | {x for lo, hi in re.findall(r"(\d{4})-(\d{4})", acct or "") for x in BS_ACCOUNTS if lo <= x <= hi}
+        if exc and cols and "account" in cols and len({x for x in cat_accts if x < "4000"}) > 1:
+            ai = list(cols).index("account")
+            exc = [row for row in exc if str(row[ai]) in accts]
         shown.append(cid)
         if (acct or "").strip() == "All":
             what = f"{what} (only entries that post to account {', '.join(accts)})"
@@ -378,15 +521,18 @@ def build_recon_tab(wb, con, model, tab, accounts):
             chk_ranges[cid] = (r + 1, r)          # empty range
         else:
             r += 1
-            header(chk, r, ["#"] + [str(x) for x in cols] + ["Disposition"])
+            header(chk, r, ["#"] + [str(x) for x in cols] + ["Disposition", "Proposed JE"])
             e1 = r + 1
+            sheet_rows = []
             for n, row in enumerate(exc, start=1):
                 r += 1
                 chk.cell(row=r, column=1, value=n)
                 for ci, v in enumerate(row, start=2):
                     chk.cell(row=r, column=ci, value=v)
                 chk.cell(row=r, column=len(cols) + 2).fill = PatternFill("solid", fgColor=INPUT)
-            box(chk, e1, r, len(cols) + 2)
+                sheet_rows.append(r)
+            box(chk, e1, r, len(cols) + 3)
+            check_rows_info.append((cid, acct, cols, exc, sheet_rows, len(cols) + 3))
             chk_ranges[cid] = (e1, r)
         r += 2
     chk.column_dimensions["A"].width = 6
@@ -426,7 +572,7 @@ def build_recon_tab(wb, con, model, tab, accounts):
 
     from datetime import timedelta
     prior_end = date.fromisoformat(CLOSE_DATE_SQL).replace(day=1) - timedelta(days=1)
-    item_refs = []
+    item_refs, face_items = [], []
     r = last_sum + 2
     for a in accts:
         sr = summary_rows[a]
@@ -507,7 +653,7 @@ def build_recon_tab(wb, con, model, tab, accounts):
         r = diff_row + 2
         ws.cell(row=r, column=1, value="Reconciling items").font = Font(bold=True)
         r += 1
-        header(ws, r, ["Item", "Vendor / Party", "Reference", "Description", "", "Amount", "Proposed Adjustment / Owner", ""])
+        header(ws, r, ["Item", "Vendor / Party", "Reference", "Description", "", "Amount", "Proposed JE", ""])
         i1 = r + 1
         for _, it in items.iterrows():
             r += 1
@@ -518,8 +664,9 @@ def build_recon_tab(wb, con, model, tab, accounts):
             ws.cell(row=r, column=3, value=f"{sched_name} tab" if linked else _val(it.reference))
             ws.cell(row=r, column=4, value="GL by vendor less schedule (difference column)" if linked else _val(it.description))
             ws[f"F{r}"] = f"={vendor_diff[(a, k)]}" if linked else _val(it.amount)
-            ws.cell(row=r, column=7).fill = PatternFill("solid", fgColor=INPUT)
             item_refs.append((r, a))
+            face_items.append((r, dict(account=a, item_type=_val(it.item_type), key=_val(it.key), amount=float(it.amount),
+                                       reference=_val(it.reference))))
         i2 = r
         if items.empty:
             r += 1
@@ -562,7 +709,8 @@ def build_recon_tab(wb, con, model, tab, accounts):
     box(ws, 5, last_sum, 8)
     status_colors(ws, f"H5:H{last_sum}", "H5")
     ws.freeze_panes = "A5"
-    wb.move_sheet(face, offset=-2)
+    build_proposed_jes(wb, con, code, tab, F, accts, face_items, check_rows_info, chk, names)
+    wb.move_sheet(face, offset=-3)
     return summary_rows, item_refs
 
 
@@ -1019,12 +1167,14 @@ def build_pl_by_department(wb, con, period, measure):
 
 # ------------------------------------------------------------------ consolidation from the account recon runs
 
+BS_ACCOUNTS = ["1000", "1010", "1100", "1200", "1250", "1300", "1400", "1450", "1500", "1600", "1700", "1710", "1750", "1800",
+               "1850", "2000", "2010", "2100", "2110", "2115", "2120", "2130", "2150", "2200", "2250", "2300", "2350", "2400",
+               "2600", "2700", "3000", "3100"]
 CURRENT_ASSETS = {"1000", "1010", "1100", "1200", "1250", "1300", "1400", "1450", "1500", "1600"}
 CURRENT_LIABS = {"2000", "2010", "2100", "2110", "2115", "2120", "2130", "2150", "2200", "2250", "2300", "2350", "2400"}
 
 
 def face_path(out, tab):
-    import re
     return os.path.join(out, "faces", re.sub(r"[^a-z0-9]+", "-", tab.lower()).strip("-") + ".json")
 
 
