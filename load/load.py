@@ -47,7 +47,7 @@ EDGE = os.path.join(ROOT, "edge_cases")
 ENTITIES = os.path.join(ROOT, "entities")
 US_IC = os.path.join(ENTITIES, "us_parent")          # the US parent's intercompany activity (generated with the subsidiaries)
 LAYERS = [US_IC, EDGE]
-ENTITY_TABLES = ["entities", "fx_rates", "chart_of_accounts_local", "trial_balance_monthly", "ic_schedule"]   # what each provider delivers
+ENTITY_TABLES = ["entities", "fx_rates", "chart_of_accounts_local", "trial_balance_monthly", "ic_schedule", "ic_fixed_assets"]   # what each provider delivers
 
 
 def layer_rows(t):
@@ -144,7 +144,7 @@ def load_duckdb(target):
     con.execute("CREATE SCHEMA IF NOT EXISTS entities")
     for schema, t, path in entity_tables():
         df = pd.read_csv(path, dtype={c: str for c in ("local_account", "global_account", "tb_due")})
-        for c in ("document_date", "incorporated"):
+        for c in ("document_date", "incorporated", "acquisition_date"):
             if c in df.columns:
                 df[c] = pd.to_datetime(df[c]).dt.date
         con.register("df_view", pa.Table.from_pandas(df, preserve_index=False))
@@ -179,7 +179,7 @@ def load_snowflake():
     cur.execute("CREATE SCHEMA IF NOT EXISTS ENTITIES")
     for schema, t, path in entity_tables():
         df = pd.read_csv(path, dtype={c: str for c in ("local_account", "global_account", "tb_due")})
-        for c in ("document_date", "incorporated"):
+        for c in ("document_date", "incorporated", "acquisition_date"):
             if c in df.columns:
                 df[c] = pd.to_datetime(df[c]).dt.date
         df.columns = [c.upper() for c in df.columns]

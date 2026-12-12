@@ -6,6 +6,7 @@ select * from (values
     ('1999', 'Intercompany Out-of-Balance (Suspense)', 'Asset', 'BS'),
     ('2910', 'Intercompany Loan Payable', 'Liability', 'BS'),
     ('3200', 'Cumulative Translation Adjustment (OCI)', 'Equity', 'BS'),
+    ('5080', 'Cost of Revenue - Datacenter Power & Colocation', 'Cost of Revenue', 'PL'),
     ('5900', 'Cost of Revenue - Intercompany Platform Fees', 'Cost of Revenue', 'PL'),
     ('7110', 'Intercompany Interest Expense', 'Other Expense', 'PL'),
     ('7200', 'Foreign Exchange (Gain) Loss', 'Other Expense', 'PL')

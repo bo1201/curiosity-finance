@@ -4,7 +4,7 @@
   Close - Balance Sheet     one click: every account recon runs (one job each), then a single-tab balance sheet
                             is assembled from their results (one line per account, linked to its recon sheet)
   Close - P&L               one click: P&L flux + tie-out -> P&L workbook
-  Close - Consolidation     one click: subsidiaries (Taiwan, Europe) translated to USD, intercompany reconciliation and
+  Close - Consolidation     one click: subsidiaries (Canada, India, Europe) translated to USD, intercompany reconciliation and
                             eliminations -> consolidated balance sheet and income statement
   Recon <account>           one workflow per account (26), each calls _recon_account.yml
   Publish - Data Room & Recon Templates   Curiosity AI data room + blank recon templates

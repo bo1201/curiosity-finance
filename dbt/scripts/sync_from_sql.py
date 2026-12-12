@@ -25,9 +25,9 @@ for schema, spec in SOURCES.items():
 # international subsidiaries (entities/*.csv, loaded by load/load.py into schema 'entities'; table names overlap NetSuite's,
 # so they are not in load/sources.py)
 lines += ["  - name: entities", "    schema: entities",
-          "    description: \"International subsidiaries (Taiwan, Europe): local books kept by outside accounting providers, FX rates\"",
+          "    description: \"International subsidiaries (Canada, India, Europe): local books kept by outside accounting providers, FX rates\"",
           "    tables:"] + [f"      - name: {t}" for t in ("entities", "fx_rates", "chart_of_accounts_local", "trial_balance_monthly",
-                                                          "ic_schedule")]
+                                                          "ic_schedule", "ic_fixed_assets")]
 open(os.path.join(DBT, "models", "sources", "_sources.yml"), "w").write("\n".join(lines) + "\n")
 
 # ---------------------------------------------------------------- control checks -> singular tests

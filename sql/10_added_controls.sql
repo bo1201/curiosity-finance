@@ -292,7 +292,7 @@ FROM u WHERE NOT EXISTS (SELECT 1 FROM entities.ic_schedule x WHERE x.reference 
 -- IC-02  Intercompany entries on the subsidiary schedule coded outside the intercompany accounts
 SELECT entity_id, period, reference, local_account, local_account_name, global_account, usd_amount, local_amount, description
 FROM entities.ic_schedule
-WHERE period <= '2026-10' AND global_account NOT IN ('1900', '1910', '2900', '2910', '3000', '4500', '5900', '7110');
+WHERE period <= '2026-10' AND line_type <> 'Asset purchase' AND global_account NOT IN ('1900', '1910', '2900', '2910', '3000', '4500', '5900', '7110');
 
 -- IC-03  Subsidiary USD intercompany balances not remeasured at the month-end closing rate (schedule USD vs TB local)
 WITH b AS (SELECT entity_id, local_account, MAX(local_account_name) AS account_name, SUM(usd_amount) AS usd_balance
@@ -338,3 +338,13 @@ SELECT t.entity_id, t.local_account, t.local_account_name, t.tb_local, COALESCE(
        ROUND(t.tb_local - COALESCE(s.schedule_local, 0), 2) AS difference
 FROM t LEFT JOIN s USING (entity_id, local_account)
 WHERE ABS(t.tb_local - COALESCE(s.schedule_local, 0)) > 0.05;
+
+-- IC-07  Assets bought from an affiliate: fixed-asset register vs the seller's invoices (US 4510) and the buyer's IC schedule
+WITH r AS (SELECT invoice_reference, entity_id, transfer_price_usd FROM entities.ic_fixed_assets WHERE acquisition_date <= DATE '2026-10-31'),
+     u AS (SELECT reference, -SUM(debit - credit) AS us_invoice FROM netsuite_reports.journal_entries
+           WHERE account = '4510' AND je_date <= DATE '2026-10-31' GROUP BY 1),
+     s AS (SELECT reference, SUM(usd_amount) AS schedule_usd FROM entities.ic_schedule
+           WHERE line_type = 'Asset purchase' AND period <= '2026-10' GROUP BY 1)
+SELECT COALESCE(r.invoice_reference, u.reference) AS invoice_reference, r.entity_id, r.transfer_price_usd, u.us_invoice, s.schedule_usd
+FROM r FULL OUTER JOIN u ON u.reference = r.invoice_reference LEFT JOIN s ON s.reference = COALESCE(r.invoice_reference, u.reference)
+WHERE ABS(COALESCE(r.transfer_price_usd, 0) - COALESCE(u.us_invoice, 0)) > 0.005 OR ABS(COALESCE(r.transfer_price_usd, 0) - COALESCE(s.schedule_usd, 0)) > 0.005;

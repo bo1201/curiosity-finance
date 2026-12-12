@@ -1,0 +1,5 @@
+entity_id,asset_id,description,seller_entity_id,invoice_reference,acquisition_date,depreciation_start_period,useful_life_months,transfer_price_usd,local_cost,local_currency
+EU01,EU-SYS-001,Inference system 001 - Paris datacenter,US00,IC-EU-HW-001,2025-10-15,2025-11,60,2500000.0,2286468.95,EUR
+EU01,EU-SYS-002,Inference system 002 - Paris datacenter,US00,IC-EU-HW-002,2025-10-15,2025-11,60,2500000.0,2286468.95,EUR
+EU01,EU-SYS-003,Inference system 003 - Paris datacenter,US00,IC-EU-HW-003,2026-06-15,2026-07,60,2500000.0,2207347.64,EUR
+EU01,EU-SYS-004,Inference system 004 - Paris datacenter,US00,IC-EU-HW-004,2026-06-15,2026-07,60,2500000.0,2207347.64,EUR

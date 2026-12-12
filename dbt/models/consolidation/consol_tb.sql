@@ -7,7 +7,8 @@ elim as (select 'ELIM' as entity_id, account, sum(amount) as usd from {{ ref('co
 allx as (select * from us union all select * from subs union all select * from elim)
 select a.account, g.account_name, g.account_type, g.statement,
        round(sum(case when entity_id = 'US00' then usd else 0 end), 2) as us00,
-       round(sum(case when entity_id = 'TW01' then usd else 0 end), 2) as tw01,
+       round(sum(case when entity_id = 'CA01' then usd else 0 end), 2) as ca01,
+       round(sum(case when entity_id = 'IN01' then usd else 0 end), 2) as in01,
        round(sum(case when entity_id = 'EU01' then usd else 0 end), 2) as eu01,
        round(sum(case when entity_id = 'ELIM' then usd else 0 end), 2) as eliminations,
        round(sum(usd), 2) as consolidated

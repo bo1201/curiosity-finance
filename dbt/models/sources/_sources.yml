@@ -134,10 +134,11 @@ sources:
       - name: control_checks_catalog
   - name: entities
     schema: entities
-    description: "International subsidiaries (Taiwan, Europe): local books kept by outside accounting providers, FX rates"
+    description: "International subsidiaries (Canada, India, Europe): local books kept by outside accounting providers, FX rates"
     tables:
       - name: entities
       - name: fx_rates
       - name: chart_of_accounts_local
       - name: trial_balance_monthly
       - name: ic_schedule
+      - name: ic_fixed_assets

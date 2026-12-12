@@ -1,4 +1,5 @@
 entity_id,entity_name,country,functional_currency,parent_entity_id,role,incorporated,books_kept_by,tb_due
-US00,"Curiosity AI, Inc.",United States,USD,,"Parent - SaaS, usage and hardware",2019-03-01,In-house (NetSuite),
-TW01,"Curiosity AI Taiwan Co., Ltd.",Taiwan,TWD,US00,R&D and hardware engineering center (cost plus 8%),2025-01-10,Outside accounting provider (Taipei),BD3
-EU01,Curiosity AI Europe B.V.,Netherlands,EUR,US00,EMEA sales and customer support,2025-02-24,Outside accounting provider (Amsterdam),BD3
+US00,"Curiosity AI, Inc.",United States,USD,,"Parent - IP owner; systems, cloud inference and SaaS",2019-03-01,In-house (NetSuite),
+CA01,Curiosity AI Canada Ltd.,Canada,CAD,US00,Core software R&D (cost plus 10%),2025-01-08,Outside accounting provider (Toronto),BD3
+IN01,Curiosity AI India Pvt. Ltd.,India,INR,US00,Engineering R&D and finance shared services (cost plus 15%),2025-01-14,Outside accounting provider (Bengaluru),BD3
+EU01,Curiosity AI Europe SAS,France,EUR,US00,EMEA sales and support; Paris inference datacenter,2025-02-24,Outside accounting provider (Paris),BD3

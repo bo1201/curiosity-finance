@@ -22,14 +22,16 @@ src as (
            'Vendor usage dashboard (' || vendor || ')', sum(usage_cost)
     from {{ source('raw_vendor_portals', 'compute_usage') }} where usage_month = '{{ P }}' group by vendor
     union all
-    -- intercompany P&L: the counterparty's own books for the month (USD invoice amounts)
+    -- intercompany P&L: the counterparties' intercompany schedules for the month (USD invoice amounts)
     select case s.global_account when '4500' then '6250' when '5900' then '4500' when '7110' then '4110' end,
-           'Counterparty intercompany schedule (' || e.entity_name || ') - invoices in the month',
+           'Counterparty intercompany schedules (' || string_agg(distinct s.entity_id, ', ') || ') - invoices in the month',
            -sum(s.usd_amount)
     from {{ source('entities', 'ic_schedule') }} s
-    join {{ source('entities', 'entities') }} e using (entity_id)
     where s.period = '{{ P }}' and s.line_type = 'Transaction' and s.global_account in ('4500', '5900', '7110')
-    group by 1, 2
+    group by 1
+    union all
+    select '4510', 'Affiliate fixed-asset register (systems delivered in the month, transfer price)', -coalesce(sum(transfer_price_usd), 0)
+    from {{ source('entities', 'ic_fixed_assets') }} where strftime(acquisition_date, '%Y-%m') = '{{ P }}'
     union all
     select expense_account, 'Prepaid schedule amortization', sum(scheduled_amortization)
     from {{ source('netsuite_reports', 'prepaid_schedule') }} where period = '{{ P }}' and expense_account in ('5005', '6400') group by 1

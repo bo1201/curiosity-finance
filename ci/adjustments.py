@@ -226,6 +226,7 @@ NO_ENTRY = {
     "IC-04": "Investment agrees to subsidiary share capital at the historical rate; investigate any difference before an entry",
     "IC-05": "Outside provider deliverable - obtain the trial balance / intercompany schedule from the provider; no GL entry",
     "IC-06": "Provider to correct the intercompany schedule so it agrees to its trial balance; no GL entry",
+    "IC-07": "Agree the fixed-asset register to the seller's invoice before computing the unrealized-profit elimination; no GL entry",
     "C-05": "Timing items - confirm they clear in the following month; no entry",
     "U-03": "Bill the customer for the usage; no GL entry (already accrued in unbilled)",
     "R-03": "Confirm the billing schedule and collectability of the contract asset; no entry unless impaired",

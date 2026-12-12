@@ -1,21 +1,21 @@
 #!/usr/bin/env python3
-"""Consolidation workbook: US parent + international subsidiaries (Taiwan, Europe), intercompany eliminations.
+"""Consolidation workbook: US parent + international subsidiaries (Canada, India, Europe), intercompany eliminations.
 
 Formula-driven. The typed-in values are source data (each entity's trial balance, FX rates, the US GL by counterparty,
 control-check exceptions); translation, the CTA, the intercompany reconciliation, eliminations, the consolidated
 statements and every check are formulas.
 
 Tabs
-  Consolidation        consolidated balance sheet and income statement: US00 | TW01 | EU01 | combined | eliminations |
+  Consolidation        consolidated balance sheet and income statement: US00 | each subsidiary | combined | eliminations |
                        consolidated, with control checks (Pass / Fail)
   IC Reconciliation    intercompany balances by entity pair, reconciling items, unexplained, status, after proposed JEs
   Eliminations         consolidation entries driven by the IC Reconciliation (differences to intercompany suspense)
   US00 TB              US parent trial balance at the close (NetSuite export)
   US00 IC Detail       US intercompany detail by trading partner (NetSuite export)
-  TW01 Taiwan TB       provider's local trial balance (TWD) translated to USD: BS closing rate, P&L monthly average,
-                       equity historical
-  TW01 IC Schedule     provider's intercompany schedule by trading partner, tied to its TB
-  EU01 Europe TB / EU01 IC Schedule   same for EUR
+  <entity> TB          provider's local trial balance translated to USD: BS closing rate, P&L monthly average, equity
+                       historical (CA01 Canada CAD, IN01 India INR, EU01 Europe EUR)
+  <entity> IC Schedule provider's intercompany schedule by trading partner, tied to its TB
+  IC Fixed Assets      systems bought from the parent: transfer price vs US cost -> unrealized profit and depreciation
   FX Rates             monthly average and closing rates
   Control Checks       IC-01 ... IC-05 with exception detail
   Proposed JEs         entries that clear the intercompany differences (subsidiary and parent books)
@@ -45,11 +45,11 @@ ROOT = os.path.dirname(HERE)
 RATE = "0.000000"
 FACE, ICR, ELIM, USTB, FXT, CC, PJE = ("Consolidation", "IC Reconciliation", "Eliminations", "US00 TB", "FX Rates",
                                        "Control Checks", "Proposed JEs")
-ENT_TAB = {"TW01": "TW01 Taiwan TB", "EU01": "EU01 Europe TB"}
-SCH_TAB = {"TW01": "TW01 IC Schedule", "EU01": "EU01 IC Schedule"}
+ENT_TAB, SCH_TAB = {}, {}            # filled from entities.entities: "CA01 Canada TB", "CA01 IC Schedule" ...
+FAT = "IC Fixed Assets"
 USIC = "US00 IC Detail"
 IC_ACCOUNTS = ["1900", "1910", "1950", "2900", "2910", "4110", "4500", "5900", "6250", "7110"]
-IC_CHECKS = ["IC-01", "IC-02", "IC-03", "IC-04", "IC-05", "IC-06"]
+IC_CHECKS = ["IC-01", "IC-02", "IC-03", "IC-04", "IC-05", "IC-06", "IC-07"]
 
 
 def qs(name):
@@ -70,23 +70,25 @@ def pass_fail(ws, rng, first):
 
 # ------------------------------------------------------------------ FX rates
 
-def build_fx(wb, con, period):
+def build_fx(wb, con, period, subs):
     ws = wb.create_sheet(FXT)
-    title(ws, f"FX Rates - USD per 1 unit of currency, {period[:4]} through {period}", 5,
+    ccys = list(dict.fromkeys(c for _, _, c in subs))
+    ncols = 1 + 2 * len(ccys)
+    title(ws, f"FX Rates - USD per 1 unit of currency, {period[:4]} through {period}", ncols,
           "Monthly average rate (P&L translation) and month-end closing rate (balance sheet translation and remeasurement).")
-    header(ws, 3, ["Period", "TWD Average", "TWD Closing", "EUR Average", "EUR Closing"], [12, 16, 16, 16, 16])
-    rows = con.sql(f"""select period, max(case when currency = 'TWD' then average_rate end), max(case when currency = 'TWD' then closing_rate end),
-                              max(case when currency = 'EUR' then average_rate end), max(case when currency = 'EUR' then closing_rate end)
-                       from entities.fx_rates where period between '{period[:4]}-01' and '{period}' group by 1 order by 1""").fetchall()
+    header(ws, 3, ["Period"] + [f"{c} {k}" for c in ccys for k in ("Average", "Closing")], [12] + [15] * (ncols - 1))
+    sel = ", ".join(f"max(case when currency = '{c}' then average_rate end), max(case when currency = '{c}' then closing_rate end)" for c in ccys)
+    rows = con.sql(f"""select period, {sel} from entities.fx_rates where period between '{period[:4]}-01' and '{period}'
+                       group by 1 order by 1""").fetchall()
     at = {}
     for r, row in enumerate(rows, start=4):
         ws.cell(row=r, column=1, value=row[0])
         for c, x in enumerate(row[1:], start=2):
             ws.cell(row=r, column=c, value=float(x)).number_format = RATE
         at[row[0]] = r
-    box(ws, 4, 3 + len(rows), 5)
+    box(ws, 4, 3 + len(rows), ncols)
     ws.freeze_panes = "B4"
-    col = {"TWD": ("B", "C"), "EUR": ("D", "E")}
+    col = {c: (chr(66 + 2 * i), chr(67 + 2 * i)) for i, c in enumerate(ccys)}
     return at, col
 
 
@@ -336,7 +338,7 @@ def build_icr(wb, con, ents):
 
 # ------------------------------------------------------------------ eliminations
 
-def build_elims(wb, con, icr_at, item_rows):
+def build_elims(wb, con, icr_at, item_rows, fa_at=None):
     ws = wb.create_sheet(ELIM)
     title(ws, "Consolidation Entries - Intercompany Eliminations (USD)", 7,
           "Each pair: reverse the US side and the counterparty side; the part that does not offset goes to 1999 Intercompany "
@@ -360,6 +362,20 @@ def build_elims(wb, con, icr_at, item_rows):
                 ws[f"A{r}"], ws[f"B{r}"], ws[f"C{r}"], ws[f"D{r}"], ws[f"E{r}"] = f"ADJ-{ref}", pid, text, "CONSOL", acct
                 ws[f"F{r}"] = f"={sign}{qs(ICR)}!E{ri}"
                 link(ws[f"G{r}"], ICR, f"A{ri}", f"IC Reconciliation item row {ri}")
+    for aid, ar in (fa_at or {}).items():
+        f = lambda c: f"{qs(FAT)}!{c}{ar}"  # noqa: E731
+        for text, entity, acct, formula in (
+                ("eliminate intercompany revenue (sold this year)", "US00", "4510", f'=IF({f("K")}="Yes",{f("H")},0)'),
+                ("eliminate intercompany cost of systems (sold this year)", "US00", "5056", f'=IF({f("K")}="Yes",-{f("I")},0)'),
+                ("prior-year margin in opening retained earnings", "CONSOL", "3100", f'=IF({f("K")}="Yes",0,{f("J")})'),
+                ("markup out of fixed assets", "EU01", "1700", f"=-{f('J')}"),
+                ("reverse depreciation on the markup - accumulated depreciation", "EU01", "1750", f"={f('N')}+{f('O')}"),
+                ("reverse depreciation on the markup - this year", "EU01", "6600", f"=-{f('O')}"),
+                ("reverse depreciation on the markup - prior years", "CONSOL", "3100", f"=-{f('N')}")):
+            r += 1
+            ws[f"A{r}"], ws[f"B{r}"], ws[f"C{r}"], ws[f"D{r}"], ws[f"E{r}"] = f"UPE-{aid}", "EU-SYSTEMS", f"Unrealized profit {aid} - {text}", entity, acct
+            ws[f"F{r}"] = formula
+            link(ws[f"G{r}"], FAT, f"A{ar}", f"IC Fixed Assets row {ar}")
     last = r
     box(ws, 4, last, 7)
     fmt(ws, 4, last + 1, [6], MONEY)
@@ -440,15 +456,11 @@ def build_pje(wb, con, ents, icr_ws, icr_at, item_rows, period):
     header(ws, 3, ["JE", "Entity", "Local Account", "Account Name", "Debit (local)", "Credit (local)", "Currency", "Rate",
                    "USD Effect", "Global Account", "Pair Affected", "Reason / Source"],
            [12, 8, 11, 44, 16, 16, 9, 11, 16, 11, 12, 60])
-    eu = ents["EU01"]
-    ic03 = {a: (float(l), float(u)) for a, l, u in con.sql(
-        "select local_account, local_balance, usd_balance from control_check_results.cc_ic_03 where entity_id = 'EU01'").fetchall()} \
-        if con.sql("select count(*) from information_schema.tables where table_schema = 'control_check_results' and table_name = 'cc_ic_03'").fetchall()[0][0] else {}
-    mis = con.sql(f"""select local_account, local_account_name, -local_amount as local_amt, -usd_amount as usd, reference, period
-                      from entities.ic_schedule where entity_id = 'EU01' and period <= '{period}'
-                        and global_account not in ('1900','1910','2900','2910','3000','4500','5900','7110')""").fetchall()
-    item_at = {(pid, typ.split(" ")[0]): (r, ref) for r, pid, typ, ref in item_rows}
-    r, entries, je_links = 3, [], {}
+    coa = {}
+    for ent, la, ln, ga in con.sql("select entity_id, local_account, local_account_name, global_account from entities.chart_of_accounts_local order by local_account").fetchall():
+        coa.setdefault((ent, ga), (la, ln))
+    have03 = con.sql("select count(*) from information_schema.tables where table_schema = 'control_check_results' and table_name = 'cc_ic_03'").fetchall()[0][0]
+    r, entries, je_links, n = 3, [], {}, 0
 
     def line(je, ent, acct, name, amt, ccy, rate, glob, pair, reason):
         nonlocal r
@@ -461,58 +473,64 @@ def build_pje(wb, con, ents, icr_ws, icr_at, item_rows, period):
         ws[f"J{r}"], ws[f"K{r}"], ws[f"L{r}"] = glob, pair, reason
         return r
 
-    # PJE-01: US parent accrues the Taiwan invoice it has not booked
-    t = item_at.get(("TW-TRADE", "Recorded"))
-    if t:
-        ri, ref = t
-        first = r + 1
-        line("PJE-01", "US00", "6250", "Intercompany R&D Service Fees", f"{qs(ICR)}!E{ri}", "USD", 1, "6250", "TW-PL",
-             f"{ref}: Taiwan booked the October R&D services invoice on 10/31; the US has not - accrue it (cutoff)")
-        line("PJE-01", "US00", "2900", "Due to Affiliates", f"-{qs(ICR)}!E{ri}", "USD", 1, "2900", "TW-TRADE", f"{ref}: intercompany payable")
-        entries.append(("PJE-01", first, r))
-        je_links[ri] = first
-        pl = item_at.get(("TW-PL", "Recorded"))
-        if pl:
-            je_links[pl[0]] = first
-    # PJE-02: Europe reclasses interest booked to trade creditors
-    if mis:
-        acct, nm, local_amt, usd, ref, je = mis[0]
-        tr = item_at.get(("EU-TRADE", "Subsidiary"), (None, None))[0]
-        first = r + 1
-        line("PJE-02", "EU01", acct, nm, float(local_amt), "EUR", f"={eu['close']}", "2000", "",
-             f"{ref} (IC schedule {je}): loan interest credited to trade creditors - reclass to the intercompany payable")
-        line("PJE-02", "EU01", "2400", "Intercompany payable - Curiosity AI, Inc. (USD)", f"-E{first}+F{first}", "EUR", f"={eu['close']}", "2900", "EU-TRADE",
-             f"{ref}: intercompany payable (USD {usd:,.2f})")
-        entries.append(("PJE-02", first, r))
-        pje02 = (first, r, float(usd))
-        if tr:
-            je_links[tr] = first
-    else:
-        pje02 = None
-    # PJE-03: Europe remeasures USD balances at the October closing rate (after PJE-02)
-    if ic03:
-        first = r + 1
-        lines = []
-        for acct, (local_bal, usd_bal) in sorted(ic03.items()):
-            usd_total, local_adj = usd_bal, ""
-            if acct == "2400" and pje02:
-                usd_total = usd_bal - pje02[2]
-                local_adj = f"+(E{pje02[1]}-F{pje02[1]})"
-            target = f"ROUND({usd_total}/{eu['close']},2)"
-            lines.append((acct, f"({target}-({local_bal}{local_adj}))"))
-        fx_amt = "-(" + "+".join(a for _, a in lines) + ")"
-        line("PJE-03", "EU01", "7100", "Foreign exchange (gain) loss", fx_amt, "EUR", f"={eu['close']}", "7200", "",
-             "Remeasure USD-denominated intercompany balances at the October closing rate (ASC 830); not booked by the provider")
-        for acct, amt in lines:
-            nm = "Intercompany payable - Curiosity AI, Inc. (USD)" if acct == "2400" else "Intercompany loan payable - Curiosity AI, Inc. (USD)"
-            line("PJE-03", "EU01", acct, nm, amt, "EUR", f"={eu['close']}", "2900" if acct == "2400" else "2910",
-                 "EU-TRADE" if acct == "2400" else "EU-LOAN", f"Remeasure {acct} to USD balance / closing rate")
-        entries.append(("PJE-03", first, r))
-        for pid in ("EU-TRADE", "EU-LOAN"):
-            x = item_at.get((pid, "USD"))
-            if x:
-                je_links[x[0]] = first
-    last = r
+    def new_id():
+        nonlocal n
+        n += 1
+        return f"PJE-{n:02d}"
+
+    # 1. US parent accrues subsidiary invoices it has not booked (cutoff)
+    for ri, pid, typ, ref in item_rows:
+        if typ.startswith("Recorded by the subsidiary") and pid.endswith("-TRADE"):
+            ent = pid.split("-")[0]
+            je, first = new_id(), r + 1
+            line(je, "US00", "6250", "Intercompany R&D and Shared Services Fees", f"{qs(ICR)}!E{ri}", "USD", 1, "6250", f"{ent}-PL",
+                 f"{ref}: {ents[ent + '01']['name']} booked its month-end services invoice; the US has not - accrue it (cutoff)")
+            line(je, "US00", "2900", "Due to Affiliates", f"-{qs(ICR)}!E{ri}", "USD", 1, "2900", pid, f"{ref}: intercompany payable")
+            entries.append((je, first, r))
+            for rj, pj, tj, rf in item_rows:
+                if rf == ref and tj.startswith("Recorded by the subsidiary"):
+                    je_links[rj] = first
+    # 2./3. per subsidiary: reclass entries coded outside the IC account, then remeasure USD balances at the closing rate
+    for ent, e in ents.items():
+        pay_acct, pay_name = coa.get((ent, "2900"), (None, None))
+        fx_acct, fx_name = coa.get((ent, "7200"), (None, None))
+        mis = con.sql(f"""select local_account, local_account_name, -local_amount, -usd_amount, reference, period from entities.ic_schedule
+                          where entity_id = '{ent}' and period <= '{period}' and line_type <> 'Asset purchase'
+                            and global_account not in ('1900','1910','2900','2910','3000','4500','5900','7110')""").fetchall()
+        reclass = None
+        if mis and pay_acct:
+            acct, nm, local_amt, usd, ref, per = mis[0]
+            je, first = new_id(), r + 1
+            line(je, ent, acct, nm, float(local_amt), e["ccy"], f"={e['close']}", coa_global(con, ent, acct), "",
+                 f"{ref} (IC schedule {per}): intercompany entry credited to {nm.lower()} - reclass to the intercompany payable")
+            line(je, ent, pay_acct, pay_name, f"-E{first}+F{first}", e["ccy"], f"={e['close']}", "2900", f"{ent[:2]}-TRADE",
+                 f"{ref}: intercompany payable (USD {usd:,.2f})")
+            entries.append((je, first, r))
+            reclass = (first, r, float(usd))
+            for rj, pj, tj, rf in item_rows:
+                if rf == ref and tj.startswith("Subsidiary coded"):
+                    je_links[rj] = first
+        ic03 = con.sql(f"select local_account, local_balance, usd_balance from control_check_results.cc_ic_03 where entity_id = '{ent}'").fetchall() if have03 else []
+        if ic03 and fx_acct:
+            je, first = new_id(), r + 1
+            lines = []
+            for acct, local_bal, usd_bal in sorted(ic03):
+                usd_total, local_adj = float(usd_bal), ""
+                if acct == pay_acct and reclass:
+                    usd_total -= reclass[2]
+                    local_adj = f"+(E{reclass[1]}-F{reclass[1]})"
+                lines.append((acct, f"(ROUND({usd_total}/{e['close']},2)-({float(local_bal)}{local_adj}))"))
+            line(je, ent, fx_acct, fx_name, "-(" + "+".join(a for _, a in lines) + ")", e["ccy"], f"={e['close']}", "7200", "",
+                 "Remeasure USD-denominated intercompany balances at the closing rate (ASC 830); not booked by the provider")
+            for acct, amt in lines:
+                g = coa_global(con, ent, acct)
+                line(je, ent, acct, local_name(con, ent, acct), amt, e["ccy"], f"={e['close']}", g,
+                     f"{ent[:2]}-TRADE" if g == "2900" else f"{ent[:2]}-LOAN", f"Remeasure {acct} to USD balance / closing rate")
+            entries.append((je, first, r))
+            for rj, pj, tj, rf in item_rows:
+                if pj.startswith(ent[:2]) and tj.startswith("USD balance not remeasured"):
+                    je_links[rj] = first
+    last = max(r, 4)
     box(ws, 4, last, 12)
     fmt(ws, 4, last, [5, 6, 9], MONEY)
     fmt(ws, 4, last, [8], RATE)
@@ -533,7 +551,11 @@ def build_pje(wb, con, ents, icr_ws, icr_at, item_rows, period):
             ws[f"D{r}"] = f"{ref}: wired by the US before the close, received by the subsidiary after it"
             ws[f"L{r}"] = "Cash in transit - consolidation adjustment (Eliminations tab); no entry in either entity's books"
             link(ws[f"A{r}"], ELIM, "A4", "See Eliminations")
-    # hyperlinks from the IC Reconciliation items to the entries
+    r += 1
+    ws[f"A{r}"], ws[f"B{r}"] = "-", "CONSOL"
+    ws[f"D{r}"] = "Unrealized profit on systems sold to Europe (and the depreciation on it)"
+    ws[f"L{r}"] = "Recurring consolidation entry (Eliminations tab, from IC Fixed Assets); no entry in either entity's books"
+    link(ws[f"A{r}"], FAT, "A1", "See IC Fixed Assets")
     for ri, pid, typ, ref in item_rows:
         cell = icr_ws[f"G{ri}"]
         if ri in je_links:
@@ -545,23 +567,81 @@ def build_pje(wb, con, ents, icr_ws, icr_at, item_rows, period):
     return {"pair": f"{qs(PJE)}!$K$4:$K${last}", "usd": f"{qs(PJE)}!$I$4:$I${last}"}
 
 
+def coa_global(con, ent, acct):
+    return con.sql(f"select global_account from entities.chart_of_accounts_local where entity_id = '{ent}' and local_account = '{acct}'").fetchall()[0][0]
+
+
+def local_name(con, ent, acct):
+    return con.sql(f"select local_account_name from entities.chart_of_accounts_local where entity_id = '{ent}' and local_account = '{acct}'").fetchall()[0][0]
+
+
+# ------------------------------------------------------------------ assets bought from an affiliate (unrealized profit)
+
+def build_fixed_assets(wb, con, close):
+    ws = wb.create_sheet(FAT)
+    title(ws, "Systems Bought from the Parent - Unrealized Profit (USD)", 14,
+          "Buyer's fixed-asset register (provider deliverable) and the seller's cost (NetSuite 5056 by invoice). The markup is not "
+          "realized by the group until the systems are depreciated: eliminate it from fixed assets and reverse depreciation on it.")
+    ws["A3"], ws["C3"] = "Close date", date.fromisoformat(close)
+    ws["C3"].number_format = DATE
+    ws["A3"].font = Font(bold=True)
+    header(ws, 5, ["Asset", "Description", "Buyer", "Invoice", "Acquired", "Depreciation Starts", "Life (months)",
+                   "Transfer Price (register)", "US Cost (NetSuite)", "Markup", "Sold This Year?", "Months Before This Year",
+                   "Months This Year", "Markup Depreciation - Prior Years", "Markup Depreciation - This Year"],
+           [12, 38, 8, 15, 12, 12, 9, 17, 17, 15, 10, 11, 11, 17, 17])
+    rows = con.sql("""select asset_id, description, entity_id, invoice_reference, acquisition_date, depreciation_start_period,
+                             useful_life_months, transfer_price_usd, us_cost, months_prior, months_this_year
+                      from consolidation.consol_unrealized_profit order by asset_id""").fetchall()
+    at = {}
+    for r, (aid, desc, ent, inv, acq, dsp, life, tp, cost, mp, mt) in enumerate(rows, start=6):
+        for col, v in zip("ABCDEFG", (aid, desc, ent, inv, acq, dsp, int(life))):
+            ws[f"{col}{r}"] = v
+        ws[f"E{r}"].number_format = DATE
+        ws[f"H{r}"], ws[f"I{r}"] = float(tp), float(cost)
+        ws[f"J{r}"] = f"=H{r}-I{r}"
+        ws[f"K{r}"] = f'=IF(YEAR(E{r})=YEAR($C$3),"Yes","No")'
+        ws[f"L{r}"], ws[f"M{r}"] = int(mp), int(mt)
+        ws[f"N{r}"] = f"=ROUND(J{r}/G{r}*L{r},2)"
+        ws[f"O{r}"] = f"=ROUND(J{r}/G{r}*M{r},2)"
+        at[aid] = r
+    last = 5 + len(rows)
+    box(ws, 6, last, 15)
+    fmt(ws, 6, last + 1, [8, 9, 10, 14, 15], MONEY)
+    t = last + 1
+    ws[f"B{t}"] = "Total"
+    for col in "HIJNO":
+        ws[f"{col}{t}"] = f"=SUM({col}6:{col}{last})"
+        ws[f"{col}{t}"].font = Font(bold=True)
+    ws[f"B{t + 2}"] = "Unrealized profit remaining in group fixed assets (markup less markup depreciation)"
+    ws[f"J{t + 2}"] = f"=J{t}-N{t}-O{t}"
+    ws[f"J{t + 2}"].number_format, ws[f"J{t + 2}"].font = MONEY, Font(bold=True)
+    ws.freeze_panes = "C6"
+    return at
+
+
 # ------------------------------------------------------------------ consolidation face
 
 def build_face(ws, con, close, ents, us, elim, checks, icr_tot, period):
     checks_desc = dict(con.sql("select check_id, control from close_support.control_checks_catalog where check_id like 'IC-%'").fetchall())
-    title(ws, f"Curiosity AI - Consolidated Financial Statements {period} (USD)", 9,
-          "US parent and subsidiaries translated to USD (ASC 830), intercompany eliminated (ASC 810). Balance sheet at the close; "
-          "income statement year to date. Liabilities, equity and income shown positive.")
+    subs = list(ents)
+    ecol = {e: chr(ord("D") + i) for i, e in enumerate(subs)}          # US00 in C, one column per subsidiary
+    cmb = chr(ord("D") + len(subs))
+    elc, cons, note = chr(ord(cmb) + 1), chr(ord(cmb) + 2), chr(ord(cmb) + 3)
+    vcols = ["C"] + [ecol[e] for e in subs] + [cmb, elc, cons]
+    ncols = ord(note) - 64
+    title(ws, f"Curiosity AI - Consolidated Financial Statements {period} (USD)", ncols,
+          "US parent and subsidiaries translated to USD (ASC 830), intercompany and unrealized profit eliminated (ASC 810). "
+          "Balance sheet at the close; income statement year to date. Liabilities, equity and income shown positive.")
     ws["A3"], ws["C3"] = "Balance sheet date", date.fromisoformat(close)
     ws["C3"].number_format = DATE
     ws["A3"].font = Font(bold=True)
     for r, lab in enumerate(["Prepared by", "Date prepared", "Reviewed by", "Date reviewed"], start=3):
-        ws.cell(row=r, column=6, value=lab).font = Font(bold=True)
-        ws.cell(row=r, column=7).fill = PatternFill("solid", fgColor=INPUT)
-        ws.cell(row=r, column=7).border = BOX
+        ws.cell(row=r, column=ncols - 2, value=lab).font = Font(bold=True)
+        ws.cell(row=r, column=ncols - 1).fill = PatternFill("solid", fgColor=INPUT)
+        ws.cell(row=r, column=ncols - 1).border = BOX
     hdr = 8
-    header(ws, hdr, ["Account", "Description", "US00 Curiosity AI, Inc.", "TW01 Taiwan (USD)", "EU01 Europe (USD)", "Combined",
-                     "Eliminations", "Consolidated", "Notes"], [10, 50, 19, 18, 18, 19, 17, 19, 40])
+    header(ws, hdr, ["Account", "Description", "US00 Curiosity AI, Inc."] + [f"{e} {ents[e]['short']} (USD)" for e in subs]
+           + ["Combined", "Eliminations", "Consolidated", "Notes"], [10, 50, 19] + [18] * len(subs) + [19, 17, 19, 36])
     accts = con.sql("""select account, account_name, account_type from consolidation.consol_tb
                        union select account, account_name, account_type from consolidation.consol_global_accounts
                        where account in ('1900','1910','1950','1999','2900','2910','3200')
@@ -570,33 +650,32 @@ def build_face(ws, con, close, ents, us, elim, checks, icr_tot, period):
     typ = {a: t for a, _, t in accts}
     cur_a = lambda a: a < "1700" or a in ("1900", "1999")                         # noqa: E731
     cur_l = lambda a: a in B.CURRENT_LIABS or a == "2900"                         # noqa: E731
-    A = [a for a in name if typ[a] in ("Asset", "Contra-Asset")]
-    L = [a for a in name if typ[a] == "Liability"]
-    E = [a for a in name if typ[a] == "Equity"]
     by = lambda *t: [a for a in name if typ[a] in t]                              # noqa: E731
-    r = hdr
-    at = {}
+    r, at = hdr, {}
 
     def label(r, text, indent=0, bold=False):
         c = ws.cell(row=r, column=2, value=text)
         c.font, c.alignment = Font(bold=bold), Alignment(indent=indent)
+
+    def borders(r, style=None):
+        for c in range(1, ncols + 1):
+            ws.cell(row=r, column=c).border = style or BOX
 
     def acct_row(a, sign):
         nonlocal r
         r += 1
         ws[f"A{r}"] = a
         label(r, name[a], indent=2)
-        s = "-" if sign < 0 else ""
-        ws[f"C{r}"] = f'={s}SUMIFS({us["bal"]},{us["acct"]},"{a}")'
-        for col, ent in (("D", "TW01"), ("E", "EU01")):
-            ws[f"{col}{r}"] = f'={s}SUMIFS({ents[ent]["usd"]},{ents[ent]["global"]},"{a}")'
-        ws[f"F{r}"] = f"=C{r}+D{r}+E{r}"
-        ws[f"G{r}"] = f'={s}SUMIFS({elim["amt"]},{elim["acct"]},"{a}")'
-        ws[f"H{r}"] = f"=F{r}+G{r}"
-        for col in "CDEFGH":
+        sg = "-" if sign < 0 else ""
+        ws[f"C{r}"] = f'={sg}SUMIFS({us["bal"]},{us["acct"]},"{a}")'
+        for e in subs:
+            ws[f"{ecol[e]}{r}"] = f'={sg}SUMIFS({ents[e]["usd"]},{ents[e]["global"]},"{a}")'
+        ws[f"{cmb}{r}"] = "=" + "+".join(f"{c}{r}" for c in ["C"] + [ecol[e] for e in subs])
+        ws[f"{elc}{r}"] = f'={sg}SUMIFS({elim["amt"]},{elim["acct"]},"{a}")'
+        ws[f"{cons}{r}"] = f"={cmb}{r}+{elc}{r}"
+        for col in vcols:
             ws[f"{col}{r}"].number_format = MONEY
-        for c in range(1, 10):
-            ws.cell(row=r, column=c).border = BOX
+        borders(r)
         at[a] = r
         return r
 
@@ -604,7 +683,7 @@ def build_face(ws, con, close, ents, us, elim, checks, icr_tot, period):
         nonlocal r
         r += 1
         label(r, text, indent=1 if level == 1 else 0, bold=True)
-        for col in "CDEFGH":
+        for col in vcols:
             c = ws[f"{col}{r}"]
             c.value = ("=" + "+".join(f"{col}{x}" for x in rows)) if rows else 0
             c.number_format, c.font = MONEY, Font(bold=True)
@@ -613,25 +692,34 @@ def build_face(ws, con, close, ents, us, elim, checks, icr_tot, period):
             at[key] = r
         return r
 
+    def formula_row(text, f, bold=True, indent=1):
+        nonlocal r
+        r += 1
+        label(r, text, indent=indent, bold=bold)
+        for col in vcols:
+            ws[f"{col}{r}"] = f(col)
+            ws[f"{col}{r}"].number_format, ws[f"{col}{r}"].font = MONEY, Font(bold=bold)
+        return r
+
     def heading(text):
         nonlocal r
         r += 1
         label(r, text, bold=True)
-        for c in range(1, 10):
-            ws.cell(row=r, column=c).border = Border(bottom=Side(style="medium", color=NAVY))
+        borders(r, Border(bottom=Side(style="medium", color=NAVY)))
 
-    def group(text, accts, sign, key=None):
+    def group(text, accts, sign):
         nonlocal r
         r += 1
         label(r, text, indent=1, bold=True)
         rows = [acct_row(a, sign) for a in accts]
-        return total(f"Total {text.lower()}", rows, key=key)
+        return total(f"Total {text.lower()}", rows)
 
-    # ---- balance sheet
+    A = by("Asset", "Contra-Asset")
+    L = by("Liability")
     heading("ASSETS")
     ca = group("Current assets", [a for a in A if cur_a(a)], 1)
     nca = group("Non-current assets", [a for a in A if not cur_a(a)], 1)
-    ta = total("TOTAL ASSETS", [ca, nca], level=0, key="TA")
+    ta = total("TOTAL ASSETS", [ca, nca], level=0)
     heading("LIABILITIES")
     cl = group("Current liabilities", [a for a in L if cur_l(a)], -1)
     ncl = group("Non-current liabilities", [a for a in L if not cur_l(a)], -1)
@@ -639,87 +727,63 @@ def build_face(ws, con, close, ents, us, elim, checks, icr_tot, period):
     heading("EQUITY")
     r += 1
     label(r, "Shareholders' equity", indent=1, bold=True)
-    eq_rows = [acct_row(a, -1) for a in E]
+    eq_rows = [acct_row(a, -1) for a in by("Equity")]
     r += 1
     label(r, "Net income (loss) - current year", indent=2)
-    ni_row = r                                                                    # filled once the income statement is laid out
-    for c in range(1, 10):
-        ws.cell(row=r, column=c).border = BOX
+    ni_row = r
+    borders(r)
     te = total("TOTAL EQUITY", eq_rows + [ni_row], level=0)
     tle = total("TOTAL LIABILITIES AND EQUITY", [tl, te], level=0)
+    bs_chk = formula_row("Check: total assets - total liabilities and equity (must be 0)", lambda c: f"=ROUND({c}{ta}-{c}{tle},2)", indent=0)
     r += 1
-    label(r, "Check: total assets - total liabilities and equity (must be 0)", bold=False)
-    for col in "CDEFGH":
-        ws[f"{col}{r}"] = f"=ROUND({col}{ta}-{col}{tle},2)"
-        ws[f"{col}{r}"].number_format, ws[f"{col}{r}"].font = MONEY, Font(italic=True, bold=True)
-    bs_chk = r
-    # ---- income statement
-    r += 2
     heading("INCOME STATEMENT - YEAR TO DATE")
     rev = group("Revenue", by("Revenue"), -1)
     cogs = group("Cost of revenue", by("Cost of Revenue"), 1)
-    r += 1
-    label(r, "Gross profit", indent=1, bold=True)
-    for col in "CDEFGH":
-        ws[f"{col}{r}"] = f"={col}{rev}-{col}{cogs}"
-        ws[f"{col}{r}"].number_format, ws[f"{col}{r}"].font = MONEY, Font(bold=True)
-    gp = r
+    gp = formula_row("Gross profit", lambda c: f"={c}{rev}-{c}{cogs}")
     opx = group("Operating expenses", by("Operating Expense"), 1)
-    r += 1
-    label(r, "Operating income (loss)", indent=1, bold=True)
-    for col in "CDEFGH":
-        ws[f"{col}{r}"] = f"={col}{gp}-{col}{opx}"
-        ws[f"{col}{r}"].number_format, ws[f"{col}{r}"].font = MONEY, Font(bold=True)
-    oi = r
+    oi = formula_row("Operating income (loss)", lambda c: f"={c}{gp}-{c}{opx}")
     oth_i = group("Other income", by("Other Income"), -1)
     oth_e = group("Other expense (incl. FX)", by("Other Expense"), 1)
     tax = group("Income tax", by("Income Tax"), 1)
-    r += 1
-    label(r, "NET INCOME (LOSS)", bold=True)
-    for col in "CDEFGH":
-        c = ws[f"{col}{r}"]
-        c.value = f"={col}{oi}+{col}{oth_i}-{col}{oth_e}-{col}{tax}"
-        c.number_format, c.font = MONEY, Font(bold=True)
-        c.border = Border(top=Side(style="thin"), bottom=Side(style="double"))
-    ni = r
-    for col in "CDEFGH":
+    ni = formula_row("NET INCOME (LOSS)", lambda c: f"={c}{oi}+{c}{oth_i}-{c}{oth_e}-{c}{tax}", indent=0)
+    for col in vcols:
+        ws[f"{col}{ni}"].border = Border(top=Side(style="thin"), bottom=Side(style="double"))
         ws[f"{col}{ni_row}"] = f"={col}{ni}"
         ws[f"{col}{ni_row}"].number_format = MONEY
     # ---- checks
     r += 2
     heading("CONTROL CHECKS")
-    header(ws, r + 1, ["Check", "Description", "Value", "", "", "", "", "Result", "Source"])
+    res, src = cons, note
+    header(ws, r + 1, ["Check", "Description", "Value"] + [""] * (ord(res) - ord("D")) + ["Result", "Source"])
     r += 1
-    ic_rows = ",".join(f"ABS(H{at[a]})" for a in IC_ACCOUNTS if a in at)
+    ic_rows = ",".join(f"ABS({cons}{at[a]})" for a in IC_ACCOUNTS if a in at)
     rows = [
-        ("C-1", "Each subsidiary trial balance is in balance (local currency)",
-         f"=ABS({ents['TW01']['local_total']})+ABS({ents['EU01']['local_total']})", "Entity TB tabs"),
+        ("C-1", "Each subsidiary trial balance is in balance (local currency)", "=" + "+".join(f"ABS({ents[e]['local_total']})" for e in subs), FACE),
         ("C-2", "US parent trial balance is in balance", f"=ABS({us['total']})", USTB),
-        ("C-3", "Consolidated balance sheet balances (all columns)", f"=SUMPRODUCT(ABS(C{bs_chk}:H{bs_chk}))", "Check row above"),
+        ("C-3", "Consolidated balance sheet balances (all columns)", f"=SUMPRODUCT(ABS(C{bs_chk}:{cons}{bs_chk}))", FACE),
         ("C-4", "Eliminations net to zero", f"=ABS({elim['total']})", ELIM),
         ("C-5", "Intercompany accounts fully eliminated (consolidated balance = 0)", f"=MAX({ic_rows})" if ic_rows else "=0", ELIM),
-        ("C-6", "Intercompany out-of-balance (1999 suspense) = 0", f"=ABS(H{at['1999']})" if "1999" in at else "=0", ICR),
+        ("C-6", "Intercompany out-of-balance (1999 suspense) = 0", f"=ABS({cons}{at['1999']})" if "1999" in at else "=0", ICR),
         ("C-7", "Intercompany differences after proposed JEs = 0", f"=ABS({qs(ICR)}!L{icr_tot})", PJE),
     ]
     first = r + 1
-    for cid, desc, f, src in rows:
+    for cid, desc, f, sheet in rows:
         r += 1
         ws[f"A{r}"], ws[f"B{r}"], ws[f"C{r}"] = cid, desc, f
         ws[f"C{r}"].number_format = MONEY
-        ws[f"H{r}"] = f'=IF(ROUND(C{r},2)<=0.05,"✅ Pass","❌ Fail")'
-        link(ws[f"I{r}"], src if src in (USTB, ELIM, ICR, PJE) else FACE, "A1", src)
+        ws[f"{res}{r}"] = f'=IF(ROUND(C{r},2)<=0.05,"✅ Pass","❌ Fail")'
+        link(ws[f"{src}{r}"], sheet, "A1", sheet)
     for cid in IC_CHECKS:
         r += 1
         sr = checks[cid]
         ws[f"A{r}"], ws[f"B{r}"] = cid, checks_desc.get(cid, cid)
         ws[f"C{r}"] = f"={qs(CC)}!D{sr}"
         ws[f"C{r}"].number_format = "0"
-        ws[f"H{r}"] = f"={qs(CC)}!E{sr}"
-        link(ws[f"I{r}"], CC, f"A{sr}", f"{CC} - {cid}")
+        ws[f"{res}{r}"] = f"={qs(CC)}!E{sr}"
+        link(ws[f"{src}{r}"], CC, f"A{sr}", f"{CC} - {cid}")
     for rr in range(first, r + 1):
-        for c in range(1, 10):
-            ws.cell(row=rr, column=c).border = BOX
-    pass_fail(ws, f"H{first}:H{r}", f"H{first}")
+        borders(rr)
+    pass_fail(ws, f"{res}{first}:{res}{r}", f"{res}{first}")
     ws.freeze_panes = f"C{hdr + 1}"
 
 
@@ -739,23 +803,30 @@ def main():
     face.title = FACE
     icr_ws_placeholder = wb.create_sheet(ICR)                 # tab order: face, IC rec, eliminations, then the sources
     wb.remove(icr_ws_placeholder)
-    fx_at, fx_col = build_fx(wb, con, period)
+    subs = [(e, n.replace("Curiosity AI ", "").split(" ")[0], c) for e, n, c in con.sql(
+        "select entity_id, entity_name, functional_currency from entities.entities where coalesce(parent_entity_id, '') <> '' order by incorporated").fetchall()]
+    for e, short, _ in subs:
+        ENT_TAB[e], SCH_TAB[e] = f"{e} {short} TB", f"{e} IC Schedule"
+    fx_at, fx_col = build_fx(wb, con, period, subs)
     us = build_us_tb(wb, con)
-    ents = {e: build_entity(wb, con, e, period, fx_at, fx_col) for e in ("TW01", "EU01")}
+    ents = {}
+    for e, short, _ in subs:
+        ents[e] = build_entity(wb, con, e, period, fx_at, fx_col)
+        ents[e]["short"] = short
     build_us_detail(wb, con)
-    for e in ("TW01", "EU01"):
+    for e, _, _ in subs:
         build_schedule(wb, con, e, period, ents[e])
+    fa_at = build_fixed_assets(wb, con, a.close)
     icr_ws, icr_at, item_rows, (f1, l1, icr_tot) = build_icr(wb, con, ents)
-    elim = build_elims(wb, con, icr_at, item_rows)
+    elim = build_elims(wb, con, icr_at, item_rows, fa_at)
     checks = build_checks(wb, con)
     pje = build_pje(wb, con, ents, icr_ws, icr_at, item_rows, period)
-    # after proposed JEs: difference less the cash-in-transit adjustment plus the USD effect of the proposed entries
     transit = {pid: ri for ri, pid, typ, _ in item_rows if "cash in transit" in typ}
     for pid, r in icr_at.items():
-        adj = f"-{chr(69)}{transit[pid]}" if pid in transit else ""
+        adj = f"-E{transit[pid]}" if pid in transit else ""
         icr_ws[f"L{r}"] = f'=ROUND(H{r}{adj}+SUMIFS({pje["usd"]},{pje["pair"]},A{r}),2)'
     build_face(face, con, a.close, ents, us, elim, checks, icr_tot, period)
-    order = [FACE, ICR, ELIM, USTB, USIC, ENT_TAB["TW01"], SCH_TAB["TW01"], ENT_TAB["EU01"], SCH_TAB["EU01"], FXT, CC, PJE]
+    order = [FACE, ICR, ELIM, FAT, USTB, USIC] + [t for e, _, _ in subs for t in (ENT_TAB[e], SCH_TAB[e])] + [FXT, CC, PJE]
     wb._sheets = [wb[n] for n in order]
     name = f"Consolidation - Entities & Intercompany {period}"
     os.makedirs(a.out, exist_ok=True)

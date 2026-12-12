@@ -1,173 +1,252 @@
 entity_id,period,trading_partner,local_account,local_account_name,global_account,document_date,reference,line_type,description,usd_amount,local_amount
-EU01,2025-03,US00,3000,Share capital,3000,2025-03-03,IC-EU-CAP-2025,Capital,"Capital contribution from Curiosity AI, Inc.",-1500000.0,-1428228.65
-EU01,2025-04,US00,5000,Intercompany platform fees,5900,2025-04-30,IC-EU-2025-04,Transaction,"Platform fee from Curiosity AI, Inc. 2025-04 (55% of EMEA revenue)",34525.56,33000.0
-EU01,2025-04,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-04-30,IC-EU-2025-04,Transaction,"Platform fee from Curiosity AI, Inc. 2025-04 (55% of EMEA revenue)",-34525.56,-33000.0
-EU01,2025-04,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-04-30,EU-FX-2400-2025-04,Remeasurement,Remeasure USD intercompany balance at 1.045927,0.0,-9.53
-EU01,2025-05,US00,5000,Intercompany platform fees,5900,2025-05-31,IC-EU-2025-05,Transaction,"Platform fee from Curiosity AI, Inc. 2025-05 (55% of EMEA revenue)",37688.04,35970.0
-EU01,2025-05,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-05-31,IC-EU-2025-05,Transaction,"Platform fee from Curiosity AI, Inc. 2025-05 (55% of EMEA revenue)",-37688.04,-35970.0
-EU01,2025-05,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-05-31,EU-FX-2400-2025-05,Remeasurement,Remeasure USD intercompany balance at 1.051988,0.0,334.64
-EU01,2025-06,US00,5000,Intercompany platform fees,5900,2025-06-30,IC-EU-2025-06,Transaction,"Platform fee from Curiosity AI, Inc. 2025-06 (55% of EMEA revenue)",41496.1,39207.3
-EU01,2025-06,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-06-30,IC-EU-2025-06,Transaction,"Platform fee from Curiosity AI, Inc. 2025-06 (55% of EMEA revenue)",-41496.1,-39207.3
-EU01,2025-06,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-06-30,EU-FX-2400-2025-06,Remeasurement,Remeasure USD intercompany balance at 1.066275,0.0,1210.19
-EU01,2025-07,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-07-20,IC-EU-SET-2025H1,Transaction,"Settlement paid to Curiosity AI, Inc. 2025H1",113709.7,106642.0
-EU01,2025-07,US00,5000,Intercompany platform fees,5900,2025-07-31,IC-EU-2025-07,Transaction,"Platform fee from Curiosity AI, Inc. 2025-07 (55% of EMEA revenue)",45929.36,42735.96
-EU01,2025-07,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-07-31,IC-EU-2025-07,Transaction,"Platform fee from Curiosity AI, Inc. 2025-07 (55% of EMEA revenue)",-45929.36,-42735.96
-EU01,2025-07,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-07-31,EU-FX-2400-2025-07,Remeasurement,Remeasure USD intercompany balance at 1.08266,0.0,313.26
-EU01,2025-08,US00,5000,Intercompany platform fees,5900,2025-08-31,IC-EU-2025-08,Transaction,"Platform fee from Curiosity AI, Inc. 2025-08 (55% of EMEA revenue)",50733.51,46582.2
-EU01,2025-08,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-08-31,IC-EU-2025-08,Transaction,"Platform fee from Curiosity AI, Inc. 2025-08 (55% of EMEA revenue)",-50733.51,-46582.2
-EU01,2025-08,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-08-31,EU-FX-2400-2025-08,Remeasurement,Remeasure USD intercompany balance at 1.093428,0.0,601.39
-EU01,2025-09,US00,2450,"Intercompany loan payable - Curiosity AI, Inc. (USD)",2910,2025-09-01,IC-EU-LOAN-001,Transaction,"Intercompany loan from Curiosity AI, Inc. (5%, 3 years)",-1000000.0,-912950.2
-EU01,2025-09,US00,5000,Intercompany platform fees,5900,2025-09-30,IC-EU-2025-09,Transaction,"Platform fee from Curiosity AI, Inc. 2025-09 (55% of EMEA revenue)",55615.95,50774.59
-EU01,2025-09,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-09-30,IC-EU-2025-09,Transaction,"Platform fee from Curiosity AI, Inc. 2025-09 (55% of EMEA revenue)",-55615.95,-50774.59
-EU01,2025-09,US00,7000,Intercompany interest expense,7110,2025-09-30,IC-EU-INT-2025-09,Transaction,Interest on intercompany loan 2025-09,4166.67,3803.96
-EU01,2025-09,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-09-30,IC-EU-INT-2025-09,Transaction,Interest on intercompany loan 2025-09,-4166.67,-3803.96
-EU01,2025-09,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-09-30,EU-FX-2400-2025-09,Remeasurement,Remeasure USD intercompany balance at 1.095116,0.0,124.6
-EU01,2025-09,US00,2450,"Intercompany loan payable - Curiosity AI, Inc. (USD)",2910,2025-09-30,EU-FX-2450-2025-09,Remeasurement,Remeasure USD intercompany balance at 1.095116,0.0,-195.07
-EU01,2025-10,US00,5000,Intercompany platform fees,5900,2025-10-31,IC-EU-2025-10,Transaction,"Platform fee from Curiosity AI, Inc. 2025-10 (55% of EMEA revenue)",60512.85,55344.3
-EU01,2025-10,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-10-31,IC-EU-2025-10,Transaction,"Platform fee from Curiosity AI, Inc. 2025-10 (55% of EMEA revenue)",-60512.85,-55344.3
-EU01,2025-10,US00,7000,Intercompany interest expense,7110,2025-10-31,IC-EU-INT-2025-10,Transaction,Interest on intercompany loan 2025-10,4166.67,3810.78
-EU01,2025-10,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-10-31,IC-EU-INT-2025-10,Transaction,Interest on intercompany loan 2025-10,-4166.67,-3810.78
-EU01,2025-10,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-10-31,EU-FX-2400-2025-10,Remeasurement,Remeasure USD intercompany balance at 1.09113,0.0,-644.35
-EU01,2025-10,US00,2450,"Intercompany loan payable - Curiosity AI, Inc. (USD)",2910,2025-10-31,EU-FX-2450-2025-10,Remeasurement,Remeasure USD intercompany balance at 1.09113,0.0,-3335.81
-EU01,2025-11,US00,5000,Intercompany platform fees,5900,2025-11-30,IC-EU-2025-11,Transaction,"Platform fee from Curiosity AI, Inc. 2025-11 (55% of EMEA revenue)",65718.61,60325.29
-EU01,2025-11,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-11-30,IC-EU-2025-11,Transaction,"Platform fee from Curiosity AI, Inc. 2025-11 (55% of EMEA revenue)",-65718.61,-60325.29
-EU01,2025-11,US00,7000,Intercompany interest expense,7110,2025-11-30,IC-EU-INT-2025-11,Transaction,Interest on intercompany loan 2025-11,4166.67,3824.72
-EU01,2025-11,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-11-30,IC-EU-INT-2025-11,Transaction,Interest on intercompany loan 2025-11,-4166.67,-3824.72
-EU01,2025-11,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-11-30,EU-FX-2400-2025-11,Remeasurement,Remeasure USD intercompany balance at 1.089172,0.0,-377.98
-EU01,2025-11,US00,2450,"Intercompany loan payable - Curiosity AI, Inc. (USD)",2910,2025-11-30,EU-FX-2450-2025-11,Remeasurement,Remeasure USD intercompany balance at 1.089172,0.0,-1647.55
-EU01,2025-12,US00,5000,Intercompany platform fees,5900,2025-12-31,IC-EU-2025-12,Transaction,"Platform fee from Curiosity AI, Inc. 2025-12 (55% of EMEA revenue)",71744.48,65754.57
-EU01,2025-12,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-12-31,IC-EU-2025-12,Transaction,"Platform fee from Curiosity AI, Inc. 2025-12 (55% of EMEA revenue)",-71744.48,-65754.57
-EU01,2025-12,US00,7000,Intercompany interest expense,7110,2025-12-31,IC-EU-INT-2025-12,Transaction,Interest on intercompany loan 2025-12,4166.67,3818.8
-EU01,2025-12,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-12-31,IC-EU-INT-2025-12,Transaction,Interest on intercompany loan 2025-12,-4166.67,-3818.8
-EU01,2025-12,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-12-31,EU-FX-2400-2025-12,Remeasurement,Remeasure USD intercompany balance at 1.095408,0.0,1794.99
-EU01,2025-12,US00,2450,"Intercompany loan payable - Curiosity AI, Inc. (USD)",2910,2025-12-31,EU-FX-2450-2025-12,Remeasurement,Remeasure USD intercompany balance at 1.095408,0.0,5226.77
-EU01,2026-01,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-01-20,IC-EU-SET-2025H2,Transaction,"Settlement paid to Curiosity AI, Inc. 2025H2",366921.44,334963.26
-EU01,2026-01,US00,5000,Intercompany platform fees,5900,2026-01-31,IC-EU-2026-01,Transaction,"Platform fee from Curiosity AI, Inc. 2026-01 (55% of EMEA revenue)",78973.61,71672.48
-EU01,2026-01,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-01-31,IC-EU-2026-01,Transaction,"Platform fee from Curiosity AI, Inc. 2026-01 (55% of EMEA revenue)",-78973.61,-71672.48
-EU01,2026-01,US00,7000,Intercompany interest expense,7110,2026-01-31,IC-EU-INT-2026-01,Transaction,Interest on intercompany loan 2026-01,4166.67,3781.46
-EU01,2026-01,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-01-31,IC-EU-INT-2026-01,Transaction,Interest on intercompany loan 2026-01,-4166.67,-3781.46
-EU01,2026-01,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-01-31,EU-FX-2400-2026-01,Remeasurement,Remeasure USD intercompany balance at 1.109805,0.0,539.63
-EU01,2026-01,US00,2450,"Intercompany loan payable - Curiosity AI, Inc. (USD)",2910,2026-01-31,EU-FX-2450-2026-01,Remeasurement,Remeasure USD intercompany balance at 1.109805,0.0,11842.66
-EU01,2026-02,US00,5000,Intercompany platform fees,5900,2026-02-28,IC-EU-2026-02,Transaction,"Platform fee from Curiosity AI, Inc. 2026-02 (55% of EMEA revenue)",87361.36,78123.0
-EU01,2026-02,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-02-28,IC-EU-2026-02,Transaction,"Platform fee from Curiosity AI, Inc. 2026-02 (55% of EMEA revenue)",-87361.36,-78123.0
-EU01,2026-02,US00,7000,Intercompany interest expense,7110,2026-02-28,IC-EU-INT-2026-02,Transaction,Interest on intercompany loan 2026-02,4166.67,3726.05
-EU01,2026-02,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-02-28,IC-EU-INT-2026-02,Transaction,Interest on intercompany loan 2026-02,-4166.67,-3726.05
-EU01,2026-02,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-02-28,EU-FX-2400-2026-02,Remeasurement,Remeasure USD intercompany balance at 1.126151,0.0,1661.33
-EU01,2026-02,US00,2450,"Intercompany loan payable - Curiosity AI, Inc. (USD)",2910,2026-02-28,EU-FX-2450-2026-02,Remeasurement,Remeasure USD intercompany balance at 1.126151,0.0,13078.81
-EU01,2026-03,US00,5000,Intercompany platform fees,5900,2026-03-31,IC-EU-2026-03,Transaction,"Platform fee from Curiosity AI, Inc. 2026-03 (55% of EMEA revenue)",96440.22,85154.07
-EU01,2026-03,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-03-31,IC-EU-2026-03,Transaction,"Platform fee from Curiosity AI, Inc. 2026-03 (55% of EMEA revenue)",-96440.22,-85154.07
-EU01,2026-03,US00,7000,Intercompany interest expense,7110,2026-03-31,IC-EU-INT-2026-03,Transaction,Interest on intercompany loan 2026-03,4166.67,3679.06
-EU01,2026-03,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-03-31,IC-EU-INT-2026-03,Transaction,Interest on intercompany loan 2026-03,-4166.67,-3679.06
-EU01,2026-03,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-03-31,EU-FX-2400-2026-03,Remeasurement,Remeasure USD intercompany balance at 1.136761,0.0,1777.66
-EU01,2026-03,US00,2450,"Intercompany loan payable - Curiosity AI, Inc. (USD)",2910,2026-03-31,EU-FX-2450-2026-03,Remeasurement,Remeasure USD intercompany balance at 1.136761,0.0,8288.0
-EU01,2026-04,US00,5000,Intercompany platform fees,5900,2026-04-30,IC-EU-2026-04,Transaction,"Platform fee from Curiosity AI, Inc. 2026-04 (55% of EMEA revenue)",105682.04,92817.94
-EU01,2026-04,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-04-30,IC-EU-2026-04,Transaction,"Platform fee from Curiosity AI, Inc. 2026-04 (55% of EMEA revenue)",-105682.04,-92817.94
-EU01,2026-04,US00,7000,Intercompany interest expense,7110,2026-04-30,IC-EU-INT-2026-04,Transaction,Interest on intercompany loan 2026-04,4166.67,3659.48
-EU01,2026-04,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-04-30,IC-EU-INT-2026-04,Transaction,Interest on intercompany loan 2026-04,-4166.67,-3659.48
-EU01,2026-04,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-04-30,EU-FX-2400-2026-04,Remeasurement,Remeasure USD intercompany balance at 1.13829,0.0,299.43
-EU01,2026-04,US00,2450,"Intercompany loan payable - Curiosity AI, Inc. (USD)",2910,2026-04-30,EU-FX-2450-2026-04,Remeasurement,Remeasure USD intercompany balance at 1.13829,0.0,1181.64
-EU01,2026-05,US00,5000,Intercompany platform fees,5900,2026-05-31,IC-EU-2026-05,Transaction,"Platform fee from Curiosity AI, Inc. 2026-05 (55% of EMEA revenue)",114984.0,101171.55
-EU01,2026-05,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-05-31,IC-EU-2026-05,Transaction,"Platform fee from Curiosity AI, Inc. 2026-05 (55% of EMEA revenue)",-114984.0,-101171.55
-EU01,2026-05,US00,7000,Intercompany interest expense,7110,2026-05-31,IC-EU-INT-2026-05,Transaction,Interest on intercompany loan 2026-05,4166.67,3666.15
-EU01,2026-05,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-05-31,IC-EU-INT-2026-05,Transaction,Interest on intercompany loan 2026-05,-4166.67,-3666.15
-EU01,2026-05,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-05-31,EU-FX-2400-2026-05,Remeasurement,Remeasure USD intercompany balance at 1.134267,0.0,-1408.71
-EU01,2026-05,US00,2450,"Intercompany loan payable - Curiosity AI, Inc. (USD)",2910,2026-05-31,EU-FX-2450-2026-05,Remeasurement,Remeasure USD intercompany balance at 1.134267,0.0,-3115.89
-EU01,2026-06,US00,5000,Intercompany platform fees,5900,2026-06-30,IC-EU-2026-06,Transaction,"Platform fee from Curiosity AI, Inc. 2026-06 (55% of EMEA revenue)",124897.62,110276.99
-EU01,2026-06,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-06-30,IC-EU-2026-06,Transaction,"Platform fee from Curiosity AI, Inc. 2026-06 (55% of EMEA revenue)",-124897.62,-110276.99
-EU01,2026-06,US00,7000,Intercompany interest expense,7110,2026-06-30,IC-EU-INT-2026-06,Transaction,Interest on intercompany loan 2026-06,4166.67,3678.92
-EU01,2026-06,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-06-30,IC-EU-INT-2026-06,Transaction,Interest on intercompany loan 2026-06,-4166.67,-3678.92
-EU01,2026-06,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-06-30,EU-FX-2400-2026-06,Remeasurement,Remeasure USD intercompany balance at 1.13242,0.0,-741.32
-EU01,2026-06,US00,2450,"Intercompany loan payable - Curiosity AI, Inc. (USD)",2910,2026-06-30,EU-FX-2450-2026-06,Remeasurement,Remeasure USD intercompany balance at 1.13242,0.0,-1437.95
-EU01,2026-07,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-07-20,IC-EU-SET-2026H1,Transaction,"Settlement paid to Curiosity AI, Inc. 2026H1",633338.87,559279.13
-EU01,2026-07,US00,5000,Intercompany platform fees,5900,2026-07-31,IC-EU-2026-07,Transaction,"Platform fee from Curiosity AI, Inc. 2026-07 (55% of EMEA revenue)",136360.79,120201.93
-EU01,2026-07,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-07-31,IC-EU-2026-07,Transaction,"Platform fee from Curiosity AI, Inc. 2026-07 (55% of EMEA revenue)",-136360.79,-120201.93
-EU01,2026-07,US00,7000,Intercompany interest expense,7110,2026-07-31,IC-EU-INT-2026-07,Transaction,Interest on intercompany loan 2026-07,4166.67,3672.92
-EU01,2026-07,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-07-31,IC-EU-INT-2026-07,Transaction,Interest on intercompany loan 2026-07,-4166.67,-3672.92
-EU01,2026-07,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-07-31,EU-FX-2400-2026-07,Remeasurement,Remeasure USD intercompany balance at 1.138832,0.0,478.72
-EU01,2026-07,US00,2450,"Intercompany loan payable - Curiosity AI, Inc. (USD)",2910,2026-07-31,EU-FX-2450-2026-07,Remeasurement,Remeasure USD intercompany balance at 1.138832,0.0,4971.95
-EU01,2026-08,US00,5000,Intercompany platform fees,5900,2026-08-31,IC-EU-2026-08,Transaction,"Platform fee from Curiosity AI, Inc. 2026-08 (55% of EMEA revenue)",150065.3,131020.09
-EU01,2026-08,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-08-31,IC-EU-2026-08,Transaction,"Platform fee from Curiosity AI, Inc. 2026-08 (55% of EMEA revenue)",-150065.3,-131020.09
-EU01,2026-08,US00,7000,Intercompany interest expense,7110,2026-08-31,IC-EU-INT-2026-08,Transaction,Interest on intercompany loan 2026-08,4166.67,3637.87
-EU01,2026-08,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-08-31,IC-EU-INT-2026-08,Transaction,Interest on intercompany loan 2026-08,-4166.67,-3637.87
-EU01,2026-08,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-08-31,EU-FX-2400-2026-08,Remeasurement,Remeasure USD intercompany balance at 1.153335,0.0,2482.7
-EU01,2026-08,US00,2450,"Intercompany loan payable - Curiosity AI, Inc. (USD)",2910,2026-08-31,EU-FX-2450-2026-08,Remeasurement,Remeasure USD intercompany balance at 1.153335,0.0,11041.87
-EU01,2026-09,US00,5000,Intercompany platform fees,5900,2026-09-30,IC-EU-2026-09,Transaction,"Platform fee from Curiosity AI, Inc. 2026-09 (55% of EMEA revenue)",165916.58,142811.9
-EU01,2026-09,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-09-30,IC-EU-2026-09,Transaction,"Platform fee from Curiosity AI, Inc. 2026-09 (55% of EMEA revenue)",-165916.58,-142811.9
-EU01,2026-09,US00,7000,Intercompany interest expense,7110,2026-09-30,IC-EU-INT-2026-09,Transaction,Interest on intercompany loan 2026-09,4166.67,3586.44
-EU01,2026-09,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-09-30,IC-EU-INT-2026-09,Transaction,Interest on intercompany loan 2026-09,-4166.67,-3586.44
-EU01,2026-09,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-09-30,EU-FX-2400-2026-09,Remeasurement,Remeasure USD intercompany balance at 1.169639,0.0,4545.67
-EU01,2026-09,US00,2450,"Intercompany loan payable - Curiosity AI, Inc. (USD)",2910,2026-09-30,EU-FX-2450-2026-09,Remeasurement,Remeasure USD intercompany balance at 1.169639,0.0,12086.12
-EU01,2026-10,US00,5000,Intercompany platform fees,5900,2026-10-31,IC-EU-2026-10,Transaction,"Platform fee from Curiosity AI, Inc. 2026-10 (55% of EMEA revenue)",183055.01,155664.98
-EU01,2026-10,US00,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-10-31,IC-EU-2026-10,Transaction,"Platform fee from Curiosity AI, Inc. 2026-10 (55% of EMEA revenue)",-183055.01,-155664.98
-EU01,2026-10,US00,7000,Intercompany interest expense,7110,2026-10-31,IC-EU-INT-2026-10,Transaction,Interest on intercompany loan 2026-10,4166.67,3543.22
-EU01,2026-10,US00,2000,Trade creditors,2000,2026-10-31,IC-EU-INT-2026-10,Transaction,Interest on intercompany loan 2026-10,-4166.67,-3543.22
-TW01,2025-01,US00,3101,Share capital,3000,2025-01-15,IC-TW-CAP-2025,Capital,"Capital contribution from Curiosity AI, Inc.",-2000000.0,-65340259.4
-TW01,2025-02,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-02-28,IC-TW-2025-02,Transaction,"R&D services to Curiosity AI, Inc. 2025-02 (cost 2,609,600 TWD + 8%)",86901.56,2818368.04
-TW01,2025-02,US00,4101,Intercompany R&D service revenue,4500,2025-02-28,IC-TW-2025-02,Transaction,"R&D services to Curiosity AI, Inc. 2025-02 (cost 2,609,600 TWD + 8%)",-86901.56,-2818368.04
-TW01,2025-02,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-02-28,TW-FX-2025-02,Remeasurement,Remeasure USD intercompany receivable at 0.030872,0.0,-3469.1
-TW01,2025-03,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-03-31,IC-TW-2025-03,Transaction,"R&D services to Curiosity AI, Inc. 2025-03 (cost 2,928,067 TWD + 8%)",97573.14,3162312.11
-TW01,2025-03,US00,4101,Intercompany R&D service revenue,4500,2025-03-31,IC-TW-2025-03,Transaction,"R&D services to Curiosity AI, Inc. 2025-03 (cost 2,928,067 TWD + 8%)",-97573.14,-3162312.11
-TW01,2025-03,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-03-31,TW-FX-2025-03,Remeasurement,Remeasure USD intercompany receivable at 0.030793,0.0,13588.81
-TW01,2025-04,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-04-15,IC-TW-SET-2025Q1,Transaction,"Settlement received from Curiosity AI, Inc. 2025Q1",-184474.7,-5990799.86
-TW01,2025-04,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-04-30,IC-TW-2025-04,Transaction,"R&D services to Curiosity AI, Inc. 2025-04 (cost 3,209,667 TWD + 8%)",106433.57,3466439.88
-TW01,2025-04,US00,4101,Intercompany R&D service revenue,4500,2025-04-30,IC-TW-2025-04,Transaction,"R&D services to Curiosity AI, Inc. 2025-04 (cost 3,209,667 TWD + 8%)",-106433.57,-3466439.88
-TW01,2025-04,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-04-30,TW-FX-2025-04,Remeasurement,Remeasure USD intercompany receivable at 0.030614,0.0,10190.75
-TW01,2025-05,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-05-31,IC-TW-2025-05,Transaction,"R&D services to Curiosity AI, Inc. 2025-05 (cost 3,361,467 TWD + 8%)",110890.08,3630384.02
-TW01,2025-05,US00,4101,Intercompany R&D service revenue,4500,2025-05-31,IC-TW-2025-05,Transaction,"R&D services to Curiosity AI, Inc. 2025-05 (cost 3,361,467 TWD + 8%)",-110890.08,-3630384.02
-TW01,2025-05,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-05-31,TW-FX-2025-05,Remeasurement,Remeasure USD intercompany receivable at 0.030519,0.0,13914.93
-TW01,2025-06,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-06-30,IC-TW-2025-06,Transaction,"R&D services to Curiosity AI, Inc. 2025-06 (cost 3,513,267 TWD + 8%)",115901.54,3794327.9
-TW01,2025-06,US00,4101,Intercompany R&D service revenue,4500,2025-06-30,IC-TW-2025-06,Transaction,"R&D services to Curiosity AI, Inc. 2025-06 (cost 3,513,267 TWD + 8%)",-115901.54,-3794327.9
-TW01,2025-06,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-06-30,TW-FX-2025-06,Remeasurement,Remeasure USD intercompany receivable at 0.030629,0.0,-35855.93
-TW01,2025-07,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-07-15,IC-TW-SET-2025Q2,Transaction,"Settlement received from Curiosity AI, Inc. 2025Q2",-333225.19,-10879401.55
-TW01,2025-07,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-07-31,IC-TW-2025-07,Transaction,"R&D services to Curiosity AI, Inc. 2025-07 (cost 3,665,067 TWD + 8%)",121740.61,3958271.88
-TW01,2025-07,US00,4101,Intercompany R&D service revenue,4500,2025-07-31,IC-TW-2025-07,Transaction,"R&D services to Curiosity AI, Inc. 2025-07 (cost 3,665,067 TWD + 8%)",-121740.61,-3958271.88
-TW01,2025-07,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-07-31,TW-FX-2025-07,Remeasurement,Remeasure USD intercompany receivable at 0.030909,0.0,-19593.5
-TW01,2025-08,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-08-31,IC-TW-2025-08,Transaction,"R&D services to Curiosity AI, Inc. 2025-08 (cost 3,946,667 TWD + 8%)",132402.93,4262399.96
-TW01,2025-08,US00,4101,Intercompany R&D service revenue,4500,2025-08-31,IC-TW-2025-08,Transaction,"R&D services to Curiosity AI, Inc. 2025-08 (cost 3,946,667 TWD + 8%)",-132402.93,-4262399.96
-TW01,2025-08,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-08-31,TW-FX-2025-08,Remeasurement,Remeasure USD intercompany receivable at 0.031196,0.0,-54407.61
-TW01,2025-09,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-09-30,IC-TW-2025-09,Transaction,"R&D services to Curiosity AI, Inc. 2025-09 (cost 4,098,467 TWD + 8%)",138478.17,4426343.93
-TW01,2025-09,US00,4101,Intercompany R&D service revenue,4500,2025-09-30,IC-TW-2025-09,Transaction,"R&D services to Curiosity AI, Inc. 2025-09 (cost 4,098,467 TWD + 8%)",-138478.17,-4426343.93
-TW01,2025-09,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-09-30,TW-FX-2025-09,Remeasurement,Remeasure USD intercompany receivable at 0.031321,0.0,-37600.4
-TW01,2025-10,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-10-15,IC-TW-SET-2025Q3,Transaction,"Settlement received from Curiosity AI, Inc. 2025Q3",-392621.71,-12535414.26
-TW01,2025-10,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-10-31,IC-TW-2025-10,Transaction,"R&D services to Curiosity AI, Inc. 2025-10 (cost 4,250,267 TWD + 8%)",143685.2,4590288.16
-TW01,2025-10,US00,4101,Intercompany R&D service revenue,4500,2025-10-31,IC-TW-2025-10,Transaction,"R&D services to Curiosity AI, Inc. 2025-10 (cost 4,250,267 TWD + 8%)",-143685.2,-4590288.16
-TW01,2025-10,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-10-31,TW-FX-2025-10,Remeasurement,Remeasure USD intercompany receivable at 0.031239,0.0,9257.28
-TW01,2025-11,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-11-30,IC-TW-2025-11,Transaction,"R&D services to Curiosity AI, Inc. 2025-11 (cost 4,531,867 TWD + 8%)",152461.06,4894416.05
-TW01,2025-11,US00,4101,Intercompany R&D service revenue,4500,2025-11-30,IC-TW-2025-11,Transaction,"R&D services to Curiosity AI, Inc. 2025-11 (cost 4,531,867 TWD + 8%)",-152461.06,-4894416.05
-TW01,2025-11,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-11-30,TW-FX-2025-11,Remeasurement,Remeasure USD intercompany receivable at 0.031059,0.0,40996.49
-TW01,2025-12,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-12-31,IC-TW-2025-12,Transaction,"R&D services to Curiosity AI, Inc. 2025-12 (cost 4,683,667 TWD + 8%)",156768.69,5058359.9
-TW01,2025-12,US00,4101,Intercompany R&D service revenue,4500,2025-12-31,IC-TW-2025-12,Transaction,"R&D services to Curiosity AI, Inc. 2025-12 (cost 4,683,667 TWD + 8%)",-156768.69,-5058359.9
-TW01,2025-12,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-12-31,TW-FX-2025-12,Remeasurement,Remeasure USD intercompany receivable at 0.030968,0.0,31938.84
-TW01,2026-01,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-01-15,IC-TW-SET-2025Q4,Transaction,"Settlement received from Curiosity AI, Inc. 2025Q4",-452914.95,-14625256.72
-TW01,2026-01,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-01-31,IC-TW-2026-01,Transaction,"R&D services to Curiosity AI, Inc. 2026-01 (cost 4,835,467 TWD + 8%)",161875.76,5222304.09
-TW01,2026-01,US00,4101,Intercompany R&D service revenue,4500,2026-01-31,IC-TW-2026-01,Transaction,"R&D services to Curiosity AI, Inc. 2026-01 (cost 4,835,467 TWD + 8%)",-161875.76,-5222304.09
-TW01,2026-01,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-01-31,TW-FX-2026-01,Remeasurement,Remeasure USD intercompany receivable at 0.031081,0.0,-14113.88
-TW01,2026-02,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-02-28,IC-TW-2026-02,Transaction,"R&D services to Curiosity AI, Inc. 2026-02 (cost 5,117,067 TWD + 8%)",172479.94,5526431.91
-TW01,2026-02,US00,4101,Intercompany R&D service revenue,4500,2026-02-28,IC-TW-2026-02,Transaction,"R&D services to Curiosity AI, Inc. 2026-02 (cost 5,117,067 TWD + 8%)",-172479.94,-5526431.91
-TW01,2026-02,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-02-28,TW-FX-2026-02,Remeasurement,Remeasure USD intercompany receivable at 0.031363,0.0,-73789.29
-TW01,2026-03,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-03-31,IC-TW-2026-03,Transaction,"R&D services to Curiosity AI, Inc. 2026-03 (cost 5,268,867 TWD + 8%)",179349.27,5690375.98
-TW01,2026-03,US00,4101,Intercompany R&D service revenue,4500,2026-03-31,IC-TW-2026-03,Transaction,"R&D services to Curiosity AI, Inc. 2026-03 (cost 5,268,867 TWD + 8%)",-179349.27,-5690375.98
-TW01,2026-03,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-03-31,TW-FX-2026-03,Remeasurement,Remeasure USD intercompany receivable at 0.031649,0.0,-119891.23
-TW01,2026-04,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-04-15,IC-TW-SET-2026Q1,Transaction,"Settlement received from Curiosity AI, Inc. 2026Q1",-513704.97,-16231317.58
-TW01,2026-04,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-04-30,IC-TW-2026-04,Transaction,"R&D services to Curiosity AI, Inc. 2026-04 (cost 5,420,667 TWD + 8%)",185792.7,5854320.02
-TW01,2026-04,US00,4101,Intercompany R&D service revenue,4500,2026-04-30,IC-TW-2026-04,Transaction,"R&D services to Curiosity AI, Inc. 2026-04 (cost 5,420,667 TWD + 8%)",-185792.7,-5854320.02
-TW01,2026-04,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-04-30,TW-FX-2026-04,Remeasurement,Remeasure USD intercompany receivable at 0.03177,0.0,-6265.25
-TW01,2026-05,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-05-31,IC-TW-2026-05,Transaction,"R&D services to Curiosity AI, Inc. 2026-05 (cost 5,702,267 TWD + 8%)",195524.57,6158448.14
-TW01,2026-05,US00,4101,Intercompany R&D service revenue,4500,2026-05-31,IC-TW-2026-05,Transaction,"R&D services to Curiosity AI, Inc. 2026-05 (cost 5,702,267 TWD + 8%)",-195524.57,-6158448.14
-TW01,2026-05,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-05-31,TW-FX-2026-05,Remeasurement,Remeasure USD intercompany receivable at 0.031685,0.0,28127.67
-TW01,2026-06,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-06-30,IC-TW-2026-06,Transaction,"R&D services to Curiosity AI, Inc. 2026-06 (cost 5,854,067 TWD + 8%)",199755.98,6322392.15
-TW01,2026-06,US00,4101,Intercompany R&D service revenue,4500,2026-06-30,IC-TW-2026-06,Transaction,"R&D services to Curiosity AI, Inc. 2026-06 (cost 5,854,067 TWD + 8%)",-199755.98,-6322392.15
-TW01,2026-06,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-06-30,TW-FX-2026-06,Remeasurement,Remeasure USD intercompany receivable at 0.031505,0.0,86819.52
-TW01,2026-07,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-07-15,IC-TW-SET-2026Q2,Transaction,"Settlement received from Curiosity AI, Inc. 2026Q2",-581073.25,-18443842.25
-TW01,2026-07,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-07-31,IC-TW-2026-07,Transaction,"R&D services to Curiosity AI, Inc. 2026-07 (cost 6,005,867 TWD + 8%)",203923.92,6486336.08
-TW01,2026-07,US00,4101,Intercompany R&D service revenue,4500,2026-07-31,IC-TW-2026-07,Transaction,"R&D services to Curiosity AI, Inc. 2026-07 (cost 6,005,867 TWD + 8%)",-203923.92,-6486336.08
-TW01,2026-07,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-07-31,TW-FX-2026-07,Remeasurement,Remeasure USD intercompany receivable at 0.031417,0.0,4542.11
-TW01,2026-08,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-08-31,IC-TW-2026-08,Transaction,"R&D services to Curiosity AI, Inc. 2026-08 (cost 6,157,667 TWD + 8%)",209138.01,6650280.15
-TW01,2026-08,US00,4101,Intercompany R&D service revenue,4500,2026-08-31,IC-TW-2026-08,Transaction,"R&D services to Curiosity AI, Inc. 2026-08 (cost 6,157,667 TWD + 8%)",-209138.01,-6650280.15
-TW01,2026-08,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-08-31,TW-FX-2026-08,Remeasurement,Remeasure USD intercompany receivable at 0.031534,0.0,-42219.73
-TW01,2026-09,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-09-30,IC-TW-2026-09,Transaction,"R&D services to Curiosity AI, Inc. 2026-09 (cost 6,439,267 TWD + 8%)",220204.38,6954408.16
-TW01,2026-09,US00,4101,Intercompany R&D service revenue,4500,2026-09-30,IC-TW-2026-09,Transaction,"R&D services to Curiosity AI, Inc. 2026-09 (cost 6,439,267 TWD + 8%)",-220204.38,-6954408.16
-TW01,2026-09,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-09-30,TW-FX-2026-09,Remeasurement,Remeasure USD intercompany receivable at 0.031818,0.0,-150577.58
-TW01,2026-10,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-10-31,IC-TW-2026-10,Transaction,"R&D services to Curiosity AI, Inc. 2026-10 (cost 6,591,067 TWD + 8%)",227587.95,7118352.0
-TW01,2026-10,US00,4101,Intercompany R&D service revenue,4500,2026-10-31,IC-TW-2026-10,Transaction,"R&D services to Curiosity AI, Inc. 2026-10 (cost 6,591,067 TWD + 8%)",-227587.95,-7118352.0
-TW01,2026-10,US00,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-10-31,TW-FX-2026-10,Remeasurement,Remeasure USD intercompany receivable at 0.032102,0.0,-204902.26
+CA01,2025-01,US00,3000,Share capital,3000,2025-01-15,IC-CA-CAP-2025,Capital,"Capital contribution from Curiosity AI, Inc.",-1500000.0,-2092712.76
+CA01,2025-02,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-02-28,IC-CA-2025-02,Transaction,"Software R&D for Curiosity AI, Inc. 2025-02 (cost 281,800 CAD + 10%)",223797.19,309980.0
+CA01,2025-02,US00,4000,Intercompany software development revenue,4500,2025-02-28,IC-CA-2025-02,Transaction,"Software R&D for Curiosity AI, Inc. 2025-02 (cost 281,800 CAD + 10%)",-223797.19,-309980.0
+CA01,2025-02,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-02-28,CA-FX-2025-02,Remeasurement,Remeasure USD intercompany receivable at 0.723053,0.0,-463.01
+CA01,2025-03,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-03-31,IC-CA-2025-03,Transaction,"Software R&D for Curiosity AI, Inc. 2025-03 (cost 333,440 CAD + 10%)",265163.19,366784.0
+CA01,2025-03,US00,4000,Intercompany software development revenue,4500,2025-03-31,IC-CA-2025-03,Transaction,"Software R&D for Curiosity AI, Inc. 2025-03 (cost 333,440 CAD + 10%)",-265163.19,-366784.0
+CA01,2025-03,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-03-31,CA-FX-2025-03,Remeasurement,Remeasure USD intercompany receivable at 0.721798,0.0,1118.98
+CA01,2025-04,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-04-15,IC-CA-SET-2025Q1,Transaction,"Settlement received from Curiosity AI, Inc. 2025Q1",-488960.38,-677419.97
+CA01,2025-04,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-04-30,IC-CA-2025-04,Transaction,"Software R&D for Curiosity AI, Inc. 2025-04 (cost 347,760 CAD + 10%)",275422.09,382535.99
+CA01,2025-04,US00,4000,Intercompany software development revenue,4500,2025-04-30,IC-CA-2025-04,Transaction,"Software R&D for Curiosity AI, Inc. 2025-04 (cost 347,760 CAD + 10%)",-275422.09,-382535.99
+CA01,2025-04,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-04-30,CA-FX-2025-04,Remeasurement,Remeasure USD intercompany receivable at 0.718012,0.0,1053.82
+CA01,2025-05,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-05-31,IC-CA-2025-05,Transaction,"Software R&D for Curiosity AI, Inc. 2025-05 (cost 362,080 CAD + 10%)",285332.33,398288.0
+CA01,2025-05,US00,4000,Intercompany software development revenue,4500,2025-05-31,IC-CA-2025-05,Transaction,"Software R&D for Curiosity AI, Inc. 2025-05 (cost 362,080 CAD + 10%)",-285332.33,-398288.0
+CA01,2025-05,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-05-31,CA-FX-2025-05,Remeasurement,Remeasure USD intercompany receivable at 0.715604,0.0,1732.15
+CA01,2025-06,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-06-30,IC-CA-2025-06,Transaction,"Software R&D for Curiosity AI, Inc. 2025-06 (cost 388,720 CAD + 10%)",306125.09,427592.01
+CA01,2025-06,US00,4000,Intercompany software development revenue,4500,2025-06-30,IC-CA-2025-06,Transaction,"Software R&D for Curiosity AI, Inc. 2025-06 (cost 388,720 CAD + 10%)",-306125.09,-427592.01
+CA01,2025-06,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-06-30,CA-FX-2025-06,Remeasurement,Remeasure USD intercompany receivable at 0.717442,0.0,-2909.86
+CA01,2025-07,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-07-15,IC-CA-SET-2025Q2,Transaction,"Settlement received from Curiosity AI, Inc. 2025Q2",-866879.51,-1208292.11
+CA01,2025-07,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-07-31,IC-CA-2025-07,Transaction,"Software R&D for Curiosity AI, Inc. 2025-07 (cost 415,360 CAD + 10%)",328956.9,456896.01
+CA01,2025-07,US00,4000,Intercompany software development revenue,4500,2025-07-31,IC-CA-2025-07,Transaction,"Software R&D for Curiosity AI, Inc. 2025-07 (cost 415,360 CAD + 10%)",-328956.9,-456896.01
+CA01,2025-07,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-07-31,CA-FX-2025-07,Remeasurement,Remeasure USD intercompany receivable at 0.723179,0.0,-2019.83
+CA01,2025-08,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-08-31,IC-CA-2025-08,Transaction,"Software R&D for Curiosity AI, Inc. 2025-08 (cost 429,680 CAD + 10%)",343395.79,472648.0
+CA01,2025-08,US00,4000,Intercompany software development revenue,4500,2025-08-31,IC-CA-2025-08,Transaction,"Software R&D for Curiosity AI, Inc. 2025-08 (cost 429,680 CAD + 10%)",-343395.79,-472648.0
+CA01,2025-08,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-08-31,CA-FX-2025-08,Remeasurement,Remeasure USD intercompany receivable at 0.72952,0.0,-5887.09
+CA01,2025-09,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-09-30,IC-CA-2025-09,Transaction,"Software R&D for Curiosity AI, Inc. 2025-09 (cost 444,000 CAD + 10%)",357350.56,488400.0
+CA01,2025-09,US00,4000,Intercompany software development revenue,4500,2025-09-30,IC-CA-2025-09,Transaction,"Software R&D for Curiosity AI, Inc. 2025-09 (cost 444,000 CAD + 10%)",-357350.56,-488400.0
+CA01,2025-09,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-09-30,CA-FX-2025-09,Remeasurement,Remeasure USD intercompany receivable at 0.73271,0.0,-4701.76
+CA01,2025-10,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-10-15,IC-CA-SET-2025Q3,Transaction,"Settlement received from Curiosity AI, Inc. 2025Q3",-1029703.25,-1405335.33
+CA01,2025-10,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-10-31,IC-CA-2025-10,Transaction,"Software R&D for Curiosity AI, Inc. 2025-10 (cost 470,640 CAD + 10%)",379247.17,517704.0
+CA01,2025-10,US00,4000,Intercompany software development revenue,4500,2025-10-31,IC-CA-2025-10,Transaction,"Software R&D for Curiosity AI, Inc. 2025-10 (cost 470,640 CAD + 10%)",-379247.17,-517704.0
+CA01,2025-10,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-10-31,CA-FX-2025-10,Remeasurement,Remeasure USD intercompany receivable at 0.731381,0.0,831.72
+CA01,2025-11,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-11-30,IC-CA-2025-11,Transaction,"Software R&D for Curiosity AI, Inc. 2025-11 (cost 497,280 CAD + 10%)",399072.97,547008.0
+CA01,2025-11,US00,4000,Intercompany software development revenue,4500,2025-11-30,IC-CA-2025-11,Transaction,"Software R&D for Curiosity AI, Inc. 2025-11 (cost 497,280 CAD + 10%)",-399072.97,-547008.0
+CA01,2025-11,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-11-30,CA-FX-2025-11,Remeasurement,Remeasure USD intercompany receivable at 0.727583,0.0,4190.1
+CA01,2025-12,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-12-31,IC-CA-2025-12,Transaction,"Software R&D for Curiosity AI, Inc. 2025-12 (cost 511,600 CAD + 10%)",408558.7,562760.01
+CA01,2025-12,US00,4000,Intercompany software development revenue,4500,2025-12-31,IC-CA-2025-12,Transaction,"Software R&D for Curiosity AI, Inc. 2025-12 (cost 511,600 CAD + 10%)",-408558.7,-562760.01
+CA01,2025-12,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-12-31,CA-FX-2025-12,Remeasurement,Remeasure USD intercompany receivable at 0.725236,0.0,4047.71
+CA01,2026-01,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-01-15,IC-CA-SET-2025Q4,Transaction,"Settlement received from Curiosity AI, Inc. 2025Q4",-1186878.84,-1636541.54
+CA01,2026-01,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-01-31,IC-CA-2026-01,Transaction,"Software R&D for Curiosity AI, Inc. 2026-01 (cost 525,920 CAD + 10%)",419770.62,578512.0
+CA01,2026-01,US00,4000,Intercompany software development revenue,4500,2026-01-31,IC-CA-2026-01,Transaction,"Software R&D for Curiosity AI, Inc. 2026-01 (cost 525,920 CAD + 10%)",-419770.62,-578512.0
+CA01,2026-01,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-01-31,CA-FX-2026-01,Remeasurement,Remeasure USD intercompany receivable at 0.727161,0.0,-1238.71
+CA01,2026-02,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-02-28,IC-CA-2026-02,Transaction,"Software R&D for Curiosity AI, Inc. 2026-02 (cost 552,560 CAD + 10%)",443543.39,607816.0
+CA01,2026-02,US00,4000,Intercompany software development revenue,4500,2026-02-28,IC-CA-2026-02,Transaction,"Software R&D for Curiosity AI, Inc. 2026-02 (cost 552,560 CAD + 10%)",-443543.39,-607816.0
+CA01,2026-02,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-02-28,CA-FX-2026-02,Remeasurement,Remeasure USD intercompany receivable at 0.732946,0.0,-7220.78
+CA01,2026-03,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-03-31,IC-CA-2026-03,Transaction,"Software R&D for Curiosity AI, Inc. 2026-03 (cost 579,200 CAD + 10%)",469110.18,637120.0
+CA01,2026-03,US00,4000,Intercompany software development revenue,4500,2026-03-31,IC-CA-2026-03,Transaction,"Software R&D for Curiosity AI, Inc. 2026-03 (cost 579,200 CAD + 10%)",-469110.18,-637120.0
+CA01,2026-03,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-03-31,CA-FX-2026-03,Remeasurement,Remeasure USD intercompany receivable at 0.739259,0.0,-12610.47
+CA01,2026-04,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-04-15,IC-CA-SET-2026Q1,Transaction,"Settlement received from Curiosity AI, Inc. 2026Q1",-1332424.19,-1802378.04
+CA01,2026-04,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-04-30,IC-CA-2026-04,Transaction,"Software R&D for Curiosity AI, Inc. 2026-04 (cost 593,520 CAD + 10%)",484023.63,652872.0
+CA01,2026-04,US00,4000,Intercompany software development revenue,4500,2026-04-30,IC-CA-2026-04,Transaction,"Software R&D for Curiosity AI, Inc. 2026-04 (cost 593,520 CAD + 10%)",-484023.63,-652872.0
+CA01,2026-04,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-04-30,CA-FX-2026-04,Remeasurement,Remeasure USD intercompany receivable at 0.742367,0.0,-871.53
+CA01,2026-05,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-05-31,IC-CA-2026-05,Transaction,"Software R&D for Curiosity AI, Inc. 2026-05 (cost 607,840 CAD + 10%)",496232.67,668623.99
+CA01,2026-05,US00,4000,Intercompany software development revenue,4500,2026-05-31,IC-CA-2026-05,Transaction,"Software R&D for Curiosity AI, Inc. 2026-05 (cost 607,840 CAD + 10%)",-496232.67,-668623.99
+CA01,2026-05,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-05-31,CA-FX-2026-05,Remeasurement,Remeasure USD intercompany receivable at 0.740962,0.0,2326.38
+CA01,2026-06,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-06-30,IC-CA-2026-06,Transaction,"Software R&D for Curiosity AI, Inc. 2026-06 (cost 634,480 CAD + 10%)",515854.64,697928.0
+CA01,2026-06,US00,4000,Intercompany software development revenue,4500,2026-06-30,IC-CA-2026-06,Transaction,"Software R&D for Curiosity AI, Inc. 2026-06 (cost 634,480 CAD + 10%)",-515854.64,-697928.0
+CA01,2026-06,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-06-30,CA-FX-2026-06,Remeasurement,Remeasure USD intercompany receivable at 0.737154,0.0,8698.34
+CA01,2026-07,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-07-15,IC-CA-SET-2026Q2,Transaction,"Settlement received from Curiosity AI, Inc. 2026Q2",-1496110.94,-2029577.18
+CA01,2026-07,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-07-31,IC-CA-2026-07,Transaction,"Software R&D for Curiosity AI, Inc. 2026-07 (cost 661,120 CAD + 10%)",534941.68,727232.0
+CA01,2026-07,US00,4000,Intercompany software development revenue,4500,2026-07-31,IC-CA-2026-07,Transaction,"Software R&D for Curiosity AI, Inc. 2026-07 (cost 661,120 CAD + 10%)",-534941.68,-727232.0
+CA01,2026-07,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-07-31,CA-FX-2026-07,Remeasurement,Remeasure USD intercompany receivable at 0.734869,0.0,709.55
+CA01,2026-08,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-08-31,IC-CA-2026-08,Transaction,"Software R&D for Curiosity AI, Inc. 2026-08 (cost 675,440 CAD + 10%)",546302.76,742984.0
+CA01,2026-08,US00,4000,Intercompany software development revenue,4500,2026-08-31,IC-CA-2026-08,Transaction,"Software R&D for Curiosity AI, Inc. 2026-08 (cost 675,440 CAD + 10%)",-546302.76,-742984.0
+CA01,2026-08,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-08-31,CA-FX-2026-08,Remeasurement,Remeasure USD intercompany receivable at 0.736881,0.0,-3599.84
+CA01,2026-09,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-09-30,IC-CA-2026-09,Transaction,"Software R&D for Curiosity AI, Inc. 2026-09 (cost 689,760 CAD + 10%)",561073.89,758736.0
+CA01,2026-09,US00,4000,Intercompany software development revenue,4500,2026-09-30,IC-CA-2026-09,Transaction,"Software R&D for Curiosity AI, Inc. 2026-09 (cost 689,760 CAD + 10%)",-561073.89,-758736.0
+CA01,2026-09,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-09-30,CA-FX-2026-09,Remeasurement,Remeasure USD intercompany receivable at 0.742713,0.0,-14819.51
+CA01,2026-10,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-10-31,IC-CA-2026-10,Transaction,"Software R&D for Curiosity AI, Inc. 2026-10 (cost 716,400 CAD + 10%)",587925.12,788040.0
+CA01,2026-10,US00,4000,Intercompany software development revenue,4500,2026-10-31,IC-CA-2026-10,Transaction,"Software R&D for Curiosity AI, Inc. 2026-10 (cost 716,400 CAD + 10%)",-587925.12,-788040.0
+CA01,2026-10,US00,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-10-31,CA-FX-2026-10,Remeasurement,Remeasure USD intercompany receivable at 0.748996,0.0,-21638.19
+EU01,2025-03,US00,1013,Share capital,3000,2025-03-03,IC-EU-CAP-2025,Capital,"Capital contribution from Curiosity AI, Inc.",-8000000.0,-7617219.49
+EU01,2025-04,US00,6040,Intercompany platform fees,5900,2025-04-30,IC-EU-2025-04,Transaction,"Platform fee from Curiosity AI, Inc. 2025-04 (55% of EMEA revenue)",51788.34,49500.0
+EU01,2025-04,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-04-30,IC-EU-2025-04,Transaction,"Platform fee from Curiosity AI, Inc. 2025-04 (55% of EMEA revenue)",-51788.34,-49500.0
+EU01,2025-04,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-04-30,EU-FX-4510-2025-04,Remeasurement,Remeasure USD intercompany balance at 1.045927,0.0,-14.3
+EU01,2025-05,US00,6040,Intercompany platform fees,5900,2025-05-31,IC-EU-2025-05,Transaction,"Platform fee from Curiosity AI, Inc. 2025-05 (55% of EMEA revenue)",57050.7,54450.0
+EU01,2025-05,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-05-31,IC-EU-2025-05,Transaction,"Platform fee from Curiosity AI, Inc. 2025-05 (55% of EMEA revenue)",-57050.7,-54450.0
+EU01,2025-05,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-05-31,EU-FX-4510-2025-05,Remeasurement,Remeasure USD intercompany balance at 1.051988,0.0,503.96
+EU01,2025-06,US00,6040,Intercompany platform fees,5900,2025-06-30,IC-EU-2025-06,Transaction,"Platform fee from Curiosity AI, Inc. 2025-06 (55% of EMEA revenue)",63391.49,59895.0
+EU01,2025-06,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-06-30,IC-EU-2025-06,Transaction,"Platform fee from Curiosity AI, Inc. 2025-06 (55% of EMEA revenue)",-63391.49,-59895.0
+EU01,2025-06,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-06-30,EU-FX-4510-2025-06,Remeasurement,Remeasure USD intercompany balance at 1.066275,0.0,1829.91
+EU01,2025-07,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-07-20,IC-EU-SET-2025H1,Transaction,"Settlement paid to Curiosity AI, Inc. 2025H1",172230.53,161525.43
+EU01,2025-07,US00,6040,Intercompany platform fees,5900,2025-07-31,IC-EU-2025-07,Transaction,"Platform fee from Curiosity AI, Inc. 2025-07 (55% of EMEA revenue)",70807.65,65884.5
+EU01,2025-07,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-07-31,IC-EU-2025-07,Transaction,"Platform fee from Curiosity AI, Inc. 2025-07 (55% of EMEA revenue)",-70807.65,-65884.5
+EU01,2025-07,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-07-31,EU-FX-4510-2025-07,Remeasurement,Remeasure USD intercompany balance at 1.08266,0.0,482.94
+EU01,2025-08,US00,6040,Intercompany platform fees,5900,2025-08-31,IC-EU-2025-08,Transaction,"Platform fee from Curiosity AI, Inc. 2025-08 (55% of EMEA revenue)",78931.59,72472.95
+EU01,2025-08,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-08-31,IC-EU-2025-08,Transaction,"Platform fee from Curiosity AI, Inc. 2025-08 (55% of EMEA revenue)",-78931.59,-72472.95
+EU01,2025-08,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-08-31,EU-FX-4510-2025-08,Remeasurement,Remeasure USD intercompany balance at 1.093428,0.0,929.75
+EU01,2025-09,US00,1680,"Intercompany loan payable - Curiosity AI, Inc. (USD)",2910,2025-09-01,IC-EU-LOAN-001,Transaction,"Intercompany loan from Curiosity AI, Inc. (5%, 5 years) - funds the Paris datacenter",-8000000.0,-7303601.59
+EU01,2025-09,US00,6040,Intercompany platform fees,5900,2025-09-30,IC-EU-2025-09,Transaction,"Platform fee from Curiosity AI, Inc. 2025-09 (55% of EMEA revenue)",87321.57,79720.24
+EU01,2025-09,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-09-30,IC-EU-2025-09,Transaction,"Platform fee from Curiosity AI, Inc. 2025-09 (55% of EMEA revenue)",-87321.57,-79720.24
+EU01,2025-09,US00,6611,Intercompany interest expense,7110,2025-09-30,IC-EU-INT-2025-09,Transaction,Interest on intercompany loan 2025-09,33333.33,30431.67
+EU01,2025-09,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-09-30,IC-EU-INT-2025-09,Transaction,Interest on intercompany loan 2025-09,-33333.33,-30431.67
+EU01,2025-09,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-09-30,EU-FX-4510-2025-09,Remeasurement,Remeasure USD intercompany balance at 1.095116,0.0,187.54
+EU01,2025-09,US00,1680,"Intercompany loan payable - Curiosity AI, Inc. (USD)",2910,2025-09-30,EU-FX-1680-2025-09,Remeasurement,Remeasure USD intercompany balance at 1.095116,0.0,-1560.6
+EU01,2025-10,US00,2183,"Inference systems (bought from Curiosity AI, Inc.)",1700,2025-10-15,IC-EU-HW-001,Asset purchase,"Inference system 001 from Curiosity AI, Inc. (Paris datacenter)",2500000.0,2286468.95
+EU01,2025-10,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-10-15,IC-EU-HW-001,Transaction,"Inference system 001 from Curiosity AI, Inc. (Paris datacenter)",-2500000.0,-2286468.95
+EU01,2025-10,US00,2183,"Inference systems (bought from Curiosity AI, Inc.)",1700,2025-10-15,IC-EU-HW-002,Asset purchase,"Inference system 002 from Curiosity AI, Inc. (Paris datacenter)",2500000.0,2286468.95
+EU01,2025-10,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-10-15,IC-EU-HW-002,Transaction,"Inference system 002 from Curiosity AI, Inc. (Paris datacenter)",-2500000.0,-2286468.95
+EU01,2025-10,US00,6040,Intercompany platform fees,5900,2025-10-31,IC-EU-2025-10,Transaction,"Platform fee from Curiosity AI, Inc. 2025-10 (55% of EMEA revenue)",95881.76,87692.27
+EU01,2025-10,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-10-31,IC-EU-2025-10,Transaction,"Platform fee from Curiosity AI, Inc. 2025-10 (55% of EMEA revenue)",-95881.76,-87692.27
+EU01,2025-10,US00,6611,Intercompany interest expense,7110,2025-10-31,IC-EU-INT-2025-10,Transaction,Interest on intercompany loan 2025-10,33333.33,30486.25
+EU01,2025-10,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-10-31,IC-EU-INT-2025-10,Transaction,Interest on intercompany loan 2025-10,-33333.33,-30486.25
+EU01,2025-10,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-10-31,EU-FX-4510-2025-10,Remeasurement,Remeasure USD intercompany balance at 1.09113,0.0,-10614.14
+EU01,2025-10,US00,1680,"Intercompany loan payable - Curiosity AI, Inc. (USD)",2910,2025-10-31,EU-FX-1680-2025-10,Remeasurement,Remeasure USD intercompany balance at 1.09113,0.0,-26686.44
+EU01,2025-11,US00,6040,Intercompany platform fees,5900,2025-11-30,IC-EU-2025-11,Transaction,"Platform fee from Curiosity AI, Inc. 2025-11 (55% of EMEA revenue)",105085.54,96461.5
+EU01,2025-11,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-11-30,IC-EU-2025-11,Transaction,"Platform fee from Curiosity AI, Inc. 2025-11 (55% of EMEA revenue)",-105085.54,-96461.5
+EU01,2025-11,US00,6611,Intercompany interest expense,7110,2025-11-30,IC-EU-INT-2025-11,Transaction,Interest on intercompany loan 2025-11,33333.33,30597.77
+EU01,2025-11,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-11-30,IC-EU-INT-2025-11,Transaction,Interest on intercompany loan 2025-11,-33333.33,-30597.77
+EU01,2025-11,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-11-30,EU-FX-4510-2025-11,Remeasurement,Remeasure USD intercompany balance at 1.089172,0.0,-8923.21
+EU01,2025-11,US00,1680,"Intercompany loan payable - Curiosity AI, Inc. (USD)",2910,2025-11-30,EU-FX-1680-2025-11,Remeasurement,Remeasure USD intercompany balance at 1.089172,0.0,-13180.44
+EU01,2025-12,US00,6040,Intercompany platform fees,5900,2025-12-31,IC-EU-2025-12,Transaction,"Platform fee from Curiosity AI, Inc. 2025-12 (55% of EMEA revenue)",115773.52,106107.64
+EU01,2025-12,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-12-31,IC-EU-2025-12,Transaction,"Platform fee from Curiosity AI, Inc. 2025-12 (55% of EMEA revenue)",-115773.52,-106107.64
+EU01,2025-12,US00,6611,Intercompany interest expense,7110,2025-12-31,IC-EU-INT-2025-12,Transaction,Interest on intercompany loan 2025-12,33333.33,30550.35
+EU01,2025-12,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-12-31,IC-EU-INT-2025-12,Transaction,Interest on intercompany loan 2025-12,-33333.33,-30550.35
+EU01,2025-12,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2025-12-31,EU-FX-4510-2025-12,Remeasurement,Remeasure USD intercompany balance at 1.095408,0.0,29484.09
+EU01,2025-12,US00,1680,"Intercompany loan payable - Curiosity AI, Inc. (USD)",2910,2025-12-31,EU-FX-1680-2025-12,Remeasurement,Remeasure USD intercompany balance at 1.095408,0.0,41814.19
+EU01,2026-01,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-01-20,IC-EU-SET-2025H2,Transaction,"Settlement paid to Curiosity AI, Inc. 2025H2",5687134.95,5191796.07
+EU01,2026-01,US00,6040,Intercompany platform fees,5900,2026-01-31,IC-EU-2026-01,Transaction,"Platform fee from Curiosity AI, Inc. 2026-01 (55% of EMEA revenue)",128608.28,116718.41
+EU01,2026-01,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-01-31,IC-EU-2026-01,Transaction,"Platform fee from Curiosity AI, Inc. 2026-01 (55% of EMEA revenue)",-128608.28,-116718.41
+EU01,2026-01,US00,6611,Intercompany interest expense,7110,2026-01-31,IC-EU-INT-2026-01,Transaction,Interest on intercompany loan 2026-01,33333.33,30251.65
+EU01,2026-01,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-01-31,IC-EU-INT-2026-01,Transaction,Interest on intercompany loan 2026-01,-33333.33,-30251.65
+EU01,2026-01,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-01-31,EU-FX-4510-2026-01,Remeasurement,Remeasure USD intercompany balance at 1.109805,0.0,1051.08
+EU01,2026-01,US00,1680,"Intercompany loan payable - Curiosity AI, Inc. (USD)",2910,2026-01-31,EU-FX-1680-2026-01,Remeasurement,Remeasure USD intercompany balance at 1.109805,0.0,94741.32
+EU01,2026-02,US00,6040,Intercompany platform fees,5900,2026-02-28,IC-EU-2026-02,Transaction,"Platform fee from Curiosity AI, Inc. 2026-02 (55% of EMEA revenue)",143572.91,128390.25
+EU01,2026-02,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-02-28,IC-EU-2026-02,Transaction,"Platform fee from Curiosity AI, Inc. 2026-02 (55% of EMEA revenue)",-143572.91,-128390.25
+EU01,2026-02,US00,6611,Intercompany interest expense,7110,2026-02-28,IC-EU-INT-2026-02,Transaction,Interest on intercompany loan 2026-02,33333.33,29808.37
+EU01,2026-02,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-02-28,IC-EU-INT-2026-02,Transaction,Interest on intercompany loan 2026-02,-33333.33,-29808.37
+EU01,2026-02,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-02-28,EU-FX-4510-2026-02,Remeasurement,Remeasure USD intercompany balance at 1.126151,0.0,3227.36
+EU01,2026-02,US00,1680,"Intercompany loan payable - Curiosity AI, Inc. (USD)",2910,2026-02-28,EU-FX-1680-2026-02,Remeasurement,Remeasure USD intercompany balance at 1.126151,0.0,104630.47
+EU01,2026-03,US00,6040,Intercompany platform fees,5900,2026-03-31,IC-EU-2026-03,Transaction,"Platform fee from Curiosity AI, Inc. 2026-03 (55% of EMEA revenue)",159947.52,141229.27
+EU01,2026-03,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-03-31,IC-EU-2026-03,Transaction,"Platform fee from Curiosity AI, Inc. 2026-03 (55% of EMEA revenue)",-159947.52,-141229.27
+EU01,2026-03,US00,6611,Intercompany interest expense,7110,2026-03-31,IC-EU-INT-2026-03,Transaction,Interest on intercompany loan 2026-03,33333.33,29432.42
+EU01,2026-03,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-03-31,IC-EU-INT-2026-03,Transaction,Interest on intercompany loan 2026-03,-33333.33,-29432.42
+EU01,2026-03,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-03-31,EU-FX-4510-2026-03,Remeasurement,Remeasure USD intercompany balance at 1.136761,0.0,3442.36
+EU01,2026-03,US00,1680,"Intercompany loan payable - Curiosity AI, Inc. (USD)",2910,2026-03-31,EU-FX-1680-2026-03,Remeasurement,Remeasure USD intercompany balance at 1.136761,0.0,66303.98
+EU01,2026-04,US00,6040,Intercompany platform fees,5900,2026-04-30,IC-EU-2026-04,Transaction,"Platform fee from Curiosity AI, Inc. 2026-04 (55% of EMEA revenue)",176883.24,155352.2
+EU01,2026-04,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-04-30,IC-EU-2026-04,Transaction,"Platform fee from Curiosity AI, Inc. 2026-04 (55% of EMEA revenue)",-176883.24,-155352.2
+EU01,2026-04,US00,6611,Intercompany interest expense,7110,2026-04-30,IC-EU-INT-2026-04,Transaction,Interest on intercompany loan 2026-04,33333.33,29275.84
+EU01,2026-04,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-04-30,IC-EU-INT-2026-04,Transaction,Interest on intercompany loan 2026-04,-33333.33,-29275.84
+EU01,2026-04,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-04-30,EU-FX-4510-2026-04,Remeasurement,Remeasure USD intercompany balance at 1.13829,0.0,579.31
+EU01,2026-04,US00,1680,"Intercompany loan payable - Curiosity AI, Inc. (USD)",2910,2026-04-30,EU-FX-1680-2026-04,Remeasurement,Remeasure USD intercompany balance at 1.13829,0.0,9453.12
+EU01,2026-05,US00,6040,Intercompany platform fees,5900,2026-05-31,IC-EU-2026-05,Transaction,"Platform fee from Curiosity AI, Inc. 2026-05 (55% of EMEA revenue)",194217.83,170887.42
+EU01,2026-05,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-05-31,IC-EU-2026-05,Transaction,"Platform fee from Curiosity AI, Inc. 2026-05 (55% of EMEA revenue)",-194217.83,-170887.42
+EU01,2026-05,US00,6611,Intercompany interest expense,7110,2026-05-31,IC-EU-INT-2026-05,Transaction,Interest on intercompany loan 2026-05,33333.33,29329.17
+EU01,2026-05,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-05-31,IC-EU-INT-2026-05,Transaction,Interest on intercompany loan 2026-05,-33333.33,-29329.17
+EU01,2026-05,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-05-31,EU-FX-4510-2026-05,Remeasurement,Remeasure USD intercompany balance at 1.134267,0.0,-2711.64
+EU01,2026-05,US00,1680,"Intercompany loan payable - Curiosity AI, Inc. (USD)",2910,2026-05-31,EU-FX-1680-2026-05,Remeasurement,Remeasure USD intercompany balance at 1.134267,0.0,-24927.1
+EU01,2026-06,US00,2183,"Inference systems (bought from Curiosity AI, Inc.)",1700,2026-06-15,IC-EU-HW-003,Asset purchase,"Inference system 003 from Curiosity AI, Inc. (Paris datacenter)",2500000.0,2207347.64
+EU01,2026-06,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-06-15,IC-EU-HW-003,Transaction,"Inference system 003 from Curiosity AI, Inc. (Paris datacenter)",-2500000.0,-2207347.64
+EU01,2026-06,US00,2183,"Inference systems (bought from Curiosity AI, Inc.)",1700,2026-06-15,IC-EU-HW-004,Asset purchase,"Inference system 004 from Curiosity AI, Inc. (Paris datacenter)",2500000.0,2207347.64
+EU01,2026-06,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-06-15,IC-EU-HW-004,Transaction,"Inference system 004 from Curiosity AI, Inc. (Paris datacenter)",-2500000.0,-2207347.64
+EU01,2026-06,US00,6040,Intercompany platform fees,5900,2026-06-30,IC-EU-2026-06,Transaction,"Platform fee from Curiosity AI, Inc. 2026-06 (55% of EMEA revenue)",212898.24,187976.17
+EU01,2026-06,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-06-30,IC-EU-2026-06,Transaction,"Platform fee from Curiosity AI, Inc. 2026-06 (55% of EMEA revenue)",-212898.24,-187976.17
+EU01,2026-06,US00,6611,Intercompany interest expense,7110,2026-06-30,IC-EU-INT-2026-06,Transaction,Interest on intercompany loan 2026-06,33333.33,29431.3
+EU01,2026-06,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-06-30,IC-EU-INT-2026-06,Transaction,Interest on intercompany loan 2026-06,-33333.33,-29431.3
+EU01,2026-06,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-06-30,EU-FX-4510-2026-06,Remeasurement,Remeasure USD intercompany balance at 1.13242,0.0,-2053.23
+EU01,2026-06,US00,1680,"Intercompany loan payable - Curiosity AI, Inc. (USD)",2910,2026-06-30,EU-FX-1680-2026-06,Remeasurement,Remeasure USD intercompany balance at 1.13242,0.0,-11503.61
+EU01,2026-07,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-07-20,IC-EU-SET-2026H1,Transaction,"Settlement paid to Curiosity AI, Inc. 2026H1",6216128.0,5489242.51
+EU01,2026-07,US00,6040,Intercompany platform fees,5900,2026-07-31,IC-EU-2026-07,Transaction,"Platform fee from Curiosity AI, Inc. 2026-07 (55% of EMEA revenue)",234570.59,206773.78
+EU01,2026-07,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-07-31,IC-EU-2026-07,Transaction,"Platform fee from Curiosity AI, Inc. 2026-07 (55% of EMEA revenue)",-234570.59,-206773.78
+EU01,2026-07,US00,6611,Intercompany interest expense,7110,2026-07-31,IC-EU-INT-2026-07,Transaction,Interest on intercompany loan 2026-07,33333.33,29383.3
+EU01,2026-07,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-07-31,IC-EU-INT-2026-07,Transaction,Interest on intercompany loan 2026-07,-33333.33,-29383.3
+EU01,2026-07,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-07-31,EU-FX-4510-2026-07,Remeasurement,Remeasure USD intercompany balance at 1.138832,0.0,912.62
+EU01,2026-07,US00,1680,"Intercompany loan payable - Curiosity AI, Inc. (USD)",2910,2026-07-31,EU-FX-1680-2026-07,Remeasurement,Remeasure USD intercompany balance at 1.138832,0.0,39775.56
+EU01,2026-08,US00,6040,Intercompany platform fees,5900,2026-08-31,IC-EU-2026-08,Transaction,"Platform fee from Curiosity AI, Inc. 2026-08 (55% of EMEA revenue)",260513.69,227451.16
+EU01,2026-08,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-08-31,IC-EU-2026-08,Transaction,"Platform fee from Curiosity AI, Inc. 2026-08 (55% of EMEA revenue)",-260513.69,-227451.16
+EU01,2026-08,US00,6611,Intercompany interest expense,7110,2026-08-31,IC-EU-INT-2026-08,Transaction,Interest on intercompany loan 2026-08,33333.33,29102.9
+EU01,2026-08,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-08-31,IC-EU-INT-2026-08,Transaction,Interest on intercompany loan 2026-08,-33333.33,-29102.9
+EU01,2026-08,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-08-31,EU-FX-4510-2026-08,Remeasurement,Remeasure USD intercompany balance at 1.153335,0.0,4731.93
+EU01,2026-08,US00,1680,"Intercompany loan payable - Curiosity AI, Inc. (USD)",2910,2026-08-31,EU-FX-1680-2026-08,Remeasurement,Remeasure USD intercompany balance at 1.153335,0.0,88334.98
+EU01,2026-09,US00,6040,Intercompany platform fees,5900,2026-09-30,IC-EU-2026-09,Transaction,"Platform fee from Curiosity AI, Inc. 2026-09 (55% of EMEA revenue)",290674.04,250196.28
+EU01,2026-09,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-09-30,IC-EU-2026-09,Transaction,"Platform fee from Curiosity AI, Inc. 2026-09 (55% of EMEA revenue)",-290674.04,-250196.28
+EU01,2026-09,US00,6611,Intercompany interest expense,7110,2026-09-30,IC-EU-INT-2026-09,Transaction,Interest on intercompany loan 2026-09,33333.33,28691.5
+EU01,2026-09,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-09-30,IC-EU-INT-2026-09,Transaction,Interest on intercompany loan 2026-09,-33333.33,-28691.5
+EU01,2026-09,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-09-30,EU-FX-4510-2026-09,Remeasurement,Remeasure USD intercompany balance at 1.169639,0.0,8662.33
+EU01,2026-09,US00,1680,"Intercompany loan payable - Curiosity AI, Inc. (USD)",2910,2026-09-30,EU-FX-1680-2026-09,Remeasurement,Remeasure USD intercompany balance at 1.169639,0.0,96688.95
+EU01,2026-10,US00,6040,Intercompany platform fees,5900,2026-10-31,IC-EU-2026-10,Transaction,"Platform fee from Curiosity AI, Inc. 2026-10 (55% of EMEA revenue)",323641.52,275215.91
+EU01,2026-10,US00,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",2900,2026-10-31,IC-EU-2026-10,Transaction,"Platform fee from Curiosity AI, Inc. 2026-10 (55% of EMEA revenue)",-323641.52,-275215.91
+EU01,2026-10,US00,6611,Intercompany interest expense,7110,2026-10-31,IC-EU-INT-2026-10,Transaction,Interest on intercompany loan 2026-10,33333.33,28345.75
+EU01,2026-10,US00,4010,Trade creditors,2000,2026-10-31,IC-EU-INT-2026-10,Transaction,Interest on intercompany loan 2026-10,-33333.33,-28345.75
+IN01,2025-01,US00,30100,Equity share capital,3000,2025-01-15,IC-IN-CAP-2025,Capital,"Capital contribution from Curiosity AI, Inc.",-1000000.0,-84338365.52
+IN01,2025-02,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-02-28,IC-IN-2025-02,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2025-02 (cost 9,927,500 INR + 15%)",135378.34,11416625.06
+IN01,2025-02,US00,40100,Income from intercompany services (export of services),4500,2025-02-28,IC-IN-2025-02,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2025-02 (cost 9,927,500 INR + 15%)",-135378.34,-11416625.06
+IN01,2025-02,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-02-28,IN-FX-2025-02,Remeasurement,Remeasure USD intercompany receivable at 0.011835,0.0,22186.94
+IN01,2025-03,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-03-31,IC-IN-2025-03,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2025-03 (cost 11,941,111 INR + 15%)",162013.41,13732277.5
+IN01,2025-03,US00,40100,Income from intercompany services (export of services),4500,2025-03-31,IC-IN-2025-03,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2025-03 (cost 11,941,111 INR + 15%)",-162013.41,-13732277.5
+IN01,2025-03,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-03-31,IN-FX-2025-03,Remeasurement,Remeasure USD intercompany receivable at 0.011754,0.0,130233.45
+IN01,2025-04,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-04-15,IC-IN-SET-2025Q1,Transaction,"Settlement received from Curiosity AI, Inc. 2025Q1",-297391.75,-25301322.95
+IN01,2025-04,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-04-30,IC-IN-2025-04,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2025-04 (cost 12,843,611 INR + 15%)",172928.95,14770152.89
+IN01,2025-04,US00,40100,Income from intercompany services (export of services),4500,2025-04-30,IC-IN-2025-04,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2025-04 (cost 12,843,611 INR + 15%)",-172928.95,-14770152.89
+IN01,2025-04,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-04-30,IN-FX-2025-04,Remeasurement,Remeasure USD intercompany receivable at 0.011667,0.0,51905.05
+IN01,2025-05,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-05-31,IC-IN-2025-05,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2025-05 (cost 14,033,611 INR + 15%)",187821.64,16138652.69
+IN01,2025-05,US00,40100,Income from intercompany services (export of services),4500,2025-05-31,IC-IN-2025-05,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2025-05 (cost 14,033,611 INR + 15%)",-187821.64,-16138652.69
+IN01,2025-05,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-05-31,IN-FX-2025-05,Remeasurement,Remeasure USD intercompany receivable at 0.011624,0.0,74267.86
+IN01,2025-06,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-06-30,IC-IN-2025-06,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2025-06 (cost 14,936,111 INR + 15%)",199694.31,17176527.61
+IN01,2025-06,US00,40100,Income from intercompany services (export of services),4500,2025-06-30,IC-IN-2025-06,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2025-06 (cost 14,936,111 INR + 15%)",-199694.31,-17176527.61
+IN01,2025-06,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-06-30,IN-FX-2025-06,Remeasurement,Remeasure USD intercompany receivable at 0.011641,0.0,-67454.9
+IN01,2025-07,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-07-15,IC-IN-SET-2025Q2,Transaction,"Settlement received from Curiosity AI, Inc. 2025Q2",-560444.9,-48144051.2
+IN01,2025-07,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-07-31,IC-IN-2025-07,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2025-07 (cost 15,838,611 INR + 15%)",212471.01,18214402.91
+IN01,2025-07,US00,40100,Income from intercompany services (export of services),4500,2025-07-31,IC-IN-2025-07,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2025-07 (cost 15,838,611 INR + 15%)",-212471.01,-18214402.91
+IN01,2025-07,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-07-31,IN-FX-2025-07,Remeasurement,Remeasure USD intercompany receivable at 0.011689,0.0,-37398.03
+IN01,2025-08,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-08-31,IC-IN-2025-08,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2025-08 (cost 17,028,611 INR + 15%)",229276.63,19582903.14
+IN01,2025-08,US00,40100,Income from intercompany services (export of services),4500,2025-08-31,IC-IN-2025-08,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2025-08 (cost 17,028,611 INR + 15%)",-229276.63,-19582903.14
+IN01,2025-08,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-08-31,IN-FX-2025-08,Remeasurement,Remeasure USD intercompany receivable at 0.011716,0.0,-55261.38
+IN01,2025-09,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-09-30,IC-IN-2025-09,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2025-09 (cost 17,931,111 INR + 15%)",241428.07,20620778.1
+IN01,2025-09,US00,40100,Income from intercompany services (export of services),4500,2025-09-30,IC-IN-2025-09,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2025-09 (cost 17,931,111 INR + 15%)",-241428.07,-20620778.1
+IN01,2025-09,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-09-30,IN-FX-2025-09,Remeasurement,Remeasure USD intercompany receivable at 0.011684,0.0,145621.99
+IN01,2025-10,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-10-15,IC-IN-SET-2025Q3,Transaction,"Settlement received from Curiosity AI, Inc. 2025Q3",-683175.71,-58471046.73
+IN01,2025-10,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-10-31,IC-IN-2025-10,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2025-10 (cost 18,833,611 INR + 15%)",252258.33,21658652.87
+IN01,2025-10,US00,40100,Income from intercompany services (export of services),4500,2025-10-31,IC-IN-2025-10,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2025-10 (cost 18,833,611 INR + 15%)",-252258.33,-21658652.87
+IN01,2025-10,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-10-31,IN-FX-2025-10,Remeasurement,Remeasure USD intercompany receivable at 0.011602,0.0,84006.15
+IN01,2025-11,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-11-30,IC-IN-2025-11,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2025-11 (cost 19,736,111 INR + 15%)",262281.07,22696527.35
+IN01,2025-11,US00,40100,Income from intercompany services (export of services),4500,2025-11-30,IC-IN-2025-11,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2025-11 (cost 19,736,111 INR + 15%)",-262281.07,-22696527.35
+IN01,2025-11,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-11-30,IN-FX-2025-11,Remeasurement,Remeasure USD intercompany receivable at 0.011516,0.0,241206.13
+IN01,2025-12,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-12-31,IC-IN-2025-12,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2025-12 (cost 20,638,611 INR + 15%)",272660.82,23734402.86
+IN01,2025-12,US00,40100,Income from intercompany services (export of services),4500,2025-12-31,IC-IN-2025-12,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2025-12 (cost 20,638,611 INR + 15%)",-272660.82,-23734402.86
+IN01,2025-12,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2025-12-31,IN-FX-2025-12,Remeasurement,Remeasure USD intercompany receivable at 0.011475,0.0,186531.0
+IN01,2026-01,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-01-15,IC-IN-SET-2025Q4,Transaction,"Settlement received from Curiosity AI, Inc. 2025Q4",-787200.22,-68601326.36
+IN01,2026-01,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-01-31,IC-IN-2026-01,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2026-01 (cost 21,828,611 INR + 15%)",288106.02,25102903.2
+IN01,2026-01,US00,40100,Income from intercompany services (export of services),4500,2026-01-31,IC-IN-2026-01,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2026-01 (cost 21,828,611 INR + 15%)",-288106.02,-25102903.2
+IN01,2026-01,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-01-31,IN-FX-2026-01,Remeasurement,Remeasure USD intercompany receivable at 0.011493,0.0,-34947.05
+IN01,2026-02,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-02-28,IC-IN-2026-02,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2026-02 (cost 22,731,111 INR + 15%)",301037.2,26140778.05
+IN01,2026-02,US00,40100,Income from intercompany services (export of services),4500,2026-02-28,IC-IN-2026-02,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2026-02 (cost 22,731,111 INR + 15%)",-301037.2,-26140778.05
+IN01,2026-02,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-02-28,IN-FX-2026-02,Remeasurement,Remeasure USD intercompany receivable at 0.011541,0.0,-160885.66
+IN01,2026-03,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-03-31,IC-IN-2026-03,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2026-03 (cost 23,633,611 INR + 15%)",314158.05,27178653.0
+IN01,2026-03,US00,40100,Income from intercompany services (export of services),4500,2026-03-31,IC-IN-2026-03,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2026-03 (cost 23,633,611 INR + 15%)",-314158.05,-27178653.0
+IN01,2026-03,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-03-31,IN-FX-2026-03,Remeasurement,Remeasure USD intercompany receivable at 0.011566,0.0,-126789.45
+IN01,2026-04,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-04-15,IC-IN-SET-2026Q1,Transaction,"Settlement received from Curiosity AI, Inc. 2026Q1",-903301.27,-78099712.09
+IN01,2026-04,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-04-30,IC-IN-2026-04,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2026-04 (cost 24,823,611 INR + 15%)",329947.99,28547152.62
+IN01,2026-04,US00,40100,Income from intercompany services (export of services),4500,2026-04-30,IC-IN-2026-04,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2026-04 (cost 24,823,611 INR + 15%)",-329947.99,-28547152.62
+IN01,2026-04,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-04-30,IN-FX-2026-04,Remeasurement,Remeasure USD intercompany receivable at 0.011533,0.0,61881.46
+IN01,2026-05,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-05-31,IC-IN-2026-05,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2026-05 (cost 25,726,111 INR + 15%)",340109.48,29585027.84
+IN01,2026-05,US00,40100,Income from intercompany services (export of services),4500,2026-05-31,IC-IN-2026-05,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2026-05 (cost 25,726,111 INR + 15%)",-340109.48,-29585027.84
+IN01,2026-05,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-05-31,IN-FX-2026-05,Remeasurement,Remeasure USD intercompany receivable at 0.011451,0.0,321130.64
+IN01,2026-06,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-06-30,IC-IN-2026-06,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2026-06 (cost 26,628,611 INR + 15%)",349254.21,30622903.11
+IN01,2026-06,US00,40100,Income from intercompany services (export of services),4500,2026-06-30,IC-IN-2026-06,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2026-06 (cost 26,628,611 INR + 15%)",-349254.21,-30622903.11
+IN01,2026-06,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-06-30,IN-FX-2026-06,Remeasurement,Remeasure USD intercompany receivable at 0.011365,0.0,550569.53
+IN01,2026-07,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-07-15,IC-IN-SET-2026Q2,Transaction,"Settlement received from Curiosity AI, Inc. 2026Q2",-1019311.68,-89688665.2
+IN01,2026-07,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-07-31,IC-IN-2026-07,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2026-07 (cost 27,531,111 INR + 15%)",358938.24,31660777.98
+IN01,2026-07,US00,40100,Income from intercompany services (export of services),4500,2026-07-31,IC-IN-2026-07,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2026-07 (cost 27,531,111 INR + 15%)",-358938.24,-31660777.98
+IN01,2026-07,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-07-31,IN-FX-2026-07,Remeasurement,Remeasure USD intercompany receivable at 0.011325,0.0,33547.85
+IN01,2026-08,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-08-31,IC-IN-2026-08,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2026-08 (cost 28,433,611 INR + 15%)",370410.34,32698652.9
+IN01,2026-08,US00,40100,Income from intercompany services (export of services),4500,2026-08-31,IC-IN-2026-08,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2026-08 (cost 28,433,611 INR + 15%)",-370410.34,-32698652.9
+IN01,2026-08,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-08-31,IN-FX-2026-08,Remeasurement,Remeasure USD intercompany receivable at 0.011344,0.0,-99204.05
+IN01,2026-09,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-09-30,IC-IN-2026-09,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2026-09 (cost 29,623,611 INR + 15%)",387241.33,34067153.16
+IN01,2026-09,US00,40100,Income from intercompany services (export of services),4500,2026-09-30,IC-IN-2026-09,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2026-09 (cost 29,623,611 INR + 15%)",-387241.33,-34067153.16
+IN01,2026-09,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-09-30,IN-FX-2026-09,Remeasurement,Remeasure USD intercompany receivable at 0.011392,0.0,-345661.86
+IN01,2026-10,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-10-15,IC-IN-SET-2026Q3,Transaction,"Settlement received from Curiosity AI, Inc. 2026Q3",-1116589.91,-98015265.98
+IN01,2026-10,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-10-31,IC-IN-2026-10,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2026-10 (cost 30,526,111 INR + 15%)",400548.37,35105028.05
+IN01,2026-10,US00,40100,Income from intercompany services (export of services),4500,2026-10-31,IC-IN-2026-10,Transaction,"Engineering R&D and shared services for Curiosity AI, Inc. 2026-10 (cost 30,526,111 INR + 15%)",-400548.37,-35105028.05
+IN01,2026-10,US00,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",1900,2026-10-31,IN-FX-2026-10,Remeasurement,Remeasure USD intercompany receivable at 0.011416,0.0,-18450.44

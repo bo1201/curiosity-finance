@@ -1,34 +1,55 @@
 entity_id,local_account,local_account_name,account_type,statement,global_account,translation_rate
-TW01,1101,Cash in bank - TWD,Asset,BS,1000,Closing
-TW01,1301,"Intercompany receivable - Curiosity AI, Inc. (USD)",Asset,BS,1900,Closing
-TW01,1601,Computer and lab equipment,Asset,BS,1700,Closing
-TW01,1609,Accumulated depreciation,Contra-Asset,BS,1750,Closing
-TW01,2101,Accrued payroll and labor/health insurance,Liability,BS,2110,Closing
-TW01,2111,Accounts payable,Liability,BS,2000,Closing
-TW01,2201,Income tax payable,Liability,BS,2300,Closing
-TW01,3101,Share capital,Equity,BS,3000,Historical
-TW01,3301,Retained earnings,Equity,BS,3100,Historical
-TW01,4101,Intercompany R&D service revenue,Revenue,PL,4500,Average
-TW01,6101,Salaries,Operating Expense,PL,6000,Average
-TW01,6102,Labor and health insurance,Operating Expense,PL,6020,Average
-TW01,6201,Rent,Operating Expense,PL,6500,Average
-TW01,6301,Depreciation,Operating Expense,PL,6600,Average
-TW01,6401,Other operating expenses,Operating Expense,PL,6780,Average
-TW01,7101,Foreign exchange (gain) loss,Other Expense,PL,7200,Average
-TW01,8101,Income tax expense,Income Tax,PL,6900,Average
-EU01,1010,Bank - EUR,Asset,BS,1000,Closing
-EU01,1200,Trade debtors,Asset,BS,1100,Closing
-EU01,2000,Trade creditors,Liability,BS,2000,Closing
-EU01,2100,Accrued salaries and social charges,Liability,BS,2110,Closing
-EU01,2400,"Intercompany payable - Curiosity AI, Inc. (USD)",Liability,BS,2900,Closing
-EU01,2450,"Intercompany loan payable - Curiosity AI, Inc. (USD)",Liability,BS,2910,Closing
-EU01,3000,Share capital,Equity,BS,3000,Historical
-EU01,3100,Retained earnings,Equity,BS,3100,Historical
-EU01,4000,Revenue - subscriptions (EMEA customers),Revenue,PL,4000,Average
-EU01,5000,Intercompany platform fees,Cost of Revenue,PL,5900,Average
-EU01,6000,Salaries,Operating Expense,PL,6000,Average
-EU01,6050,Social charges,Operating Expense,PL,6010,Average
-EU01,6500,Rent,Operating Expense,PL,6500,Average
-EU01,6900,Other operating expenses,Operating Expense,PL,6780,Average
-EU01,7000,Intercompany interest expense,Other Expense,PL,7110,Average
-EU01,7100,Foreign exchange (gain) loss,Other Expense,PL,7200,Average
+CA01,1000,Cash - CAD (chartered bank),Asset,BS,1000,Closing
+CA01,1300,"Intercompany receivable - Curiosity AI, Inc. (USD)",Asset,BS,1900,Closing
+CA01,1500,Computer equipment,Asset,BS,1700,Closing
+CA01,1590,Accumulated amortization - computer equipment,Contra-Asset,BS,1750,Closing
+CA01,2100,Accrued payroll and source deductions,Liability,BS,2110,Closing
+CA01,2000,Accounts payable,Liability,BS,2000,Closing
+CA01,2300,Income taxes payable,Liability,BS,2300,Closing
+CA01,3000,Share capital,Equity,BS,3000,Historical
+CA01,3100,Retained earnings,Equity,BS,3100,Historical
+CA01,4000,Intercompany software development revenue,Revenue,PL,4500,Average
+CA01,5100,Salaries,Operating Expense,PL,6000,Average
+CA01,5110,Employer CPP / EI and benefits,Operating Expense,PL,6020,Average
+CA01,5200,Rent,Operating Expense,PL,6500,Average
+CA01,5300,Amortization,Operating Expense,PL,6600,Average
+CA01,5400,Other operating expenses,Operating Expense,PL,6780,Average
+CA01,7100,Foreign exchange (gain) loss,Other Expense,PL,7200,Average
+CA01,8000,Income tax expense,Income Tax,PL,6900,Average
+IN01,10100,Bank - INR,Asset,BS,1000,Closing
+IN01,13100,"Intercompany receivable - Curiosity AI, Inc. (USD)",Asset,BS,1900,Closing
+IN01,15100,Computers,Asset,BS,1700,Closing
+IN01,15190,Accumulated depreciation - computers,Contra-Asset,BS,1750,Closing
+IN01,21100,Salaries payable and provident fund,Liability,BS,2110,Closing
+IN01,20100,Sundry creditors,Liability,BS,2000,Closing
+IN01,23100,Provision for income tax,Liability,BS,2300,Closing
+IN01,30100,Equity share capital,Equity,BS,3000,Historical
+IN01,31100,Reserves and surplus,Equity,BS,3100,Historical
+IN01,40100,Income from intercompany services (export of services),Revenue,PL,4500,Average
+IN01,50100,Salaries and wages,Operating Expense,PL,6000,Average
+IN01,50110,Provident fund and gratuity,Operating Expense,PL,6020,Average
+IN01,50200,Rent,Operating Expense,PL,6500,Average
+IN01,50300,Depreciation,Operating Expense,PL,6600,Average
+IN01,50400,Other operating expenses,Operating Expense,PL,6780,Average
+IN01,70100,Foreign exchange (gain) loss,Other Expense,PL,7200,Average
+IN01,80100,Income tax expense,Income Tax,PL,6900,Average
+EU01,5120,Bank - EUR,Asset,BS,1000,Closing
+EU01,4110,Trade debtors,Asset,BS,1100,Closing
+EU01,2183,"Inference systems (bought from Curiosity AI, Inc.)",Asset,BS,1700,Closing
+EU01,2818,Accumulated depreciation - inference systems,Contra-Asset,BS,1750,Closing
+EU01,4010,Trade creditors,Liability,BS,2000,Closing
+EU01,4210,Accrued salaries and social charges,Liability,BS,2110,Closing
+EU01,4510,"Intercompany payable - Curiosity AI, Inc. (USD)",Liability,BS,2900,Closing
+EU01,1680,"Intercompany loan payable - Curiosity AI, Inc. (USD)",Liability,BS,2910,Closing
+EU01,1013,Share capital,Equity,BS,3000,Historical
+EU01,1100,Retained earnings,Equity,BS,3100,Historical
+EU01,7060,Revenue - inference and subscriptions (EMEA customers),Revenue,PL,4000,Average
+EU01,6040,Intercompany platform fees,Cost of Revenue,PL,5900,Average
+EU01,6061,Datacenter power and colocation,Cost of Revenue,PL,5080,Average
+EU01,6410,Salaries,Operating Expense,PL,6000,Average
+EU01,6450,Social charges,Operating Expense,PL,6010,Average
+EU01,6132,Office rent,Operating Expense,PL,6500,Average
+EU01,6811,Depreciation - inference systems,Operating Expense,PL,6600,Average
+EU01,6280,Other operating expenses,Operating Expense,PL,6780,Average
+EU01,6611,Intercompany interest expense,Other Expense,PL,7110,Average
+EU01,6660,Foreign exchange (gain) loss,Other Expense,PL,7200,Average

@@ -9,14 +9,17 @@ with sch as (select * from {{ source('entities', 'ic_schedule') }}
 us as (select * from {{ ref('us_ic_detail_by_partner') }}),
 pairs as (
     select * from (values
-        ('TW-TRADE', 1, 'TW01', 'Intercompany balance - R&D services (cost plus 8%)', '2900', '1900', 'BS'),
-        ('TW-INVEST', 2, 'TW01', 'Investment in subsidiary vs share capital', '1950', '3000', 'BS'),
-        ('TW-PL', 3, 'TW01', 'R&D service fees (US) vs service revenue (TW), YTD', '6250', '4500', 'PL'),
-        ('EU-TRADE', 4, 'EU01', 'Intercompany balance - platform fees and loan interest', '1900', '2900', 'BS'),
-        ('EU-LOAN', 5, 'EU01', 'Intercompany loan', '1910', '2910', 'BS'),
-        ('EU-INVEST', 6, 'EU01', 'Investment in subsidiary vs share capital', '1950', '3000', 'BS'),
-        ('EU-FEES', 7, 'EU01', 'Platform fees: revenue (US) vs cost of revenue (EU), YTD', '4500', '5900', 'PL'),
-        ('EU-INT', 8, 'EU01', 'Loan interest: income (US) vs expense (EU), YTD', '4110', '7110', 'PL')
+        ('CA-TRADE', 1, 'CA01', 'Intercompany balance - software R&D (cost plus 10%)', '2900', '1900', 'BS'),
+        ('CA-INVEST', 2, 'CA01', 'Investment in subsidiary vs share capital', '1950', '3000', 'BS'),
+        ('CA-PL', 3, 'CA01', 'R&D fees (US) vs service revenue (CA), YTD', '6250', '4500', 'PL'),
+        ('IN-TRADE', 4, 'IN01', 'Intercompany balance - engineering and shared services (cost plus 15%)', '2900', '1900', 'BS'),
+        ('IN-INVEST', 5, 'IN01', 'Investment in subsidiary vs share capital', '1950', '3000', 'BS'),
+        ('IN-PL', 6, 'IN01', 'Service fees (US) vs service revenue (IN), YTD', '6250', '4500', 'PL'),
+        ('EU-TRADE', 7, 'EU01', 'Intercompany balance - systems, platform fees and loan interest', '1900', '2900', 'BS'),
+        ('EU-LOAN', 8, 'EU01', 'Intercompany loan (Paris datacenter)', '1910', '2910', 'BS'),
+        ('EU-INVEST', 9, 'EU01', 'Investment in subsidiary vs share capital', '1950', '3000', 'BS'),
+        ('EU-FEES', 10, 'EU01', 'Platform fees: revenue (US) vs cost of revenue (EU), YTD', '4500', '5900', 'PL'),
+        ('EU-INT', 11, 'EU01', 'Loan interest: income (US) vs expense (EU), YTD', '4110', '7110', 'PL')
     ) as t(pair_id, sort, entity_id, description, us_account, sub_account, statement)
 ),
 us_lines as (select p.pair_id, u.* from pairs p join us u on u.trading_partner = p.entity_id and u.account = p.us_account),
@@ -51,7 +54,7 @@ items as (
     select p.pair_id, 'Subsidiary coded the intercompany entry outside the intercompany account', s.reference,
            s.description || ' - booked to ' || s.local_account || ' ' || s.local_account_name, -s.usd_amount
     from sch s join pairs p on p.entity_id = s.entity_id and p.pair_id like '%-TRADE'
-    where s.global_account not in ('1900', '1910', '2900', '2910', '3000', '4500', '5900', '7110')
+    where s.line_type <> 'Asset purchase' and s.global_account not in ('1900', '1910', '2900', '2910', '3000', '4500', '5900', '7110')
     union all
     -- USD balance carried at a rate other than the closing rate: TB translated vs schedule USD
     select b.pair_id, 'USD balance not remeasured at the closing rate (FX)', 'FX-' || b.pair_id,
