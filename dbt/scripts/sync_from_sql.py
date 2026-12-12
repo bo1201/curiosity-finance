@@ -26,8 +26,8 @@ for schema, spec in SOURCES.items():
 # so they are not in load/sources.py)
 lines += ["  - name: entities", "    schema: entities",
           "    description: \"International subsidiaries (Taiwan, Europe): local books kept by outside accounting providers, FX rates\"",
-          "    tables:"] + [f"      - name: {t}" for t in ("entities", "fx_rates", "chart_of_accounts_local", "journal_entries",
-                                                          "trial_balance_monthly")]
+          "    tables:"] + [f"      - name: {t}" for t in ("entities", "fx_rates", "chart_of_accounts_local", "trial_balance_monthly",
+                                                          "ic_schedule")]
 open(os.path.join(DBT, "models", "sources", "_sources.yml"), "w").write("\n".join(lines) + "\n")
 
 # ---------------------------------------------------------------- control checks -> singular tests

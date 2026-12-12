@@ -1,4 +1,4 @@
--- Subsidiary trial balances at the close, mapped to the global chart and translated to USD (ASC 830 current-rate method):
+-- Subsidiary trial balances (local currency, as delivered by each provider) at the close, mapped to the global chart and translated to USD (ASC 830 current-rate method):
 --   balance sheet at the month-end closing rate; P&L year to date at each month's average rate;
 --   share capital at the historical rate (USD contributed); retained earnings at historical (prior years' P&L translated
 --   at each month's average rate). The translation difference is the CTA (global 3200), one line per entity.
@@ -6,7 +6,7 @@ with ent as (select * from {{ source('entities', 'entities') }}),
 coa as (select * from {{ source('entities', 'chart_of_accounts_local') }}),
 fx as (select * from {{ source('entities', 'fx_rates') }}),
 tb as (select t.*, e.functional_currency as ccy from {{ source('entities', 'trial_balance_monthly') }} t join ent e using (entity_id)),
-je as (select * from {{ source('entities', 'journal_entries') }} where je_date <= date '{{ close_date() }}'),
+sch as (select * from {{ source('entities', 'ic_schedule') }} where period <= '{{ close_period() }}'),
 close_tb as (select * from tb where period = '{{ close_period() }}'),
 pl_usd as (
     select t.entity_id, t.local_account, sum((t.debits - t.credits) * fx.average_rate) as usd
@@ -20,11 +20,8 @@ re_usd as (
     where t.statement = 'PL' and t.period < '{{ fy_start_period() }}'
     group by 1
 ),
-cap_usd as (
-    select j.entity_id, j.local_account, sum(cast(j.txn_amount as double)) as usd
-    from je j join coa c using (entity_id, local_account)
-    where c.global_account = '3000' and j.txn_currency = 'USD'
-    group by 1, 2
+cap_usd as (   -- share capital at the historical rate: USD contributed, per the intercompany schedule
+    select entity_id, local_account, sum(usd_amount) as usd from sch where line_type = 'Capital' group by 1, 2
 ),
 lines as (
     select t.entity_id, t.ccy as currency, t.local_account, t.local_account_name, c.global_account, c.statement,

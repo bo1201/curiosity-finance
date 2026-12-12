@@ -139,5 +139,5 @@ sources:
       - name: entities
       - name: fx_rates
       - name: chart_of_accounts_local
-      - name: journal_entries
       - name: trial_balance_monthly
+      - name: ic_schedule

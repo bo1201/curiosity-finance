@@ -6,8 +6,10 @@ Deterministic (no randomness): re-running produces identical CSVs.
   entities/entities.csv                   legal entities, functional currency, who keeps the books
   entities/fx_rates.csv                   monthly average and month-end closing rates (USD per 1 unit of currency)
   entities/chart_of_accounts_local.csv    each subsidiary's local chart, mapped to the global (US) chart
-  entities/journal_entries.csv            each subsidiary's local GL, in functional currency
-  entities/trial_balance_monthly.csv      each subsidiary's monthly trial balance (local currency; P&L year-to-date)
+  entities/trial_balance_monthly.csv      DELIVERABLE 1: each subsidiary's monthly trial balance (local currency; P&L YTD)
+  entities/ic_schedule.csv                DELIVERABLE 2: each subsidiary's intercompany schedule by trading partner
+                                          (document USD amount + local amount booked; ties to the TB IC accounts)
+  entities/provider_books/journal_entries.csv  the provider's own ledger - NOT delivered or loaded (kept for transparency)
   entities/us_parent/journal_entries.csv  the US parent's side of every intercompany transaction (appended to the US GL)
   entities/us_parent/bank_statement.csv   the matching US bank activity (contributions, loan, settlements)
   entities/us_parent/chart_of_accounts.csv  intercompany accounts added to the US chart
@@ -422,6 +424,32 @@ def trial_balances():
     return rows
 
 
+IC_GLOBAL = {"1900", "1910", "2900", "2910", "3000", "4500", "5900", "7110"}
+GLOBAL = {(e, a): g for e, a, _, _, _, g, _ in COA}
+
+
+def ic_schedule():
+    """What each provider sends with its trial balance: every entry with the trading partner in the period - the
+    intercompany accounts (with remeasurement), capital, and any entry referencing an intercompany document wherever it
+    was coded. USD = document currency amount; local = amount booked (ties to the TB intercompany accounts)."""
+    rows = []
+    for l in local_lines:
+        g = GLOBAL[(l["entity_id"], l["local_account"])]
+        is_ic_acct = g in IC_GLOBAL
+        coded_elsewhere = l["reference"].startswith("IC-") and STMT[(l["entity_id"], l["local_account"])] == "BS" and g not in IC_GLOBAL | {"1000"}
+        if not (is_ic_acct or coded_elsewhere):
+            continue
+        fx = l["reference"].startswith(("TW-FX", "EU-FX"))
+        rows.append({
+            "entity_id": l["entity_id"], "period": l["period"], "trading_partner": "US00", "local_account": l["local_account"],
+            "local_account_name": l["local_account_name"], "global_account": g, "document_date": l["je_date"],
+            "reference": l["reference"], "line_type": "Remeasurement" if fx else ("Capital" if g == "3000" else "Transaction"),
+            "description": l["memo"], "usd_amount": 0.0 if fx else (l["txn_amount"] if l["txn_amount"] != "" else 0.0),
+            "local_amount": round(l["debit"] - l["credit"], 2),
+        })
+    return rows
+
+
 def write(path, rows, cols=None):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     cols = cols or list(rows[0].keys())
@@ -448,8 +476,10 @@ def main():
     write(os.path.join(HERE, "chart_of_accounts_local.csv"),
           [dict(zip(["entity_id", "local_account", "local_account_name", "account_type", "statement", "global_account",
                      "translation_rate"], r)) for r in COA])
-    write(os.path.join(HERE, "journal_entries.csv"), local_lines)
+    # the provider's own ledger stays with the provider (kept here for transparency, not loaded)
+    write(os.path.join(HERE, "provider_books", "journal_entries.csv"), local_lines)
     write(os.path.join(HERE, "trial_balance_monthly.csv"), trial_balances())
+    write(os.path.join(HERE, "ic_schedule.csv"), ic_schedule())
     write(os.path.join(US_DIR, "journal_entries.csv"), us_lines)
     write(os.path.join(US_DIR, "bank_statement.csv"), bank_rows)
     write(os.path.join(US_DIR, "chart_of_accounts.csv"),

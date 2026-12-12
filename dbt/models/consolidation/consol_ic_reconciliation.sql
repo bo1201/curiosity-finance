@@ -1,13 +1,12 @@
 -- Intercompany reconciliation by entity pair at the close, in USD (TB sign: debit +, credit -).
--- Both sides should net to zero. Section BALANCE: one row per pair (US side, subsidiary side, difference).
--- Section ITEM: what explains the difference - recorded by one side only (timing / in transit), subsidiary entry coded
--- outside the intercompany accounts, and USD balances not remeasured at the closing rate.
-with ent as (select * from {{ source('entities', 'entities') }}),
-coa as (select * from {{ source('entities', 'chart_of_accounts_local') }}),
-sub_je as (select j.*, c.global_account, c.statement from {{ source('entities', 'journal_entries') }} j
-           join coa c using (entity_id, local_account) where j.je_date <= date '{{ close_date() }}'),
-us_je as (select j.*, e.entity_id from {{ source('netsuite_reports', 'journal_entries') }} j
-          join ent e on e.entity_name = j.party where j.je_date <= date '{{ close_date() }}'),
+-- US side: NetSuite intercompany detail by trading partner. Counterparty side: its local trial balance translated
+-- (consol_entity_tb) and its intercompany schedule. Both sides should net to zero.
+-- Section BALANCE: one row per pair. Section ITEM: what explains the difference - on one side's detail only
+-- (timing / in transit), on the counterparty schedule but coded outside its intercompany accounts, and USD balances
+-- not remeasured at the closing rate (schedule USD vs TB local at the closing rate).
+with sch as (select * from {{ source('entities', 'ic_schedule') }}
+             where period <= '{{ close_period() }}' and (global_account in ('1900', '1910', '2900', '2910', '3000', '1100', '2000') or period >= '{{ fy_start_period() }}')),
+us as (select * from {{ ref('us_ic_detail_by_partner') }}),
 pairs as (
     select * from (values
         ('TW-TRADE', 1, 'TW01', 'Intercompany balance - R&D services (cost plus 8%)', '2900', '1900', 'BS'),
@@ -20,12 +19,10 @@ pairs as (
         ('EU-INT', 8, 'EU01', 'Loan interest: income (US) vs expense (EU), YTD', '4110', '7110', 'PL')
     ) as t(pair_id, sort, entity_id, description, us_account, sub_account, statement)
 ),
-in_period as (
-    select p.*, j.* exclude (entity_id)
-    from pairs p join us_je j on j.entity_id = p.entity_id and j.account = p.us_account
-    where p.statement = 'BS' or j.je_date >= date '{{ fy_start() }}'
-),
-us_side as (select pair_id, sum(debit - credit) as us_usd from in_period group by 1),
+us_lines as (select p.pair_id, u.* from pairs p join us u on u.trading_partner = p.entity_id and u.account = p.us_account),
+sub_lines as (select p.pair_id, s.* exclude (entity_id) from pairs p join sch s on s.entity_id = p.entity_id and s.global_account = p.sub_account
+              where p.statement = 'BS' or s.period >= '{{ fy_start_period() }}'),
+us_side as (select pair_id, sum(amount) as us_usd from us_lines group by 1),
 sub_side as (
     select p.pair_id, sum(t.usd_balance) as sub_usd, sum(t.local_balance) as sub_local
     from pairs p join {{ ref('consol_entity_tb') }} t on t.entity_id = p.entity_id and t.global_account = p.sub_account
@@ -35,40 +32,32 @@ bal as (
     select p.*, coalesce(u.us_usd, 0) as us_usd, coalesce(s.sub_usd, 0) as sub_usd, coalesce(s.sub_local, 0) as sub_local
     from pairs p left join us_side u using (pair_id) left join sub_side s using (pair_id)
 ),
-sub_lines as (
-    select p.pair_id, j.* exclude (entity_id, global_account, statement)
-    from pairs p join sub_je j on j.entity_id = p.entity_id and j.global_account = p.sub_account
-    where p.statement = 'BS' or j.je_date >= date '{{ fy_start() }}'
-),
 items as (
-    -- recorded by the subsidiary, not (yet) by the US parent
+    -- on the counterparty's schedule, not in the US detail
     select pair_id, 'Recorded by the subsidiary, not by the US parent (timing)' as item_type, reference,
-           max(memo) || ' (' || cast(max(je_date) as varchar) || ')' as description, sum(cast(txn_amount as double)) as amount
+           max(description) || ' (' || cast(max(document_date) as varchar) || ')' as description, sum(usd_amount) as amount
     from sub_lines s
-    where reference like 'IC-%' and txn_currency = 'USD'
-      and not exists (select 1 from us_je u where u.reference = s.reference)
+    where line_type = 'Transaction' and not exists (select 1 from us u where u.reference = s.reference)
     group by 1, 2, 3
     union all
-    -- recorded by the US parent, not (yet) by the subsidiary
+    -- in the US detail, not on the counterparty's schedule
     select pair_id, 'Recorded by the US parent, not by the subsidiary (cash in transit)', reference,
-           max(memo) || ' (' || cast(max(je_date) as varchar) || ')', sum(debit - credit)
-    from in_period u
-    where not exists (select 1 from sub_je s where s.reference = u.reference)
+           max(description) || ' (' || cast(max(je_date) as varchar) || ')', sum(amount)
+    from us_lines u
+    where not exists (select 1 from sch s where s.reference = u.reference)
     group by 1, 2, 3
     union all
-    -- subsidiary booked an intercompany transaction to a non-intercompany balance sheet account
-    select p.pair_id, 'Subsidiary coded the intercompany entry outside the intercompany account', j.reference,
-           j.memo || ' - booked to ' || j.local_account || ' ' || j.local_account_name, -cast(j.txn_amount as double)
-    from sub_je j join pairs p on p.entity_id = j.entity_id and p.pair_id like '%-TRADE'
-    where j.reference like 'IC-%' and j.txn_currency = 'USD' and j.statement = 'BS'
-      and j.global_account not in ('1000', '1900', '1910', '2900', '2910', '3000')
+    -- on the counterparty's schedule but coded to a non-intercompany balance sheet account
+    select p.pair_id, 'Subsidiary coded the intercompany entry outside the intercompany account', s.reference,
+           s.description || ' - booked to ' || s.local_account || ' ' || s.local_account_name, -s.usd_amount
+    from sch s join pairs p on p.entity_id = s.entity_id and p.pair_id like '%-TRADE'
+    where s.global_account not in ('1900', '1910', '2900', '2910', '3000', '4500', '5900', '7110')
     union all
-    -- USD-denominated balance carried at a rate other than the closing rate (not remeasured)
+    -- USD balance carried at a rate other than the closing rate: TB translated vs schedule USD
     select b.pair_id, 'USD balance not remeasured at the closing rate (FX)', 'FX-' || b.pair_id,
-           'Translated ' || cast(round(b.sub_usd, 2) as varchar) || ' vs USD sub-ledger ' || cast(round(l.usd, 2) as varchar),
+           'Translated ' || cast(round(b.sub_usd, 2) as varchar) || ' vs USD per schedule ' || cast(round(l.usd, 2) as varchar),
            b.sub_usd - l.usd
-    from bal b
-    join (select pair_id, sum(cast(txn_amount as double)) as usd from sub_lines where txn_currency = 'USD' group by 1) l using (pair_id)
+    from bal b join (select pair_id, sum(usd_amount) as usd from sub_lines group by 1) l using (pair_id)
     where b.statement = 'BS' and b.sub_account <> '3000' and abs(b.sub_usd - l.usd) > 0.50
 )
 select b.pair_id, b.sort, b.entity_id, b.description, b.statement, b.us_account, b.sub_account, 'BALANCE' as section,
