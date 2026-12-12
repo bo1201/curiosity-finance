@@ -70,6 +70,7 @@ jobs:
           - "1600 Loan Receivable"
           - "1700-1750 Fixed Assets"
           - "1850-2700 Lease"
+          - "1900-2900 Intercompany"
           - "2000 AP"
           - "2010 Ramp"
           - "2100-2150 Accruals"

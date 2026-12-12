@@ -1,0 +1,8 @@
+account,account_name,account_type,statement,normal_balance
+1900,Due from Affiliates,Asset,BS,Debit
+1910,Intercompany Loan Receivable,Asset,BS,Debit
+1950,Investment in Subsidiaries,Asset,BS,Debit
+2900,Due to Affiliates,Liability,BS,Credit
+4110,Intercompany Interest Income,Other Income,PL,Credit
+4500,Intercompany Revenue - Services & Platform Fees,Revenue,PL,Credit
+6250,Intercompany R&D Service Fees,Operating Expense,PL,Debit

@@ -22,6 +22,16 @@ src as (
            'Vendor usage dashboard (' || vendor || ')', sum(usage_cost)
     from {{ source('raw_vendor_portals', 'compute_usage') }} where usage_month = '{{ P }}' group by vendor
     union all
+    -- intercompany P&L: the counterparty's own books for the month (USD invoice amounts)
+    select case c.global_account when '4500' then '6250' when '5900' then '4500' when '7110' then '4110' end,
+           'Counterparty books (' || e.entity_name || ') - intercompany invoices in the month',
+           -sum(cast(j.txn_amount as double))
+    from {{ source('entities', 'journal_entries') }} j
+    join {{ source('entities', 'chart_of_accounts_local') }} c using (entity_id, local_account)
+    join {{ source('entities', 'entities') }} e using (entity_id)
+    where j.period = '{{ P }}' and j.reference like 'IC-%' and j.txn_currency = 'USD' and c.global_account in ('4500', '5900', '7110')
+    group by 1, 2
+    union all
     select expense_account, 'Prepaid schedule amortization', sum(scheduled_amortization)
     from {{ source('netsuite_reports', 'prepaid_schedule') }} where period = '{{ P }}' and expense_account in ('5005', '6400') group by 1
     union all

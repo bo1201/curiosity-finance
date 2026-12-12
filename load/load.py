@@ -44,6 +44,16 @@ def read(path):
 
 
 EDGE = os.path.join(ROOT, "edge_cases")
+ENTITIES = os.path.join(ROOT, "entities")
+US_IC = os.path.join(ENTITIES, "us_parent")          # the US parent's intercompany activity (generated with the subsidiaries)
+LAYERS = [US_IC, EDGE]
+ENTITY_TABLES = ["entities", "fx_rates", "chart_of_accounts_local", "journal_entries", "trial_balance_monthly"]
+
+
+def layer_rows(t):
+    """Rows for table t from every layer on top of the base data (US intercompany, edge cases)."""
+    frames = [read(os.path.join(d, t + ".csv")) for d in LAYERS if os.path.exists(os.path.join(d, t + ".csv"))]
+    return pd.concat(frames, ignore_index=True) if frames else None
 
 
 def adjust_tb(tb, je):
@@ -55,33 +65,58 @@ def adjust_tb(tb, je):
         acct, per = str(l.account), str(l.period)
         rows = tb.account == acct
         if not rows.any():
-            continue
+            if acct not in NEW_ACCOUNTS:
+                continue
+            name, typ, stmt, normal = NEW_ACCOUNTS[acct]
+            add = pd.DataFrame([{"period": p, "account": acct, "account_name": name, "account_type": typ, "statement": stmt,
+                                 "normal_balance": normal, "beginning_balance": 0.0, "debits": 0.0, "credits": 0.0,
+                                 "ending_balance": 0.0} for p in sorted(tb.period.unique())])
+            tb = pd.concat([tb, add.reindex(columns=tb.columns)], ignore_index=True)
+            rows = tb.account == acct
         tb.loc[rows & (tb.period == per), "debits"] += d
         tb.loc[rows & (tb.period == per), "credits"] += c
         tb.loc[rows & (tb.period == per), "ending_balance"] += d - c
         later = rows & (tb.period > per)
         if tb.loc[rows, "statement"].iloc[0] == "PL":
+            # P&L is year to date; in later fiscal years it sits in retained earnings (year-end close)
+            re_later = (tb.account == "3100") & (tb.period.str[:4] > per[:4])
+            tb.loc[re_later, "beginning_balance"] += d - c
+            tb.loc[re_later, "ending_balance"] += d - c
             later &= tb.period.str[:4] == per[:4]
         tb.loc[later, "beginning_balance"] += d - c
         tb.loc[later, "ending_balance"] += d - c
     return tb
 
 
+NEW_ACCOUNTS = {}
+_coa = os.path.join(US_IC, "chart_of_accounts.csv")
+if os.path.exists(_coa):
+    for _, r in pd.read_csv(_coa, dtype=str).iterrows():
+        NEW_ACCOUNTS[r.account] = (r.account_name, r.account_type, r.statement, r.normal_balance)
+
+
 def with_edge_cases(t, df):
-    """Append edge_cases/<table>.csv (the edge-case layer) and keep the trial balance in step with the GL."""
-    path = os.path.join(EDGE, t + ".csv")
-    if os.path.exists(path):
-        df = pd.concat([df, read(path).reindex(columns=df.columns)], ignore_index=True)
-    je_path = os.path.join(EDGE, "journal_entries.csv")
-    if t == "trial_balance_monthly" and os.path.exists(je_path):
-        df = adjust_tb(df, read(je_path))
-    bank_path = os.path.join(EDGE, "bank_statement.csv")
-    if t == "bank_statement_month_end_balances" and os.path.exists(bank_path):
-        # edge-case bank activity rolls into every later month-end balance
+    """Append the layers (entities/us_parent, edge_cases) to table t and keep the trial balance and month-end bank
+    balances in step with the GL and bank activity they add."""
+    extra = layer_rows(t)
+    if extra is not None:
+        df = pd.concat([df, extra.reindex(columns=df.columns)], ignore_index=True)
+    je = layer_rows("journal_entries")
+    if t == "trial_balance_monthly" and je is not None:
+        df = adjust_tb(df, je)
+    bank = layer_rows("bank_statement")
+    if t == "bank_statement_month_end_balances" and bank is not None:
+        # added bank activity rolls into every later month-end balance
         df = df.copy()
-        for _, b in read(bank_path).iterrows():
+        for _, b in bank.iterrows():
             df.loc[df.statement_month >= str(b.posted_date)[:7], "ending_balance"] += float(b.amount)
     return df
+
+
+def entity_tables():
+    """The subsidiaries' books (entities/*.csv) load into schema 'entities'."""
+    for t in ENTITY_TABLES:
+        yield "entities", t, os.path.join(ENTITIES, t + ".csv")
 
 
 def load_duckdb(target):
@@ -103,6 +138,16 @@ def load_duckdb(target):
         df = with_edge_cases(t, read(path))
         arrow_tbl = pa.Table.from_pandas(df, preserve_index=False)   # python dates -> DATE, timestamps -> TIMESTAMP
         con.register("df_view", arrow_tbl)
+        con.execute(f"CREATE OR REPLACE TABLE {schema}.{t} AS SELECT * FROM df_view")
+        con.unregister("df_view")
+        print(f"{schema + '.' + t:<55} {len(df):>8,} rows")
+    con.execute("CREATE SCHEMA IF NOT EXISTS entities")
+    for schema, t, path in entity_tables():
+        df = pd.read_csv(path, dtype={c: str for c in ("local_account", "global_account", "tb_due")})
+        for c in ("je_date", "incorporated"):
+            if c in df.columns:
+                df[c] = pd.to_datetime(df[c]).dt.date
+        con.register("df_view", pa.Table.from_pandas(df, preserve_index=False))
         con.execute(f"CREATE OR REPLACE TABLE {schema}.{t} AS SELECT * FROM df_view")
         con.unregister("df_view")
         print(f"{schema + '.' + t:<55} {len(df):>8,} rows")
@@ -129,6 +174,17 @@ def load_snowflake():
         df.columns = [c.upper() for c in df.columns]
         cur.execute(f"DROP TABLE IF EXISTS {schema.upper()}.{t.upper()}")
         ok, _, n, _ = write_pandas(con, df, t.upper(), database=db, schema=schema.upper(), auto_create_table=True,
+                                   quote_identifiers=False, use_logical_type=True)
+        print(f"{schema + '.' + t:<55} {n:>8,} rows")
+    cur.execute("CREATE SCHEMA IF NOT EXISTS ENTITIES")
+    for schema, t, path in entity_tables():
+        df = pd.read_csv(path, dtype={c: str for c in ("local_account", "global_account", "tb_due")})
+        for c in ("je_date", "incorporated"):
+            if c in df.columns:
+                df[c] = pd.to_datetime(df[c]).dt.date
+        df.columns = [c.upper() for c in df.columns]
+        cur.execute(f"DROP TABLE IF EXISTS ENTITIES.{t.upper()}")
+        ok, _, n, _ = write_pandas(con, df, t.upper(), database=db, schema="ENTITIES", auto_create_table=True,
                                    quote_identifiers=False, use_logical_type=True)
         print(f"{schema + '.' + t:<55} {n:>8,} rows")
     con.close()

@@ -21,6 +21,9 @@ models:
     recon:
       +schema: recon
       +materialized: view
+    consolidation:
+      +schema: consolidation
+      +materialized: table
 
 data_tests:
   curiosity:

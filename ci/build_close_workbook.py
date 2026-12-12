@@ -62,6 +62,7 @@ RECONS = [
     ("recon_1600_loan_receivable", "1600 Loan Receivable"),
     ("recon_1700_1750_fixed_assets", "1700-1750 Fixed Assets"),
     ("recon_1850_2400_2700_lease", "1850-2700 Lease"),
+    ("recon_1900_2900_intercompany", "1900-2900 Intercompany"),
     ("recon_2000_accounts_payable", "2000 AP"),
     ("recon_2010_ramp_card_payable", "2010 Ramp"),
     ("recon_2100_accrued_legal", "2100 Accrued Legal"),
@@ -783,6 +784,12 @@ def build_tieout(wb, con):
     title(ws, "P&L Tie-out - close-month GL activity vs independent source", 8, "GL activity = trial balance ending - beginning for the month.")
     header(ws, 3, ["Account", "Account Name", "Source", "GL Activity", "Source Activity", "Difference", "Status", "Explanation"],
            [10, 40, 56, 18, 18, 16, 24, 50])
+    thresh = THRESH
+    if SUM not in wb.sheetnames:                     # standalone P&L workbook: threshold lives on this tab
+        ws["F2"], ws["G2"] = "Investigate threshold", 1000
+        ws["F2"].font = Font(bold=True)
+        ws["G2"].number_format, ws["G2"].fill = MONEY, PatternFill("solid", fgColor=INPUT)
+        thresh = "$G$2"
     for i, row in enumerate(df.itertuples(index=False), start=4):
         ws.cell(row=i, column=1, value=row.account)
         ws.cell(row=i, column=2, value=row.account_name)
@@ -790,7 +797,7 @@ def build_tieout(wb, con):
         ws.cell(row=i, column=5, value=row.source_activity)
         ws[f"D{i}"] = f"=SUMIFS('{TB}'!$I:$I,'{TB}'!$A:$A,A{i})-SUMIFS('{TB}'!$F:$F,'{TB}'!$A:$A,A{i})"
         ws[f"F{i}"] = f"=D{i}-E{i}"
-        ws[f"G{i}"] = f'=IF(ABS(F{i})<=1,"Ties",IF(ABS(F{i})<={THRESH},"Within threshold","Investigate"))'
+        ws[f"G{i}"] = f'=IF(ABS(F{i})<=1,"Ties",IF(ABS(F{i})<={thresh},"Within threshold","Investigate"))'
         ws.cell(row=i, column=8).fill = PatternFill("solid", fgColor=INPUT)
     last = 3 + len(df)
     fmt(ws, 4, last, [4, 5, 6], MONEY)
@@ -1204,10 +1211,10 @@ def build_pl_by_department(wb, con, period, measure):
 # ------------------------------------------------------------------ consolidation from the account recon runs
 
 BS_ACCOUNTS = ["1000", "1010", "1100", "1200", "1250", "1300", "1400", "1450", "1500", "1600", "1700", "1710", "1750", "1800",
-               "1850", "2000", "2010", "2100", "2110", "2115", "2120", "2130", "2150", "2200", "2250", "2300", "2350", "2400",
-               "2600", "2700", "3000", "3100"]
-CURRENT_ASSETS = {"1000", "1010", "1100", "1200", "1250", "1300", "1400", "1450", "1500", "1600"}
-CURRENT_LIABS = {"2000", "2010", "2100", "2110", "2115", "2120", "2130", "2150", "2200", "2250", "2300", "2350", "2400"}
+               "1850", "1900", "1910", "1950", "2000", "2010", "2100", "2110", "2115", "2120", "2130", "2150", "2200", "2250", "2300", "2350", "2400",
+               "2600", "2700", "2900", "3000", "3100"]
+CURRENT_ASSETS = {"1000", "1010", "1100", "1200", "1250", "1300", "1400", "1450", "1500", "1600", "1900"}
+CURRENT_LIABS = {"2000", "2010", "2100", "2110", "2115", "2120", "2130", "2150", "2200", "2250", "2300", "2350", "2400", "2900"}
 
 
 def face_path(out, tab):

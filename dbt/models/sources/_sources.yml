@@ -132,3 +132,12 @@ sources:
       - name: fixed_asset_additions_proposal
       - name: recurring_vendor_expectations
       - name: control_checks_catalog
+  - name: entities
+    schema: entities
+    description: "International subsidiaries (Taiwan, Europe): local books kept by outside accounting providers, FX rates"
+    tables:
+      - name: entities
+      - name: fx_rates
+      - name: chart_of_accounts_local
+      - name: journal_entries
+      - name: trial_balance_monthly

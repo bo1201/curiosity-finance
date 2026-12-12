@@ -277,3 +277,53 @@ FROM netsuite_reports.journal_entries WHERE account = '3100' AND je_date BETWEEN
 SELECT je_id, je_date, account, created_by, created_at, debit - credit AS amount, memo
 FROM netsuite_reports.journal_entries
 WHERE je_date BETWEEN DATE '2025-01-01' AND DATE '2025-12-31' AND created_at >= TIMESTAMP '2026-01-15 00:00:00';
+
+-- IC-01  Intercompany transactions recorded by only one side at the close (subsidiary books vs US GL, by reference)
+WITH s AS (SELECT entity_id, reference, MAX(je_date) AS je_date FROM entities.journal_entries
+           WHERE reference LIKE 'IC-%' AND je_date <= DATE '2026-10-31' GROUP BY 1, 2),
+     u AS (SELECT party, reference, MAX(je_date) AS je_date, SUM(CASE WHEN account IN ('1900', '1910', '1950', '2900') THEN debit - credit ELSE 0 END) AS us_amount
+           FROM netsuite_reports.journal_entries WHERE source = 'Intercompany' AND je_date <= DATE '2026-10-31' GROUP BY 1, 2)
+SELECT 'Recorded by the subsidiary only' AS side, s.entity_id AS entity, s.reference, s.je_date, NULL AS us_amount
+FROM s WHERE NOT EXISTS (SELECT 1 FROM u WHERE u.reference = s.reference)
+UNION ALL
+SELECT 'Recorded by the US parent only', u.party, u.reference, u.je_date, u.us_amount
+FROM u WHERE NOT EXISTS (SELECT 1 FROM s WHERE s.reference = u.reference);
+
+-- IC-02  Subsidiary intercompany transactions booked outside the intercompany accounts
+SELECT j.entity_id, j.je_id, j.je_date, j.reference, j.local_account, j.local_account_name, c.global_account,
+       j.debit - j.credit AS local_amount, j.txn_amount AS usd_amount, j.memo
+FROM entities.journal_entries j JOIN entities.chart_of_accounts_local c USING (entity_id, local_account)
+WHERE j.reference LIKE 'IC-%' AND j.txn_currency = 'USD' AND c.statement = 'BS' AND j.je_date <= DATE '2026-10-31'
+  AND c.global_account NOT IN ('1000', '1900', '1910', '2900', '2910', '3000');
+
+-- IC-03  Subsidiary USD intercompany balances not remeasured at the month-end closing rate
+WITH b AS (SELECT j.entity_id, j.local_account, MAX(c.local_account_name) AS account_name,
+                  SUM(j.debit - j.credit) AS local_balance, SUM(CASE WHEN j.txn_currency = 'USD' THEN CAST(j.txn_amount AS DOUBLE) ELSE 0 END) AS usd_balance
+           FROM entities.journal_entries j JOIN entities.chart_of_accounts_local c USING (entity_id, local_account)
+           WHERE c.global_account IN ('1900', '2900', '2910') AND j.je_date <= DATE '2026-10-31' GROUP BY 1, 2)
+SELECT b.entity_id, b.local_account, b.account_name, b.local_balance, b.usd_balance, f.closing_rate,
+       ROUND(b.usd_balance / f.closing_rate, 2) AS local_at_closing_rate,
+       ROUND(b.usd_balance / f.closing_rate - b.local_balance, 2) AS remeasurement_needed
+FROM b JOIN entities.entities e USING (entity_id) JOIN entities.fx_rates f ON f.currency = e.functional_currency AND f.period = '2026-10'
+WHERE ABS(b.usd_balance / f.closing_rate - b.local_balance) > 1;
+
+-- IC-04  Investment in subsidiaries (US) vs subsidiary share capital at the historical rate (USD contributed)
+WITH u AS (SELECT party, SUM(debit - credit) AS investment FROM netsuite_reports.journal_entries
+           WHERE account = '1950' AND je_date <= DATE '2026-10-31' GROUP BY 1),
+     s AS (SELECT e.entity_name, -SUM(CAST(j.txn_amount AS DOUBLE)) AS share_capital_usd
+           FROM entities.journal_entries j JOIN entities.chart_of_accounts_local c USING (entity_id, local_account)
+           JOIN entities.entities e USING (entity_id)
+           WHERE c.global_account = '3000' AND j.je_date <= DATE '2026-10-31' GROUP BY 1)
+SELECT COALESCE(u.party, s.entity_name) AS subsidiary, u.investment, s.share_capital_usd,
+       COALESCE(u.investment, 0) - COALESCE(s.share_capital_usd, 0) AS difference
+FROM u FULL OUTER JOIN s ON s.entity_name = u.party
+WHERE ABS(COALESCE(u.investment, 0) - COALESCE(s.share_capital_usd, 0)) > 0.005;
+
+-- IC-05  Subsidiary trial balance for the close month received and in balance (outside provider deliverable)
+WITH e AS (SELECT entity_id, entity_name FROM entities.entities WHERE parent_entity_id IS NOT NULL AND parent_entity_id <> ''),
+     t AS (SELECT entity_id, COUNT(*) AS accounts, ROUND(SUM(ending_balance), 2) AS out_of_balance
+           FROM entities.trial_balance_monthly WHERE period = '2026-10' GROUP BY 1)
+SELECT e.entity_id, e.entity_name, t.accounts, t.out_of_balance,
+       CASE WHEN t.entity_id IS NULL THEN 'Trial balance not received' ELSE 'Trial balance out of balance' END AS issue
+FROM e LEFT JOIN t USING (entity_id)
+WHERE t.entity_id IS NULL OR ABS(t.out_of_balance) > 0.05;

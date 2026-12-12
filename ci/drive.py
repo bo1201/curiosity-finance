@@ -91,7 +91,7 @@ def folder_link(parts: list[str]) -> str:
 
 def arrange(parts: list[str], service=None) -> None:
     """Keep a close folder in the order reviewers read it: account sheets by account number (1000 ... 3100), then the
-    Balance Sheet consolidation, then the P&L, then anything else. Names already sort that way; modified times are
+    Balance Sheet consolidation, then the P&L, then the entity consolidation, then anything else. Names already sort that way; modified times are
     re-stamped (first = newest) so Drive's default 'Last modified' view shows the same order."""
     import re
     from datetime import datetime, timedelta, timezone
@@ -107,7 +107,9 @@ def arrange(parts: list[str], service=None) -> None:
             return (1, 0, f["name"])
         if f["name"].startswith("P&L"):
             return (2, 0, f["name"])
-        return (3, 0, f["name"])
+        if f["name"].startswith("Consolidation"):
+            return (3, 0, f["name"])
+        return (4, 0, f["name"])
 
     now = datetime.now(timezone.utc)
     for i, f in enumerate(sorted(files, key=key)):

@@ -188,6 +188,18 @@ class Plan:
             return e("6900", f"Reclass income tax payment {k} from tax expense to income tax payable")
         if a == "2600":
             return e("6910", f"Record the {k} deferred tax provision")
+        if a in ("1900", "1910", "1950", "2900"):
+            if t.startswith("Recorded by the subsidiary"):
+                return e("6250", f"{k}: accrue the R&D services invoice the subsidiary booked at month-end (Dr 6250 / Cr 2900)")
+            if t.startswith("Recorded by the US parent"):
+                return dict(kind="none", memo=f"{k}: settlement wired before the close, received by the subsidiary after it - "
+                                              "cash in transit; reclassed in the consolidation, no entry in the US books")
+            if t.startswith("Subsidiary coded"):
+                return dict(kind="none", memo=f"{k}: correction belongs in the subsidiary's books - reclass trade creditors to the "
+                                              "intercompany payable (Consolidation workbook, Proposed JEs)")
+            if t.startswith("USD balance not remeasured"):
+                return dict(kind="none", memo="Subsidiary to remeasure its USD intercompany balance at the closing rate "
+                                              "(Consolidation workbook, Proposed JEs)")
         if a == "3000":
             if t.startswith("Shares issued in Carta"):
                 return e("1150", f"Record Series C second close ({k}) issued in Carta - cash received after the close: stock subscription "
@@ -208,8 +220,11 @@ class Plan:
 COVERED = {"A-05", "A-06", "C-01", "C-02", "C-07", "U-01", "U-02", "I-02", "I-03", "I-01", "P-01", "P-02", "P-03", "P-04",
            "P-05", "P-06", "IV-03", "IV-04", "IV-01", "LN-01", "LN-02", "LN-03", "F-02", "F-03", "F-04", "F-05", "F-06", "F-07",
            "L-01", "L-02", "L-03", "AC-01", "AC-03", "AC-04", "AC-05", "AC-06", "AC-07", "AC-08", "X-01", "X-02", "X-03",
-           "TX-02", "TX-03", "E-01", "E-02", "E-03", "E-04", "E-05", "E-06", "C-04", "R-05", "T-03", "AP-02", "AP-03", "AP-08", "RE-01", "PB-02", "AP-07"}
+           "TX-02", "TX-03", "E-01", "E-02", "E-03", "E-04", "E-05", "E-06", "C-04", "R-05", "T-03", "AP-02", "AP-03", "AP-08", "RE-01", "PB-02", "AP-07",
+           "IC-01", "IC-02", "IC-03"}
 NO_ENTRY = {
+    "IC-04": "Investment agrees to subsidiary share capital at the historical rate; investigate any difference before an entry",
+    "IC-05": "Outside provider deliverable - obtain the trial balance / correction from the provider; no GL entry",
     "C-05": "Timing items - confirm they clear in the following month; no entry",
     "U-03": "Bill the customer for the usage; no GL entry (already accrued in unbilled)",
     "R-03": "Confirm the billing schedule and collectability of the contract asset; no entry unless impaired",

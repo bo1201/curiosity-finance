@@ -22,6 +22,12 @@ lines = ["version: 2", "", "sources:"]
 for schema, spec in SOURCES.items():
     lines += [f"  - name: {schema}", f"    schema: {schema}", f"    description: \"{spec['_desc']}\"", "    tables:"]
     lines += [f"      - name: {t}" for t in spec["tables"]]
+# international subsidiaries (entities/*.csv, loaded by load/load.py into schema 'entities'; table names overlap NetSuite's,
+# so they are not in load/sources.py)
+lines += ["  - name: entities", "    schema: entities",
+          "    description: \"International subsidiaries (Taiwan, Europe): local books kept by outside accounting providers, FX rates\"",
+          "    tables:"] + [f"      - name: {t}" for t in ("entities", "fx_rates", "chart_of_accounts_local", "journal_entries",
+                                                          "trial_balance_monthly")]
 open(os.path.join(DBT, "models", "sources", "_sources.yml"), "w").write("\n".join(lines) + "\n")
 
 # ---------------------------------------------------------------- control checks -> singular tests
@@ -73,7 +79,7 @@ for stmt, sql_file, extra in statements:
     suffix = "" if seen[cid] == 1 else f"_{seen[cid]}"
     for a, b in extra + DATE_SUBS:
         code = code.replace(a, b)
-    code = re.sub(r"\b(raw_netsuite|netsuite_reports|raw_\w+|close_support)\.(\w+)\b",
+    code = re.sub(r"\b(raw_netsuite|netsuite_reports|raw_\w+|close_support|entities)\.(\w+)\b",
                   lambda m: "{{ source('%s', '%s') }}" % (m.group(1), m.group(2)), code)
     area = cid.split("-")[0].lower()
     fname = f"cc_{cid.lower().replace('-', '_')}{suffix}.sql"

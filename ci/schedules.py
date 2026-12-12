@@ -926,6 +926,51 @@ def retained_earnings(ws, ctx, accts, sheet):
     return {"3100": f"F{r}"}, {}
 
 
+# ------------------------------------------------------------------ intercompany (counterparty confirmation)
+
+def intercompany(ws, ctx, accts, sheet):
+    title(ws, f"Intercompany - US books vs counterparty books at {ctx.close:%m/%d/%Y}",
+          "Counterparty balances from each subsidiary's trial balance (outside provider), translated to USD: receivables / payables "
+          "at the month-end closing rate, share capital at the historical rate (USD contributed).", 10)
+    header(ws, 3, ["Counterparty", "Pair", "US Account", "US GL (USD)", "Counterparty Account", "Counterparty Balance (local)",
+                   "Currency", "Rate", "Counterparty Balance (USD)", "Difference (should be 0)"],
+           [34, 44, 11, 18, 13, 20, 10, 11, 20, 20])
+    rows = ctx.q("""select e.entity_name, r.description, r.us_account, r.us_usd, r.sub_account, r.sub_local, e.functional_currency,
+                           r.sub_usd, f.closing_rate
+                    from consolidation.consol_ic_reconciliation r join entities.entities e using (entity_id)
+                    join entities.fx_rates f on f.currency = e.functional_currency and f.period = '{PERIOD}'
+                    where r.section = 'BALANCE' and r.statement = 'BS' order by r.sort""")
+    r, by_acct = 3, {}
+    for name, desc, ua, us, sa, local, ccy, sub_usd, rate in rows:
+        r += 1
+        put(ws, r, "A", name, bold=True); put(ws, r, "B", desc); put(ws, r, "C", ua); put(ws, r, "D", float(us), MONEY)
+        put(ws, r, "E", sa); put(ws, r, "F", float(local), MONEY); put(ws, r, "G", ccy)
+        if sa == "3000":                                        # historical rate: USD contributed
+            put(ws, r, "I", float(sub_usd), MONEY)
+            put(ws, r, "H", f"=IF(F{r}=0,0,I{r}/F{r})", "0.000000")
+        else:
+            put(ws, r, "H", float(rate), "0.000000")
+            put(ws, r, "I", f"=ROUND(F{r}*H{r},2)", MONEY)
+        put(ws, r, "J", f"=D{r}+I{r}", MONEY, bold=True)
+        by_acct.setdefault(ua, []).append(r)
+    last = r
+    boxes(ws, 4, last, 10)
+    ws.conditional_formatting.add(f"J4:J{last}", FormulaRule(formula=["ABS(J4)>=0.01"], fill=PatternFill("solid", fgColor=YELLOW)))
+    r += 1
+    total(ws, r, "Total", ["D", "I", "J"], 4, last)
+    r += 2
+    put(ws, r, "A", "Balance per counterparty books, in US GL sign (counterparty balance reversed):", bold=True)
+    out = {}
+    for a in sorted(by_acct):
+        r += 1
+        put(ws, r, "A", f"{a} {ctx.names.get(a, '')}", indent=1)
+        put(ws, r, "F", "=" + "+".join(f"-I{x}" for x in by_acct[a]), MONEY, bold=True)
+        out[a] = f"F{r}"
+    r += 2
+    put(ws, r, "A", "Differences are explained on the face (reconciling items) and in the Consolidation workbook's IC Reconciliation tab.").font = Font(italic=True, color="595959")
+    return out, {}
+
+
 SCHEDULES = {
     "recon_1000_cash_operating": ("Bank Rec", bank_rec),
     "recon_1010_cash_customer_deposits": ("Bank Rec", bank_rec),
@@ -938,6 +983,7 @@ SCHEDULES = {
     "recon_1600_loan_receivable": ("Loan Amortization", loan_amortization),
     "recon_1700_1750_fixed_assets": ("FA Register", fa_register),
     "recon_1850_2400_2700_lease": ("ASC 842 Schedule", lease_schedule),
+    "recon_1900_2900_intercompany": ("Counterparty Rec", intercompany),
     "recon_2010_ramp_card_payable": ("Statement Rec", ramp_statement),
     "recon_2100_accrued_legal": ("Accrual Calc", accrued_legal),
     "recon_2110_accrued_wages": ("Wage Accrual Calc", accrued_wages),

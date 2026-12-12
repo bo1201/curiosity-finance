@@ -6,7 +6,7 @@
     'recon_1000_cash_operating', 'recon_1010_cash_customer_deposits', 'recon_1100_accounts_receivable',
     'recon_1200_unbilled_receivables', 'recon_1250_2200_contract_balances', 'recon_1300_inventory',
     'recon_1400_prepaid_expenses', 'recon_1450_prepayments_deposits', 'recon_1500_1800_investments',
-    'recon_1600_loan_receivable', 'recon_1700_1750_fixed_assets', 'recon_1850_2400_2700_lease',
+    'recon_1600_loan_receivable', 'recon_1700_1750_fixed_assets', 'recon_1850_2400_2700_lease', 'recon_1900_2900_intercompany',
     'recon_2000_accounts_payable', 'recon_2010_ramp_card_payable', 'recon_2100_accrued_legal',
     'recon_2110_accrued_wages', 'recon_2115_accrued_benefits', 'recon_2120_accrued_consulting',
     'recon_2130_accrued_compute', 'recon_2150_accrued_partner_fees', 'recon_2250_customer_deposits',

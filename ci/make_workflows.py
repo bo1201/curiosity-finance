@@ -4,6 +4,8 @@
   Close - Balance Sheet     one click: every account recon runs (one job each), then a single-tab balance sheet
                             is assembled from their results (one line per account, linked to its recon sheet)
   Close - P&L               one click: P&L flux + tie-out -> P&L workbook
+  Close - Consolidation     one click: subsidiaries (Taiwan, Europe) translated to USD, intercompany reconciliation and
+                            eliminations -> consolidated balance sheet and income statement
   Recon <account>           one workflow per account (26), each calls _recon_account.yml
   Publish - Data Room & Recon Templates   Curiosity AI data room + blank recon templates
 
@@ -241,6 +243,34 @@ jobs:
           path: ci/out/*.xlsx
           retention-days: 30
 """)
+    # ---- Close - Consolidation (entities + intercompany)
+    write("close-consolidation.yml", f"""name: "Close - Consolidation"
+on:
+{INPUT}
+jobs:
+  consolidation:
+    name: Entities translated to USD + intercompany eliminations
+    runs-on: ubuntu-latest
+    steps:
+{SETUP.format(close_expr="inputs.close_date")}      - name: Install
+        run: pip install -r requirements.txt google-api-python-client google-auth
+      - name: Load warehouse (DuckDB) - US parent + subsidiaries' trial balances
+        run: python load/load.py
+      - name: dbt build (translation, intercompany reconciliation, eliminations, IC control checks)
+        working-directory: dbt
+        run: |
+          dbt build --profiles-dir . --vars "{{close_date: '${{CLOSE_DATE}}'}}"
+      - name: Consolidation workbook -> Google Drive
+        env:
+{DRIVE_ENV}        run: |
+          if [ -n "$GDRIVE_REFRESH_TOKEN" ]; then UPLOAD=--upload; else echo "::warning::GDRIVE_* secrets not set - workbook saved as a run artifact only"; fi
+          python ci/build_consolidation.py --close "$CLOSE_DATE" $UPLOAD
+      - uses: actions/upload-artifact@v4
+        with:
+          name: consolidation-workbook
+          path: ci/out/*.xlsx
+          retention-days: 30
+""")
     # ---- Publish the data room + recon templates
     write("publish-reference.yml", f"""name: "Publish - Data Room & Recon Templates"
 on:
@@ -256,7 +286,7 @@ jobs:
         env:
 {DRIVE_ENV}        run: python ci/publish_reference.py --close "$CLOSE_DATE"
 """)
-    print(f"wrote {len(choices()) - 1} account workflows + Close - Balance Sheet + Close - P&L + _recon_account.yml")
+    print(f"wrote {len(choices()) - 1} account workflows + Close - Balance Sheet + Close - P&L + Close - Consolidation + _recon_account.yml")
 
 
 if __name__ == "__main__":
